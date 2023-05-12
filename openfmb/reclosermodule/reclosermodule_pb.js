@@ -13,7 +13,13 @@
 
 var jspb = require('google-protobuf');
 var goog = jspb;
-var global = Function('return this')();
+var global =
+  (typeof globalThis !== 'undefined' && globalThis) ||
+  (typeof window !== 'undefined' && window) ||
+  (typeof global !== 'undefined' && global) ||
+  (typeof self !== 'undefined' && self) ||
+  (function () { return this; }).call(null) ||
+  Function('return this')();
 
 var uml_pb = require('../uml_pb.js');
 goog.object.extend(proto, uml_pb);
@@ -41,7 +47,7 @@ goog.exportSymbol('proto.reclosermodule.RecloserStatusProfile', null, global);
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reclosermodule.RecloserDiscreteControlXCBR = function(opt_data) {
+proto.reclosermodule.RecloserDiscreteControlXCBR = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reclosermodule.RecloserDiscreteControlXCBR, jspb.Message);
@@ -62,7 +68,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reclosermodule.RecloserDiscreteControl = function(opt_data) {
+proto.reclosermodule.RecloserDiscreteControl = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reclosermodule.RecloserDiscreteControl, jspb.Message);
@@ -83,7 +89,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reclosermodule.Recloser = function(opt_data) {
+proto.reclosermodule.Recloser = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reclosermodule.Recloser, jspb.Message);
@@ -104,7 +110,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reclosermodule.RecloserDiscreteControlProfile = function(opt_data) {
+proto.reclosermodule.RecloserDiscreteControlProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reclosermodule.RecloserDiscreteControlProfile, jspb.Message);
@@ -125,7 +131,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reclosermodule.RecloserEvent = function(opt_data) {
+proto.reclosermodule.RecloserEvent = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reclosermodule.RecloserEvent, jspb.Message);
@@ -146,7 +152,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reclosermodule.RecloserEventProfile = function(opt_data) {
+proto.reclosermodule.RecloserEventProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reclosermodule.RecloserEventProfile, jspb.Message);
@@ -167,7 +173,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reclosermodule.RecloserReading = function(opt_data) {
+proto.reclosermodule.RecloserReading = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reclosermodule.RecloserReading, jspb.Message);
@@ -188,7 +194,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reclosermodule.RecloserReadingProfile = function(opt_data) {
+proto.reclosermodule.RecloserReadingProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, proto.reclosermodule.RecloserReadingProfile.repeatedFields_, null);
 };
 goog.inherits(proto.reclosermodule.RecloserReadingProfile, jspb.Message);
@@ -209,7 +215,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reclosermodule.RecloserStatus = function(opt_data) {
+proto.reclosermodule.RecloserStatus = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reclosermodule.RecloserStatus, jspb.Message);
@@ -230,7 +236,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reclosermodule.RecloserStatusProfile = function(opt_data) {
+proto.reclosermodule.RecloserStatusProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reclosermodule.RecloserStatusProfile, jspb.Message);
@@ -245,42 +251,42 @@ if (goog.DEBUG && !COMPILED) {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.toObject = function(opt_includeInstance) {
-  return proto.reclosermodule.RecloserDiscreteControlXCBR.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.reclosermodule.RecloserDiscreteControlXCBR} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.reclosermodule.RecloserDiscreteControlXCBR.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    discretecontrolxcbr: (f = msg.getDiscretecontrolxcbr()) && commonmodule_commonmodule_pb.DiscreteControlXCBR.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.toObject = function (opt_includeInstance) {
+    return proto.reclosermodule.RecloserDiscreteControlXCBR.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.reclosermodule.RecloserDiscreteControlXCBR} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.reclosermodule.RecloserDiscreteControlXCBR.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      discretecontrolxcbr: (f = msg.getDiscretecontrolxcbr()) && commonmodule_commonmodule_pb.DiscreteControlXCBR.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -289,7 +295,7 @@ proto.reclosermodule.RecloserDiscreteControlXCBR.toObject = function(includeInst
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reclosermodule.RecloserDiscreteControlXCBR}
  */
-proto.reclosermodule.RecloserDiscreteControlXCBR.deserializeBinary = function(bytes) {
+proto.reclosermodule.RecloserDiscreteControlXCBR.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reclosermodule.RecloserDiscreteControlXCBR;
   return proto.reclosermodule.RecloserDiscreteControlXCBR.deserializeBinaryFromReader(msg, reader);
@@ -303,21 +309,21 @@ proto.reclosermodule.RecloserDiscreteControlXCBR.deserializeBinary = function(by
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reclosermodule.RecloserDiscreteControlXCBR}
  */
-proto.reclosermodule.RecloserDiscreteControlXCBR.deserializeBinaryFromReader = function(msg, reader) {
+proto.reclosermodule.RecloserDiscreteControlXCBR.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.DiscreteControlXCBR;
-      reader.readMessage(value,commonmodule_commonmodule_pb.DiscreteControlXCBR.deserializeBinaryFromReader);
-      msg.setDiscretecontrolxcbr(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.DiscreteControlXCBR;
+        reader.readMessage(value, commonmodule_commonmodule_pb.DiscreteControlXCBR.deserializeBinaryFromReader);
+        msg.setDiscretecontrolxcbr(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -328,7 +334,7 @@ proto.reclosermodule.RecloserDiscreteControlXCBR.deserializeBinaryFromReader = f
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.serializeBinary = function() {
+proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.reclosermodule.RecloserDiscreteControlXCBR.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -342,7 +348,7 @@ proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.serializeBinary = fun
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reclosermodule.RecloserDiscreteControlXCBR.serializeBinaryToWriter = function(message, writer) {
+proto.reclosermodule.RecloserDiscreteControlXCBR.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getDiscretecontrolxcbr();
   if (f != null) {
@@ -359,7 +365,7 @@ proto.reclosermodule.RecloserDiscreteControlXCBR.serializeBinaryToWriter = funct
  * optional commonmodule.DiscreteControlXCBR discreteControlXCBR = 1;
  * @return {?proto.commonmodule.DiscreteControlXCBR}
  */
-proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.getDiscretecontrolxcbr = function() {
+proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.getDiscretecontrolxcbr = function () {
   return /** @type{?proto.commonmodule.DiscreteControlXCBR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.DiscreteControlXCBR, 1));
 };
@@ -369,7 +375,7 @@ proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.getDiscretecontrolxcb
  * @param {?proto.commonmodule.DiscreteControlXCBR|undefined} value
  * @return {!proto.reclosermodule.RecloserDiscreteControlXCBR} returns this
 */
-proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.setDiscretecontrolxcbr = function(value) {
+proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.setDiscretecontrolxcbr = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -378,7 +384,7 @@ proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.setDiscretecontrolxcb
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserDiscreteControlXCBR} returns this
  */
-proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.clearDiscretecontrolxcbr = function() {
+proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.clearDiscretecontrolxcbr = function () {
   return this.setDiscretecontrolxcbr(undefined);
 };
 
@@ -387,7 +393,7 @@ proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.clearDiscretecontrolx
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.hasDiscretecontrolxcbr = function() {
+proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.hasDiscretecontrolxcbr = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -396,44 +402,44 @@ proto.reclosermodule.RecloserDiscreteControlXCBR.prototype.hasDiscretecontrolxcb
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.reclosermodule.RecloserDiscreteControl.prototype.toObject = function(opt_includeInstance) {
-  return proto.reclosermodule.RecloserDiscreteControl.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.reclosermodule.RecloserDiscreteControl} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.reclosermodule.RecloserDiscreteControl.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
-    check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
-    recloserdiscretecontrolxcbr: (f = msg.getRecloserdiscretecontrolxcbr()) && proto.reclosermodule.RecloserDiscreteControlXCBR.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.reclosermodule.RecloserDiscreteControl.prototype.toObject = function (opt_includeInstance) {
+    return proto.reclosermodule.RecloserDiscreteControl.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.reclosermodule.RecloserDiscreteControl} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.reclosermodule.RecloserDiscreteControl.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
+      check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
+      recloserdiscretecontrolxcbr: (f = msg.getRecloserdiscretecontrolxcbr()) && proto.reclosermodule.RecloserDiscreteControlXCBR.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -442,7 +448,7 @@ proto.reclosermodule.RecloserDiscreteControl.toObject = function(includeInstance
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reclosermodule.RecloserDiscreteControl}
  */
-proto.reclosermodule.RecloserDiscreteControl.deserializeBinary = function(bytes) {
+proto.reclosermodule.RecloserDiscreteControl.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reclosermodule.RecloserDiscreteControl;
   return proto.reclosermodule.RecloserDiscreteControl.deserializeBinaryFromReader(msg, reader);
@@ -456,31 +462,31 @@ proto.reclosermodule.RecloserDiscreteControl.deserializeBinary = function(bytes)
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reclosermodule.RecloserDiscreteControl}
  */
-proto.reclosermodule.RecloserDiscreteControl.deserializeBinaryFromReader = function(msg, reader) {
+proto.reclosermodule.RecloserDiscreteControl.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ControlValue;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
-      msg.setControlvalue(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.CheckConditions;
-      reader.readMessage(value,commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
-      msg.setCheck(value);
-      break;
-    case 3:
-      var value = new proto.reclosermodule.RecloserDiscreteControlXCBR;
-      reader.readMessage(value,proto.reclosermodule.RecloserDiscreteControlXCBR.deserializeBinaryFromReader);
-      msg.setRecloserdiscretecontrolxcbr(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ControlValue;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
+        msg.setControlvalue(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.CheckConditions;
+        reader.readMessage(value, commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
+        msg.setCheck(value);
+        break;
+      case 3:
+        var value = new proto.reclosermodule.RecloserDiscreteControlXCBR;
+        reader.readMessage(value, proto.reclosermodule.RecloserDiscreteControlXCBR.deserializeBinaryFromReader);
+        msg.setRecloserdiscretecontrolxcbr(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -491,7 +497,7 @@ proto.reclosermodule.RecloserDiscreteControl.deserializeBinaryFromReader = funct
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reclosermodule.RecloserDiscreteControl.prototype.serializeBinary = function() {
+proto.reclosermodule.RecloserDiscreteControl.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.reclosermodule.RecloserDiscreteControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -505,7 +511,7 @@ proto.reclosermodule.RecloserDiscreteControl.prototype.serializeBinary = functio
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reclosermodule.RecloserDiscreteControl.serializeBinaryToWriter = function(message, writer) {
+proto.reclosermodule.RecloserDiscreteControl.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getControlvalue();
   if (f != null) {
@@ -538,7 +544,7 @@ proto.reclosermodule.RecloserDiscreteControl.serializeBinaryToWriter = function(
  * optional commonmodule.ControlValue controlValue = 1;
  * @return {?proto.commonmodule.ControlValue}
  */
-proto.reclosermodule.RecloserDiscreteControl.prototype.getControlvalue = function() {
+proto.reclosermodule.RecloserDiscreteControl.prototype.getControlvalue = function () {
   return /** @type{?proto.commonmodule.ControlValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlValue, 1));
 };
@@ -548,7 +554,7 @@ proto.reclosermodule.RecloserDiscreteControl.prototype.getControlvalue = functio
  * @param {?proto.commonmodule.ControlValue|undefined} value
  * @return {!proto.reclosermodule.RecloserDiscreteControl} returns this
 */
-proto.reclosermodule.RecloserDiscreteControl.prototype.setControlvalue = function(value) {
+proto.reclosermodule.RecloserDiscreteControl.prototype.setControlvalue = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -557,7 +563,7 @@ proto.reclosermodule.RecloserDiscreteControl.prototype.setControlvalue = functio
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserDiscreteControl} returns this
  */
-proto.reclosermodule.RecloserDiscreteControl.prototype.clearControlvalue = function() {
+proto.reclosermodule.RecloserDiscreteControl.prototype.clearControlvalue = function () {
   return this.setControlvalue(undefined);
 };
 
@@ -566,7 +572,7 @@ proto.reclosermodule.RecloserDiscreteControl.prototype.clearControlvalue = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserDiscreteControl.prototype.hasControlvalue = function() {
+proto.reclosermodule.RecloserDiscreteControl.prototype.hasControlvalue = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -575,7 +581,7 @@ proto.reclosermodule.RecloserDiscreteControl.prototype.hasControlvalue = functio
  * optional commonmodule.CheckConditions check = 2;
  * @return {?proto.commonmodule.CheckConditions}
  */
-proto.reclosermodule.RecloserDiscreteControl.prototype.getCheck = function() {
+proto.reclosermodule.RecloserDiscreteControl.prototype.getCheck = function () {
   return /** @type{?proto.commonmodule.CheckConditions} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CheckConditions, 2));
 };
@@ -585,7 +591,7 @@ proto.reclosermodule.RecloserDiscreteControl.prototype.getCheck = function() {
  * @param {?proto.commonmodule.CheckConditions|undefined} value
  * @return {!proto.reclosermodule.RecloserDiscreteControl} returns this
 */
-proto.reclosermodule.RecloserDiscreteControl.prototype.setCheck = function(value) {
+proto.reclosermodule.RecloserDiscreteControl.prototype.setCheck = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -594,7 +600,7 @@ proto.reclosermodule.RecloserDiscreteControl.prototype.setCheck = function(value
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserDiscreteControl} returns this
  */
-proto.reclosermodule.RecloserDiscreteControl.prototype.clearCheck = function() {
+proto.reclosermodule.RecloserDiscreteControl.prototype.clearCheck = function () {
   return this.setCheck(undefined);
 };
 
@@ -603,7 +609,7 @@ proto.reclosermodule.RecloserDiscreteControl.prototype.clearCheck = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserDiscreteControl.prototype.hasCheck = function() {
+proto.reclosermodule.RecloserDiscreteControl.prototype.hasCheck = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -612,7 +618,7 @@ proto.reclosermodule.RecloserDiscreteControl.prototype.hasCheck = function() {
  * optional RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3;
  * @return {?proto.reclosermodule.RecloserDiscreteControlXCBR}
  */
-proto.reclosermodule.RecloserDiscreteControl.prototype.getRecloserdiscretecontrolxcbr = function() {
+proto.reclosermodule.RecloserDiscreteControl.prototype.getRecloserdiscretecontrolxcbr = function () {
   return /** @type{?proto.reclosermodule.RecloserDiscreteControlXCBR} */ (
     jspb.Message.getWrapperField(this, proto.reclosermodule.RecloserDiscreteControlXCBR, 3));
 };
@@ -622,7 +628,7 @@ proto.reclosermodule.RecloserDiscreteControl.prototype.getRecloserdiscretecontro
  * @param {?proto.reclosermodule.RecloserDiscreteControlXCBR|undefined} value
  * @return {!proto.reclosermodule.RecloserDiscreteControl} returns this
 */
-proto.reclosermodule.RecloserDiscreteControl.prototype.setRecloserdiscretecontrolxcbr = function(value) {
+proto.reclosermodule.RecloserDiscreteControl.prototype.setRecloserdiscretecontrolxcbr = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -631,7 +637,7 @@ proto.reclosermodule.RecloserDiscreteControl.prototype.setRecloserdiscretecontro
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserDiscreteControl} returns this
  */
-proto.reclosermodule.RecloserDiscreteControl.prototype.clearRecloserdiscretecontrolxcbr = function() {
+proto.reclosermodule.RecloserDiscreteControl.prototype.clearRecloserdiscretecontrolxcbr = function () {
   return this.setRecloserdiscretecontrolxcbr(undefined);
 };
 
@@ -640,7 +646,7 @@ proto.reclosermodule.RecloserDiscreteControl.prototype.clearRecloserdiscretecont
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserDiscreteControl.prototype.hasRecloserdiscretecontrolxcbr = function() {
+proto.reclosermodule.RecloserDiscreteControl.prototype.hasRecloserdiscretecontrolxcbr = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -649,43 +655,43 @@ proto.reclosermodule.RecloserDiscreteControl.prototype.hasRecloserdiscretecontro
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.reclosermodule.Recloser.prototype.toObject = function(opt_includeInstance) {
-  return proto.reclosermodule.Recloser.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.reclosermodule.Recloser} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.reclosermodule.Recloser.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f),
-    normalopen: (f = msg.getNormalopen()) && google_protobuf_wrappers_pb.BoolValue.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.reclosermodule.Recloser.prototype.toObject = function (opt_includeInstance) {
+    return proto.reclosermodule.Recloser.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.reclosermodule.Recloser} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.reclosermodule.Recloser.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f),
+      normalopen: (f = msg.getNormalopen()) && google_protobuf_wrappers_pb.BoolValue.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -694,7 +700,7 @@ proto.reclosermodule.Recloser.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reclosermodule.Recloser}
  */
-proto.reclosermodule.Recloser.deserializeBinary = function(bytes) {
+proto.reclosermodule.Recloser.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reclosermodule.Recloser;
   return proto.reclosermodule.Recloser.deserializeBinaryFromReader(msg, reader);
@@ -708,26 +714,26 @@ proto.reclosermodule.Recloser.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reclosermodule.Recloser}
  */
-proto.reclosermodule.Recloser.deserializeBinaryFromReader = function(msg, reader) {
+proto.reclosermodule.Recloser.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ConductingEquipment;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
-      msg.setConductingequipment(value);
-      break;
-    case 2:
-      var value = new google_protobuf_wrappers_pb.BoolValue;
-      reader.readMessage(value,google_protobuf_wrappers_pb.BoolValue.deserializeBinaryFromReader);
-      msg.setNormalopen(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ConductingEquipment;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
+        msg.setConductingequipment(value);
+        break;
+      case 2:
+        var value = new google_protobuf_wrappers_pb.BoolValue;
+        reader.readMessage(value, google_protobuf_wrappers_pb.BoolValue.deserializeBinaryFromReader);
+        msg.setNormalopen(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -738,7 +744,7 @@ proto.reclosermodule.Recloser.deserializeBinaryFromReader = function(msg, reader
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reclosermodule.Recloser.prototype.serializeBinary = function() {
+proto.reclosermodule.Recloser.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.reclosermodule.Recloser.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -752,7 +758,7 @@ proto.reclosermodule.Recloser.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reclosermodule.Recloser.serializeBinaryToWriter = function(message, writer) {
+proto.reclosermodule.Recloser.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getConductingequipment();
   if (f != null) {
@@ -777,7 +783,7 @@ proto.reclosermodule.Recloser.serializeBinaryToWriter = function(message, writer
  * optional commonmodule.ConductingEquipment conductingEquipment = 1;
  * @return {?proto.commonmodule.ConductingEquipment}
  */
-proto.reclosermodule.Recloser.prototype.getConductingequipment = function() {
+proto.reclosermodule.Recloser.prototype.getConductingequipment = function () {
   return /** @type{?proto.commonmodule.ConductingEquipment} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipment, 1));
 };
@@ -787,7 +793,7 @@ proto.reclosermodule.Recloser.prototype.getConductingequipment = function() {
  * @param {?proto.commonmodule.ConductingEquipment|undefined} value
  * @return {!proto.reclosermodule.Recloser} returns this
 */
-proto.reclosermodule.Recloser.prototype.setConductingequipment = function(value) {
+proto.reclosermodule.Recloser.prototype.setConductingequipment = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -796,7 +802,7 @@ proto.reclosermodule.Recloser.prototype.setConductingequipment = function(value)
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.Recloser} returns this
  */
-proto.reclosermodule.Recloser.prototype.clearConductingequipment = function() {
+proto.reclosermodule.Recloser.prototype.clearConductingequipment = function () {
   return this.setConductingequipment(undefined);
 };
 
@@ -805,7 +811,7 @@ proto.reclosermodule.Recloser.prototype.clearConductingequipment = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.Recloser.prototype.hasConductingequipment = function() {
+proto.reclosermodule.Recloser.prototype.hasConductingequipment = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -814,7 +820,7 @@ proto.reclosermodule.Recloser.prototype.hasConductingequipment = function() {
  * optional google.protobuf.BoolValue normalOpen = 2;
  * @return {?proto.google.protobuf.BoolValue}
  */
-proto.reclosermodule.Recloser.prototype.getNormalopen = function() {
+proto.reclosermodule.Recloser.prototype.getNormalopen = function () {
   return /** @type{?proto.google.protobuf.BoolValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.BoolValue, 2));
 };
@@ -824,7 +830,7 @@ proto.reclosermodule.Recloser.prototype.getNormalopen = function() {
  * @param {?proto.google.protobuf.BoolValue|undefined} value
  * @return {!proto.reclosermodule.Recloser} returns this
 */
-proto.reclosermodule.Recloser.prototype.setNormalopen = function(value) {
+proto.reclosermodule.Recloser.prototype.setNormalopen = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -833,7 +839,7 @@ proto.reclosermodule.Recloser.prototype.setNormalopen = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.Recloser} returns this
  */
-proto.reclosermodule.Recloser.prototype.clearNormalopen = function() {
+proto.reclosermodule.Recloser.prototype.clearNormalopen = function () {
   return this.setNormalopen(undefined);
 };
 
@@ -842,7 +848,7 @@ proto.reclosermodule.Recloser.prototype.clearNormalopen = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.Recloser.prototype.hasNormalopen = function() {
+proto.reclosermodule.Recloser.prototype.hasNormalopen = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -851,44 +857,44 @@ proto.reclosermodule.Recloser.prototype.hasNormalopen = function() {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.reclosermodule.RecloserDiscreteControlProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.reclosermodule.RecloserDiscreteControlProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.reclosermodule.RecloserDiscreteControlProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-    recloser: (f = msg.getRecloser()) && proto.reclosermodule.Recloser.toObject(includeInstance, f),
-    recloserdiscretecontrol: (f = msg.getRecloserdiscretecontrol()) && proto.reclosermodule.RecloserDiscreteControl.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.reclosermodule.RecloserDiscreteControlProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.reclosermodule.RecloserDiscreteControlProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.reclosermodule.RecloserDiscreteControlProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.reclosermodule.RecloserDiscreteControlProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+      recloser: (f = msg.getRecloser()) && proto.reclosermodule.Recloser.toObject(includeInstance, f),
+      recloserdiscretecontrol: (f = msg.getRecloserdiscretecontrol()) && proto.reclosermodule.RecloserDiscreteControl.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -897,7 +903,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.toObject = function(includeI
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reclosermodule.RecloserDiscreteControlProfile}
  */
-proto.reclosermodule.RecloserDiscreteControlProfile.deserializeBinary = function(bytes) {
+proto.reclosermodule.RecloserDiscreteControlProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reclosermodule.RecloserDiscreteControlProfile;
   return proto.reclosermodule.RecloserDiscreteControlProfile.deserializeBinaryFromReader(msg, reader);
@@ -911,31 +917,31 @@ proto.reclosermodule.RecloserDiscreteControlProfile.deserializeBinary = function
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reclosermodule.RecloserDiscreteControlProfile}
  */
-proto.reclosermodule.RecloserDiscreteControlProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.reclosermodule.RecloserDiscreteControlProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-      msg.setControlmessageinfo(value);
-      break;
-    case 2:
-      var value = new proto.reclosermodule.Recloser;
-      reader.readMessage(value,proto.reclosermodule.Recloser.deserializeBinaryFromReader);
-      msg.setRecloser(value);
-      break;
-    case 3:
-      var value = new proto.reclosermodule.RecloserDiscreteControl;
-      reader.readMessage(value,proto.reclosermodule.RecloserDiscreteControl.deserializeBinaryFromReader);
-      msg.setRecloserdiscretecontrol(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+        msg.setControlmessageinfo(value);
+        break;
+      case 2:
+        var value = new proto.reclosermodule.Recloser;
+        reader.readMessage(value, proto.reclosermodule.Recloser.deserializeBinaryFromReader);
+        msg.setRecloser(value);
+        break;
+      case 3:
+        var value = new proto.reclosermodule.RecloserDiscreteControl;
+        reader.readMessage(value, proto.reclosermodule.RecloserDiscreteControl.deserializeBinaryFromReader);
+        msg.setRecloserdiscretecontrol(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -946,7 +952,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.deserializeBinaryFromReader 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.serializeBinary = function() {
+proto.reclosermodule.RecloserDiscreteControlProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.reclosermodule.RecloserDiscreteControlProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -960,7 +966,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.prototype.serializeBinary = 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reclosermodule.RecloserDiscreteControlProfile.serializeBinaryToWriter = function(message, writer) {
+proto.reclosermodule.RecloserDiscreteControlProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -993,7 +999,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.serializeBinaryToWriter = fu
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.getControlmessageinfo = function() {
+proto.reclosermodule.RecloserDiscreteControlProfile.prototype.getControlmessageinfo = function () {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -1003,7 +1009,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.prototype.getControlmessagei
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.reclosermodule.RecloserDiscreteControlProfile} returns this
 */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.setControlmessageinfo = function(value) {
+proto.reclosermodule.RecloserDiscreteControlProfile.prototype.setControlmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1012,7 +1018,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.prototype.setControlmessagei
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserDiscreteControlProfile} returns this
  */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.clearControlmessageinfo = function() {
+proto.reclosermodule.RecloserDiscreteControlProfile.prototype.clearControlmessageinfo = function () {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -1021,7 +1027,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.prototype.clearControlmessag
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.hasControlmessageinfo = function() {
+proto.reclosermodule.RecloserDiscreteControlProfile.prototype.hasControlmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1030,7 +1036,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.prototype.hasControlmessagei
  * optional Recloser recloser = 2;
  * @return {?proto.reclosermodule.Recloser}
  */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.getRecloser = function() {
+proto.reclosermodule.RecloserDiscreteControlProfile.prototype.getRecloser = function () {
   return /** @type{?proto.reclosermodule.Recloser} */ (
     jspb.Message.getWrapperField(this, proto.reclosermodule.Recloser, 2));
 };
@@ -1040,7 +1046,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.prototype.getRecloser = func
  * @param {?proto.reclosermodule.Recloser|undefined} value
  * @return {!proto.reclosermodule.RecloserDiscreteControlProfile} returns this
 */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.setRecloser = function(value) {
+proto.reclosermodule.RecloserDiscreteControlProfile.prototype.setRecloser = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1049,7 +1055,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.prototype.setRecloser = func
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserDiscreteControlProfile} returns this
  */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.clearRecloser = function() {
+proto.reclosermodule.RecloserDiscreteControlProfile.prototype.clearRecloser = function () {
   return this.setRecloser(undefined);
 };
 
@@ -1058,7 +1064,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.prototype.clearRecloser = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.hasRecloser = function() {
+proto.reclosermodule.RecloserDiscreteControlProfile.prototype.hasRecloser = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1067,7 +1073,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.prototype.hasRecloser = func
  * optional RecloserDiscreteControl recloserDiscreteControl = 3;
  * @return {?proto.reclosermodule.RecloserDiscreteControl}
  */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.getRecloserdiscretecontrol = function() {
+proto.reclosermodule.RecloserDiscreteControlProfile.prototype.getRecloserdiscretecontrol = function () {
   return /** @type{?proto.reclosermodule.RecloserDiscreteControl} */ (
     jspb.Message.getWrapperField(this, proto.reclosermodule.RecloserDiscreteControl, 3));
 };
@@ -1077,7 +1083,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.prototype.getRecloserdiscret
  * @param {?proto.reclosermodule.RecloserDiscreteControl|undefined} value
  * @return {!proto.reclosermodule.RecloserDiscreteControlProfile} returns this
 */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.setRecloserdiscretecontrol = function(value) {
+proto.reclosermodule.RecloserDiscreteControlProfile.prototype.setRecloserdiscretecontrol = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1086,7 +1092,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.prototype.setRecloserdiscret
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserDiscreteControlProfile} returns this
  */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.clearRecloserdiscretecontrol = function() {
+proto.reclosermodule.RecloserDiscreteControlProfile.prototype.clearRecloserdiscretecontrol = function () {
   return this.setRecloserdiscretecontrol(undefined);
 };
 
@@ -1095,7 +1101,7 @@ proto.reclosermodule.RecloserDiscreteControlProfile.prototype.clearRecloserdiscr
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserDiscreteControlProfile.prototype.hasRecloserdiscretecontrol = function() {
+proto.reclosermodule.RecloserDiscreteControlProfile.prototype.hasRecloserdiscretecontrol = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1104,43 +1110,43 @@ proto.reclosermodule.RecloserDiscreteControlProfile.prototype.hasRecloserdiscret
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.reclosermodule.RecloserEvent.prototype.toObject = function(opt_includeInstance) {
-  return proto.reclosermodule.RecloserEvent.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.reclosermodule.RecloserEvent} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.reclosermodule.RecloserEvent.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
-    statusandeventxcbr: (f = msg.getStatusandeventxcbr()) && commonmodule_commonmodule_pb.StatusAndEventXCBR.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.reclosermodule.RecloserEvent.prototype.toObject = function (opt_includeInstance) {
+    return proto.reclosermodule.RecloserEvent.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.reclosermodule.RecloserEvent} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.reclosermodule.RecloserEvent.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
+      statusandeventxcbr: (f = msg.getStatusandeventxcbr()) && commonmodule_commonmodule_pb.StatusAndEventXCBR.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -1149,7 +1155,7 @@ proto.reclosermodule.RecloserEvent.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reclosermodule.RecloserEvent}
  */
-proto.reclosermodule.RecloserEvent.deserializeBinary = function(bytes) {
+proto.reclosermodule.RecloserEvent.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reclosermodule.RecloserEvent;
   return proto.reclosermodule.RecloserEvent.deserializeBinaryFromReader(msg, reader);
@@ -1163,26 +1169,26 @@ proto.reclosermodule.RecloserEvent.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reclosermodule.RecloserEvent}
  */
-proto.reclosermodule.RecloserEvent.deserializeBinaryFromReader = function(msg, reader) {
+proto.reclosermodule.RecloserEvent.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.EventValue;
-      reader.readMessage(value,commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
-      msg.setEventvalue(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.StatusAndEventXCBR;
-      reader.readMessage(value,commonmodule_commonmodule_pb.StatusAndEventXCBR.deserializeBinaryFromReader);
-      msg.setStatusandeventxcbr(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.EventValue;
+        reader.readMessage(value, commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
+        msg.setEventvalue(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.StatusAndEventXCBR;
+        reader.readMessage(value, commonmodule_commonmodule_pb.StatusAndEventXCBR.deserializeBinaryFromReader);
+        msg.setStatusandeventxcbr(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -1193,7 +1199,7 @@ proto.reclosermodule.RecloserEvent.deserializeBinaryFromReader = function(msg, r
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reclosermodule.RecloserEvent.prototype.serializeBinary = function() {
+proto.reclosermodule.RecloserEvent.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.reclosermodule.RecloserEvent.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1207,7 +1213,7 @@ proto.reclosermodule.RecloserEvent.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reclosermodule.RecloserEvent.serializeBinaryToWriter = function(message, writer) {
+proto.reclosermodule.RecloserEvent.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getEventvalue();
   if (f != null) {
@@ -1232,7 +1238,7 @@ proto.reclosermodule.RecloserEvent.serializeBinaryToWriter = function(message, w
  * optional commonmodule.EventValue eventValue = 1;
  * @return {?proto.commonmodule.EventValue}
  */
-proto.reclosermodule.RecloserEvent.prototype.getEventvalue = function() {
+proto.reclosermodule.RecloserEvent.prototype.getEventvalue = function () {
   return /** @type{?proto.commonmodule.EventValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventValue, 1));
 };
@@ -1242,7 +1248,7 @@ proto.reclosermodule.RecloserEvent.prototype.getEventvalue = function() {
  * @param {?proto.commonmodule.EventValue|undefined} value
  * @return {!proto.reclosermodule.RecloserEvent} returns this
 */
-proto.reclosermodule.RecloserEvent.prototype.setEventvalue = function(value) {
+proto.reclosermodule.RecloserEvent.prototype.setEventvalue = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1251,7 +1257,7 @@ proto.reclosermodule.RecloserEvent.prototype.setEventvalue = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserEvent} returns this
  */
-proto.reclosermodule.RecloserEvent.prototype.clearEventvalue = function() {
+proto.reclosermodule.RecloserEvent.prototype.clearEventvalue = function () {
   return this.setEventvalue(undefined);
 };
 
@@ -1260,7 +1266,7 @@ proto.reclosermodule.RecloserEvent.prototype.clearEventvalue = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserEvent.prototype.hasEventvalue = function() {
+proto.reclosermodule.RecloserEvent.prototype.hasEventvalue = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1269,7 +1275,7 @@ proto.reclosermodule.RecloserEvent.prototype.hasEventvalue = function() {
  * optional commonmodule.StatusAndEventXCBR statusAndEventXCBR = 2;
  * @return {?proto.commonmodule.StatusAndEventXCBR}
  */
-proto.reclosermodule.RecloserEvent.prototype.getStatusandeventxcbr = function() {
+proto.reclosermodule.RecloserEvent.prototype.getStatusandeventxcbr = function () {
   return /** @type{?proto.commonmodule.StatusAndEventXCBR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusAndEventXCBR, 2));
 };
@@ -1279,7 +1285,7 @@ proto.reclosermodule.RecloserEvent.prototype.getStatusandeventxcbr = function() 
  * @param {?proto.commonmodule.StatusAndEventXCBR|undefined} value
  * @return {!proto.reclosermodule.RecloserEvent} returns this
 */
-proto.reclosermodule.RecloserEvent.prototype.setStatusandeventxcbr = function(value) {
+proto.reclosermodule.RecloserEvent.prototype.setStatusandeventxcbr = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1288,7 +1294,7 @@ proto.reclosermodule.RecloserEvent.prototype.setStatusandeventxcbr = function(va
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserEvent} returns this
  */
-proto.reclosermodule.RecloserEvent.prototype.clearStatusandeventxcbr = function() {
+proto.reclosermodule.RecloserEvent.prototype.clearStatusandeventxcbr = function () {
   return this.setStatusandeventxcbr(undefined);
 };
 
@@ -1297,7 +1303,7 @@ proto.reclosermodule.RecloserEvent.prototype.clearStatusandeventxcbr = function(
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserEvent.prototype.hasStatusandeventxcbr = function() {
+proto.reclosermodule.RecloserEvent.prototype.hasStatusandeventxcbr = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1306,44 +1312,44 @@ proto.reclosermodule.RecloserEvent.prototype.hasStatusandeventxcbr = function() 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.reclosermodule.RecloserEventProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.reclosermodule.RecloserEventProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.reclosermodule.RecloserEventProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.reclosermodule.RecloserEventProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
-    recloser: (f = msg.getRecloser()) && proto.reclosermodule.Recloser.toObject(includeInstance, f),
-    recloserevent: (f = msg.getRecloserevent()) && proto.reclosermodule.RecloserEvent.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.reclosermodule.RecloserEventProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.reclosermodule.RecloserEventProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.reclosermodule.RecloserEventProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.reclosermodule.RecloserEventProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
+      recloser: (f = msg.getRecloser()) && proto.reclosermodule.Recloser.toObject(includeInstance, f),
+      recloserevent: (f = msg.getRecloserevent()) && proto.reclosermodule.RecloserEvent.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -1352,7 +1358,7 @@ proto.reclosermodule.RecloserEventProfile.toObject = function(includeInstance, m
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reclosermodule.RecloserEventProfile}
  */
-proto.reclosermodule.RecloserEventProfile.deserializeBinary = function(bytes) {
+proto.reclosermodule.RecloserEventProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reclosermodule.RecloserEventProfile;
   return proto.reclosermodule.RecloserEventProfile.deserializeBinaryFromReader(msg, reader);
@@ -1366,31 +1372,31 @@ proto.reclosermodule.RecloserEventProfile.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reclosermodule.RecloserEventProfile}
  */
-proto.reclosermodule.RecloserEventProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.reclosermodule.RecloserEventProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.EventMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
-      msg.setEventmessageinfo(value);
-      break;
-    case 2:
-      var value = new proto.reclosermodule.Recloser;
-      reader.readMessage(value,proto.reclosermodule.Recloser.deserializeBinaryFromReader);
-      msg.setRecloser(value);
-      break;
-    case 3:
-      var value = new proto.reclosermodule.RecloserEvent;
-      reader.readMessage(value,proto.reclosermodule.RecloserEvent.deserializeBinaryFromReader);
-      msg.setRecloserevent(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.EventMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
+        msg.setEventmessageinfo(value);
+        break;
+      case 2:
+        var value = new proto.reclosermodule.Recloser;
+        reader.readMessage(value, proto.reclosermodule.Recloser.deserializeBinaryFromReader);
+        msg.setRecloser(value);
+        break;
+      case 3:
+        var value = new proto.reclosermodule.RecloserEvent;
+        reader.readMessage(value, proto.reclosermodule.RecloserEvent.deserializeBinaryFromReader);
+        msg.setRecloserevent(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -1401,7 +1407,7 @@ proto.reclosermodule.RecloserEventProfile.deserializeBinaryFromReader = function
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reclosermodule.RecloserEventProfile.prototype.serializeBinary = function() {
+proto.reclosermodule.RecloserEventProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.reclosermodule.RecloserEventProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1415,7 +1421,7 @@ proto.reclosermodule.RecloserEventProfile.prototype.serializeBinary = function()
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reclosermodule.RecloserEventProfile.serializeBinaryToWriter = function(message, writer) {
+proto.reclosermodule.RecloserEventProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getEventmessageinfo();
   if (f != null) {
@@ -1448,7 +1454,7 @@ proto.reclosermodule.RecloserEventProfile.serializeBinaryToWriter = function(mes
  * optional commonmodule.EventMessageInfo eventMessageInfo = 1;
  * @return {?proto.commonmodule.EventMessageInfo}
  */
-proto.reclosermodule.RecloserEventProfile.prototype.getEventmessageinfo = function() {
+proto.reclosermodule.RecloserEventProfile.prototype.getEventmessageinfo = function () {
   return /** @type{?proto.commonmodule.EventMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventMessageInfo, 1));
 };
@@ -1458,7 +1464,7 @@ proto.reclosermodule.RecloserEventProfile.prototype.getEventmessageinfo = functi
  * @param {?proto.commonmodule.EventMessageInfo|undefined} value
  * @return {!proto.reclosermodule.RecloserEventProfile} returns this
 */
-proto.reclosermodule.RecloserEventProfile.prototype.setEventmessageinfo = function(value) {
+proto.reclosermodule.RecloserEventProfile.prototype.setEventmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1467,7 +1473,7 @@ proto.reclosermodule.RecloserEventProfile.prototype.setEventmessageinfo = functi
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserEventProfile} returns this
  */
-proto.reclosermodule.RecloserEventProfile.prototype.clearEventmessageinfo = function() {
+proto.reclosermodule.RecloserEventProfile.prototype.clearEventmessageinfo = function () {
   return this.setEventmessageinfo(undefined);
 };
 
@@ -1476,7 +1482,7 @@ proto.reclosermodule.RecloserEventProfile.prototype.clearEventmessageinfo = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserEventProfile.prototype.hasEventmessageinfo = function() {
+proto.reclosermodule.RecloserEventProfile.prototype.hasEventmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1485,7 +1491,7 @@ proto.reclosermodule.RecloserEventProfile.prototype.hasEventmessageinfo = functi
  * optional Recloser recloser = 2;
  * @return {?proto.reclosermodule.Recloser}
  */
-proto.reclosermodule.RecloserEventProfile.prototype.getRecloser = function() {
+proto.reclosermodule.RecloserEventProfile.prototype.getRecloser = function () {
   return /** @type{?proto.reclosermodule.Recloser} */ (
     jspb.Message.getWrapperField(this, proto.reclosermodule.Recloser, 2));
 };
@@ -1495,7 +1501,7 @@ proto.reclosermodule.RecloserEventProfile.prototype.getRecloser = function() {
  * @param {?proto.reclosermodule.Recloser|undefined} value
  * @return {!proto.reclosermodule.RecloserEventProfile} returns this
 */
-proto.reclosermodule.RecloserEventProfile.prototype.setRecloser = function(value) {
+proto.reclosermodule.RecloserEventProfile.prototype.setRecloser = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1504,7 +1510,7 @@ proto.reclosermodule.RecloserEventProfile.prototype.setRecloser = function(value
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserEventProfile} returns this
  */
-proto.reclosermodule.RecloserEventProfile.prototype.clearRecloser = function() {
+proto.reclosermodule.RecloserEventProfile.prototype.clearRecloser = function () {
   return this.setRecloser(undefined);
 };
 
@@ -1513,7 +1519,7 @@ proto.reclosermodule.RecloserEventProfile.prototype.clearRecloser = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserEventProfile.prototype.hasRecloser = function() {
+proto.reclosermodule.RecloserEventProfile.prototype.hasRecloser = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1522,7 +1528,7 @@ proto.reclosermodule.RecloserEventProfile.prototype.hasRecloser = function() {
  * optional RecloserEvent recloserEvent = 3;
  * @return {?proto.reclosermodule.RecloserEvent}
  */
-proto.reclosermodule.RecloserEventProfile.prototype.getRecloserevent = function() {
+proto.reclosermodule.RecloserEventProfile.prototype.getRecloserevent = function () {
   return /** @type{?proto.reclosermodule.RecloserEvent} */ (
     jspb.Message.getWrapperField(this, proto.reclosermodule.RecloserEvent, 3));
 };
@@ -1532,7 +1538,7 @@ proto.reclosermodule.RecloserEventProfile.prototype.getRecloserevent = function(
  * @param {?proto.reclosermodule.RecloserEvent|undefined} value
  * @return {!proto.reclosermodule.RecloserEventProfile} returns this
 */
-proto.reclosermodule.RecloserEventProfile.prototype.setRecloserevent = function(value) {
+proto.reclosermodule.RecloserEventProfile.prototype.setRecloserevent = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1541,7 +1547,7 @@ proto.reclosermodule.RecloserEventProfile.prototype.setRecloserevent = function(
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserEventProfile} returns this
  */
-proto.reclosermodule.RecloserEventProfile.prototype.clearRecloserevent = function() {
+proto.reclosermodule.RecloserEventProfile.prototype.clearRecloserevent = function () {
   return this.setRecloserevent(undefined);
 };
 
@@ -1550,7 +1556,7 @@ proto.reclosermodule.RecloserEventProfile.prototype.clearRecloserevent = functio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserEventProfile.prototype.hasRecloserevent = function() {
+proto.reclosermodule.RecloserEventProfile.prototype.hasRecloserevent = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1559,46 +1565,46 @@ proto.reclosermodule.RecloserEventProfile.prototype.hasRecloserevent = function(
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.reclosermodule.RecloserReading.prototype.toObject = function(opt_includeInstance) {
-  return proto.reclosermodule.RecloserReading.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.reclosermodule.RecloserReading} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.reclosermodule.RecloserReading.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
-    diffreadingmmxu: (f = msg.getDiffreadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
-    phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
-    readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
-    readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.reclosermodule.RecloserReading.prototype.toObject = function (opt_includeInstance) {
+    return proto.reclosermodule.RecloserReading.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.reclosermodule.RecloserReading} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.reclosermodule.RecloserReading.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
+      diffreadingmmxu: (f = msg.getDiffreadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
+      phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
+      readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
+      readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -1607,7 +1613,7 @@ proto.reclosermodule.RecloserReading.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reclosermodule.RecloserReading}
  */
-proto.reclosermodule.RecloserReading.deserializeBinary = function(bytes) {
+proto.reclosermodule.RecloserReading.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reclosermodule.RecloserReading;
   return proto.reclosermodule.RecloserReading.deserializeBinaryFromReader(msg, reader);
@@ -1621,41 +1627,41 @@ proto.reclosermodule.RecloserReading.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reclosermodule.RecloserReading}
  */
-proto.reclosermodule.RecloserReading.deserializeBinaryFromReader = function(msg, reader) {
+proto.reclosermodule.RecloserReading.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
-      msg.setConductingequipmentterminalreading(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-      msg.setDiffreadingmmxu(value);
-      break;
-    case 3:
-      var value = new commonmodule_commonmodule_pb.PhaseMMTN;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
-      msg.setPhasemmtn(value);
-      break;
-    case 4:
-      var value = new commonmodule_commonmodule_pb.ReadingMMTR;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
-      msg.setReadingmmtr(value);
-      break;
-    case 5:
-      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-      msg.setReadingmmxu(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
+        msg.setConductingequipmentterminalreading(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+        msg.setDiffreadingmmxu(value);
+        break;
+      case 3:
+        var value = new commonmodule_commonmodule_pb.PhaseMMTN;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
+        msg.setPhasemmtn(value);
+        break;
+      case 4:
+        var value = new commonmodule_commonmodule_pb.ReadingMMTR;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
+        msg.setReadingmmtr(value);
+        break;
+      case 5:
+        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+        msg.setReadingmmxu(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -1666,7 +1672,7 @@ proto.reclosermodule.RecloserReading.deserializeBinaryFromReader = function(msg,
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reclosermodule.RecloserReading.prototype.serializeBinary = function() {
+proto.reclosermodule.RecloserReading.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.reclosermodule.RecloserReading.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1680,7 +1686,7 @@ proto.reclosermodule.RecloserReading.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reclosermodule.RecloserReading.serializeBinaryToWriter = function(message, writer) {
+proto.reclosermodule.RecloserReading.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getConductingequipmentterminalreading();
   if (f != null) {
@@ -1729,7 +1735,7 @@ proto.reclosermodule.RecloserReading.serializeBinaryToWriter = function(message,
  * optional commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1;
  * @return {?proto.commonmodule.ConductingEquipmentTerminalReading}
  */
-proto.reclosermodule.RecloserReading.prototype.getConductingequipmentterminalreading = function() {
+proto.reclosermodule.RecloserReading.prototype.getConductingequipmentterminalreading = function () {
   return /** @type{?proto.commonmodule.ConductingEquipmentTerminalReading} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading, 1));
 };
@@ -1739,7 +1745,7 @@ proto.reclosermodule.RecloserReading.prototype.getConductingequipmentterminalrea
  * @param {?proto.commonmodule.ConductingEquipmentTerminalReading|undefined} value
  * @return {!proto.reclosermodule.RecloserReading} returns this
 */
-proto.reclosermodule.RecloserReading.prototype.setConductingequipmentterminalreading = function(value) {
+proto.reclosermodule.RecloserReading.prototype.setConductingequipmentterminalreading = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1748,7 +1754,7 @@ proto.reclosermodule.RecloserReading.prototype.setConductingequipmentterminalrea
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserReading} returns this
  */
-proto.reclosermodule.RecloserReading.prototype.clearConductingequipmentterminalreading = function() {
+proto.reclosermodule.RecloserReading.prototype.clearConductingequipmentterminalreading = function () {
   return this.setConductingequipmentterminalreading(undefined);
 };
 
@@ -1757,7 +1763,7 @@ proto.reclosermodule.RecloserReading.prototype.clearConductingequipmentterminalr
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserReading.prototype.hasConductingequipmentterminalreading = function() {
+proto.reclosermodule.RecloserReading.prototype.hasConductingequipmentterminalreading = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1766,7 +1772,7 @@ proto.reclosermodule.RecloserReading.prototype.hasConductingequipmentterminalrea
  * optional commonmodule.ReadingMMXU diffReadingMMXU = 2;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.reclosermodule.RecloserReading.prototype.getDiffreadingmmxu = function() {
+proto.reclosermodule.RecloserReading.prototype.getDiffreadingmmxu = function () {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 2));
 };
@@ -1776,7 +1782,7 @@ proto.reclosermodule.RecloserReading.prototype.getDiffreadingmmxu = function() {
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.reclosermodule.RecloserReading} returns this
 */
-proto.reclosermodule.RecloserReading.prototype.setDiffreadingmmxu = function(value) {
+proto.reclosermodule.RecloserReading.prototype.setDiffreadingmmxu = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1785,7 +1791,7 @@ proto.reclosermodule.RecloserReading.prototype.setDiffreadingmmxu = function(val
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserReading} returns this
  */
-proto.reclosermodule.RecloserReading.prototype.clearDiffreadingmmxu = function() {
+proto.reclosermodule.RecloserReading.prototype.clearDiffreadingmmxu = function () {
   return this.setDiffreadingmmxu(undefined);
 };
 
@@ -1794,7 +1800,7 @@ proto.reclosermodule.RecloserReading.prototype.clearDiffreadingmmxu = function()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserReading.prototype.hasDiffreadingmmxu = function() {
+proto.reclosermodule.RecloserReading.prototype.hasDiffreadingmmxu = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1803,7 +1809,7 @@ proto.reclosermodule.RecloserReading.prototype.hasDiffreadingmmxu = function() {
  * optional commonmodule.PhaseMMTN phaseMMTN = 3;
  * @return {?proto.commonmodule.PhaseMMTN}
  */
-proto.reclosermodule.RecloserReading.prototype.getPhasemmtn = function() {
+proto.reclosermodule.RecloserReading.prototype.getPhasemmtn = function () {
   return /** @type{?proto.commonmodule.PhaseMMTN} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseMMTN, 3));
 };
@@ -1813,7 +1819,7 @@ proto.reclosermodule.RecloserReading.prototype.getPhasemmtn = function() {
  * @param {?proto.commonmodule.PhaseMMTN|undefined} value
  * @return {!proto.reclosermodule.RecloserReading} returns this
 */
-proto.reclosermodule.RecloserReading.prototype.setPhasemmtn = function(value) {
+proto.reclosermodule.RecloserReading.prototype.setPhasemmtn = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1822,7 +1828,7 @@ proto.reclosermodule.RecloserReading.prototype.setPhasemmtn = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserReading} returns this
  */
-proto.reclosermodule.RecloserReading.prototype.clearPhasemmtn = function() {
+proto.reclosermodule.RecloserReading.prototype.clearPhasemmtn = function () {
   return this.setPhasemmtn(undefined);
 };
 
@@ -1831,7 +1837,7 @@ proto.reclosermodule.RecloserReading.prototype.clearPhasemmtn = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserReading.prototype.hasPhasemmtn = function() {
+proto.reclosermodule.RecloserReading.prototype.hasPhasemmtn = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1840,7 +1846,7 @@ proto.reclosermodule.RecloserReading.prototype.hasPhasemmtn = function() {
  * optional commonmodule.ReadingMMTR readingMMTR = 4;
  * @return {?proto.commonmodule.ReadingMMTR}
  */
-proto.reclosermodule.RecloserReading.prototype.getReadingmmtr = function() {
+proto.reclosermodule.RecloserReading.prototype.getReadingmmtr = function () {
   return /** @type{?proto.commonmodule.ReadingMMTR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMTR, 4));
 };
@@ -1850,7 +1856,7 @@ proto.reclosermodule.RecloserReading.prototype.getReadingmmtr = function() {
  * @param {?proto.commonmodule.ReadingMMTR|undefined} value
  * @return {!proto.reclosermodule.RecloserReading} returns this
 */
-proto.reclosermodule.RecloserReading.prototype.setReadingmmtr = function(value) {
+proto.reclosermodule.RecloserReading.prototype.setReadingmmtr = function (value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -1859,7 +1865,7 @@ proto.reclosermodule.RecloserReading.prototype.setReadingmmtr = function(value) 
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserReading} returns this
  */
-proto.reclosermodule.RecloserReading.prototype.clearReadingmmtr = function() {
+proto.reclosermodule.RecloserReading.prototype.clearReadingmmtr = function () {
   return this.setReadingmmtr(undefined);
 };
 
@@ -1868,7 +1874,7 @@ proto.reclosermodule.RecloserReading.prototype.clearReadingmmtr = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserReading.prototype.hasReadingmmtr = function() {
+proto.reclosermodule.RecloserReading.prototype.hasReadingmmtr = function () {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -1877,7 +1883,7 @@ proto.reclosermodule.RecloserReading.prototype.hasReadingmmtr = function() {
  * optional commonmodule.ReadingMMXU readingMMXU = 5;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.reclosermodule.RecloserReading.prototype.getReadingmmxu = function() {
+proto.reclosermodule.RecloserReading.prototype.getReadingmmxu = function () {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 5));
 };
@@ -1887,7 +1893,7 @@ proto.reclosermodule.RecloserReading.prototype.getReadingmmxu = function() {
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.reclosermodule.RecloserReading} returns this
 */
-proto.reclosermodule.RecloserReading.prototype.setReadingmmxu = function(value) {
+proto.reclosermodule.RecloserReading.prototype.setReadingmmxu = function (value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -1896,7 +1902,7 @@ proto.reclosermodule.RecloserReading.prototype.setReadingmmxu = function(value) 
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserReading} returns this
  */
-proto.reclosermodule.RecloserReading.prototype.clearReadingmmxu = function() {
+proto.reclosermodule.RecloserReading.prototype.clearReadingmmxu = function () {
   return this.setReadingmmxu(undefined);
 };
 
@@ -1905,7 +1911,7 @@ proto.reclosermodule.RecloserReading.prototype.clearReadingmmxu = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserReading.prototype.hasReadingmmxu = function() {
+proto.reclosermodule.RecloserReading.prototype.hasReadingmmxu = function () {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -1921,45 +1927,45 @@ proto.reclosermodule.RecloserReadingProfile.repeatedFields_ = [3];
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.reclosermodule.RecloserReadingProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.reclosermodule.RecloserReadingProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.reclosermodule.RecloserReadingProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.reclosermodule.RecloserReadingProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
-    recloser: (f = msg.getRecloser()) && proto.reclosermodule.Recloser.toObject(includeInstance, f),
-    recloserreadingList: jspb.Message.toObjectList(msg.getRecloserreadingList(),
-    proto.reclosermodule.RecloserReading.toObject, includeInstance)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.reclosermodule.RecloserReadingProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.reclosermodule.RecloserReadingProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.reclosermodule.RecloserReadingProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.reclosermodule.RecloserReadingProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
+      recloser: (f = msg.getRecloser()) && proto.reclosermodule.Recloser.toObject(includeInstance, f),
+      recloserreadingList: jspb.Message.toObjectList(msg.getRecloserreadingList(),
+        proto.reclosermodule.RecloserReading.toObject, includeInstance)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -1968,7 +1974,7 @@ proto.reclosermodule.RecloserReadingProfile.toObject = function(includeInstance,
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reclosermodule.RecloserReadingProfile}
  */
-proto.reclosermodule.RecloserReadingProfile.deserializeBinary = function(bytes) {
+proto.reclosermodule.RecloserReadingProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reclosermodule.RecloserReadingProfile;
   return proto.reclosermodule.RecloserReadingProfile.deserializeBinaryFromReader(msg, reader);
@@ -1982,31 +1988,31 @@ proto.reclosermodule.RecloserReadingProfile.deserializeBinary = function(bytes) 
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reclosermodule.RecloserReadingProfile}
  */
-proto.reclosermodule.RecloserReadingProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.reclosermodule.RecloserReadingProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
-      msg.setReadingmessageinfo(value);
-      break;
-    case 2:
-      var value = new proto.reclosermodule.Recloser;
-      reader.readMessage(value,proto.reclosermodule.Recloser.deserializeBinaryFromReader);
-      msg.setRecloser(value);
-      break;
-    case 3:
-      var value = new proto.reclosermodule.RecloserReading;
-      reader.readMessage(value,proto.reclosermodule.RecloserReading.deserializeBinaryFromReader);
-      msg.addRecloserreading(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
+        msg.setReadingmessageinfo(value);
+        break;
+      case 2:
+        var value = new proto.reclosermodule.Recloser;
+        reader.readMessage(value, proto.reclosermodule.Recloser.deserializeBinaryFromReader);
+        msg.setRecloser(value);
+        break;
+      case 3:
+        var value = new proto.reclosermodule.RecloserReading;
+        reader.readMessage(value, proto.reclosermodule.RecloserReading.deserializeBinaryFromReader);
+        msg.addRecloserreading(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -2017,7 +2023,7 @@ proto.reclosermodule.RecloserReadingProfile.deserializeBinaryFromReader = functi
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reclosermodule.RecloserReadingProfile.prototype.serializeBinary = function() {
+proto.reclosermodule.RecloserReadingProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.reclosermodule.RecloserReadingProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2031,7 +2037,7 @@ proto.reclosermodule.RecloserReadingProfile.prototype.serializeBinary = function
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reclosermodule.RecloserReadingProfile.serializeBinaryToWriter = function(message, writer) {
+proto.reclosermodule.RecloserReadingProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getReadingmessageinfo();
   if (f != null) {
@@ -2064,7 +2070,7 @@ proto.reclosermodule.RecloserReadingProfile.serializeBinaryToWriter = function(m
  * optional commonmodule.ReadingMessageInfo readingMessageInfo = 1;
  * @return {?proto.commonmodule.ReadingMessageInfo}
  */
-proto.reclosermodule.RecloserReadingProfile.prototype.getReadingmessageinfo = function() {
+proto.reclosermodule.RecloserReadingProfile.prototype.getReadingmessageinfo = function () {
   return /** @type{?proto.commonmodule.ReadingMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMessageInfo, 1));
 };
@@ -2074,7 +2080,7 @@ proto.reclosermodule.RecloserReadingProfile.prototype.getReadingmessageinfo = fu
  * @param {?proto.commonmodule.ReadingMessageInfo|undefined} value
  * @return {!proto.reclosermodule.RecloserReadingProfile} returns this
 */
-proto.reclosermodule.RecloserReadingProfile.prototype.setReadingmessageinfo = function(value) {
+proto.reclosermodule.RecloserReadingProfile.prototype.setReadingmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2083,7 +2089,7 @@ proto.reclosermodule.RecloserReadingProfile.prototype.setReadingmessageinfo = fu
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserReadingProfile} returns this
  */
-proto.reclosermodule.RecloserReadingProfile.prototype.clearReadingmessageinfo = function() {
+proto.reclosermodule.RecloserReadingProfile.prototype.clearReadingmessageinfo = function () {
   return this.setReadingmessageinfo(undefined);
 };
 
@@ -2092,7 +2098,7 @@ proto.reclosermodule.RecloserReadingProfile.prototype.clearReadingmessageinfo = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserReadingProfile.prototype.hasReadingmessageinfo = function() {
+proto.reclosermodule.RecloserReadingProfile.prototype.hasReadingmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2101,7 +2107,7 @@ proto.reclosermodule.RecloserReadingProfile.prototype.hasReadingmessageinfo = fu
  * optional Recloser recloser = 2;
  * @return {?proto.reclosermodule.Recloser}
  */
-proto.reclosermodule.RecloserReadingProfile.prototype.getRecloser = function() {
+proto.reclosermodule.RecloserReadingProfile.prototype.getRecloser = function () {
   return /** @type{?proto.reclosermodule.Recloser} */ (
     jspb.Message.getWrapperField(this, proto.reclosermodule.Recloser, 2));
 };
@@ -2111,7 +2117,7 @@ proto.reclosermodule.RecloserReadingProfile.prototype.getRecloser = function() {
  * @param {?proto.reclosermodule.Recloser|undefined} value
  * @return {!proto.reclosermodule.RecloserReadingProfile} returns this
 */
-proto.reclosermodule.RecloserReadingProfile.prototype.setRecloser = function(value) {
+proto.reclosermodule.RecloserReadingProfile.prototype.setRecloser = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2120,7 +2126,7 @@ proto.reclosermodule.RecloserReadingProfile.prototype.setRecloser = function(val
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserReadingProfile} returns this
  */
-proto.reclosermodule.RecloserReadingProfile.prototype.clearRecloser = function() {
+proto.reclosermodule.RecloserReadingProfile.prototype.clearRecloser = function () {
   return this.setRecloser(undefined);
 };
 
@@ -2129,7 +2135,7 @@ proto.reclosermodule.RecloserReadingProfile.prototype.clearRecloser = function()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserReadingProfile.prototype.hasRecloser = function() {
+proto.reclosermodule.RecloserReadingProfile.prototype.hasRecloser = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2138,7 +2144,7 @@ proto.reclosermodule.RecloserReadingProfile.prototype.hasRecloser = function() {
  * repeated RecloserReading recloserReading = 3;
  * @return {!Array<!proto.reclosermodule.RecloserReading>}
  */
-proto.reclosermodule.RecloserReadingProfile.prototype.getRecloserreadingList = function() {
+proto.reclosermodule.RecloserReadingProfile.prototype.getRecloserreadingList = function () {
   return /** @type{!Array<!proto.reclosermodule.RecloserReading>} */ (
     jspb.Message.getRepeatedWrapperField(this, proto.reclosermodule.RecloserReading, 3));
 };
@@ -2148,7 +2154,7 @@ proto.reclosermodule.RecloserReadingProfile.prototype.getRecloserreadingList = f
  * @param {!Array<!proto.reclosermodule.RecloserReading>} value
  * @return {!proto.reclosermodule.RecloserReadingProfile} returns this
 */
-proto.reclosermodule.RecloserReadingProfile.prototype.setRecloserreadingList = function(value) {
+proto.reclosermodule.RecloserReadingProfile.prototype.setRecloserreadingList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 3, value);
 };
 
@@ -2158,7 +2164,7 @@ proto.reclosermodule.RecloserReadingProfile.prototype.setRecloserreadingList = f
  * @param {number=} opt_index
  * @return {!proto.reclosermodule.RecloserReading}
  */
-proto.reclosermodule.RecloserReadingProfile.prototype.addRecloserreading = function(opt_value, opt_index) {
+proto.reclosermodule.RecloserReadingProfile.prototype.addRecloserreading = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 3, opt_value, proto.reclosermodule.RecloserReading, opt_index);
 };
 
@@ -2167,7 +2173,7 @@ proto.reclosermodule.RecloserReadingProfile.prototype.addRecloserreading = funct
  * Clears the list making it empty but non-null.
  * @return {!proto.reclosermodule.RecloserReadingProfile} returns this
  */
-proto.reclosermodule.RecloserReadingProfile.prototype.clearRecloserreadingList = function() {
+proto.reclosermodule.RecloserReadingProfile.prototype.clearRecloserreadingList = function () {
   return this.setRecloserreadingList([]);
 };
 
@@ -2176,43 +2182,43 @@ proto.reclosermodule.RecloserReadingProfile.prototype.clearRecloserreadingList =
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.reclosermodule.RecloserStatus.prototype.toObject = function(opt_includeInstance) {
-  return proto.reclosermodule.RecloserStatus.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.reclosermodule.RecloserStatus} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.reclosermodule.RecloserStatus.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
-    statusandeventxcbr: (f = msg.getStatusandeventxcbr()) && commonmodule_commonmodule_pb.StatusAndEventXCBR.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.reclosermodule.RecloserStatus.prototype.toObject = function (opt_includeInstance) {
+    return proto.reclosermodule.RecloserStatus.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.reclosermodule.RecloserStatus} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.reclosermodule.RecloserStatus.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
+      statusandeventxcbr: (f = msg.getStatusandeventxcbr()) && commonmodule_commonmodule_pb.StatusAndEventXCBR.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -2221,7 +2227,7 @@ proto.reclosermodule.RecloserStatus.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reclosermodule.RecloserStatus}
  */
-proto.reclosermodule.RecloserStatus.deserializeBinary = function(bytes) {
+proto.reclosermodule.RecloserStatus.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reclosermodule.RecloserStatus;
   return proto.reclosermodule.RecloserStatus.deserializeBinaryFromReader(msg, reader);
@@ -2235,26 +2241,26 @@ proto.reclosermodule.RecloserStatus.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reclosermodule.RecloserStatus}
  */
-proto.reclosermodule.RecloserStatus.deserializeBinaryFromReader = function(msg, reader) {
+proto.reclosermodule.RecloserStatus.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.StatusValue;
-      reader.readMessage(value,commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
-      msg.setStatusvalue(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.StatusAndEventXCBR;
-      reader.readMessage(value,commonmodule_commonmodule_pb.StatusAndEventXCBR.deserializeBinaryFromReader);
-      msg.setStatusandeventxcbr(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.StatusValue;
+        reader.readMessage(value, commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
+        msg.setStatusvalue(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.StatusAndEventXCBR;
+        reader.readMessage(value, commonmodule_commonmodule_pb.StatusAndEventXCBR.deserializeBinaryFromReader);
+        msg.setStatusandeventxcbr(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -2265,7 +2271,7 @@ proto.reclosermodule.RecloserStatus.deserializeBinaryFromReader = function(msg, 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reclosermodule.RecloserStatus.prototype.serializeBinary = function() {
+proto.reclosermodule.RecloserStatus.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.reclosermodule.RecloserStatus.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2279,7 +2285,7 @@ proto.reclosermodule.RecloserStatus.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reclosermodule.RecloserStatus.serializeBinaryToWriter = function(message, writer) {
+proto.reclosermodule.RecloserStatus.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getStatusvalue();
   if (f != null) {
@@ -2304,7 +2310,7 @@ proto.reclosermodule.RecloserStatus.serializeBinaryToWriter = function(message, 
  * optional commonmodule.StatusValue statusValue = 1;
  * @return {?proto.commonmodule.StatusValue}
  */
-proto.reclosermodule.RecloserStatus.prototype.getStatusvalue = function() {
+proto.reclosermodule.RecloserStatus.prototype.getStatusvalue = function () {
   return /** @type{?proto.commonmodule.StatusValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusValue, 1));
 };
@@ -2314,7 +2320,7 @@ proto.reclosermodule.RecloserStatus.prototype.getStatusvalue = function() {
  * @param {?proto.commonmodule.StatusValue|undefined} value
  * @return {!proto.reclosermodule.RecloserStatus} returns this
 */
-proto.reclosermodule.RecloserStatus.prototype.setStatusvalue = function(value) {
+proto.reclosermodule.RecloserStatus.prototype.setStatusvalue = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2323,7 +2329,7 @@ proto.reclosermodule.RecloserStatus.prototype.setStatusvalue = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserStatus} returns this
  */
-proto.reclosermodule.RecloserStatus.prototype.clearStatusvalue = function() {
+proto.reclosermodule.RecloserStatus.prototype.clearStatusvalue = function () {
   return this.setStatusvalue(undefined);
 };
 
@@ -2332,7 +2338,7 @@ proto.reclosermodule.RecloserStatus.prototype.clearStatusvalue = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserStatus.prototype.hasStatusvalue = function() {
+proto.reclosermodule.RecloserStatus.prototype.hasStatusvalue = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2341,7 +2347,7 @@ proto.reclosermodule.RecloserStatus.prototype.hasStatusvalue = function() {
  * optional commonmodule.StatusAndEventXCBR statusAndEventXCBR = 2;
  * @return {?proto.commonmodule.StatusAndEventXCBR}
  */
-proto.reclosermodule.RecloserStatus.prototype.getStatusandeventxcbr = function() {
+proto.reclosermodule.RecloserStatus.prototype.getStatusandeventxcbr = function () {
   return /** @type{?proto.commonmodule.StatusAndEventXCBR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusAndEventXCBR, 2));
 };
@@ -2351,7 +2357,7 @@ proto.reclosermodule.RecloserStatus.prototype.getStatusandeventxcbr = function()
  * @param {?proto.commonmodule.StatusAndEventXCBR|undefined} value
  * @return {!proto.reclosermodule.RecloserStatus} returns this
 */
-proto.reclosermodule.RecloserStatus.prototype.setStatusandeventxcbr = function(value) {
+proto.reclosermodule.RecloserStatus.prototype.setStatusandeventxcbr = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2360,7 +2366,7 @@ proto.reclosermodule.RecloserStatus.prototype.setStatusandeventxcbr = function(v
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserStatus} returns this
  */
-proto.reclosermodule.RecloserStatus.prototype.clearStatusandeventxcbr = function() {
+proto.reclosermodule.RecloserStatus.prototype.clearStatusandeventxcbr = function () {
   return this.setStatusandeventxcbr(undefined);
 };
 
@@ -2369,7 +2375,7 @@ proto.reclosermodule.RecloserStatus.prototype.clearStatusandeventxcbr = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserStatus.prototype.hasStatusandeventxcbr = function() {
+proto.reclosermodule.RecloserStatus.prototype.hasStatusandeventxcbr = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2378,44 +2384,44 @@ proto.reclosermodule.RecloserStatus.prototype.hasStatusandeventxcbr = function()
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.reclosermodule.RecloserStatusProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.reclosermodule.RecloserStatusProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.reclosermodule.RecloserStatusProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.reclosermodule.RecloserStatusProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
-    recloser: (f = msg.getRecloser()) && proto.reclosermodule.Recloser.toObject(includeInstance, f),
-    recloserstatus: (f = msg.getRecloserstatus()) && proto.reclosermodule.RecloserStatus.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.reclosermodule.RecloserStatusProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.reclosermodule.RecloserStatusProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.reclosermodule.RecloserStatusProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.reclosermodule.RecloserStatusProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
+      recloser: (f = msg.getRecloser()) && proto.reclosermodule.Recloser.toObject(includeInstance, f),
+      recloserstatus: (f = msg.getRecloserstatus()) && proto.reclosermodule.RecloserStatus.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -2424,7 +2430,7 @@ proto.reclosermodule.RecloserStatusProfile.toObject = function(includeInstance, 
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reclosermodule.RecloserStatusProfile}
  */
-proto.reclosermodule.RecloserStatusProfile.deserializeBinary = function(bytes) {
+proto.reclosermodule.RecloserStatusProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reclosermodule.RecloserStatusProfile;
   return proto.reclosermodule.RecloserStatusProfile.deserializeBinaryFromReader(msg, reader);
@@ -2438,31 +2444,31 @@ proto.reclosermodule.RecloserStatusProfile.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reclosermodule.RecloserStatusProfile}
  */
-proto.reclosermodule.RecloserStatusProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.reclosermodule.RecloserStatusProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
-      msg.setStatusmessageinfo(value);
-      break;
-    case 2:
-      var value = new proto.reclosermodule.Recloser;
-      reader.readMessage(value,proto.reclosermodule.Recloser.deserializeBinaryFromReader);
-      msg.setRecloser(value);
-      break;
-    case 3:
-      var value = new proto.reclosermodule.RecloserStatus;
-      reader.readMessage(value,proto.reclosermodule.RecloserStatus.deserializeBinaryFromReader);
-      msg.setRecloserstatus(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
+        msg.setStatusmessageinfo(value);
+        break;
+      case 2:
+        var value = new proto.reclosermodule.Recloser;
+        reader.readMessage(value, proto.reclosermodule.Recloser.deserializeBinaryFromReader);
+        msg.setRecloser(value);
+        break;
+      case 3:
+        var value = new proto.reclosermodule.RecloserStatus;
+        reader.readMessage(value, proto.reclosermodule.RecloserStatus.deserializeBinaryFromReader);
+        msg.setRecloserstatus(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -2473,7 +2479,7 @@ proto.reclosermodule.RecloserStatusProfile.deserializeBinaryFromReader = functio
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reclosermodule.RecloserStatusProfile.prototype.serializeBinary = function() {
+proto.reclosermodule.RecloserStatusProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.reclosermodule.RecloserStatusProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2487,7 +2493,7 @@ proto.reclosermodule.RecloserStatusProfile.prototype.serializeBinary = function(
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reclosermodule.RecloserStatusProfile.serializeBinaryToWriter = function(message, writer) {
+proto.reclosermodule.RecloserStatusProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getStatusmessageinfo();
   if (f != null) {
@@ -2520,7 +2526,7 @@ proto.reclosermodule.RecloserStatusProfile.serializeBinaryToWriter = function(me
  * optional commonmodule.StatusMessageInfo statusMessageInfo = 1;
  * @return {?proto.commonmodule.StatusMessageInfo}
  */
-proto.reclosermodule.RecloserStatusProfile.prototype.getStatusmessageinfo = function() {
+proto.reclosermodule.RecloserStatusProfile.prototype.getStatusmessageinfo = function () {
   return /** @type{?proto.commonmodule.StatusMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusMessageInfo, 1));
 };
@@ -2530,7 +2536,7 @@ proto.reclosermodule.RecloserStatusProfile.prototype.getStatusmessageinfo = func
  * @param {?proto.commonmodule.StatusMessageInfo|undefined} value
  * @return {!proto.reclosermodule.RecloserStatusProfile} returns this
 */
-proto.reclosermodule.RecloserStatusProfile.prototype.setStatusmessageinfo = function(value) {
+proto.reclosermodule.RecloserStatusProfile.prototype.setStatusmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2539,7 +2545,7 @@ proto.reclosermodule.RecloserStatusProfile.prototype.setStatusmessageinfo = func
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserStatusProfile} returns this
  */
-proto.reclosermodule.RecloserStatusProfile.prototype.clearStatusmessageinfo = function() {
+proto.reclosermodule.RecloserStatusProfile.prototype.clearStatusmessageinfo = function () {
   return this.setStatusmessageinfo(undefined);
 };
 
@@ -2548,7 +2554,7 @@ proto.reclosermodule.RecloserStatusProfile.prototype.clearStatusmessageinfo = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserStatusProfile.prototype.hasStatusmessageinfo = function() {
+proto.reclosermodule.RecloserStatusProfile.prototype.hasStatusmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2557,7 +2563,7 @@ proto.reclosermodule.RecloserStatusProfile.prototype.hasStatusmessageinfo = func
  * optional Recloser recloser = 2;
  * @return {?proto.reclosermodule.Recloser}
  */
-proto.reclosermodule.RecloserStatusProfile.prototype.getRecloser = function() {
+proto.reclosermodule.RecloserStatusProfile.prototype.getRecloser = function () {
   return /** @type{?proto.reclosermodule.Recloser} */ (
     jspb.Message.getWrapperField(this, proto.reclosermodule.Recloser, 2));
 };
@@ -2567,7 +2573,7 @@ proto.reclosermodule.RecloserStatusProfile.prototype.getRecloser = function() {
  * @param {?proto.reclosermodule.Recloser|undefined} value
  * @return {!proto.reclosermodule.RecloserStatusProfile} returns this
 */
-proto.reclosermodule.RecloserStatusProfile.prototype.setRecloser = function(value) {
+proto.reclosermodule.RecloserStatusProfile.prototype.setRecloser = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2576,7 +2582,7 @@ proto.reclosermodule.RecloserStatusProfile.prototype.setRecloser = function(valu
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserStatusProfile} returns this
  */
-proto.reclosermodule.RecloserStatusProfile.prototype.clearRecloser = function() {
+proto.reclosermodule.RecloserStatusProfile.prototype.clearRecloser = function () {
   return this.setRecloser(undefined);
 };
 
@@ -2585,7 +2591,7 @@ proto.reclosermodule.RecloserStatusProfile.prototype.clearRecloser = function() 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserStatusProfile.prototype.hasRecloser = function() {
+proto.reclosermodule.RecloserStatusProfile.prototype.hasRecloser = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2594,7 +2600,7 @@ proto.reclosermodule.RecloserStatusProfile.prototype.hasRecloser = function() {
  * optional RecloserStatus recloserStatus = 3;
  * @return {?proto.reclosermodule.RecloserStatus}
  */
-proto.reclosermodule.RecloserStatusProfile.prototype.getRecloserstatus = function() {
+proto.reclosermodule.RecloserStatusProfile.prototype.getRecloserstatus = function () {
   return /** @type{?proto.reclosermodule.RecloserStatus} */ (
     jspb.Message.getWrapperField(this, proto.reclosermodule.RecloserStatus, 3));
 };
@@ -2604,7 +2610,7 @@ proto.reclosermodule.RecloserStatusProfile.prototype.getRecloserstatus = functio
  * @param {?proto.reclosermodule.RecloserStatus|undefined} value
  * @return {!proto.reclosermodule.RecloserStatusProfile} returns this
 */
-proto.reclosermodule.RecloserStatusProfile.prototype.setRecloserstatus = function(value) {
+proto.reclosermodule.RecloserStatusProfile.prototype.setRecloserstatus = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -2613,7 +2619,7 @@ proto.reclosermodule.RecloserStatusProfile.prototype.setRecloserstatus = functio
  * Clears the message field making it undefined.
  * @return {!proto.reclosermodule.RecloserStatusProfile} returns this
  */
-proto.reclosermodule.RecloserStatusProfile.prototype.clearRecloserstatus = function() {
+proto.reclosermodule.RecloserStatusProfile.prototype.clearRecloserstatus = function () {
   return this.setRecloserstatus(undefined);
 };
 
@@ -2622,7 +2628,7 @@ proto.reclosermodule.RecloserStatusProfile.prototype.clearRecloserstatus = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reclosermodule.RecloserStatusProfile.prototype.hasRecloserstatus = function() {
+proto.reclosermodule.RecloserStatusProfile.prototype.hasRecloserstatus = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 

@@ -13,7 +13,13 @@
 
 var jspb = require('google-protobuf');
 var goog = jspb;
-var global = Function('return this')();
+var global =
+  (typeof globalThis !== 'undefined' && globalThis) ||
+  (typeof window !== 'undefined' && window) ||
+  (typeof global !== 'undefined' && global) ||
+  (typeof self !== 'undefined' && self) ||
+  (function () { return this; }).call(null) ||
+  Function('return this')();
 
 var uml_pb = require('../uml_pb.js');
 goog.object.extend(proto, uml_pb);
@@ -31,7 +37,7 @@ goog.exportSymbol('proto.metermodule.MeterReadingProfile', null, global);
  * @extends {jspb.Message}
  * @constructor
  */
-proto.metermodule.MeterReading = function(opt_data) {
+proto.metermodule.MeterReading = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.metermodule.MeterReading, jspb.Message);
@@ -52,7 +58,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.metermodule.MeterReadingProfile = function(opt_data) {
+proto.metermodule.MeterReadingProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.metermodule.MeterReadingProfile, jspb.Message);
@@ -67,45 +73,45 @@ if (goog.DEBUG && !COMPILED) {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.metermodule.MeterReading.prototype.toObject = function(opt_includeInstance) {
-  return proto.metermodule.MeterReading.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.metermodule.MeterReading} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.metermodule.MeterReading.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
-    phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
-    readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
-    readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.metermodule.MeterReading.prototype.toObject = function (opt_includeInstance) {
+    return proto.metermodule.MeterReading.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.metermodule.MeterReading} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.metermodule.MeterReading.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
+      phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
+      readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
+      readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -114,7 +120,7 @@ proto.metermodule.MeterReading.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.metermodule.MeterReading}
  */
-proto.metermodule.MeterReading.deserializeBinary = function(bytes) {
+proto.metermodule.MeterReading.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.metermodule.MeterReading;
   return proto.metermodule.MeterReading.deserializeBinaryFromReader(msg, reader);
@@ -128,36 +134,36 @@ proto.metermodule.MeterReading.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.metermodule.MeterReading}
  */
-proto.metermodule.MeterReading.deserializeBinaryFromReader = function(msg, reader) {
+proto.metermodule.MeterReading.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
-      msg.setConductingequipmentterminalreading(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.PhaseMMTN;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
-      msg.setPhasemmtn(value);
-      break;
-    case 3:
-      var value = new commonmodule_commonmodule_pb.ReadingMMTR;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
-      msg.setReadingmmtr(value);
-      break;
-    case 4:
-      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-      msg.setReadingmmxu(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
+        msg.setConductingequipmentterminalreading(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.PhaseMMTN;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
+        msg.setPhasemmtn(value);
+        break;
+      case 3:
+        var value = new commonmodule_commonmodule_pb.ReadingMMTR;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
+        msg.setReadingmmtr(value);
+        break;
+      case 4:
+        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+        msg.setReadingmmxu(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -168,7 +174,7 @@ proto.metermodule.MeterReading.deserializeBinaryFromReader = function(msg, reade
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.metermodule.MeterReading.prototype.serializeBinary = function() {
+proto.metermodule.MeterReading.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.metermodule.MeterReading.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -182,7 +188,7 @@ proto.metermodule.MeterReading.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.metermodule.MeterReading.serializeBinaryToWriter = function(message, writer) {
+proto.metermodule.MeterReading.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getConductingequipmentterminalreading();
   if (f != null) {
@@ -223,7 +229,7 @@ proto.metermodule.MeterReading.serializeBinaryToWriter = function(message, write
  * optional commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1;
  * @return {?proto.commonmodule.ConductingEquipmentTerminalReading}
  */
-proto.metermodule.MeterReading.prototype.getConductingequipmentterminalreading = function() {
+proto.metermodule.MeterReading.prototype.getConductingequipmentterminalreading = function () {
   return /** @type{?proto.commonmodule.ConductingEquipmentTerminalReading} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading, 1));
 };
@@ -233,7 +239,7 @@ proto.metermodule.MeterReading.prototype.getConductingequipmentterminalreading =
  * @param {?proto.commonmodule.ConductingEquipmentTerminalReading|undefined} value
  * @return {!proto.metermodule.MeterReading} returns this
 */
-proto.metermodule.MeterReading.prototype.setConductingequipmentterminalreading = function(value) {
+proto.metermodule.MeterReading.prototype.setConductingequipmentterminalreading = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -242,7 +248,7 @@ proto.metermodule.MeterReading.prototype.setConductingequipmentterminalreading =
  * Clears the message field making it undefined.
  * @return {!proto.metermodule.MeterReading} returns this
  */
-proto.metermodule.MeterReading.prototype.clearConductingequipmentterminalreading = function() {
+proto.metermodule.MeterReading.prototype.clearConductingequipmentterminalreading = function () {
   return this.setConductingequipmentterminalreading(undefined);
 };
 
@@ -251,7 +257,7 @@ proto.metermodule.MeterReading.prototype.clearConductingequipmentterminalreading
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.metermodule.MeterReading.prototype.hasConductingequipmentterminalreading = function() {
+proto.metermodule.MeterReading.prototype.hasConductingequipmentterminalreading = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -260,7 +266,7 @@ proto.metermodule.MeterReading.prototype.hasConductingequipmentterminalreading =
  * optional commonmodule.PhaseMMTN phaseMMTN = 2;
  * @return {?proto.commonmodule.PhaseMMTN}
  */
-proto.metermodule.MeterReading.prototype.getPhasemmtn = function() {
+proto.metermodule.MeterReading.prototype.getPhasemmtn = function () {
   return /** @type{?proto.commonmodule.PhaseMMTN} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseMMTN, 2));
 };
@@ -270,7 +276,7 @@ proto.metermodule.MeterReading.prototype.getPhasemmtn = function() {
  * @param {?proto.commonmodule.PhaseMMTN|undefined} value
  * @return {!proto.metermodule.MeterReading} returns this
 */
-proto.metermodule.MeterReading.prototype.setPhasemmtn = function(value) {
+proto.metermodule.MeterReading.prototype.setPhasemmtn = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -279,7 +285,7 @@ proto.metermodule.MeterReading.prototype.setPhasemmtn = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.metermodule.MeterReading} returns this
  */
-proto.metermodule.MeterReading.prototype.clearPhasemmtn = function() {
+proto.metermodule.MeterReading.prototype.clearPhasemmtn = function () {
   return this.setPhasemmtn(undefined);
 };
 
@@ -288,7 +294,7 @@ proto.metermodule.MeterReading.prototype.clearPhasemmtn = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.metermodule.MeterReading.prototype.hasPhasemmtn = function() {
+proto.metermodule.MeterReading.prototype.hasPhasemmtn = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -297,7 +303,7 @@ proto.metermodule.MeterReading.prototype.hasPhasemmtn = function() {
  * optional commonmodule.ReadingMMTR readingMMTR = 3;
  * @return {?proto.commonmodule.ReadingMMTR}
  */
-proto.metermodule.MeterReading.prototype.getReadingmmtr = function() {
+proto.metermodule.MeterReading.prototype.getReadingmmtr = function () {
   return /** @type{?proto.commonmodule.ReadingMMTR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMTR, 3));
 };
@@ -307,7 +313,7 @@ proto.metermodule.MeterReading.prototype.getReadingmmtr = function() {
  * @param {?proto.commonmodule.ReadingMMTR|undefined} value
  * @return {!proto.metermodule.MeterReading} returns this
 */
-proto.metermodule.MeterReading.prototype.setReadingmmtr = function(value) {
+proto.metermodule.MeterReading.prototype.setReadingmmtr = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -316,7 +322,7 @@ proto.metermodule.MeterReading.prototype.setReadingmmtr = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.metermodule.MeterReading} returns this
  */
-proto.metermodule.MeterReading.prototype.clearReadingmmtr = function() {
+proto.metermodule.MeterReading.prototype.clearReadingmmtr = function () {
   return this.setReadingmmtr(undefined);
 };
 
@@ -325,7 +331,7 @@ proto.metermodule.MeterReading.prototype.clearReadingmmtr = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.metermodule.MeterReading.prototype.hasReadingmmtr = function() {
+proto.metermodule.MeterReading.prototype.hasReadingmmtr = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -334,7 +340,7 @@ proto.metermodule.MeterReading.prototype.hasReadingmmtr = function() {
  * optional commonmodule.ReadingMMXU readingMMXU = 4;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.metermodule.MeterReading.prototype.getReadingmmxu = function() {
+proto.metermodule.MeterReading.prototype.getReadingmmxu = function () {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 4));
 };
@@ -344,7 +350,7 @@ proto.metermodule.MeterReading.prototype.getReadingmmxu = function() {
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.metermodule.MeterReading} returns this
 */
-proto.metermodule.MeterReading.prototype.setReadingmmxu = function(value) {
+proto.metermodule.MeterReading.prototype.setReadingmmxu = function (value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -353,7 +359,7 @@ proto.metermodule.MeterReading.prototype.setReadingmmxu = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.metermodule.MeterReading} returns this
  */
-proto.metermodule.MeterReading.prototype.clearReadingmmxu = function() {
+proto.metermodule.MeterReading.prototype.clearReadingmmxu = function () {
   return this.setReadingmmxu(undefined);
 };
 
@@ -362,7 +368,7 @@ proto.metermodule.MeterReading.prototype.clearReadingmmxu = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.metermodule.MeterReading.prototype.hasReadingmmxu = function() {
+proto.metermodule.MeterReading.prototype.hasReadingmmxu = function () {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -371,44 +377,44 @@ proto.metermodule.MeterReading.prototype.hasReadingmmxu = function() {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.metermodule.MeterReadingProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.metermodule.MeterReadingProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.metermodule.MeterReadingProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.metermodule.MeterReadingProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
-    meter: (f = msg.getMeter()) && commonmodule_commonmodule_pb.Meter.toObject(includeInstance, f),
-    meterreading: (f = msg.getMeterreading()) && proto.metermodule.MeterReading.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.metermodule.MeterReadingProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.metermodule.MeterReadingProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.metermodule.MeterReadingProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.metermodule.MeterReadingProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
+      meter: (f = msg.getMeter()) && commonmodule_commonmodule_pb.Meter.toObject(includeInstance, f),
+      meterreading: (f = msg.getMeterreading()) && proto.metermodule.MeterReading.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -417,7 +423,7 @@ proto.metermodule.MeterReadingProfile.toObject = function(includeInstance, msg) 
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.metermodule.MeterReadingProfile}
  */
-proto.metermodule.MeterReadingProfile.deserializeBinary = function(bytes) {
+proto.metermodule.MeterReadingProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.metermodule.MeterReadingProfile;
   return proto.metermodule.MeterReadingProfile.deserializeBinaryFromReader(msg, reader);
@@ -431,31 +437,31 @@ proto.metermodule.MeterReadingProfile.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.metermodule.MeterReadingProfile}
  */
-proto.metermodule.MeterReadingProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.metermodule.MeterReadingProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
-      msg.setReadingmessageinfo(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.Meter;
-      reader.readMessage(value,commonmodule_commonmodule_pb.Meter.deserializeBinaryFromReader);
-      msg.setMeter(value);
-      break;
-    case 3:
-      var value = new proto.metermodule.MeterReading;
-      reader.readMessage(value,proto.metermodule.MeterReading.deserializeBinaryFromReader);
-      msg.setMeterreading(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
+        msg.setReadingmessageinfo(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.Meter;
+        reader.readMessage(value, commonmodule_commonmodule_pb.Meter.deserializeBinaryFromReader);
+        msg.setMeter(value);
+        break;
+      case 3:
+        var value = new proto.metermodule.MeterReading;
+        reader.readMessage(value, proto.metermodule.MeterReading.deserializeBinaryFromReader);
+        msg.setMeterreading(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -466,7 +472,7 @@ proto.metermodule.MeterReadingProfile.deserializeBinaryFromReader = function(msg
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.metermodule.MeterReadingProfile.prototype.serializeBinary = function() {
+proto.metermodule.MeterReadingProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.metermodule.MeterReadingProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -480,7 +486,7 @@ proto.metermodule.MeterReadingProfile.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.metermodule.MeterReadingProfile.serializeBinaryToWriter = function(message, writer) {
+proto.metermodule.MeterReadingProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getReadingmessageinfo();
   if (f != null) {
@@ -513,7 +519,7 @@ proto.metermodule.MeterReadingProfile.serializeBinaryToWriter = function(message
  * optional commonmodule.ReadingMessageInfo readingMessageInfo = 1;
  * @return {?proto.commonmodule.ReadingMessageInfo}
  */
-proto.metermodule.MeterReadingProfile.prototype.getReadingmessageinfo = function() {
+proto.metermodule.MeterReadingProfile.prototype.getReadingmessageinfo = function () {
   return /** @type{?proto.commonmodule.ReadingMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMessageInfo, 1));
 };
@@ -523,7 +529,7 @@ proto.metermodule.MeterReadingProfile.prototype.getReadingmessageinfo = function
  * @param {?proto.commonmodule.ReadingMessageInfo|undefined} value
  * @return {!proto.metermodule.MeterReadingProfile} returns this
 */
-proto.metermodule.MeterReadingProfile.prototype.setReadingmessageinfo = function(value) {
+proto.metermodule.MeterReadingProfile.prototype.setReadingmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -532,7 +538,7 @@ proto.metermodule.MeterReadingProfile.prototype.setReadingmessageinfo = function
  * Clears the message field making it undefined.
  * @return {!proto.metermodule.MeterReadingProfile} returns this
  */
-proto.metermodule.MeterReadingProfile.prototype.clearReadingmessageinfo = function() {
+proto.metermodule.MeterReadingProfile.prototype.clearReadingmessageinfo = function () {
   return this.setReadingmessageinfo(undefined);
 };
 
@@ -541,7 +547,7 @@ proto.metermodule.MeterReadingProfile.prototype.clearReadingmessageinfo = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.metermodule.MeterReadingProfile.prototype.hasReadingmessageinfo = function() {
+proto.metermodule.MeterReadingProfile.prototype.hasReadingmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -550,7 +556,7 @@ proto.metermodule.MeterReadingProfile.prototype.hasReadingmessageinfo = function
  * optional commonmodule.Meter meter = 2;
  * @return {?proto.commonmodule.Meter}
  */
-proto.metermodule.MeterReadingProfile.prototype.getMeter = function() {
+proto.metermodule.MeterReadingProfile.prototype.getMeter = function () {
   return /** @type{?proto.commonmodule.Meter} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Meter, 2));
 };
@@ -560,7 +566,7 @@ proto.metermodule.MeterReadingProfile.prototype.getMeter = function() {
  * @param {?proto.commonmodule.Meter|undefined} value
  * @return {!proto.metermodule.MeterReadingProfile} returns this
 */
-proto.metermodule.MeterReadingProfile.prototype.setMeter = function(value) {
+proto.metermodule.MeterReadingProfile.prototype.setMeter = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -569,7 +575,7 @@ proto.metermodule.MeterReadingProfile.prototype.setMeter = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.metermodule.MeterReadingProfile} returns this
  */
-proto.metermodule.MeterReadingProfile.prototype.clearMeter = function() {
+proto.metermodule.MeterReadingProfile.prototype.clearMeter = function () {
   return this.setMeter(undefined);
 };
 
@@ -578,7 +584,7 @@ proto.metermodule.MeterReadingProfile.prototype.clearMeter = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.metermodule.MeterReadingProfile.prototype.hasMeter = function() {
+proto.metermodule.MeterReadingProfile.prototype.hasMeter = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -587,7 +593,7 @@ proto.metermodule.MeterReadingProfile.prototype.hasMeter = function() {
  * optional MeterReading meterReading = 3;
  * @return {?proto.metermodule.MeterReading}
  */
-proto.metermodule.MeterReadingProfile.prototype.getMeterreading = function() {
+proto.metermodule.MeterReadingProfile.prototype.getMeterreading = function () {
   return /** @type{?proto.metermodule.MeterReading} */ (
     jspb.Message.getWrapperField(this, proto.metermodule.MeterReading, 3));
 };
@@ -597,7 +603,7 @@ proto.metermodule.MeterReadingProfile.prototype.getMeterreading = function() {
  * @param {?proto.metermodule.MeterReading|undefined} value
  * @return {!proto.metermodule.MeterReadingProfile} returns this
 */
-proto.metermodule.MeterReadingProfile.prototype.setMeterreading = function(value) {
+proto.metermodule.MeterReadingProfile.prototype.setMeterreading = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -606,7 +612,7 @@ proto.metermodule.MeterReadingProfile.prototype.setMeterreading = function(value
  * Clears the message field making it undefined.
  * @return {!proto.metermodule.MeterReadingProfile} returns this
  */
-proto.metermodule.MeterReadingProfile.prototype.clearMeterreading = function() {
+proto.metermodule.MeterReadingProfile.prototype.clearMeterreading = function () {
   return this.setMeterreading(undefined);
 };
 
@@ -615,7 +621,7 @@ proto.metermodule.MeterReadingProfile.prototype.clearMeterreading = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.metermodule.MeterReadingProfile.prototype.hasMeterreading = function() {
+proto.metermodule.MeterReadingProfile.prototype.hasMeterreading = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 

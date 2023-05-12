@@ -5,6 +5,194 @@ import * as google_protobuf_wrappers_pb from 'google-protobuf/google/protobuf/wr
 import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb';
 
 
+export class GeneratingUnit extends jspb.Message {
+  getConductingequipment(): commonmodule_commonmodule_pb.ConductingEquipment | undefined;
+  setConductingequipment(value?: commonmodule_commonmodule_pb.ConductingEquipment): GeneratingUnit;
+  hasConductingequipment(): boolean;
+  clearConductingequipment(): GeneratingUnit;
+
+  getMaxoperatingp(): commonmodule_commonmodule_pb.ActivePower | undefined;
+  setMaxoperatingp(value?: commonmodule_commonmodule_pb.ActivePower): GeneratingUnit;
+  hasMaxoperatingp(): boolean;
+  clearMaxoperatingp(): GeneratingUnit;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): GeneratingUnit.AsObject;
+  static toObject(includeInstance: boolean, msg: GeneratingUnit): GeneratingUnit.AsObject;
+  static serializeBinaryToWriter(message: GeneratingUnit, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): GeneratingUnit;
+  static deserializeBinaryFromReader(message: GeneratingUnit, reader: jspb.BinaryReader): GeneratingUnit;
+}
+
+export namespace GeneratingUnit {
+  export type AsObject = {
+    conductingequipment?: commonmodule_commonmodule_pb.ConductingEquipment.AsObject,
+    maxoperatingp?: commonmodule_commonmodule_pb.ActivePower.AsObject,
+  }
+}
+
+export class GenerationCapabilityConfiguration extends jspb.Message {
+  getSourcecapabilityconfiguration(): commonmodule_commonmodule_pb.SourceCapabilityConfiguration | undefined;
+  setSourcecapabilityconfiguration(value?: commonmodule_commonmodule_pb.SourceCapabilityConfiguration): GenerationCapabilityConfiguration;
+  hasSourcecapabilityconfiguration(): boolean;
+  clearSourcecapabilityconfiguration(): GenerationCapabilityConfiguration;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): GenerationCapabilityConfiguration.AsObject;
+  static toObject(includeInstance: boolean, msg: GenerationCapabilityConfiguration): GenerationCapabilityConfiguration.AsObject;
+  static serializeBinaryToWriter(message: GenerationCapabilityConfiguration, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): GenerationCapabilityConfiguration;
+  static deserializeBinaryFromReader(message: GenerationCapabilityConfiguration, reader: jspb.BinaryReader): GenerationCapabilityConfiguration;
+}
+
+export namespace GenerationCapabilityConfiguration {
+  export type AsObject = {
+    sourcecapabilityconfiguration?: commonmodule_commonmodule_pb.SourceCapabilityConfiguration.AsObject,
+  }
+}
+
+export class GenerationCapabilityOverride extends jspb.Message {
+  getIdentifiedobject(): commonmodule_commonmodule_pb.IdentifiedObject | undefined;
+  setIdentifiedobject(value?: commonmodule_commonmodule_pb.IdentifiedObject): GenerationCapabilityOverride;
+  hasIdentifiedobject(): boolean;
+  clearIdentifiedobject(): GenerationCapabilityOverride;
+
+  getGenerationcapabilityconfiguration(): GenerationCapabilityConfiguration | undefined;
+  setGenerationcapabilityconfiguration(value?: GenerationCapabilityConfiguration): GenerationCapabilityOverride;
+  hasGenerationcapabilityconfiguration(): boolean;
+  clearGenerationcapabilityconfiguration(): GenerationCapabilityOverride;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): GenerationCapabilityOverride.AsObject;
+  static toObject(includeInstance: boolean, msg: GenerationCapabilityOverride): GenerationCapabilityOverride.AsObject;
+  static serializeBinaryToWriter(message: GenerationCapabilityOverride, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): GenerationCapabilityOverride;
+  static deserializeBinaryFromReader(message: GenerationCapabilityOverride, reader: jspb.BinaryReader): GenerationCapabilityOverride;
+}
+
+export namespace GenerationCapabilityOverride {
+  export type AsObject = {
+    identifiedobject?: commonmodule_commonmodule_pb.IdentifiedObject.AsObject,
+    generationcapabilityconfiguration?: GenerationCapabilityConfiguration.AsObject,
+  }
+}
+
+export class GenerationCapabilityOverrideProfile extends jspb.Message {
+  getCapabilitymessageinfo(): commonmodule_commonmodule_pb.CapabilityMessageInfo | undefined;
+  setCapabilitymessageinfo(value?: commonmodule_commonmodule_pb.CapabilityMessageInfo): GenerationCapabilityOverrideProfile;
+  hasCapabilitymessageinfo(): boolean;
+  clearCapabilitymessageinfo(): GenerationCapabilityOverrideProfile;
+
+  getGenerationcapabilityoverride(): GenerationCapabilityOverride | undefined;
+  setGenerationcapabilityoverride(value?: GenerationCapabilityOverride): GenerationCapabilityOverrideProfile;
+  hasGenerationcapabilityoverride(): boolean;
+  clearGenerationcapabilityoverride(): GenerationCapabilityOverrideProfile;
+
+  getGeneratingunit(): GeneratingUnit | undefined;
+  setGeneratingunit(value?: GeneratingUnit): GenerationCapabilityOverrideProfile;
+  hasGeneratingunit(): boolean;
+  clearGeneratingunit(): GenerationCapabilityOverrideProfile;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): GenerationCapabilityOverrideProfile.AsObject;
+  static toObject(includeInstance: boolean, msg: GenerationCapabilityOverrideProfile): GenerationCapabilityOverrideProfile.AsObject;
+  static serializeBinaryToWriter(message: GenerationCapabilityOverrideProfile, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): GenerationCapabilityOverrideProfile;
+  static deserializeBinaryFromReader(message: GenerationCapabilityOverrideProfile, reader: jspb.BinaryReader): GenerationCapabilityOverrideProfile;
+}
+
+export namespace GenerationCapabilityOverrideProfile {
+  export type AsObject = {
+    capabilitymessageinfo?: commonmodule_commonmodule_pb.CapabilityMessageInfo.AsObject,
+    generationcapabilityoverride?: GenerationCapabilityOverride.AsObject,
+    generatingunit?: GeneratingUnit.AsObject,
+  }
+}
+
+export class GenerationCapabilityRatings extends jspb.Message {
+  getSourcecapabilityratings(): commonmodule_commonmodule_pb.SourceCapabilityRatings | undefined;
+  setSourcecapabilityratings(value?: commonmodule_commonmodule_pb.SourceCapabilityRatings): GenerationCapabilityRatings;
+  hasSourcecapabilityratings(): boolean;
+  clearSourcecapabilityratings(): GenerationCapabilityRatings;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): GenerationCapabilityRatings.AsObject;
+  static toObject(includeInstance: boolean, msg: GenerationCapabilityRatings): GenerationCapabilityRatings.AsObject;
+  static serializeBinaryToWriter(message: GenerationCapabilityRatings, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): GenerationCapabilityRatings;
+  static deserializeBinaryFromReader(message: GenerationCapabilityRatings, reader: jspb.BinaryReader): GenerationCapabilityRatings;
+}
+
+export namespace GenerationCapabilityRatings {
+  export type AsObject = {
+    sourcecapabilityratings?: commonmodule_commonmodule_pb.SourceCapabilityRatings.AsObject,
+  }
+}
+
+export class GenerationCapability extends jspb.Message {
+  getNameplatevalue(): commonmodule_commonmodule_pb.NameplateValue | undefined;
+  setNameplatevalue(value?: commonmodule_commonmodule_pb.NameplateValue): GenerationCapability;
+  hasNameplatevalue(): boolean;
+  clearNameplatevalue(): GenerationCapability;
+
+  getGenerationcapabilityratings(): GenerationCapabilityRatings | undefined;
+  setGenerationcapabilityratings(value?: GenerationCapabilityRatings): GenerationCapability;
+  hasGenerationcapabilityratings(): boolean;
+  clearGenerationcapabilityratings(): GenerationCapability;
+
+  getGenerationcapabilityconfiguration(): GenerationCapabilityConfiguration | undefined;
+  setGenerationcapabilityconfiguration(value?: GenerationCapabilityConfiguration): GenerationCapability;
+  hasGenerationcapabilityconfiguration(): boolean;
+  clearGenerationcapabilityconfiguration(): GenerationCapability;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): GenerationCapability.AsObject;
+  static toObject(includeInstance: boolean, msg: GenerationCapability): GenerationCapability.AsObject;
+  static serializeBinaryToWriter(message: GenerationCapability, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): GenerationCapability;
+  static deserializeBinaryFromReader(message: GenerationCapability, reader: jspb.BinaryReader): GenerationCapability;
+}
+
+export namespace GenerationCapability {
+  export type AsObject = {
+    nameplatevalue?: commonmodule_commonmodule_pb.NameplateValue.AsObject,
+    generationcapabilityratings?: GenerationCapabilityRatings.AsObject,
+    generationcapabilityconfiguration?: GenerationCapabilityConfiguration.AsObject,
+  }
+}
+
+export class GenerationCapabilityProfile extends jspb.Message {
+  getCapabilitymessageinfo(): commonmodule_commonmodule_pb.CapabilityMessageInfo | undefined;
+  setCapabilitymessageinfo(value?: commonmodule_commonmodule_pb.CapabilityMessageInfo): GenerationCapabilityProfile;
+  hasCapabilitymessageinfo(): boolean;
+  clearCapabilitymessageinfo(): GenerationCapabilityProfile;
+
+  getGenerationcapability(): GenerationCapability | undefined;
+  setGenerationcapability(value?: GenerationCapability): GenerationCapabilityProfile;
+  hasGenerationcapability(): boolean;
+  clearGenerationcapability(): GenerationCapabilityProfile;
+
+  getGeneratingunit(): GeneratingUnit | undefined;
+  setGeneratingunit(value?: GeneratingUnit): GenerationCapabilityProfile;
+  hasGeneratingunit(): boolean;
+  clearGeneratingunit(): GenerationCapabilityProfile;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): GenerationCapabilityProfile.AsObject;
+  static toObject(includeInstance: boolean, msg: GenerationCapabilityProfile): GenerationCapabilityProfile.AsObject;
+  static serializeBinaryToWriter(message: GenerationCapabilityProfile, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): GenerationCapabilityProfile;
+  static deserializeBinaryFromReader(message: GenerationCapabilityProfile, reader: jspb.BinaryReader): GenerationCapabilityProfile;
+}
+
+export namespace GenerationCapabilityProfile {
+  export type AsObject = {
+    capabilitymessageinfo?: commonmodule_commonmodule_pb.CapabilityMessageInfo.AsObject,
+    generationcapability?: GenerationCapability.AsObject,
+    generatingunit?: GeneratingUnit.AsObject,
+  }
+}
+
 export class GenerationPoint extends jspb.Message {
   getBlackstartenabled(): commonmodule_commonmodule_pb.ControlSPC | undefined;
   setBlackstartenabled(value?: commonmodule_commonmodule_pb.ControlSPC): GenerationPoint;
@@ -71,6 +259,56 @@ export class GenerationPoint extends jspb.Message {
   hasStarttime(): boolean;
   clearStarttime(): GenerationPoint;
 
+  getEnterserviceoperation(): commonmodule_commonmodule_pb.EnterServiceAPC | undefined;
+  setEnterserviceoperation(value?: commonmodule_commonmodule_pb.EnterServiceAPC): GenerationPoint;
+  hasEnterserviceoperation(): boolean;
+  clearEnterserviceoperation(): GenerationPoint;
+
+  getHzwoperation(): commonmodule_commonmodule_pb.HzWAPC | undefined;
+  setHzwoperation(value?: commonmodule_commonmodule_pb.HzWAPC): GenerationPoint;
+  hasHzwoperation(): boolean;
+  clearHzwoperation(): GenerationPoint;
+
+  getLimitwoperation(): commonmodule_commonmodule_pb.LimitWAPC | undefined;
+  setLimitwoperation(value?: commonmodule_commonmodule_pb.LimitWAPC): GenerationPoint;
+  hasLimitwoperation(): boolean;
+  clearLimitwoperation(): GenerationPoint;
+
+  getPfoperation(): commonmodule_commonmodule_pb.PFSPC | undefined;
+  setPfoperation(value?: commonmodule_commonmodule_pb.PFSPC): GenerationPoint;
+  hasPfoperation(): boolean;
+  clearPfoperation(): GenerationPoint;
+
+  getTmhztripoperation(): commonmodule_commonmodule_pb.TmHzCSG | undefined;
+  setTmhztripoperation(value?: commonmodule_commonmodule_pb.TmHzCSG): GenerationPoint;
+  hasTmhztripoperation(): boolean;
+  clearTmhztripoperation(): GenerationPoint;
+
+  getTmvolttripoperation(): commonmodule_commonmodule_pb.TmVoltCSG | undefined;
+  setTmvolttripoperation(value?: commonmodule_commonmodule_pb.TmVoltCSG): GenerationPoint;
+  hasTmvolttripoperation(): boolean;
+  clearTmvolttripoperation(): GenerationPoint;
+
+  getVaroperation(): commonmodule_commonmodule_pb.VarSPC | undefined;
+  setVaroperation(value?: commonmodule_commonmodule_pb.VarSPC): GenerationPoint;
+  hasVaroperation(): boolean;
+  clearVaroperation(): GenerationPoint;
+
+  getVoltvaroperation(): commonmodule_commonmodule_pb.VoltVarCSG | undefined;
+  setVoltvaroperation(value?: commonmodule_commonmodule_pb.VoltVarCSG): GenerationPoint;
+  hasVoltvaroperation(): boolean;
+  clearVoltvaroperation(): GenerationPoint;
+
+  getVoltwoperation(): commonmodule_commonmodule_pb.VoltWCSG | undefined;
+  setVoltwoperation(value?: commonmodule_commonmodule_pb.VoltWCSG): GenerationPoint;
+  hasVoltwoperation(): boolean;
+  clearVoltwoperation(): GenerationPoint;
+
+  getWvaroperation(): commonmodule_commonmodule_pb.WVarCSG | undefined;
+  setWvaroperation(value?: commonmodule_commonmodule_pb.WVarCSG): GenerationPoint;
+  hasWvaroperation(): boolean;
+  clearWvaroperation(): GenerationPoint;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): GenerationPoint.AsObject;
   static toObject(includeInstance: boolean, msg: GenerationPoint): GenerationPoint.AsObject;
@@ -94,6 +332,16 @@ export namespace GenerationPoint {
     transtoislndongridlossenabled?: commonmodule_commonmodule_pb.ControlSPC.AsObject,
     voltagesetpointenabled?: commonmodule_commonmodule_pb.ControlSPC.AsObject,
     starttime?: commonmodule_commonmodule_pb.ControlTimestamp.AsObject,
+    enterserviceoperation?: commonmodule_commonmodule_pb.EnterServiceAPC.AsObject,
+    hzwoperation?: commonmodule_commonmodule_pb.HzWAPC.AsObject,
+    limitwoperation?: commonmodule_commonmodule_pb.LimitWAPC.AsObject,
+    pfoperation?: commonmodule_commonmodule_pb.PFSPC.AsObject,
+    tmhztripoperation?: commonmodule_commonmodule_pb.TmHzCSG.AsObject,
+    tmvolttripoperation?: commonmodule_commonmodule_pb.TmVoltCSG.AsObject,
+    varoperation?: commonmodule_commonmodule_pb.VarSPC.AsObject,
+    voltvaroperation?: commonmodule_commonmodule_pb.VoltVarCSG.AsObject,
+    voltwoperation?: commonmodule_commonmodule_pb.VoltWCSG.AsObject,
+    wvaroperation?: commonmodule_commonmodule_pb.WVarCSG.AsObject,
   }
 }
 
@@ -192,32 +440,6 @@ export namespace GenerationControl {
     controlvalue?: commonmodule_commonmodule_pb.ControlValue.AsObject,
     check?: commonmodule_commonmodule_pb.CheckConditions.AsObject,
     generationcontrolfscc?: GenerationControlFSCC.AsObject,
-  }
-}
-
-export class GeneratingUnit extends jspb.Message {
-  getConductingequipment(): commonmodule_commonmodule_pb.ConductingEquipment | undefined;
-  setConductingequipment(value?: commonmodule_commonmodule_pb.ConductingEquipment): GeneratingUnit;
-  hasConductingequipment(): boolean;
-  clearConductingequipment(): GeneratingUnit;
-
-  getMaxoperatingp(): commonmodule_commonmodule_pb.ActivePower | undefined;
-  setMaxoperatingp(value?: commonmodule_commonmodule_pb.ActivePower): GeneratingUnit;
-  hasMaxoperatingp(): boolean;
-  clearMaxoperatingp(): GeneratingUnit;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): GeneratingUnit.AsObject;
-  static toObject(includeInstance: boolean, msg: GeneratingUnit): GeneratingUnit.AsObject;
-  static serializeBinaryToWriter(message: GeneratingUnit, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): GeneratingUnit;
-  static deserializeBinaryFromReader(message: GeneratingUnit, reader: jspb.BinaryReader): GeneratingUnit;
-}
-
-export namespace GeneratingUnit {
-  export type AsObject = {
-    conductingequipment?: commonmodule_commonmodule_pb.ConductingEquipment.AsObject,
-    maxoperatingp?: commonmodule_commonmodule_pb.ActivePower.AsObject,
   }
 }
 
@@ -557,6 +779,56 @@ export class GenerationPointStatus extends jspb.Message {
   hasVoltagesetpointenabled(): boolean;
   clearVoltagesetpointenabled(): GenerationPointStatus;
 
+  getEnterserviceoperation(): commonmodule_commonmodule_pb.EnterServiceAPC | undefined;
+  setEnterserviceoperation(value?: commonmodule_commonmodule_pb.EnterServiceAPC): GenerationPointStatus;
+  hasEnterserviceoperation(): boolean;
+  clearEnterserviceoperation(): GenerationPointStatus;
+
+  getHzwoperation(): commonmodule_commonmodule_pb.HzWAPC | undefined;
+  setHzwoperation(value?: commonmodule_commonmodule_pb.HzWAPC): GenerationPointStatus;
+  hasHzwoperation(): boolean;
+  clearHzwoperation(): GenerationPointStatus;
+
+  getLimitwoperation(): commonmodule_commonmodule_pb.LimitWAPC | undefined;
+  setLimitwoperation(value?: commonmodule_commonmodule_pb.LimitWAPC): GenerationPointStatus;
+  hasLimitwoperation(): boolean;
+  clearLimitwoperation(): GenerationPointStatus;
+
+  getPfoperation(): commonmodule_commonmodule_pb.PFSPC | undefined;
+  setPfoperation(value?: commonmodule_commonmodule_pb.PFSPC): GenerationPointStatus;
+  hasPfoperation(): boolean;
+  clearPfoperation(): GenerationPointStatus;
+
+  getTmhztripoperation(): commonmodule_commonmodule_pb.TmHzCSG | undefined;
+  setTmhztripoperation(value?: commonmodule_commonmodule_pb.TmHzCSG): GenerationPointStatus;
+  hasTmhztripoperation(): boolean;
+  clearTmhztripoperation(): GenerationPointStatus;
+
+  getTmvolttripoperation(): commonmodule_commonmodule_pb.TmVoltCSG | undefined;
+  setTmvolttripoperation(value?: commonmodule_commonmodule_pb.TmVoltCSG): GenerationPointStatus;
+  hasTmvolttripoperation(): boolean;
+  clearTmvolttripoperation(): GenerationPointStatus;
+
+  getVaroperation(): commonmodule_commonmodule_pb.VarSPC | undefined;
+  setVaroperation(value?: commonmodule_commonmodule_pb.VarSPC): GenerationPointStatus;
+  hasVaroperation(): boolean;
+  clearVaroperation(): GenerationPointStatus;
+
+  getVoltvaroperation(): commonmodule_commonmodule_pb.VoltVarCSG | undefined;
+  setVoltvaroperation(value?: commonmodule_commonmodule_pb.VoltVarCSG): GenerationPointStatus;
+  hasVoltvaroperation(): boolean;
+  clearVoltvaroperation(): GenerationPointStatus;
+
+  getVoltwoperation(): commonmodule_commonmodule_pb.VoltWCSG | undefined;
+  setVoltwoperation(value?: commonmodule_commonmodule_pb.VoltWCSG): GenerationPointStatus;
+  hasVoltwoperation(): boolean;
+  clearVoltwoperation(): GenerationPointStatus;
+
+  getWvaroperation(): commonmodule_commonmodule_pb.WVarCSG | undefined;
+  setWvaroperation(value?: commonmodule_commonmodule_pb.WVarCSG): GenerationPointStatus;
+  hasWvaroperation(): boolean;
+  clearWvaroperation(): GenerationPointStatus;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): GenerationPointStatus.AsObject;
   static toObject(includeInstance: boolean, msg: GenerationPointStatus): GenerationPointStatus.AsObject;
@@ -578,6 +850,16 @@ export namespace GenerationPointStatus {
     syncbacktogrid?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
     transtoislndongridlossenabled?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
     voltagesetpointenabled?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
+    enterserviceoperation?: commonmodule_commonmodule_pb.EnterServiceAPC.AsObject,
+    hzwoperation?: commonmodule_commonmodule_pb.HzWAPC.AsObject,
+    limitwoperation?: commonmodule_commonmodule_pb.LimitWAPC.AsObject,
+    pfoperation?: commonmodule_commonmodule_pb.PFSPC.AsObject,
+    tmhztripoperation?: commonmodule_commonmodule_pb.TmHzCSG.AsObject,
+    tmvolttripoperation?: commonmodule_commonmodule_pb.TmVoltCSG.AsObject,
+    varoperation?: commonmodule_commonmodule_pb.VarSPC.AsObject,
+    voltvaroperation?: commonmodule_commonmodule_pb.VoltVarCSG.AsObject,
+    voltwoperation?: commonmodule_commonmodule_pb.VoltWCSG.AsObject,
+    wvaroperation?: commonmodule_commonmodule_pb.WVarCSG.AsObject,
   }
 }
 
@@ -612,6 +894,26 @@ export class GenerationEventAndStatusZGEN extends jspb.Message {
   hasPointstatus(): boolean;
   clearPointstatus(): GenerationEventAndStatusZGEN;
 
+  getAlrm(): commonmodule_commonmodule_pb.Optional_AlrmKind | undefined;
+  setAlrm(value?: commonmodule_commonmodule_pb.Optional_AlrmKind): GenerationEventAndStatusZGEN;
+  hasAlrm(): boolean;
+  clearAlrm(): GenerationEventAndStatusZGEN;
+
+  getGridconnectionstate(): commonmodule_commonmodule_pb.Optional_GridConnectionStateKind | undefined;
+  setGridconnectionstate(value?: commonmodule_commonmodule_pb.Optional_GridConnectionStateKind): GenerationEventAndStatusZGEN;
+  hasGridconnectionstate(): boolean;
+  clearGridconnectionstate(): GenerationEventAndStatusZGEN;
+
+  getManalrminfo(): google_protobuf_wrappers_pb.StringValue | undefined;
+  setManalrminfo(value?: google_protobuf_wrappers_pb.StringValue): GenerationEventAndStatusZGEN;
+  hasManalrminfo(): boolean;
+  clearManalrminfo(): GenerationEventAndStatusZGEN;
+
+  getOperatingstate(): commonmodule_commonmodule_pb.Optional_OperatingStateKind | undefined;
+  setOperatingstate(value?: commonmodule_commonmodule_pb.Optional_OperatingStateKind): GenerationEventAndStatusZGEN;
+  hasOperatingstate(): boolean;
+  clearOperatingstate(): GenerationEventAndStatusZGEN;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): GenerationEventAndStatusZGEN.AsObject;
   static toObject(includeInstance: boolean, msg: GenerationEventAndStatusZGEN): GenerationEventAndStatusZGEN.AsObject;
@@ -628,6 +930,10 @@ export namespace GenerationEventAndStatusZGEN {
     emgstop?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
     gnsynst?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
     pointstatus?: GenerationPointStatus.AsObject,
+    alrm?: commonmodule_commonmodule_pb.Optional_AlrmKind.AsObject,
+    gridconnectionstate?: commonmodule_commonmodule_pb.Optional_GridConnectionStateKind.AsObject,
+    manalrminfo?: google_protobuf_wrappers_pb.StringValue.AsObject,
+    operatingstate?: commonmodule_commonmodule_pb.Optional_OperatingStateKind.AsObject,
   }
 }
 
