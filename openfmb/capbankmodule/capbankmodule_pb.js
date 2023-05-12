@@ -13,7 +13,13 @@
 
 var jspb = require('google-protobuf');
 var goog = jspb;
-var global = Function('return this')();
+var global =
+  (typeof globalThis !== 'undefined' && globalThis) ||
+  (typeof window !== 'undefined' && window) ||
+  (typeof global !== 'undefined' && global) ||
+  (typeof self !== 'undefined' && self) ||
+  (function () { return this; }).call(null) ||
+  Function('return this')();
 
 var uml_pb = require('../uml_pb.js');
 goog.object.extend(proto, uml_pb);
@@ -47,7 +53,7 @@ goog.exportSymbol('proto.capbankmodule.CapBankSystem', null, global);
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankSystem = function(opt_data) {
+proto.capbankmodule.CapBankSystem = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankSystem, jspb.Message);
@@ -68,7 +74,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankControlYPSH = function(opt_data) {
+proto.capbankmodule.CapBankControlYPSH = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankControlYPSH, jspb.Message);
@@ -89,7 +95,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankPoint = function(opt_data) {
+proto.capbankmodule.CapBankPoint = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankPoint, jspb.Message);
@@ -110,7 +116,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankCSG = function(opt_data) {
+proto.capbankmodule.CapBankCSG = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, proto.capbankmodule.CapBankCSG.repeatedFields_, null);
 };
 goog.inherits(proto.capbankmodule.CapBankCSG, jspb.Message);
@@ -131,7 +137,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankControlScheduleFSCH = function(opt_data) {
+proto.capbankmodule.CapBankControlScheduleFSCH = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankControlScheduleFSCH, jspb.Message);
@@ -152,7 +158,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankControlFSCC = function(opt_data) {
+proto.capbankmodule.CapBankControlFSCC = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankControlFSCC, jspb.Message);
@@ -173,7 +179,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankControl = function(opt_data) {
+proto.capbankmodule.CapBankControl = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankControl, jspb.Message);
@@ -194,7 +200,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankControlProfile = function(opt_data) {
+proto.capbankmodule.CapBankControlProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankControlProfile, jspb.Message);
@@ -215,7 +221,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankDiscreteControlYPSH = function(opt_data) {
+proto.capbankmodule.CapBankDiscreteControlYPSH = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankDiscreteControlYPSH, jspb.Message);
@@ -236,7 +242,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankDiscreteControl = function(opt_data) {
+proto.capbankmodule.CapBankDiscreteControl = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankDiscreteControl, jspb.Message);
@@ -257,7 +263,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankDiscreteControlProfile = function(opt_data) {
+proto.capbankmodule.CapBankDiscreteControlProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankDiscreteControlProfile, jspb.Message);
@@ -278,7 +284,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH = function(opt_data) {
+proto.capbankmodule.CapBankEventAndStatusYPSH = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankEventAndStatusYPSH, jspb.Message);
@@ -299,7 +305,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankEvent = function(opt_data) {
+proto.capbankmodule.CapBankEvent = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankEvent, jspb.Message);
@@ -320,7 +326,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankEventProfile = function(opt_data) {
+proto.capbankmodule.CapBankEventProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankEventProfile, jspb.Message);
@@ -341,7 +347,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankReading = function(opt_data) {
+proto.capbankmodule.CapBankReading = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankReading, jspb.Message);
@@ -362,7 +368,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankReadingProfile = function(opt_data) {
+proto.capbankmodule.CapBankReadingProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankReadingProfile, jspb.Message);
@@ -383,7 +389,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankStatus = function(opt_data) {
+proto.capbankmodule.CapBankStatus = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankStatus, jspb.Message);
@@ -404,7 +410,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.capbankmodule.CapBankStatusProfile = function(opt_data) {
+proto.capbankmodule.CapBankStatusProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.capbankmodule.CapBankStatusProfile, jspb.Message);
@@ -419,42 +425,42 @@ if (goog.DEBUG && !COMPILED) {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankSystem.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankSystem.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankSystem} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankSystem.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankSystem.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankSystem.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankSystem} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankSystem.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -463,7 +469,7 @@ proto.capbankmodule.CapBankSystem.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankSystem}
  */
-proto.capbankmodule.CapBankSystem.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankSystem.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankSystem;
   return proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader(msg, reader);
@@ -477,21 +483,21 @@ proto.capbankmodule.CapBankSystem.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankSystem}
  */
-proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ConductingEquipment;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
-      msg.setConductingequipment(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ConductingEquipment;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
+        msg.setConductingequipment(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -502,7 +508,7 @@ proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader = function(msg, re
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankSystem.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankSystem.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankSystem.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -516,7 +522,7 @@ proto.capbankmodule.CapBankSystem.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankSystem.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankSystem.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getConductingequipment();
   if (f != null) {
@@ -533,7 +539,7 @@ proto.capbankmodule.CapBankSystem.serializeBinaryToWriter = function(message, wr
  * optional commonmodule.ConductingEquipment conductingEquipment = 1;
  * @return {?proto.commonmodule.ConductingEquipment}
  */
-proto.capbankmodule.CapBankSystem.prototype.getConductingequipment = function() {
+proto.capbankmodule.CapBankSystem.prototype.getConductingequipment = function () {
   return /** @type{?proto.commonmodule.ConductingEquipment} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipment, 1));
 };
@@ -543,7 +549,7 @@ proto.capbankmodule.CapBankSystem.prototype.getConductingequipment = function() 
  * @param {?proto.commonmodule.ConductingEquipment|undefined} value
  * @return {!proto.capbankmodule.CapBankSystem} returns this
 */
-proto.capbankmodule.CapBankSystem.prototype.setConductingequipment = function(value) {
+proto.capbankmodule.CapBankSystem.prototype.setConductingequipment = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -552,7 +558,7 @@ proto.capbankmodule.CapBankSystem.prototype.setConductingequipment = function(va
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankSystem} returns this
  */
-proto.capbankmodule.CapBankSystem.prototype.clearConductingequipment = function() {
+proto.capbankmodule.CapBankSystem.prototype.clearConductingequipment = function () {
   return this.setConductingequipment(undefined);
 };
 
@@ -561,7 +567,7 @@ proto.capbankmodule.CapBankSystem.prototype.clearConductingequipment = function(
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankSystem.prototype.hasConductingequipment = function() {
+proto.capbankmodule.CapBankSystem.prototype.hasConductingequipment = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -570,58 +576,58 @@ proto.capbankmodule.CapBankSystem.prototype.hasConductingequipment = function() 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankControlYPSH.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankControlYPSH.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankControlYPSH} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankControlYPSH.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    amplmt: (f = msg.getAmplmt()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
-    ampthdhi: (f = msg.getAmpthdhi()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
-    ampthdlo: (f = msg.getAmpthdlo()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
-    ctlmodeauto: (f = msg.getCtlmodeauto()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-    ctlmodeovrrd: (f = msg.getCtlmodeovrrd()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-    ctlmoderem: (f = msg.getCtlmoderem()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-    dirmode: (f = msg.getDirmode()) && commonmodule_commonmodule_pb.Optional_DirectionModeKind.toObject(includeInstance, f),
-    pos: (f = msg.getPos()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
-    templmt: (f = msg.getTemplmt()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-    tempthdhi: (f = msg.getTempthdhi()) && commonmodule_commonmodule_pb.ControlAPC.toObject(includeInstance, f),
-    tempthdlo: (f = msg.getTempthdlo()) && commonmodule_commonmodule_pb.ControlAPC.toObject(includeInstance, f),
-    varlmt: (f = msg.getVarlmt()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
-    varthdhi: (f = msg.getVarthdhi()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
-    varthdlo: (f = msg.getVarthdlo()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
-    vollmt: (f = msg.getVollmt()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
-    volthdhi: (f = msg.getVolthdhi()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
-    volthdlo: (f = msg.getVolthdlo()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankControlYPSH.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankControlYPSH.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankControlYPSH} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankControlYPSH.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      amplmt: (f = msg.getAmplmt()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
+      ampthdhi: (f = msg.getAmpthdhi()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
+      ampthdlo: (f = msg.getAmpthdlo()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
+      ctlmodeauto: (f = msg.getCtlmodeauto()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+      ctlmodeovrrd: (f = msg.getCtlmodeovrrd()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+      ctlmoderem: (f = msg.getCtlmoderem()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+      dirmode: (f = msg.getDirmode()) && commonmodule_commonmodule_pb.Optional_DirectionModeKind.toObject(includeInstance, f),
+      pos: (f = msg.getPos()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
+      templmt: (f = msg.getTemplmt()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+      tempthdhi: (f = msg.getTempthdhi()) && commonmodule_commonmodule_pb.ControlAPC.toObject(includeInstance, f),
+      tempthdlo: (f = msg.getTempthdlo()) && commonmodule_commonmodule_pb.ControlAPC.toObject(includeInstance, f),
+      varlmt: (f = msg.getVarlmt()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
+      varthdhi: (f = msg.getVarthdhi()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
+      varthdlo: (f = msg.getVarthdlo()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
+      vollmt: (f = msg.getVollmt()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
+      volthdhi: (f = msg.getVolthdhi()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
+      volthdlo: (f = msg.getVolthdlo()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -630,7 +636,7 @@ proto.capbankmodule.CapBankControlYPSH.toObject = function(includeInstance, msg)
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankControlYPSH}
  */
-proto.capbankmodule.CapBankControlYPSH.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankControlYPSH.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankControlYPSH;
   return proto.capbankmodule.CapBankControlYPSH.deserializeBinaryFromReader(msg, reader);
@@ -644,101 +650,101 @@ proto.capbankmodule.CapBankControlYPSH.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankControlYPSH}
  */
-proto.capbankmodule.CapBankControlYPSH.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankControlYPSH.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.PhaseSPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
-      msg.setAmplmt(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.PhaseAPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-      msg.setAmpthdhi(value);
-      break;
-    case 3:
-      var value = new commonmodule_commonmodule_pb.PhaseAPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-      msg.setAmpthdlo(value);
-      break;
-    case 4:
-      var value = new commonmodule_commonmodule_pb.ControlSPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-      msg.setCtlmodeauto(value);
-      break;
-    case 5:
-      var value = new commonmodule_commonmodule_pb.ControlSPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-      msg.setCtlmodeovrrd(value);
-      break;
-    case 6:
-      var value = new commonmodule_commonmodule_pb.ControlSPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-      msg.setCtlmoderem(value);
-      break;
-    case 7:
-      var value = new commonmodule_commonmodule_pb.Optional_DirectionModeKind;
-      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_DirectionModeKind.deserializeBinaryFromReader);
-      msg.setDirmode(value);
-      break;
-    case 8:
-      var value = new commonmodule_commonmodule_pb.PhaseSPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
-      msg.setPos(value);
-      break;
-    case 9:
-      var value = new commonmodule_commonmodule_pb.ControlSPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-      msg.setTemplmt(value);
-      break;
-    case 10:
-      var value = new commonmodule_commonmodule_pb.ControlAPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlAPC.deserializeBinaryFromReader);
-      msg.setTempthdhi(value);
-      break;
-    case 11:
-      var value = new commonmodule_commonmodule_pb.ControlAPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlAPC.deserializeBinaryFromReader);
-      msg.setTempthdlo(value);
-      break;
-    case 12:
-      var value = new commonmodule_commonmodule_pb.PhaseSPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
-      msg.setVarlmt(value);
-      break;
-    case 13:
-      var value = new commonmodule_commonmodule_pb.PhaseAPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-      msg.setVarthdhi(value);
-      break;
-    case 14:
-      var value = new commonmodule_commonmodule_pb.PhaseAPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-      msg.setVarthdlo(value);
-      break;
-    case 15:
-      var value = new commonmodule_commonmodule_pb.PhaseSPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
-      msg.setVollmt(value);
-      break;
-    case 16:
-      var value = new commonmodule_commonmodule_pb.PhaseAPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-      msg.setVolthdhi(value);
-      break;
-    case 17:
-      var value = new commonmodule_commonmodule_pb.PhaseAPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-      msg.setVolthdlo(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.PhaseSPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
+        msg.setAmplmt(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.PhaseAPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+        msg.setAmpthdhi(value);
+        break;
+      case 3:
+        var value = new commonmodule_commonmodule_pb.PhaseAPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+        msg.setAmpthdlo(value);
+        break;
+      case 4:
+        var value = new commonmodule_commonmodule_pb.ControlSPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+        msg.setCtlmodeauto(value);
+        break;
+      case 5:
+        var value = new commonmodule_commonmodule_pb.ControlSPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+        msg.setCtlmodeovrrd(value);
+        break;
+      case 6:
+        var value = new commonmodule_commonmodule_pb.ControlSPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+        msg.setCtlmoderem(value);
+        break;
+      case 7:
+        var value = new commonmodule_commonmodule_pb.Optional_DirectionModeKind;
+        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_DirectionModeKind.deserializeBinaryFromReader);
+        msg.setDirmode(value);
+        break;
+      case 8:
+        var value = new commonmodule_commonmodule_pb.PhaseSPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
+        msg.setPos(value);
+        break;
+      case 9:
+        var value = new commonmodule_commonmodule_pb.ControlSPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+        msg.setTemplmt(value);
+        break;
+      case 10:
+        var value = new commonmodule_commonmodule_pb.ControlAPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlAPC.deserializeBinaryFromReader);
+        msg.setTempthdhi(value);
+        break;
+      case 11:
+        var value = new commonmodule_commonmodule_pb.ControlAPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlAPC.deserializeBinaryFromReader);
+        msg.setTempthdlo(value);
+        break;
+      case 12:
+        var value = new commonmodule_commonmodule_pb.PhaseSPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
+        msg.setVarlmt(value);
+        break;
+      case 13:
+        var value = new commonmodule_commonmodule_pb.PhaseAPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+        msg.setVarthdhi(value);
+        break;
+      case 14:
+        var value = new commonmodule_commonmodule_pb.PhaseAPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+        msg.setVarthdlo(value);
+        break;
+      case 15:
+        var value = new commonmodule_commonmodule_pb.PhaseSPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
+        msg.setVollmt(value);
+        break;
+      case 16:
+        var value = new commonmodule_commonmodule_pb.PhaseAPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+        msg.setVolthdhi(value);
+        break;
+      case 17:
+        var value = new commonmodule_commonmodule_pb.PhaseAPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+        msg.setVolthdlo(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -749,7 +755,7 @@ proto.capbankmodule.CapBankControlYPSH.deserializeBinaryFromReader = function(ms
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankControlYPSH.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -763,7 +769,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankControlYPSH.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankControlYPSH.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getAmplmt();
   if (f != null) {
@@ -908,7 +914,7 @@ proto.capbankmodule.CapBankControlYPSH.serializeBinaryToWriter = function(messag
  * optional commonmodule.PhaseSPC AmpLmt = 1;
  * @return {?proto.commonmodule.PhaseSPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getAmplmt = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getAmplmt = function () {
   return /** @type{?proto.commonmodule.PhaseSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPC, 1));
 };
@@ -918,7 +924,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getAmplmt = function() {
  * @param {?proto.commonmodule.PhaseSPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setAmplmt = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setAmplmt = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -927,7 +933,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setAmplmt = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearAmplmt = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearAmplmt = function () {
   return this.setAmplmt(undefined);
 };
 
@@ -936,7 +942,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearAmplmt = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasAmplmt = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasAmplmt = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -945,7 +951,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasAmplmt = function() {
  * optional commonmodule.PhaseAPC AmpThdHi = 2;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getAmpthdhi = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getAmpthdhi = function () {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 2));
 };
@@ -955,7 +961,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getAmpthdhi = function() {
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setAmpthdhi = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setAmpthdhi = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -964,7 +970,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setAmpthdhi = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearAmpthdhi = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearAmpthdhi = function () {
   return this.setAmpthdhi(undefined);
 };
 
@@ -973,7 +979,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearAmpthdhi = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasAmpthdhi = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasAmpthdhi = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -982,7 +988,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasAmpthdhi = function() {
  * optional commonmodule.PhaseAPC AmpThdLo = 3;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getAmpthdlo = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getAmpthdlo = function () {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 3));
 };
@@ -992,7 +998,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getAmpthdlo = function() {
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setAmpthdlo = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setAmpthdlo = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1001,7 +1007,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setAmpthdlo = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearAmpthdlo = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearAmpthdlo = function () {
   return this.setAmpthdlo(undefined);
 };
 
@@ -1010,7 +1016,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearAmpthdlo = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasAmpthdlo = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasAmpthdlo = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1019,7 +1025,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasAmpthdlo = function() {
  * optional commonmodule.ControlSPC CtlModeAuto = 4;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getCtlmodeauto = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getCtlmodeauto = function () {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 4));
 };
@@ -1029,7 +1035,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getCtlmodeauto = function() {
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setCtlmodeauto = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setCtlmodeauto = function (value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -1038,7 +1044,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setCtlmodeauto = function(value
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearCtlmodeauto = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearCtlmodeauto = function () {
   return this.setCtlmodeauto(undefined);
 };
 
@@ -1047,7 +1053,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearCtlmodeauto = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasCtlmodeauto = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasCtlmodeauto = function () {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -1056,7 +1062,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasCtlmodeauto = function() {
  * optional commonmodule.ControlSPC CtlModeOvrRd = 5;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getCtlmodeovrrd = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getCtlmodeovrrd = function () {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 5));
 };
@@ -1066,7 +1072,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getCtlmodeovrrd = function() {
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setCtlmodeovrrd = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setCtlmodeovrrd = function (value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -1075,7 +1081,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setCtlmodeovrrd = function(valu
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearCtlmodeovrrd = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearCtlmodeovrrd = function () {
   return this.setCtlmodeovrrd(undefined);
 };
 
@@ -1084,7 +1090,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearCtlmodeovrrd = function() 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasCtlmodeovrrd = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasCtlmodeovrrd = function () {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -1093,7 +1099,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasCtlmodeovrrd = function() {
  * optional commonmodule.ControlSPC CtlModeRem = 6;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getCtlmoderem = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getCtlmoderem = function () {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 6));
 };
@@ -1103,7 +1109,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getCtlmoderem = function() {
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setCtlmoderem = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setCtlmoderem = function (value) {
   return jspb.Message.setWrapperField(this, 6, value);
 };
 
@@ -1112,7 +1118,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setCtlmoderem = function(value)
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearCtlmoderem = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearCtlmoderem = function () {
   return this.setCtlmoderem(undefined);
 };
 
@@ -1121,7 +1127,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearCtlmoderem = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasCtlmoderem = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasCtlmoderem = function () {
   return jspb.Message.getField(this, 6) != null;
 };
 
@@ -1130,7 +1136,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasCtlmoderem = function() {
  * optional commonmodule.Optional_DirectionModeKind DirMode = 7;
  * @return {?proto.commonmodule.Optional_DirectionModeKind}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getDirmode = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getDirmode = function () {
   return /** @type{?proto.commonmodule.Optional_DirectionModeKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_DirectionModeKind, 7));
 };
@@ -1140,7 +1146,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getDirmode = function() {
  * @param {?proto.commonmodule.Optional_DirectionModeKind|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setDirmode = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setDirmode = function (value) {
   return jspb.Message.setWrapperField(this, 7, value);
 };
 
@@ -1149,7 +1155,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setDirmode = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearDirmode = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearDirmode = function () {
   return this.setDirmode(undefined);
 };
 
@@ -1158,7 +1164,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearDirmode = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasDirmode = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasDirmode = function () {
   return jspb.Message.getField(this, 7) != null;
 };
 
@@ -1167,7 +1173,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasDirmode = function() {
  * optional commonmodule.PhaseSPC Pos = 8;
  * @return {?proto.commonmodule.PhaseSPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getPos = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getPos = function () {
   return /** @type{?proto.commonmodule.PhaseSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPC, 8));
 };
@@ -1177,7 +1183,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getPos = function() {
  * @param {?proto.commonmodule.PhaseSPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setPos = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setPos = function (value) {
   return jspb.Message.setWrapperField(this, 8, value);
 };
 
@@ -1186,7 +1192,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setPos = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearPos = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearPos = function () {
   return this.setPos(undefined);
 };
 
@@ -1195,7 +1201,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearPos = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasPos = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasPos = function () {
   return jspb.Message.getField(this, 8) != null;
 };
 
@@ -1204,7 +1210,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasPos = function() {
  * optional commonmodule.ControlSPC TempLmt = 9;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getTemplmt = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getTemplmt = function () {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 9));
 };
@@ -1214,7 +1220,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getTemplmt = function() {
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setTemplmt = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setTemplmt = function (value) {
   return jspb.Message.setWrapperField(this, 9, value);
 };
 
@@ -1223,7 +1229,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setTemplmt = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearTemplmt = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearTemplmt = function () {
   return this.setTemplmt(undefined);
 };
 
@@ -1232,7 +1238,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearTemplmt = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasTemplmt = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasTemplmt = function () {
   return jspb.Message.getField(this, 9) != null;
 };
 
@@ -1241,7 +1247,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasTemplmt = function() {
  * optional commonmodule.ControlAPC TempThdHi = 10;
  * @return {?proto.commonmodule.ControlAPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getTempthdhi = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getTempthdhi = function () {
   return /** @type{?proto.commonmodule.ControlAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlAPC, 10));
 };
@@ -1251,7 +1257,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getTempthdhi = function() {
  * @param {?proto.commonmodule.ControlAPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setTempthdhi = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setTempthdhi = function (value) {
   return jspb.Message.setWrapperField(this, 10, value);
 };
 
@@ -1260,7 +1266,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setTempthdhi = function(value) 
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearTempthdhi = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearTempthdhi = function () {
   return this.setTempthdhi(undefined);
 };
 
@@ -1269,7 +1275,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearTempthdhi = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasTempthdhi = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasTempthdhi = function () {
   return jspb.Message.getField(this, 10) != null;
 };
 
@@ -1278,7 +1284,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasTempthdhi = function() {
  * optional commonmodule.ControlAPC TempThdLo = 11;
  * @return {?proto.commonmodule.ControlAPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getTempthdlo = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getTempthdlo = function () {
   return /** @type{?proto.commonmodule.ControlAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlAPC, 11));
 };
@@ -1288,7 +1294,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getTempthdlo = function() {
  * @param {?proto.commonmodule.ControlAPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setTempthdlo = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setTempthdlo = function (value) {
   return jspb.Message.setWrapperField(this, 11, value);
 };
 
@@ -1297,7 +1303,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setTempthdlo = function(value) 
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearTempthdlo = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearTempthdlo = function () {
   return this.setTempthdlo(undefined);
 };
 
@@ -1306,7 +1312,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearTempthdlo = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasTempthdlo = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasTempthdlo = function () {
   return jspb.Message.getField(this, 11) != null;
 };
 
@@ -1315,7 +1321,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasTempthdlo = function() {
  * optional commonmodule.PhaseSPC VArLmt = 12;
  * @return {?proto.commonmodule.PhaseSPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getVarlmt = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getVarlmt = function () {
   return /** @type{?proto.commonmodule.PhaseSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPC, 12));
 };
@@ -1325,7 +1331,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getVarlmt = function() {
  * @param {?proto.commonmodule.PhaseSPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setVarlmt = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setVarlmt = function (value) {
   return jspb.Message.setWrapperField(this, 12, value);
 };
 
@@ -1334,7 +1340,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setVarlmt = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearVarlmt = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearVarlmt = function () {
   return this.setVarlmt(undefined);
 };
 
@@ -1343,7 +1349,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearVarlmt = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasVarlmt = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasVarlmt = function () {
   return jspb.Message.getField(this, 12) != null;
 };
 
@@ -1352,7 +1358,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasVarlmt = function() {
  * optional commonmodule.PhaseAPC VArThdHi = 13;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getVarthdhi = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getVarthdhi = function () {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 13));
 };
@@ -1362,7 +1368,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getVarthdhi = function() {
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setVarthdhi = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setVarthdhi = function (value) {
   return jspb.Message.setWrapperField(this, 13, value);
 };
 
@@ -1371,7 +1377,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setVarthdhi = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearVarthdhi = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearVarthdhi = function () {
   return this.setVarthdhi(undefined);
 };
 
@@ -1380,7 +1386,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearVarthdhi = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasVarthdhi = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasVarthdhi = function () {
   return jspb.Message.getField(this, 13) != null;
 };
 
@@ -1389,7 +1395,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasVarthdhi = function() {
  * optional commonmodule.PhaseAPC VArThdLo = 14;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getVarthdlo = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getVarthdlo = function () {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 14));
 };
@@ -1399,7 +1405,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getVarthdlo = function() {
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setVarthdlo = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setVarthdlo = function (value) {
   return jspb.Message.setWrapperField(this, 14, value);
 };
 
@@ -1408,7 +1414,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setVarthdlo = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearVarthdlo = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearVarthdlo = function () {
   return this.setVarthdlo(undefined);
 };
 
@@ -1417,7 +1423,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearVarthdlo = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasVarthdlo = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasVarthdlo = function () {
   return jspb.Message.getField(this, 14) != null;
 };
 
@@ -1426,7 +1432,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasVarthdlo = function() {
  * optional commonmodule.PhaseSPC VolLmt = 15;
  * @return {?proto.commonmodule.PhaseSPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getVollmt = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getVollmt = function () {
   return /** @type{?proto.commonmodule.PhaseSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPC, 15));
 };
@@ -1436,7 +1442,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getVollmt = function() {
  * @param {?proto.commonmodule.PhaseSPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setVollmt = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setVollmt = function (value) {
   return jspb.Message.setWrapperField(this, 15, value);
 };
 
@@ -1445,7 +1451,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setVollmt = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearVollmt = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearVollmt = function () {
   return this.setVollmt(undefined);
 };
 
@@ -1454,7 +1460,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearVollmt = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasVollmt = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasVollmt = function () {
   return jspb.Message.getField(this, 15) != null;
 };
 
@@ -1463,7 +1469,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasVollmt = function() {
  * optional commonmodule.PhaseAPC VolThdHi = 16;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getVolthdhi = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getVolthdhi = function () {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 16));
 };
@@ -1473,7 +1479,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getVolthdhi = function() {
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setVolthdhi = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setVolthdhi = function (value) {
   return jspb.Message.setWrapperField(this, 16, value);
 };
 
@@ -1482,7 +1488,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setVolthdhi = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearVolthdhi = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearVolthdhi = function () {
   return this.setVolthdhi(undefined);
 };
 
@@ -1491,7 +1497,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearVolthdhi = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasVolthdhi = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasVolthdhi = function () {
   return jspb.Message.getField(this, 16) != null;
 };
 
@@ -1500,7 +1506,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasVolthdhi = function() {
  * optional commonmodule.PhaseAPC VolThdLo = 17;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.getVolthdlo = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.getVolthdlo = function () {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 17));
 };
@@ -1510,7 +1516,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.getVolthdlo = function() {
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
 */
-proto.capbankmodule.CapBankControlYPSH.prototype.setVolthdlo = function(value) {
+proto.capbankmodule.CapBankControlYPSH.prototype.setVolthdlo = function (value) {
   return jspb.Message.setWrapperField(this, 17, value);
 };
 
@@ -1519,7 +1525,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.setVolthdlo = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlYPSH} returns this
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.clearVolthdlo = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.clearVolthdlo = function () {
   return this.setVolthdlo(undefined);
 };
 
@@ -1528,7 +1534,7 @@ proto.capbankmodule.CapBankControlYPSH.prototype.clearVolthdlo = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlYPSH.prototype.hasVolthdlo = function() {
+proto.capbankmodule.CapBankControlYPSH.prototype.hasVolthdlo = function () {
   return jspb.Message.getField(this, 17) != null;
 };
 
@@ -1537,43 +1543,43 @@ proto.capbankmodule.CapBankControlYPSH.prototype.hasVolthdlo = function() {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankPoint.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankPoint.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankPoint} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankPoint.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    control: (f = msg.getControl()) && proto.capbankmodule.CapBankControlYPSH.toObject(includeInstance, f),
-    starttime: (f = msg.getStarttime()) && commonmodule_commonmodule_pb.Timestamp.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankPoint.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankPoint.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankPoint} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankPoint.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      control: (f = msg.getControl()) && proto.capbankmodule.CapBankControlYPSH.toObject(includeInstance, f),
+      starttime: (f = msg.getStarttime()) && commonmodule_commonmodule_pb.Timestamp.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -1582,7 +1588,7 @@ proto.capbankmodule.CapBankPoint.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankPoint}
  */
-proto.capbankmodule.CapBankPoint.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankPoint.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankPoint;
   return proto.capbankmodule.CapBankPoint.deserializeBinaryFromReader(msg, reader);
@@ -1596,26 +1602,26 @@ proto.capbankmodule.CapBankPoint.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankPoint}
  */
-proto.capbankmodule.CapBankPoint.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankPoint.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new proto.capbankmodule.CapBankControlYPSH;
-      reader.readMessage(value,proto.capbankmodule.CapBankControlYPSH.deserializeBinaryFromReader);
-      msg.setControl(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.Timestamp;
-      reader.readMessage(value,commonmodule_commonmodule_pb.Timestamp.deserializeBinaryFromReader);
-      msg.setStarttime(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new proto.capbankmodule.CapBankControlYPSH;
+        reader.readMessage(value, proto.capbankmodule.CapBankControlYPSH.deserializeBinaryFromReader);
+        msg.setControl(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.Timestamp;
+        reader.readMessage(value, commonmodule_commonmodule_pb.Timestamp.deserializeBinaryFromReader);
+        msg.setStarttime(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -1626,7 +1632,7 @@ proto.capbankmodule.CapBankPoint.deserializeBinaryFromReader = function(msg, rea
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankPoint.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankPoint.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankPoint.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1640,7 +1646,7 @@ proto.capbankmodule.CapBankPoint.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankPoint.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankPoint.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getControl();
   if (f != null) {
@@ -1665,7 +1671,7 @@ proto.capbankmodule.CapBankPoint.serializeBinaryToWriter = function(message, wri
  * optional CapBankControlYPSH control = 1;
  * @return {?proto.capbankmodule.CapBankControlYPSH}
  */
-proto.capbankmodule.CapBankPoint.prototype.getControl = function() {
+proto.capbankmodule.CapBankPoint.prototype.getControl = function () {
   return /** @type{?proto.capbankmodule.CapBankControlYPSH} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankControlYPSH, 1));
 };
@@ -1675,7 +1681,7 @@ proto.capbankmodule.CapBankPoint.prototype.getControl = function() {
  * @param {?proto.capbankmodule.CapBankControlYPSH|undefined} value
  * @return {!proto.capbankmodule.CapBankPoint} returns this
 */
-proto.capbankmodule.CapBankPoint.prototype.setControl = function(value) {
+proto.capbankmodule.CapBankPoint.prototype.setControl = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1684,7 +1690,7 @@ proto.capbankmodule.CapBankPoint.prototype.setControl = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankPoint} returns this
  */
-proto.capbankmodule.CapBankPoint.prototype.clearControl = function() {
+proto.capbankmodule.CapBankPoint.prototype.clearControl = function () {
   return this.setControl(undefined);
 };
 
@@ -1693,7 +1699,7 @@ proto.capbankmodule.CapBankPoint.prototype.clearControl = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankPoint.prototype.hasControl = function() {
+proto.capbankmodule.CapBankPoint.prototype.hasControl = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1702,7 +1708,7 @@ proto.capbankmodule.CapBankPoint.prototype.hasControl = function() {
  * optional commonmodule.Timestamp startTime = 2;
  * @return {?proto.commonmodule.Timestamp}
  */
-proto.capbankmodule.CapBankPoint.prototype.getStarttime = function() {
+proto.capbankmodule.CapBankPoint.prototype.getStarttime = function () {
   return /** @type{?proto.commonmodule.Timestamp} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Timestamp, 2));
 };
@@ -1712,7 +1718,7 @@ proto.capbankmodule.CapBankPoint.prototype.getStarttime = function() {
  * @param {?proto.commonmodule.Timestamp|undefined} value
  * @return {!proto.capbankmodule.CapBankPoint} returns this
 */
-proto.capbankmodule.CapBankPoint.prototype.setStarttime = function(value) {
+proto.capbankmodule.CapBankPoint.prototype.setStarttime = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1721,7 +1727,7 @@ proto.capbankmodule.CapBankPoint.prototype.setStarttime = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankPoint} returns this
  */
-proto.capbankmodule.CapBankPoint.prototype.clearStarttime = function() {
+proto.capbankmodule.CapBankPoint.prototype.clearStarttime = function () {
   return this.setStarttime(undefined);
 };
 
@@ -1730,7 +1736,7 @@ proto.capbankmodule.CapBankPoint.prototype.clearStarttime = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankPoint.prototype.hasStarttime = function() {
+proto.capbankmodule.CapBankPoint.prototype.hasStarttime = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1746,43 +1752,43 @@ proto.capbankmodule.CapBankCSG.repeatedFields_ = [1];
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankCSG.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankCSG.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankCSG} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankCSG.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    crvptsList: jspb.Message.toObjectList(msg.getCrvptsList(),
-    proto.capbankmodule.CapBankPoint.toObject, includeInstance)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankCSG.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankCSG.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankCSG} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankCSG.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      crvptsList: jspb.Message.toObjectList(msg.getCrvptsList(),
+        proto.capbankmodule.CapBankPoint.toObject, includeInstance)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -1791,7 +1797,7 @@ proto.capbankmodule.CapBankCSG.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankCSG}
  */
-proto.capbankmodule.CapBankCSG.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankCSG.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankCSG;
   return proto.capbankmodule.CapBankCSG.deserializeBinaryFromReader(msg, reader);
@@ -1805,21 +1811,21 @@ proto.capbankmodule.CapBankCSG.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankCSG}
  */
-proto.capbankmodule.CapBankCSG.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankCSG.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new proto.capbankmodule.CapBankPoint;
-      reader.readMessage(value,proto.capbankmodule.CapBankPoint.deserializeBinaryFromReader);
-      msg.addCrvpts(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new proto.capbankmodule.CapBankPoint;
+        reader.readMessage(value, proto.capbankmodule.CapBankPoint.deserializeBinaryFromReader);
+        msg.addCrvpts(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -1830,7 +1836,7 @@ proto.capbankmodule.CapBankCSG.deserializeBinaryFromReader = function(msg, reade
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankCSG.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankCSG.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankCSG.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1844,7 +1850,7 @@ proto.capbankmodule.CapBankCSG.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankCSG.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankCSG.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getCrvptsList();
   if (f.length > 0) {
@@ -1861,7 +1867,7 @@ proto.capbankmodule.CapBankCSG.serializeBinaryToWriter = function(message, write
  * repeated CapBankPoint crvPts = 1;
  * @return {!Array<!proto.capbankmodule.CapBankPoint>}
  */
-proto.capbankmodule.CapBankCSG.prototype.getCrvptsList = function() {
+proto.capbankmodule.CapBankCSG.prototype.getCrvptsList = function () {
   return /** @type{!Array<!proto.capbankmodule.CapBankPoint>} */ (
     jspb.Message.getRepeatedWrapperField(this, proto.capbankmodule.CapBankPoint, 1));
 };
@@ -1871,7 +1877,7 @@ proto.capbankmodule.CapBankCSG.prototype.getCrvptsList = function() {
  * @param {!Array<!proto.capbankmodule.CapBankPoint>} value
  * @return {!proto.capbankmodule.CapBankCSG} returns this
 */
-proto.capbankmodule.CapBankCSG.prototype.setCrvptsList = function(value) {
+proto.capbankmodule.CapBankCSG.prototype.setCrvptsList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 1, value);
 };
 
@@ -1881,7 +1887,7 @@ proto.capbankmodule.CapBankCSG.prototype.setCrvptsList = function(value) {
  * @param {number=} opt_index
  * @return {!proto.capbankmodule.CapBankPoint}
  */
-proto.capbankmodule.CapBankCSG.prototype.addCrvpts = function(opt_value, opt_index) {
+proto.capbankmodule.CapBankCSG.prototype.addCrvpts = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 1, opt_value, proto.capbankmodule.CapBankPoint, opt_index);
 };
 
@@ -1890,7 +1896,7 @@ proto.capbankmodule.CapBankCSG.prototype.addCrvpts = function(opt_value, opt_ind
  * Clears the list making it empty but non-null.
  * @return {!proto.capbankmodule.CapBankCSG} returns this
  */
-proto.capbankmodule.CapBankCSG.prototype.clearCrvptsList = function() {
+proto.capbankmodule.CapBankCSG.prototype.clearCrvptsList = function () {
   return this.setCrvptsList([]);
 };
 
@@ -1899,42 +1905,42 @@ proto.capbankmodule.CapBankCSG.prototype.clearCrvptsList = function() {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankControlScheduleFSCH.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankControlScheduleFSCH.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankControlScheduleFSCH} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankControlScheduleFSCH.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    valcsg: (f = msg.getValcsg()) && proto.capbankmodule.CapBankCSG.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankControlScheduleFSCH.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankControlScheduleFSCH.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankControlScheduleFSCH} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankControlScheduleFSCH.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      valcsg: (f = msg.getValcsg()) && proto.capbankmodule.CapBankCSG.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -1943,7 +1949,7 @@ proto.capbankmodule.CapBankControlScheduleFSCH.toObject = function(includeInstan
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankControlScheduleFSCH}
  */
-proto.capbankmodule.CapBankControlScheduleFSCH.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankControlScheduleFSCH.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankControlScheduleFSCH;
   return proto.capbankmodule.CapBankControlScheduleFSCH.deserializeBinaryFromReader(msg, reader);
@@ -1957,21 +1963,21 @@ proto.capbankmodule.CapBankControlScheduleFSCH.deserializeBinary = function(byte
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankControlScheduleFSCH}
  */
-proto.capbankmodule.CapBankControlScheduleFSCH.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankControlScheduleFSCH.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new proto.capbankmodule.CapBankCSG;
-      reader.readMessage(value,proto.capbankmodule.CapBankCSG.deserializeBinaryFromReader);
-      msg.setValcsg(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new proto.capbankmodule.CapBankCSG;
+        reader.readMessage(value, proto.capbankmodule.CapBankCSG.deserializeBinaryFromReader);
+        msg.setValcsg(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -1982,7 +1988,7 @@ proto.capbankmodule.CapBankControlScheduleFSCH.deserializeBinaryFromReader = fun
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankControlScheduleFSCH.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankControlScheduleFSCH.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankControlScheduleFSCH.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1996,7 +2002,7 @@ proto.capbankmodule.CapBankControlScheduleFSCH.prototype.serializeBinary = funct
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankControlScheduleFSCH.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankControlScheduleFSCH.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getValcsg();
   if (f != null) {
@@ -2013,7 +2019,7 @@ proto.capbankmodule.CapBankControlScheduleFSCH.serializeBinaryToWriter = functio
  * optional CapBankCSG ValCSG = 1;
  * @return {?proto.capbankmodule.CapBankCSG}
  */
-proto.capbankmodule.CapBankControlScheduleFSCH.prototype.getValcsg = function() {
+proto.capbankmodule.CapBankControlScheduleFSCH.prototype.getValcsg = function () {
   return /** @type{?proto.capbankmodule.CapBankCSG} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankCSG, 1));
 };
@@ -2023,7 +2029,7 @@ proto.capbankmodule.CapBankControlScheduleFSCH.prototype.getValcsg = function() 
  * @param {?proto.capbankmodule.CapBankCSG|undefined} value
  * @return {!proto.capbankmodule.CapBankControlScheduleFSCH} returns this
 */
-proto.capbankmodule.CapBankControlScheduleFSCH.prototype.setValcsg = function(value) {
+proto.capbankmodule.CapBankControlScheduleFSCH.prototype.setValcsg = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2032,7 +2038,7 @@ proto.capbankmodule.CapBankControlScheduleFSCH.prototype.setValcsg = function(va
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlScheduleFSCH} returns this
  */
-proto.capbankmodule.CapBankControlScheduleFSCH.prototype.clearValcsg = function() {
+proto.capbankmodule.CapBankControlScheduleFSCH.prototype.clearValcsg = function () {
   return this.setValcsg(undefined);
 };
 
@@ -2041,7 +2047,7 @@ proto.capbankmodule.CapBankControlScheduleFSCH.prototype.clearValcsg = function(
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlScheduleFSCH.prototype.hasValcsg = function() {
+proto.capbankmodule.CapBankControlScheduleFSCH.prototype.hasValcsg = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2050,43 +2056,43 @@ proto.capbankmodule.CapBankControlScheduleFSCH.prototype.hasValcsg = function() 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankControlFSCC.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankControlFSCC.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankControlFSCC} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankControlFSCC.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    controlfscc: (f = msg.getControlfscc()) && commonmodule_commonmodule_pb.ControlFSCC.toObject(includeInstance, f),
-    capbankcontrolschedulefsch: (f = msg.getCapbankcontrolschedulefsch()) && proto.capbankmodule.CapBankControlScheduleFSCH.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankControlFSCC.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankControlFSCC.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankControlFSCC} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankControlFSCC.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      controlfscc: (f = msg.getControlfscc()) && commonmodule_commonmodule_pb.ControlFSCC.toObject(includeInstance, f),
+      capbankcontrolschedulefsch: (f = msg.getCapbankcontrolschedulefsch()) && proto.capbankmodule.CapBankControlScheduleFSCH.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -2095,7 +2101,7 @@ proto.capbankmodule.CapBankControlFSCC.toObject = function(includeInstance, msg)
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankControlFSCC}
  */
-proto.capbankmodule.CapBankControlFSCC.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankControlFSCC.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankControlFSCC;
   return proto.capbankmodule.CapBankControlFSCC.deserializeBinaryFromReader(msg, reader);
@@ -2109,26 +2115,26 @@ proto.capbankmodule.CapBankControlFSCC.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankControlFSCC}
  */
-proto.capbankmodule.CapBankControlFSCC.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankControlFSCC.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ControlFSCC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlFSCC.deserializeBinaryFromReader);
-      msg.setControlfscc(value);
-      break;
-    case 2:
-      var value = new proto.capbankmodule.CapBankControlScheduleFSCH;
-      reader.readMessage(value,proto.capbankmodule.CapBankControlScheduleFSCH.deserializeBinaryFromReader);
-      msg.setCapbankcontrolschedulefsch(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ControlFSCC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlFSCC.deserializeBinaryFromReader);
+        msg.setControlfscc(value);
+        break;
+      case 2:
+        var value = new proto.capbankmodule.CapBankControlScheduleFSCH;
+        reader.readMessage(value, proto.capbankmodule.CapBankControlScheduleFSCH.deserializeBinaryFromReader);
+        msg.setCapbankcontrolschedulefsch(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -2139,7 +2145,7 @@ proto.capbankmodule.CapBankControlFSCC.deserializeBinaryFromReader = function(ms
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankControlFSCC.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankControlFSCC.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankControlFSCC.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2153,7 +2159,7 @@ proto.capbankmodule.CapBankControlFSCC.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankControlFSCC.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankControlFSCC.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getControlfscc();
   if (f != null) {
@@ -2178,7 +2184,7 @@ proto.capbankmodule.CapBankControlFSCC.serializeBinaryToWriter = function(messag
  * optional commonmodule.ControlFSCC controlFSCC = 1;
  * @return {?proto.commonmodule.ControlFSCC}
  */
-proto.capbankmodule.CapBankControlFSCC.prototype.getControlfscc = function() {
+proto.capbankmodule.CapBankControlFSCC.prototype.getControlfscc = function () {
   return /** @type{?proto.commonmodule.ControlFSCC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlFSCC, 1));
 };
@@ -2188,7 +2194,7 @@ proto.capbankmodule.CapBankControlFSCC.prototype.getControlfscc = function() {
  * @param {?proto.commonmodule.ControlFSCC|undefined} value
  * @return {!proto.capbankmodule.CapBankControlFSCC} returns this
 */
-proto.capbankmodule.CapBankControlFSCC.prototype.setControlfscc = function(value) {
+proto.capbankmodule.CapBankControlFSCC.prototype.setControlfscc = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2197,7 +2203,7 @@ proto.capbankmodule.CapBankControlFSCC.prototype.setControlfscc = function(value
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlFSCC} returns this
  */
-proto.capbankmodule.CapBankControlFSCC.prototype.clearControlfscc = function() {
+proto.capbankmodule.CapBankControlFSCC.prototype.clearControlfscc = function () {
   return this.setControlfscc(undefined);
 };
 
@@ -2206,7 +2212,7 @@ proto.capbankmodule.CapBankControlFSCC.prototype.clearControlfscc = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlFSCC.prototype.hasControlfscc = function() {
+proto.capbankmodule.CapBankControlFSCC.prototype.hasControlfscc = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2215,7 +2221,7 @@ proto.capbankmodule.CapBankControlFSCC.prototype.hasControlfscc = function() {
  * optional CapBankControlScheduleFSCH capBankControlScheduleFSCH = 2;
  * @return {?proto.capbankmodule.CapBankControlScheduleFSCH}
  */
-proto.capbankmodule.CapBankControlFSCC.prototype.getCapbankcontrolschedulefsch = function() {
+proto.capbankmodule.CapBankControlFSCC.prototype.getCapbankcontrolschedulefsch = function () {
   return /** @type{?proto.capbankmodule.CapBankControlScheduleFSCH} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankControlScheduleFSCH, 2));
 };
@@ -2225,7 +2231,7 @@ proto.capbankmodule.CapBankControlFSCC.prototype.getCapbankcontrolschedulefsch =
  * @param {?proto.capbankmodule.CapBankControlScheduleFSCH|undefined} value
  * @return {!proto.capbankmodule.CapBankControlFSCC} returns this
 */
-proto.capbankmodule.CapBankControlFSCC.prototype.setCapbankcontrolschedulefsch = function(value) {
+proto.capbankmodule.CapBankControlFSCC.prototype.setCapbankcontrolschedulefsch = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2234,7 +2240,7 @@ proto.capbankmodule.CapBankControlFSCC.prototype.setCapbankcontrolschedulefsch =
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlFSCC} returns this
  */
-proto.capbankmodule.CapBankControlFSCC.prototype.clearCapbankcontrolschedulefsch = function() {
+proto.capbankmodule.CapBankControlFSCC.prototype.clearCapbankcontrolschedulefsch = function () {
   return this.setCapbankcontrolschedulefsch(undefined);
 };
 
@@ -2243,7 +2249,7 @@ proto.capbankmodule.CapBankControlFSCC.prototype.clearCapbankcontrolschedulefsch
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlFSCC.prototype.hasCapbankcontrolschedulefsch = function() {
+proto.capbankmodule.CapBankControlFSCC.prototype.hasCapbankcontrolschedulefsch = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2252,44 +2258,44 @@ proto.capbankmodule.CapBankControlFSCC.prototype.hasCapbankcontrolschedulefsch =
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankControl.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankControl.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankControl} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankControl.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
-    check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
-    capbankcontrolfscc: (f = msg.getCapbankcontrolfscc()) && proto.capbankmodule.CapBankControlFSCC.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankControl.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankControl.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankControl} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankControl.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
+      check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
+      capbankcontrolfscc: (f = msg.getCapbankcontrolfscc()) && proto.capbankmodule.CapBankControlFSCC.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -2298,7 +2304,7 @@ proto.capbankmodule.CapBankControl.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankControl}
  */
-proto.capbankmodule.CapBankControl.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankControl.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankControl;
   return proto.capbankmodule.CapBankControl.deserializeBinaryFromReader(msg, reader);
@@ -2312,31 +2318,31 @@ proto.capbankmodule.CapBankControl.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankControl}
  */
-proto.capbankmodule.CapBankControl.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankControl.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ControlValue;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
-      msg.setControlvalue(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.CheckConditions;
-      reader.readMessage(value,commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
-      msg.setCheck(value);
-      break;
-    case 3:
-      var value = new proto.capbankmodule.CapBankControlFSCC;
-      reader.readMessage(value,proto.capbankmodule.CapBankControlFSCC.deserializeBinaryFromReader);
-      msg.setCapbankcontrolfscc(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ControlValue;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
+        msg.setControlvalue(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.CheckConditions;
+        reader.readMessage(value, commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
+        msg.setCheck(value);
+        break;
+      case 3:
+        var value = new proto.capbankmodule.CapBankControlFSCC;
+        reader.readMessage(value, proto.capbankmodule.CapBankControlFSCC.deserializeBinaryFromReader);
+        msg.setCapbankcontrolfscc(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -2347,7 +2353,7 @@ proto.capbankmodule.CapBankControl.deserializeBinaryFromReader = function(msg, r
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankControl.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankControl.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2361,7 +2367,7 @@ proto.capbankmodule.CapBankControl.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankControl.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankControl.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getControlvalue();
   if (f != null) {
@@ -2394,7 +2400,7 @@ proto.capbankmodule.CapBankControl.serializeBinaryToWriter = function(message, w
  * optional commonmodule.ControlValue controlValue = 1;
  * @return {?proto.commonmodule.ControlValue}
  */
-proto.capbankmodule.CapBankControl.prototype.getControlvalue = function() {
+proto.capbankmodule.CapBankControl.prototype.getControlvalue = function () {
   return /** @type{?proto.commonmodule.ControlValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlValue, 1));
 };
@@ -2404,7 +2410,7 @@ proto.capbankmodule.CapBankControl.prototype.getControlvalue = function() {
  * @param {?proto.commonmodule.ControlValue|undefined} value
  * @return {!proto.capbankmodule.CapBankControl} returns this
 */
-proto.capbankmodule.CapBankControl.prototype.setControlvalue = function(value) {
+proto.capbankmodule.CapBankControl.prototype.setControlvalue = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2413,7 +2419,7 @@ proto.capbankmodule.CapBankControl.prototype.setControlvalue = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControl} returns this
  */
-proto.capbankmodule.CapBankControl.prototype.clearControlvalue = function() {
+proto.capbankmodule.CapBankControl.prototype.clearControlvalue = function () {
   return this.setControlvalue(undefined);
 };
 
@@ -2422,7 +2428,7 @@ proto.capbankmodule.CapBankControl.prototype.clearControlvalue = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControl.prototype.hasControlvalue = function() {
+proto.capbankmodule.CapBankControl.prototype.hasControlvalue = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2431,7 +2437,7 @@ proto.capbankmodule.CapBankControl.prototype.hasControlvalue = function() {
  * optional commonmodule.CheckConditions check = 2;
  * @return {?proto.commonmodule.CheckConditions}
  */
-proto.capbankmodule.CapBankControl.prototype.getCheck = function() {
+proto.capbankmodule.CapBankControl.prototype.getCheck = function () {
   return /** @type{?proto.commonmodule.CheckConditions} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CheckConditions, 2));
 };
@@ -2441,7 +2447,7 @@ proto.capbankmodule.CapBankControl.prototype.getCheck = function() {
  * @param {?proto.commonmodule.CheckConditions|undefined} value
  * @return {!proto.capbankmodule.CapBankControl} returns this
 */
-proto.capbankmodule.CapBankControl.prototype.setCheck = function(value) {
+proto.capbankmodule.CapBankControl.prototype.setCheck = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2450,7 +2456,7 @@ proto.capbankmodule.CapBankControl.prototype.setCheck = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControl} returns this
  */
-proto.capbankmodule.CapBankControl.prototype.clearCheck = function() {
+proto.capbankmodule.CapBankControl.prototype.clearCheck = function () {
   return this.setCheck(undefined);
 };
 
@@ -2459,7 +2465,7 @@ proto.capbankmodule.CapBankControl.prototype.clearCheck = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControl.prototype.hasCheck = function() {
+proto.capbankmodule.CapBankControl.prototype.hasCheck = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2468,7 +2474,7 @@ proto.capbankmodule.CapBankControl.prototype.hasCheck = function() {
  * optional CapBankControlFSCC capBankControlFSCC = 3;
  * @return {?proto.capbankmodule.CapBankControlFSCC}
  */
-proto.capbankmodule.CapBankControl.prototype.getCapbankcontrolfscc = function() {
+proto.capbankmodule.CapBankControl.prototype.getCapbankcontrolfscc = function () {
   return /** @type{?proto.capbankmodule.CapBankControlFSCC} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankControlFSCC, 3));
 };
@@ -2478,7 +2484,7 @@ proto.capbankmodule.CapBankControl.prototype.getCapbankcontrolfscc = function() 
  * @param {?proto.capbankmodule.CapBankControlFSCC|undefined} value
  * @return {!proto.capbankmodule.CapBankControl} returns this
 */
-proto.capbankmodule.CapBankControl.prototype.setCapbankcontrolfscc = function(value) {
+proto.capbankmodule.CapBankControl.prototype.setCapbankcontrolfscc = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -2487,7 +2493,7 @@ proto.capbankmodule.CapBankControl.prototype.setCapbankcontrolfscc = function(va
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControl} returns this
  */
-proto.capbankmodule.CapBankControl.prototype.clearCapbankcontrolfscc = function() {
+proto.capbankmodule.CapBankControl.prototype.clearCapbankcontrolfscc = function () {
   return this.setCapbankcontrolfscc(undefined);
 };
 
@@ -2496,7 +2502,7 @@ proto.capbankmodule.CapBankControl.prototype.clearCapbankcontrolfscc = function(
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControl.prototype.hasCapbankcontrolfscc = function() {
+proto.capbankmodule.CapBankControl.prototype.hasCapbankcontrolfscc = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -2505,44 +2511,44 @@ proto.capbankmodule.CapBankControl.prototype.hasCapbankcontrolfscc = function() 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankControlProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankControlProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankControlProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankControlProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-    capbankcontrol: (f = msg.getCapbankcontrol()) && proto.capbankmodule.CapBankControl.toObject(includeInstance, f),
-    capbanksystem: (f = msg.getCapbanksystem()) && proto.capbankmodule.CapBankSystem.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankControlProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankControlProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankControlProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankControlProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+      capbankcontrol: (f = msg.getCapbankcontrol()) && proto.capbankmodule.CapBankControl.toObject(includeInstance, f),
+      capbanksystem: (f = msg.getCapbanksystem()) && proto.capbankmodule.CapBankSystem.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -2551,7 +2557,7 @@ proto.capbankmodule.CapBankControlProfile.toObject = function(includeInstance, m
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankControlProfile}
  */
-proto.capbankmodule.CapBankControlProfile.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankControlProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankControlProfile;
   return proto.capbankmodule.CapBankControlProfile.deserializeBinaryFromReader(msg, reader);
@@ -2565,31 +2571,31 @@ proto.capbankmodule.CapBankControlProfile.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankControlProfile}
  */
-proto.capbankmodule.CapBankControlProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankControlProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-      msg.setControlmessageinfo(value);
-      break;
-    case 2:
-      var value = new proto.capbankmodule.CapBankControl;
-      reader.readMessage(value,proto.capbankmodule.CapBankControl.deserializeBinaryFromReader);
-      msg.setCapbankcontrol(value);
-      break;
-    case 3:
-      var value = new proto.capbankmodule.CapBankSystem;
-      reader.readMessage(value,proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader);
-      msg.setCapbanksystem(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+        msg.setControlmessageinfo(value);
+        break;
+      case 2:
+        var value = new proto.capbankmodule.CapBankControl;
+        reader.readMessage(value, proto.capbankmodule.CapBankControl.deserializeBinaryFromReader);
+        msg.setCapbankcontrol(value);
+        break;
+      case 3:
+        var value = new proto.capbankmodule.CapBankSystem;
+        reader.readMessage(value, proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader);
+        msg.setCapbanksystem(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -2600,7 +2606,7 @@ proto.capbankmodule.CapBankControlProfile.deserializeBinaryFromReader = function
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankControlProfile.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankControlProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankControlProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2614,7 +2620,7 @@ proto.capbankmodule.CapBankControlProfile.prototype.serializeBinary = function()
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankControlProfile.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankControlProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -2647,7 +2653,7 @@ proto.capbankmodule.CapBankControlProfile.serializeBinaryToWriter = function(mes
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.capbankmodule.CapBankControlProfile.prototype.getControlmessageinfo = function() {
+proto.capbankmodule.CapBankControlProfile.prototype.getControlmessageinfo = function () {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -2657,7 +2663,7 @@ proto.capbankmodule.CapBankControlProfile.prototype.getControlmessageinfo = func
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.capbankmodule.CapBankControlProfile} returns this
 */
-proto.capbankmodule.CapBankControlProfile.prototype.setControlmessageinfo = function(value) {
+proto.capbankmodule.CapBankControlProfile.prototype.setControlmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2666,7 +2672,7 @@ proto.capbankmodule.CapBankControlProfile.prototype.setControlmessageinfo = func
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlProfile} returns this
  */
-proto.capbankmodule.CapBankControlProfile.prototype.clearControlmessageinfo = function() {
+proto.capbankmodule.CapBankControlProfile.prototype.clearControlmessageinfo = function () {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -2675,7 +2681,7 @@ proto.capbankmodule.CapBankControlProfile.prototype.clearControlmessageinfo = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlProfile.prototype.hasControlmessageinfo = function() {
+proto.capbankmodule.CapBankControlProfile.prototype.hasControlmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2684,7 +2690,7 @@ proto.capbankmodule.CapBankControlProfile.prototype.hasControlmessageinfo = func
  * optional CapBankControl capBankControl = 2;
  * @return {?proto.capbankmodule.CapBankControl}
  */
-proto.capbankmodule.CapBankControlProfile.prototype.getCapbankcontrol = function() {
+proto.capbankmodule.CapBankControlProfile.prototype.getCapbankcontrol = function () {
   return /** @type{?proto.capbankmodule.CapBankControl} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankControl, 2));
 };
@@ -2694,7 +2700,7 @@ proto.capbankmodule.CapBankControlProfile.prototype.getCapbankcontrol = function
  * @param {?proto.capbankmodule.CapBankControl|undefined} value
  * @return {!proto.capbankmodule.CapBankControlProfile} returns this
 */
-proto.capbankmodule.CapBankControlProfile.prototype.setCapbankcontrol = function(value) {
+proto.capbankmodule.CapBankControlProfile.prototype.setCapbankcontrol = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2703,7 +2709,7 @@ proto.capbankmodule.CapBankControlProfile.prototype.setCapbankcontrol = function
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlProfile} returns this
  */
-proto.capbankmodule.CapBankControlProfile.prototype.clearCapbankcontrol = function() {
+proto.capbankmodule.CapBankControlProfile.prototype.clearCapbankcontrol = function () {
   return this.setCapbankcontrol(undefined);
 };
 
@@ -2712,7 +2718,7 @@ proto.capbankmodule.CapBankControlProfile.prototype.clearCapbankcontrol = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlProfile.prototype.hasCapbankcontrol = function() {
+proto.capbankmodule.CapBankControlProfile.prototype.hasCapbankcontrol = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2721,7 +2727,7 @@ proto.capbankmodule.CapBankControlProfile.prototype.hasCapbankcontrol = function
  * optional CapBankSystem capBankSystem = 3;
  * @return {?proto.capbankmodule.CapBankSystem}
  */
-proto.capbankmodule.CapBankControlProfile.prototype.getCapbanksystem = function() {
+proto.capbankmodule.CapBankControlProfile.prototype.getCapbanksystem = function () {
   return /** @type{?proto.capbankmodule.CapBankSystem} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankSystem, 3));
 };
@@ -2731,7 +2737,7 @@ proto.capbankmodule.CapBankControlProfile.prototype.getCapbanksystem = function(
  * @param {?proto.capbankmodule.CapBankSystem|undefined} value
  * @return {!proto.capbankmodule.CapBankControlProfile} returns this
 */
-proto.capbankmodule.CapBankControlProfile.prototype.setCapbanksystem = function(value) {
+proto.capbankmodule.CapBankControlProfile.prototype.setCapbanksystem = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -2740,7 +2746,7 @@ proto.capbankmodule.CapBankControlProfile.prototype.setCapbanksystem = function(
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankControlProfile} returns this
  */
-proto.capbankmodule.CapBankControlProfile.prototype.clearCapbanksystem = function() {
+proto.capbankmodule.CapBankControlProfile.prototype.clearCapbanksystem = function () {
   return this.setCapbanksystem(undefined);
 };
 
@@ -2749,7 +2755,7 @@ proto.capbankmodule.CapBankControlProfile.prototype.clearCapbanksystem = functio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankControlProfile.prototype.hasCapbanksystem = function() {
+proto.capbankmodule.CapBankControlProfile.prototype.hasCapbanksystem = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -2758,43 +2764,43 @@ proto.capbankmodule.CapBankControlProfile.prototype.hasCapbanksystem = function(
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankDiscreteControlYPSH.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankDiscreteControlYPSH} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankDiscreteControlYPSH.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    logicalnodeforcontrol: (f = msg.getLogicalnodeforcontrol()) && commonmodule_commonmodule_pb.LogicalNodeForControl.toObject(includeInstance, f),
-    control: (f = msg.getControl()) && proto.capbankmodule.CapBankControlYPSH.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankDiscreteControlYPSH.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankDiscreteControlYPSH} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankDiscreteControlYPSH.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      logicalnodeforcontrol: (f = msg.getLogicalnodeforcontrol()) && commonmodule_commonmodule_pb.LogicalNodeForControl.toObject(includeInstance, f),
+      control: (f = msg.getControl()) && proto.capbankmodule.CapBankControlYPSH.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -2803,7 +2809,7 @@ proto.capbankmodule.CapBankDiscreteControlYPSH.toObject = function(includeInstan
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankDiscreteControlYPSH}
  */
-proto.capbankmodule.CapBankDiscreteControlYPSH.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankDiscreteControlYPSH.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankDiscreteControlYPSH;
   return proto.capbankmodule.CapBankDiscreteControlYPSH.deserializeBinaryFromReader(msg, reader);
@@ -2817,26 +2823,26 @@ proto.capbankmodule.CapBankDiscreteControlYPSH.deserializeBinary = function(byte
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankDiscreteControlYPSH}
  */
-proto.capbankmodule.CapBankDiscreteControlYPSH.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankDiscreteControlYPSH.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.LogicalNodeForControl;
-      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNodeForControl.deserializeBinaryFromReader);
-      msg.setLogicalnodeforcontrol(value);
-      break;
-    case 2:
-      var value = new proto.capbankmodule.CapBankControlYPSH;
-      reader.readMessage(value,proto.capbankmodule.CapBankControlYPSH.deserializeBinaryFromReader);
-      msg.setControl(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.LogicalNodeForControl;
+        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNodeForControl.deserializeBinaryFromReader);
+        msg.setLogicalnodeforcontrol(value);
+        break;
+      case 2:
+        var value = new proto.capbankmodule.CapBankControlYPSH;
+        reader.readMessage(value, proto.capbankmodule.CapBankControlYPSH.deserializeBinaryFromReader);
+        msg.setControl(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -2847,7 +2853,7 @@ proto.capbankmodule.CapBankDiscreteControlYPSH.deserializeBinaryFromReader = fun
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankDiscreteControlYPSH.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2861,7 +2867,7 @@ proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.serializeBinary = funct
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankDiscreteControlYPSH.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankDiscreteControlYPSH.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getLogicalnodeforcontrol();
   if (f != null) {
@@ -2886,7 +2892,7 @@ proto.capbankmodule.CapBankDiscreteControlYPSH.serializeBinaryToWriter = functio
  * optional commonmodule.LogicalNodeForControl logicalNodeForControl = 1;
  * @return {?proto.commonmodule.LogicalNodeForControl}
  */
-proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.getLogicalnodeforcontrol = function() {
+proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.getLogicalnodeforcontrol = function () {
   return /** @type{?proto.commonmodule.LogicalNodeForControl} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNodeForControl, 1));
 };
@@ -2896,7 +2902,7 @@ proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.getLogicalnodeforcontro
  * @param {?proto.commonmodule.LogicalNodeForControl|undefined} value
  * @return {!proto.capbankmodule.CapBankDiscreteControlYPSH} returns this
 */
-proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.setLogicalnodeforcontrol = function(value) {
+proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.setLogicalnodeforcontrol = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2905,7 +2911,7 @@ proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.setLogicalnodeforcontro
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankDiscreteControlYPSH} returns this
  */
-proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.clearLogicalnodeforcontrol = function() {
+proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.clearLogicalnodeforcontrol = function () {
   return this.setLogicalnodeforcontrol(undefined);
 };
 
@@ -2914,7 +2920,7 @@ proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.clearLogicalnodeforcont
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.hasLogicalnodeforcontrol = function() {
+proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.hasLogicalnodeforcontrol = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2923,7 +2929,7 @@ proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.hasLogicalnodeforcontro
  * optional CapBankControlYPSH control = 2;
  * @return {?proto.capbankmodule.CapBankControlYPSH}
  */
-proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.getControl = function() {
+proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.getControl = function () {
   return /** @type{?proto.capbankmodule.CapBankControlYPSH} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankControlYPSH, 2));
 };
@@ -2933,7 +2939,7 @@ proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.getControl = function()
  * @param {?proto.capbankmodule.CapBankControlYPSH|undefined} value
  * @return {!proto.capbankmodule.CapBankDiscreteControlYPSH} returns this
 */
-proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.setControl = function(value) {
+proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.setControl = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2942,7 +2948,7 @@ proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.setControl = function(v
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankDiscreteControlYPSH} returns this
  */
-proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.clearControl = function() {
+proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.clearControl = function () {
   return this.setControl(undefined);
 };
 
@@ -2951,7 +2957,7 @@ proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.clearControl = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.hasControl = function() {
+proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.hasControl = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2960,44 +2966,44 @@ proto.capbankmodule.CapBankDiscreteControlYPSH.prototype.hasControl = function()
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankDiscreteControl.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankDiscreteControl.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankDiscreteControl} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankDiscreteControl.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
-    check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
-    capbankdiscretecontrolypsh: (f = msg.getCapbankdiscretecontrolypsh()) && proto.capbankmodule.CapBankDiscreteControlYPSH.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankDiscreteControl.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankDiscreteControl.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankDiscreteControl} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankDiscreteControl.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
+      check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
+      capbankdiscretecontrolypsh: (f = msg.getCapbankdiscretecontrolypsh()) && proto.capbankmodule.CapBankDiscreteControlYPSH.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -3006,7 +3012,7 @@ proto.capbankmodule.CapBankDiscreteControl.toObject = function(includeInstance, 
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankDiscreteControl}
  */
-proto.capbankmodule.CapBankDiscreteControl.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankDiscreteControl.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankDiscreteControl;
   return proto.capbankmodule.CapBankDiscreteControl.deserializeBinaryFromReader(msg, reader);
@@ -3020,31 +3026,31 @@ proto.capbankmodule.CapBankDiscreteControl.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankDiscreteControl}
  */
-proto.capbankmodule.CapBankDiscreteControl.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankDiscreteControl.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ControlValue;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
-      msg.setControlvalue(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.CheckConditions;
-      reader.readMessage(value,commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
-      msg.setCheck(value);
-      break;
-    case 3:
-      var value = new proto.capbankmodule.CapBankDiscreteControlYPSH;
-      reader.readMessage(value,proto.capbankmodule.CapBankDiscreteControlYPSH.deserializeBinaryFromReader);
-      msg.setCapbankdiscretecontrolypsh(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ControlValue;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
+        msg.setControlvalue(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.CheckConditions;
+        reader.readMessage(value, commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
+        msg.setCheck(value);
+        break;
+      case 3:
+        var value = new proto.capbankmodule.CapBankDiscreteControlYPSH;
+        reader.readMessage(value, proto.capbankmodule.CapBankDiscreteControlYPSH.deserializeBinaryFromReader);
+        msg.setCapbankdiscretecontrolypsh(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -3055,7 +3061,7 @@ proto.capbankmodule.CapBankDiscreteControl.deserializeBinaryFromReader = functio
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankDiscreteControl.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankDiscreteControl.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankDiscreteControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3069,7 +3075,7 @@ proto.capbankmodule.CapBankDiscreteControl.prototype.serializeBinary = function(
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankDiscreteControl.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankDiscreteControl.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getControlvalue();
   if (f != null) {
@@ -3102,7 +3108,7 @@ proto.capbankmodule.CapBankDiscreteControl.serializeBinaryToWriter = function(me
  * optional commonmodule.ControlValue controlValue = 1;
  * @return {?proto.commonmodule.ControlValue}
  */
-proto.capbankmodule.CapBankDiscreteControl.prototype.getControlvalue = function() {
+proto.capbankmodule.CapBankDiscreteControl.prototype.getControlvalue = function () {
   return /** @type{?proto.commonmodule.ControlValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlValue, 1));
 };
@@ -3112,7 +3118,7 @@ proto.capbankmodule.CapBankDiscreteControl.prototype.getControlvalue = function(
  * @param {?proto.commonmodule.ControlValue|undefined} value
  * @return {!proto.capbankmodule.CapBankDiscreteControl} returns this
 */
-proto.capbankmodule.CapBankDiscreteControl.prototype.setControlvalue = function(value) {
+proto.capbankmodule.CapBankDiscreteControl.prototype.setControlvalue = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3121,7 +3127,7 @@ proto.capbankmodule.CapBankDiscreteControl.prototype.setControlvalue = function(
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankDiscreteControl} returns this
  */
-proto.capbankmodule.CapBankDiscreteControl.prototype.clearControlvalue = function() {
+proto.capbankmodule.CapBankDiscreteControl.prototype.clearControlvalue = function () {
   return this.setControlvalue(undefined);
 };
 
@@ -3130,7 +3136,7 @@ proto.capbankmodule.CapBankDiscreteControl.prototype.clearControlvalue = functio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankDiscreteControl.prototype.hasControlvalue = function() {
+proto.capbankmodule.CapBankDiscreteControl.prototype.hasControlvalue = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3139,7 +3145,7 @@ proto.capbankmodule.CapBankDiscreteControl.prototype.hasControlvalue = function(
  * optional commonmodule.CheckConditions check = 2;
  * @return {?proto.commonmodule.CheckConditions}
  */
-proto.capbankmodule.CapBankDiscreteControl.prototype.getCheck = function() {
+proto.capbankmodule.CapBankDiscreteControl.prototype.getCheck = function () {
   return /** @type{?proto.commonmodule.CheckConditions} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CheckConditions, 2));
 };
@@ -3149,7 +3155,7 @@ proto.capbankmodule.CapBankDiscreteControl.prototype.getCheck = function() {
  * @param {?proto.commonmodule.CheckConditions|undefined} value
  * @return {!proto.capbankmodule.CapBankDiscreteControl} returns this
 */
-proto.capbankmodule.CapBankDiscreteControl.prototype.setCheck = function(value) {
+proto.capbankmodule.CapBankDiscreteControl.prototype.setCheck = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3158,7 +3164,7 @@ proto.capbankmodule.CapBankDiscreteControl.prototype.setCheck = function(value) 
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankDiscreteControl} returns this
  */
-proto.capbankmodule.CapBankDiscreteControl.prototype.clearCheck = function() {
+proto.capbankmodule.CapBankDiscreteControl.prototype.clearCheck = function () {
   return this.setCheck(undefined);
 };
 
@@ -3167,7 +3173,7 @@ proto.capbankmodule.CapBankDiscreteControl.prototype.clearCheck = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankDiscreteControl.prototype.hasCheck = function() {
+proto.capbankmodule.CapBankDiscreteControl.prototype.hasCheck = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3176,7 +3182,7 @@ proto.capbankmodule.CapBankDiscreteControl.prototype.hasCheck = function() {
  * optional CapBankDiscreteControlYPSH capBankDiscreteControlYPSH = 3;
  * @return {?proto.capbankmodule.CapBankDiscreteControlYPSH}
  */
-proto.capbankmodule.CapBankDiscreteControl.prototype.getCapbankdiscretecontrolypsh = function() {
+proto.capbankmodule.CapBankDiscreteControl.prototype.getCapbankdiscretecontrolypsh = function () {
   return /** @type{?proto.capbankmodule.CapBankDiscreteControlYPSH} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankDiscreteControlYPSH, 3));
 };
@@ -3186,7 +3192,7 @@ proto.capbankmodule.CapBankDiscreteControl.prototype.getCapbankdiscretecontrolyp
  * @param {?proto.capbankmodule.CapBankDiscreteControlYPSH|undefined} value
  * @return {!proto.capbankmodule.CapBankDiscreteControl} returns this
 */
-proto.capbankmodule.CapBankDiscreteControl.prototype.setCapbankdiscretecontrolypsh = function(value) {
+proto.capbankmodule.CapBankDiscreteControl.prototype.setCapbankdiscretecontrolypsh = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -3195,7 +3201,7 @@ proto.capbankmodule.CapBankDiscreteControl.prototype.setCapbankdiscretecontrolyp
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankDiscreteControl} returns this
  */
-proto.capbankmodule.CapBankDiscreteControl.prototype.clearCapbankdiscretecontrolypsh = function() {
+proto.capbankmodule.CapBankDiscreteControl.prototype.clearCapbankdiscretecontrolypsh = function () {
   return this.setCapbankdiscretecontrolypsh(undefined);
 };
 
@@ -3204,7 +3210,7 @@ proto.capbankmodule.CapBankDiscreteControl.prototype.clearCapbankdiscretecontrol
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankDiscreteControl.prototype.hasCapbankdiscretecontrolypsh = function() {
+proto.capbankmodule.CapBankDiscreteControl.prototype.hasCapbankdiscretecontrolypsh = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -3213,44 +3219,44 @@ proto.capbankmodule.CapBankDiscreteControl.prototype.hasCapbankdiscretecontrolyp
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankDiscreteControlProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankDiscreteControlProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankDiscreteControlProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-    capbankcontrol: (f = msg.getCapbankcontrol()) && proto.capbankmodule.CapBankDiscreteControl.toObject(includeInstance, f),
-    capbanksystem: (f = msg.getCapbanksystem()) && proto.capbankmodule.CapBankSystem.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankDiscreteControlProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankDiscreteControlProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankDiscreteControlProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankDiscreteControlProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+      capbankcontrol: (f = msg.getCapbankcontrol()) && proto.capbankmodule.CapBankDiscreteControl.toObject(includeInstance, f),
+      capbanksystem: (f = msg.getCapbanksystem()) && proto.capbankmodule.CapBankSystem.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -3259,7 +3265,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.toObject = function(includeIns
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankDiscreteControlProfile}
  */
-proto.capbankmodule.CapBankDiscreteControlProfile.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankDiscreteControlProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankDiscreteControlProfile;
   return proto.capbankmodule.CapBankDiscreteControlProfile.deserializeBinaryFromReader(msg, reader);
@@ -3273,31 +3279,31 @@ proto.capbankmodule.CapBankDiscreteControlProfile.deserializeBinary = function(b
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankDiscreteControlProfile}
  */
-proto.capbankmodule.CapBankDiscreteControlProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankDiscreteControlProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-      msg.setControlmessageinfo(value);
-      break;
-    case 2:
-      var value = new proto.capbankmodule.CapBankDiscreteControl;
-      reader.readMessage(value,proto.capbankmodule.CapBankDiscreteControl.deserializeBinaryFromReader);
-      msg.setCapbankcontrol(value);
-      break;
-    case 3:
-      var value = new proto.capbankmodule.CapBankSystem;
-      reader.readMessage(value,proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader);
-      msg.setCapbanksystem(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+        msg.setControlmessageinfo(value);
+        break;
+      case 2:
+        var value = new proto.capbankmodule.CapBankDiscreteControl;
+        reader.readMessage(value, proto.capbankmodule.CapBankDiscreteControl.deserializeBinaryFromReader);
+        msg.setCapbankcontrol(value);
+        break;
+      case 3:
+        var value = new proto.capbankmodule.CapBankSystem;
+        reader.readMessage(value, proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader);
+        msg.setCapbanksystem(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -3308,7 +3314,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.deserializeBinaryFromReader = 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankDiscreteControlProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankDiscreteControlProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3322,7 +3328,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.prototype.serializeBinary = fu
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankDiscreteControlProfile.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankDiscreteControlProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -3355,7 +3361,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.serializeBinaryToWriter = func
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.getControlmessageinfo = function() {
+proto.capbankmodule.CapBankDiscreteControlProfile.prototype.getControlmessageinfo = function () {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -3365,7 +3371,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.prototype.getControlmessageinf
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.capbankmodule.CapBankDiscreteControlProfile} returns this
 */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.setControlmessageinfo = function(value) {
+proto.capbankmodule.CapBankDiscreteControlProfile.prototype.setControlmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3374,7 +3380,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.prototype.setControlmessageinf
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankDiscreteControlProfile} returns this
  */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.clearControlmessageinfo = function() {
+proto.capbankmodule.CapBankDiscreteControlProfile.prototype.clearControlmessageinfo = function () {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -3383,7 +3389,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.prototype.clearControlmessagei
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.hasControlmessageinfo = function() {
+proto.capbankmodule.CapBankDiscreteControlProfile.prototype.hasControlmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3392,7 +3398,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.prototype.hasControlmessageinf
  * optional CapBankDiscreteControl capBankControl = 2;
  * @return {?proto.capbankmodule.CapBankDiscreteControl}
  */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.getCapbankcontrol = function() {
+proto.capbankmodule.CapBankDiscreteControlProfile.prototype.getCapbankcontrol = function () {
   return /** @type{?proto.capbankmodule.CapBankDiscreteControl} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankDiscreteControl, 2));
 };
@@ -3402,7 +3408,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.prototype.getCapbankcontrol = 
  * @param {?proto.capbankmodule.CapBankDiscreteControl|undefined} value
  * @return {!proto.capbankmodule.CapBankDiscreteControlProfile} returns this
 */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.setCapbankcontrol = function(value) {
+proto.capbankmodule.CapBankDiscreteControlProfile.prototype.setCapbankcontrol = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3411,7 +3417,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.prototype.setCapbankcontrol = 
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankDiscreteControlProfile} returns this
  */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.clearCapbankcontrol = function() {
+proto.capbankmodule.CapBankDiscreteControlProfile.prototype.clearCapbankcontrol = function () {
   return this.setCapbankcontrol(undefined);
 };
 
@@ -3420,7 +3426,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.prototype.clearCapbankcontrol 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.hasCapbankcontrol = function() {
+proto.capbankmodule.CapBankDiscreteControlProfile.prototype.hasCapbankcontrol = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3429,7 +3435,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.prototype.hasCapbankcontrol = 
  * optional CapBankSystem capBankSystem = 3;
  * @return {?proto.capbankmodule.CapBankSystem}
  */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.getCapbanksystem = function() {
+proto.capbankmodule.CapBankDiscreteControlProfile.prototype.getCapbanksystem = function () {
   return /** @type{?proto.capbankmodule.CapBankSystem} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankSystem, 3));
 };
@@ -3439,7 +3445,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.prototype.getCapbanksystem = f
  * @param {?proto.capbankmodule.CapBankSystem|undefined} value
  * @return {!proto.capbankmodule.CapBankDiscreteControlProfile} returns this
 */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.setCapbanksystem = function(value) {
+proto.capbankmodule.CapBankDiscreteControlProfile.prototype.setCapbanksystem = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -3448,7 +3454,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.prototype.setCapbanksystem = f
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankDiscreteControlProfile} returns this
  */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.clearCapbanksystem = function() {
+proto.capbankmodule.CapBankDiscreteControlProfile.prototype.clearCapbanksystem = function () {
   return this.setCapbanksystem(undefined);
 };
 
@@ -3457,7 +3463,7 @@ proto.capbankmodule.CapBankDiscreteControlProfile.prototype.clearCapbanksystem =
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankDiscreteControlProfile.prototype.hasCapbanksystem = function() {
+proto.capbankmodule.CapBankDiscreteControlProfile.prototype.hasCapbanksystem = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -3466,50 +3472,50 @@ proto.capbankmodule.CapBankDiscreteControlProfile.prototype.hasCapbanksystem = f
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankEventAndStatusYPSH.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankEventAndStatusYPSH} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankEventAndStatusYPSH.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    logicalnodeforeventandstatus: (f = msg.getLogicalnodeforeventandstatus()) && commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.toObject(includeInstance, f),
-    amplmt: (f = msg.getAmplmt()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
-    ctlmode: (f = msg.getCtlmode()) && commonmodule_commonmodule_pb.Optional_ControlModeKind.toObject(includeInstance, f),
-    dirrev: (f = msg.getDirrev()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
-    dynamictest: (f = msg.getDynamictest()) && commonmodule_commonmodule_pb.ENS_DynamicTestKind.toObject(includeInstance, f),
-    pos: (f = msg.getPos()) && commonmodule_commonmodule_pb.PhaseDPS.toObject(includeInstance, f),
-    templmt: (f = msg.getTemplmt()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
-    varlmt: (f = msg.getVarlmt()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
-    vollmt: (f = msg.getVollmt()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankEventAndStatusYPSH.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankEventAndStatusYPSH} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankEventAndStatusYPSH.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      logicalnodeforeventandstatus: (f = msg.getLogicalnodeforeventandstatus()) && commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.toObject(includeInstance, f),
+      amplmt: (f = msg.getAmplmt()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
+      ctlmode: (f = msg.getCtlmode()) && commonmodule_commonmodule_pb.Optional_ControlModeKind.toObject(includeInstance, f),
+      dirrev: (f = msg.getDirrev()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
+      dynamictest: (f = msg.getDynamictest()) && commonmodule_commonmodule_pb.ENS_DynamicTestKind.toObject(includeInstance, f),
+      pos: (f = msg.getPos()) && commonmodule_commonmodule_pb.PhaseDPS.toObject(includeInstance, f),
+      templmt: (f = msg.getTemplmt()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
+      varlmt: (f = msg.getVarlmt()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
+      vollmt: (f = msg.getVollmt()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -3518,7 +3524,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.toObject = function(includeInstanc
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankEventAndStatusYPSH.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankEventAndStatusYPSH;
   return proto.capbankmodule.CapBankEventAndStatusYPSH.deserializeBinaryFromReader(msg, reader);
@@ -3532,61 +3538,61 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.deserializeBinary = function(bytes
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankEventAndStatusYPSH.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus;
-      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.deserializeBinaryFromReader);
-      msg.setLogicalnodeforeventandstatus(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.PhaseSPS;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
-      msg.setAmplmt(value);
-      break;
-    case 3:
-      var value = new commonmodule_commonmodule_pb.Optional_ControlModeKind;
-      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_ControlModeKind.deserializeBinaryFromReader);
-      msg.setCtlmode(value);
-      break;
-    case 4:
-      var value = new commonmodule_commonmodule_pb.PhaseSPS;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
-      msg.setDirrev(value);
-      break;
-    case 5:
-      var value = new commonmodule_commonmodule_pb.ENS_DynamicTestKind;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ENS_DynamicTestKind.deserializeBinaryFromReader);
-      msg.setDynamictest(value);
-      break;
-    case 6:
-      var value = new commonmodule_commonmodule_pb.PhaseDPS;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseDPS.deserializeBinaryFromReader);
-      msg.setPos(value);
-      break;
-    case 7:
-      var value = new commonmodule_commonmodule_pb.PhaseSPS;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
-      msg.setTemplmt(value);
-      break;
-    case 8:
-      var value = new commonmodule_commonmodule_pb.PhaseSPS;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
-      msg.setVarlmt(value);
-      break;
-    case 9:
-      var value = new commonmodule_commonmodule_pb.PhaseSPS;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
-      msg.setVollmt(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus;
+        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.deserializeBinaryFromReader);
+        msg.setLogicalnodeforeventandstatus(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.PhaseSPS;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
+        msg.setAmplmt(value);
+        break;
+      case 3:
+        var value = new commonmodule_commonmodule_pb.Optional_ControlModeKind;
+        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_ControlModeKind.deserializeBinaryFromReader);
+        msg.setCtlmode(value);
+        break;
+      case 4:
+        var value = new commonmodule_commonmodule_pb.PhaseSPS;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
+        msg.setDirrev(value);
+        break;
+      case 5:
+        var value = new commonmodule_commonmodule_pb.ENS_DynamicTestKind;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ENS_DynamicTestKind.deserializeBinaryFromReader);
+        msg.setDynamictest(value);
+        break;
+      case 6:
+        var value = new commonmodule_commonmodule_pb.PhaseDPS;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseDPS.deserializeBinaryFromReader);
+        msg.setPos(value);
+        break;
+      case 7:
+        var value = new commonmodule_commonmodule_pb.PhaseSPS;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
+        msg.setTemplmt(value);
+        break;
+      case 8:
+        var value = new commonmodule_commonmodule_pb.PhaseSPS;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
+        msg.setVarlmt(value);
+        break;
+      case 9:
+        var value = new commonmodule_commonmodule_pb.PhaseSPS;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
+        msg.setVollmt(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -3597,7 +3603,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.deserializeBinaryFromReader = func
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankEventAndStatusYPSH.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3611,7 +3617,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.serializeBinary = functi
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankEventAndStatusYPSH.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getLogicalnodeforeventandstatus();
   if (f != null) {
@@ -3692,7 +3698,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.serializeBinaryToWriter = function
  * optional commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1;
  * @return {?proto.commonmodule.LogicalNodeForEventAndStatus}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getLogicalnodeforeventandstatus = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getLogicalnodeforeventandstatus = function () {
   return /** @type{?proto.commonmodule.LogicalNodeForEventAndStatus} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus, 1));
 };
@@ -3702,7 +3708,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getLogicalnodeforeventan
  * @param {?proto.commonmodule.LogicalNodeForEventAndStatus|undefined} value
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
 */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setLogicalnodeforeventandstatus = function(value) {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setLogicalnodeforeventandstatus = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3711,7 +3717,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setLogicalnodeforeventan
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearLogicalnodeforeventandstatus = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearLogicalnodeforeventandstatus = function () {
   return this.setLogicalnodeforeventandstatus(undefined);
 };
 
@@ -3720,7 +3726,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearLogicalnodeforevent
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasLogicalnodeforeventandstatus = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasLogicalnodeforeventandstatus = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3729,7 +3735,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasLogicalnodeforeventan
  * optional commonmodule.PhaseSPS AmpLmt = 2;
  * @return {?proto.commonmodule.PhaseSPS}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getAmplmt = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getAmplmt = function () {
   return /** @type{?proto.commonmodule.PhaseSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPS, 2));
 };
@@ -3739,7 +3745,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getAmplmt = function() {
  * @param {?proto.commonmodule.PhaseSPS|undefined} value
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
 */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setAmplmt = function(value) {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setAmplmt = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3748,7 +3754,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setAmplmt = function(val
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearAmplmt = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearAmplmt = function () {
   return this.setAmplmt(undefined);
 };
 
@@ -3757,7 +3763,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearAmplmt = function()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasAmplmt = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasAmplmt = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3766,7 +3772,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasAmplmt = function() {
  * optional commonmodule.Optional_ControlModeKind CtlMode = 3;
  * @return {?proto.commonmodule.Optional_ControlModeKind}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getCtlmode = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getCtlmode = function () {
   return /** @type{?proto.commonmodule.Optional_ControlModeKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_ControlModeKind, 3));
 };
@@ -3776,7 +3782,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getCtlmode = function() 
  * @param {?proto.commonmodule.Optional_ControlModeKind|undefined} value
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
 */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setCtlmode = function(value) {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setCtlmode = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -3785,7 +3791,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setCtlmode = function(va
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearCtlmode = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearCtlmode = function () {
   return this.setCtlmode(undefined);
 };
 
@@ -3794,7 +3800,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearCtlmode = function(
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasCtlmode = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasCtlmode = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -3803,7 +3809,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasCtlmode = function() 
  * optional commonmodule.PhaseSPS DirRev = 4;
  * @return {?proto.commonmodule.PhaseSPS}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getDirrev = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getDirrev = function () {
   return /** @type{?proto.commonmodule.PhaseSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPS, 4));
 };
@@ -3813,7 +3819,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getDirrev = function() {
  * @param {?proto.commonmodule.PhaseSPS|undefined} value
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
 */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setDirrev = function(value) {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setDirrev = function (value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -3822,7 +3828,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setDirrev = function(val
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearDirrev = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearDirrev = function () {
   return this.setDirrev(undefined);
 };
 
@@ -3831,7 +3837,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearDirrev = function()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasDirrev = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasDirrev = function () {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -3840,7 +3846,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasDirrev = function() {
  * optional commonmodule.ENS_DynamicTestKind DynamicTest = 5;
  * @return {?proto.commonmodule.ENS_DynamicTestKind}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getDynamictest = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getDynamictest = function () {
   return /** @type{?proto.commonmodule.ENS_DynamicTestKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ENS_DynamicTestKind, 5));
 };
@@ -3850,7 +3856,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getDynamictest = functio
  * @param {?proto.commonmodule.ENS_DynamicTestKind|undefined} value
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
 */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setDynamictest = function(value) {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setDynamictest = function (value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -3859,7 +3865,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setDynamictest = functio
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearDynamictest = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearDynamictest = function () {
   return this.setDynamictest(undefined);
 };
 
@@ -3868,7 +3874,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearDynamictest = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasDynamictest = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasDynamictest = function () {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -3877,7 +3883,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasDynamictest = functio
  * optional commonmodule.PhaseDPS Pos = 6;
  * @return {?proto.commonmodule.PhaseDPS}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getPos = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getPos = function () {
   return /** @type{?proto.commonmodule.PhaseDPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseDPS, 6));
 };
@@ -3887,7 +3893,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getPos = function() {
  * @param {?proto.commonmodule.PhaseDPS|undefined} value
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
 */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setPos = function(value) {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setPos = function (value) {
   return jspb.Message.setWrapperField(this, 6, value);
 };
 
@@ -3896,7 +3902,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setPos = function(value)
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearPos = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearPos = function () {
   return this.setPos(undefined);
 };
 
@@ -3905,7 +3911,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearPos = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasPos = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasPos = function () {
   return jspb.Message.getField(this, 6) != null;
 };
 
@@ -3914,7 +3920,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasPos = function() {
  * optional commonmodule.PhaseSPS TempLmt = 7;
  * @return {?proto.commonmodule.PhaseSPS}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getTemplmt = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getTemplmt = function () {
   return /** @type{?proto.commonmodule.PhaseSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPS, 7));
 };
@@ -3924,7 +3930,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getTemplmt = function() 
  * @param {?proto.commonmodule.PhaseSPS|undefined} value
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
 */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setTemplmt = function(value) {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setTemplmt = function (value) {
   return jspb.Message.setWrapperField(this, 7, value);
 };
 
@@ -3933,7 +3939,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setTemplmt = function(va
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearTemplmt = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearTemplmt = function () {
   return this.setTemplmt(undefined);
 };
 
@@ -3942,7 +3948,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearTemplmt = function(
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasTemplmt = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasTemplmt = function () {
   return jspb.Message.getField(this, 7) != null;
 };
 
@@ -3951,7 +3957,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasTemplmt = function() 
  * optional commonmodule.PhaseSPS VArLmt = 8;
  * @return {?proto.commonmodule.PhaseSPS}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getVarlmt = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getVarlmt = function () {
   return /** @type{?proto.commonmodule.PhaseSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPS, 8));
 };
@@ -3961,7 +3967,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getVarlmt = function() {
  * @param {?proto.commonmodule.PhaseSPS|undefined} value
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
 */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setVarlmt = function(value) {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setVarlmt = function (value) {
   return jspb.Message.setWrapperField(this, 8, value);
 };
 
@@ -3970,7 +3976,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setVarlmt = function(val
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearVarlmt = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearVarlmt = function () {
   return this.setVarlmt(undefined);
 };
 
@@ -3979,7 +3985,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearVarlmt = function()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasVarlmt = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasVarlmt = function () {
   return jspb.Message.getField(this, 8) != null;
 };
 
@@ -3988,7 +3994,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasVarlmt = function() {
  * optional commonmodule.PhaseSPS VolLmt = 9;
  * @return {?proto.commonmodule.PhaseSPS}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getVollmt = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getVollmt = function () {
   return /** @type{?proto.commonmodule.PhaseSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPS, 9));
 };
@@ -3998,7 +4004,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.getVollmt = function() {
  * @param {?proto.commonmodule.PhaseSPS|undefined} value
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
 */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setVollmt = function(value) {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setVollmt = function (value) {
   return jspb.Message.setWrapperField(this, 9, value);
 };
 
@@ -4007,7 +4013,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.setVollmt = function(val
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEventAndStatusYPSH} returns this
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearVollmt = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearVollmt = function () {
   return this.setVollmt(undefined);
 };
 
@@ -4016,7 +4022,7 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.clearVollmt = function()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasVollmt = function() {
+proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasVollmt = function () {
   return jspb.Message.getField(this, 9) != null;
 };
 
@@ -4025,43 +4031,43 @@ proto.capbankmodule.CapBankEventAndStatusYPSH.prototype.hasVollmt = function() {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankEvent.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankEvent.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankEvent} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankEvent.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
-    capbankeventandstatusypsh: (f = msg.getCapbankeventandstatusypsh()) && proto.capbankmodule.CapBankEventAndStatusYPSH.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankEvent.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankEvent.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankEvent} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankEvent.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
+      capbankeventandstatusypsh: (f = msg.getCapbankeventandstatusypsh()) && proto.capbankmodule.CapBankEventAndStatusYPSH.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -4070,7 +4076,7 @@ proto.capbankmodule.CapBankEvent.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankEvent}
  */
-proto.capbankmodule.CapBankEvent.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankEvent.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankEvent;
   return proto.capbankmodule.CapBankEvent.deserializeBinaryFromReader(msg, reader);
@@ -4084,26 +4090,26 @@ proto.capbankmodule.CapBankEvent.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankEvent}
  */
-proto.capbankmodule.CapBankEvent.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankEvent.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.EventValue;
-      reader.readMessage(value,commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
-      msg.setEventvalue(value);
-      break;
-    case 2:
-      var value = new proto.capbankmodule.CapBankEventAndStatusYPSH;
-      reader.readMessage(value,proto.capbankmodule.CapBankEventAndStatusYPSH.deserializeBinaryFromReader);
-      msg.setCapbankeventandstatusypsh(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.EventValue;
+        reader.readMessage(value, commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
+        msg.setEventvalue(value);
+        break;
+      case 2:
+        var value = new proto.capbankmodule.CapBankEventAndStatusYPSH;
+        reader.readMessage(value, proto.capbankmodule.CapBankEventAndStatusYPSH.deserializeBinaryFromReader);
+        msg.setCapbankeventandstatusypsh(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -4114,7 +4120,7 @@ proto.capbankmodule.CapBankEvent.deserializeBinaryFromReader = function(msg, rea
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankEvent.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankEvent.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankEvent.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4128,7 +4134,7 @@ proto.capbankmodule.CapBankEvent.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankEvent.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankEvent.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getEventvalue();
   if (f != null) {
@@ -4153,7 +4159,7 @@ proto.capbankmodule.CapBankEvent.serializeBinaryToWriter = function(message, wri
  * optional commonmodule.EventValue eventValue = 1;
  * @return {?proto.commonmodule.EventValue}
  */
-proto.capbankmodule.CapBankEvent.prototype.getEventvalue = function() {
+proto.capbankmodule.CapBankEvent.prototype.getEventvalue = function () {
   return /** @type{?proto.commonmodule.EventValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventValue, 1));
 };
@@ -4163,7 +4169,7 @@ proto.capbankmodule.CapBankEvent.prototype.getEventvalue = function() {
  * @param {?proto.commonmodule.EventValue|undefined} value
  * @return {!proto.capbankmodule.CapBankEvent} returns this
 */
-proto.capbankmodule.CapBankEvent.prototype.setEventvalue = function(value) {
+proto.capbankmodule.CapBankEvent.prototype.setEventvalue = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4172,7 +4178,7 @@ proto.capbankmodule.CapBankEvent.prototype.setEventvalue = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEvent} returns this
  */
-proto.capbankmodule.CapBankEvent.prototype.clearEventvalue = function() {
+proto.capbankmodule.CapBankEvent.prototype.clearEventvalue = function () {
   return this.setEventvalue(undefined);
 };
 
@@ -4181,7 +4187,7 @@ proto.capbankmodule.CapBankEvent.prototype.clearEventvalue = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEvent.prototype.hasEventvalue = function() {
+proto.capbankmodule.CapBankEvent.prototype.hasEventvalue = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -4190,7 +4196,7 @@ proto.capbankmodule.CapBankEvent.prototype.hasEventvalue = function() {
  * optional CapBankEventAndStatusYPSH CapBankEventAndStatusYPSH = 2;
  * @return {?proto.capbankmodule.CapBankEventAndStatusYPSH}
  */
-proto.capbankmodule.CapBankEvent.prototype.getCapbankeventandstatusypsh = function() {
+proto.capbankmodule.CapBankEvent.prototype.getCapbankeventandstatusypsh = function () {
   return /** @type{?proto.capbankmodule.CapBankEventAndStatusYPSH} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankEventAndStatusYPSH, 2));
 };
@@ -4200,7 +4206,7 @@ proto.capbankmodule.CapBankEvent.prototype.getCapbankeventandstatusypsh = functi
  * @param {?proto.capbankmodule.CapBankEventAndStatusYPSH|undefined} value
  * @return {!proto.capbankmodule.CapBankEvent} returns this
 */
-proto.capbankmodule.CapBankEvent.prototype.setCapbankeventandstatusypsh = function(value) {
+proto.capbankmodule.CapBankEvent.prototype.setCapbankeventandstatusypsh = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -4209,7 +4215,7 @@ proto.capbankmodule.CapBankEvent.prototype.setCapbankeventandstatusypsh = functi
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEvent} returns this
  */
-proto.capbankmodule.CapBankEvent.prototype.clearCapbankeventandstatusypsh = function() {
+proto.capbankmodule.CapBankEvent.prototype.clearCapbankeventandstatusypsh = function () {
   return this.setCapbankeventandstatusypsh(undefined);
 };
 
@@ -4218,7 +4224,7 @@ proto.capbankmodule.CapBankEvent.prototype.clearCapbankeventandstatusypsh = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEvent.prototype.hasCapbankeventandstatusypsh = function() {
+proto.capbankmodule.CapBankEvent.prototype.hasCapbankeventandstatusypsh = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -4227,44 +4233,44 @@ proto.capbankmodule.CapBankEvent.prototype.hasCapbankeventandstatusypsh = functi
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankEventProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankEventProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankEventProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankEventProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
-    capbankevent: (f = msg.getCapbankevent()) && proto.capbankmodule.CapBankEvent.toObject(includeInstance, f),
-    capbanksystem: (f = msg.getCapbanksystem()) && proto.capbankmodule.CapBankSystem.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankEventProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankEventProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankEventProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankEventProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
+      capbankevent: (f = msg.getCapbankevent()) && proto.capbankmodule.CapBankEvent.toObject(includeInstance, f),
+      capbanksystem: (f = msg.getCapbanksystem()) && proto.capbankmodule.CapBankSystem.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -4273,7 +4279,7 @@ proto.capbankmodule.CapBankEventProfile.toObject = function(includeInstance, msg
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankEventProfile}
  */
-proto.capbankmodule.CapBankEventProfile.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankEventProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankEventProfile;
   return proto.capbankmodule.CapBankEventProfile.deserializeBinaryFromReader(msg, reader);
@@ -4287,31 +4293,31 @@ proto.capbankmodule.CapBankEventProfile.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankEventProfile}
  */
-proto.capbankmodule.CapBankEventProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankEventProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.EventMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
-      msg.setEventmessageinfo(value);
-      break;
-    case 2:
-      var value = new proto.capbankmodule.CapBankEvent;
-      reader.readMessage(value,proto.capbankmodule.CapBankEvent.deserializeBinaryFromReader);
-      msg.setCapbankevent(value);
-      break;
-    case 3:
-      var value = new proto.capbankmodule.CapBankSystem;
-      reader.readMessage(value,proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader);
-      msg.setCapbanksystem(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.EventMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
+        msg.setEventmessageinfo(value);
+        break;
+      case 2:
+        var value = new proto.capbankmodule.CapBankEvent;
+        reader.readMessage(value, proto.capbankmodule.CapBankEvent.deserializeBinaryFromReader);
+        msg.setCapbankevent(value);
+        break;
+      case 3:
+        var value = new proto.capbankmodule.CapBankSystem;
+        reader.readMessage(value, proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader);
+        msg.setCapbanksystem(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -4322,7 +4328,7 @@ proto.capbankmodule.CapBankEventProfile.deserializeBinaryFromReader = function(m
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankEventProfile.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankEventProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankEventProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4336,7 +4342,7 @@ proto.capbankmodule.CapBankEventProfile.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankEventProfile.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankEventProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getEventmessageinfo();
   if (f != null) {
@@ -4369,7 +4375,7 @@ proto.capbankmodule.CapBankEventProfile.serializeBinaryToWriter = function(messa
  * optional commonmodule.EventMessageInfo eventMessageInfo = 1;
  * @return {?proto.commonmodule.EventMessageInfo}
  */
-proto.capbankmodule.CapBankEventProfile.prototype.getEventmessageinfo = function() {
+proto.capbankmodule.CapBankEventProfile.prototype.getEventmessageinfo = function () {
   return /** @type{?proto.commonmodule.EventMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventMessageInfo, 1));
 };
@@ -4379,7 +4385,7 @@ proto.capbankmodule.CapBankEventProfile.prototype.getEventmessageinfo = function
  * @param {?proto.commonmodule.EventMessageInfo|undefined} value
  * @return {!proto.capbankmodule.CapBankEventProfile} returns this
 */
-proto.capbankmodule.CapBankEventProfile.prototype.setEventmessageinfo = function(value) {
+proto.capbankmodule.CapBankEventProfile.prototype.setEventmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4388,7 +4394,7 @@ proto.capbankmodule.CapBankEventProfile.prototype.setEventmessageinfo = function
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEventProfile} returns this
  */
-proto.capbankmodule.CapBankEventProfile.prototype.clearEventmessageinfo = function() {
+proto.capbankmodule.CapBankEventProfile.prototype.clearEventmessageinfo = function () {
   return this.setEventmessageinfo(undefined);
 };
 
@@ -4397,7 +4403,7 @@ proto.capbankmodule.CapBankEventProfile.prototype.clearEventmessageinfo = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEventProfile.prototype.hasEventmessageinfo = function() {
+proto.capbankmodule.CapBankEventProfile.prototype.hasEventmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -4406,7 +4412,7 @@ proto.capbankmodule.CapBankEventProfile.prototype.hasEventmessageinfo = function
  * optional CapBankEvent capBankEvent = 2;
  * @return {?proto.capbankmodule.CapBankEvent}
  */
-proto.capbankmodule.CapBankEventProfile.prototype.getCapbankevent = function() {
+proto.capbankmodule.CapBankEventProfile.prototype.getCapbankevent = function () {
   return /** @type{?proto.capbankmodule.CapBankEvent} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankEvent, 2));
 };
@@ -4416,7 +4422,7 @@ proto.capbankmodule.CapBankEventProfile.prototype.getCapbankevent = function() {
  * @param {?proto.capbankmodule.CapBankEvent|undefined} value
  * @return {!proto.capbankmodule.CapBankEventProfile} returns this
 */
-proto.capbankmodule.CapBankEventProfile.prototype.setCapbankevent = function(value) {
+proto.capbankmodule.CapBankEventProfile.prototype.setCapbankevent = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -4425,7 +4431,7 @@ proto.capbankmodule.CapBankEventProfile.prototype.setCapbankevent = function(val
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEventProfile} returns this
  */
-proto.capbankmodule.CapBankEventProfile.prototype.clearCapbankevent = function() {
+proto.capbankmodule.CapBankEventProfile.prototype.clearCapbankevent = function () {
   return this.setCapbankevent(undefined);
 };
 
@@ -4434,7 +4440,7 @@ proto.capbankmodule.CapBankEventProfile.prototype.clearCapbankevent = function()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEventProfile.prototype.hasCapbankevent = function() {
+proto.capbankmodule.CapBankEventProfile.prototype.hasCapbankevent = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -4443,7 +4449,7 @@ proto.capbankmodule.CapBankEventProfile.prototype.hasCapbankevent = function() {
  * optional CapBankSystem capBankSystem = 3;
  * @return {?proto.capbankmodule.CapBankSystem}
  */
-proto.capbankmodule.CapBankEventProfile.prototype.getCapbanksystem = function() {
+proto.capbankmodule.CapBankEventProfile.prototype.getCapbanksystem = function () {
   return /** @type{?proto.capbankmodule.CapBankSystem} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankSystem, 3));
 };
@@ -4453,7 +4459,7 @@ proto.capbankmodule.CapBankEventProfile.prototype.getCapbanksystem = function() 
  * @param {?proto.capbankmodule.CapBankSystem|undefined} value
  * @return {!proto.capbankmodule.CapBankEventProfile} returns this
 */
-proto.capbankmodule.CapBankEventProfile.prototype.setCapbanksystem = function(value) {
+proto.capbankmodule.CapBankEventProfile.prototype.setCapbanksystem = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -4462,7 +4468,7 @@ proto.capbankmodule.CapBankEventProfile.prototype.setCapbanksystem = function(va
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankEventProfile} returns this
  */
-proto.capbankmodule.CapBankEventProfile.prototype.clearCapbanksystem = function() {
+proto.capbankmodule.CapBankEventProfile.prototype.clearCapbanksystem = function () {
   return this.setCapbanksystem(undefined);
 };
 
@@ -4471,7 +4477,7 @@ proto.capbankmodule.CapBankEventProfile.prototype.clearCapbanksystem = function(
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankEventProfile.prototype.hasCapbanksystem = function() {
+proto.capbankmodule.CapBankEventProfile.prototype.hasCapbanksystem = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -4480,46 +4486,46 @@ proto.capbankmodule.CapBankEventProfile.prototype.hasCapbanksystem = function() 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankReading.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankReading.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankReading} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankReading.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
-    phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
-    readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
-    readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
-    secondaryreadingmmxu: (f = msg.getSecondaryreadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankReading.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankReading.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankReading} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankReading.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
+      phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
+      readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
+      readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
+      secondaryreadingmmxu: (f = msg.getSecondaryreadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -4528,7 +4534,7 @@ proto.capbankmodule.CapBankReading.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankReading}
  */
-proto.capbankmodule.CapBankReading.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankReading.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankReading;
   return proto.capbankmodule.CapBankReading.deserializeBinaryFromReader(msg, reader);
@@ -4542,41 +4548,41 @@ proto.capbankmodule.CapBankReading.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankReading}
  */
-proto.capbankmodule.CapBankReading.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankReading.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
-      msg.setConductingequipmentterminalreading(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.PhaseMMTN;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
-      msg.setPhasemmtn(value);
-      break;
-    case 3:
-      var value = new commonmodule_commonmodule_pb.ReadingMMTR;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
-      msg.setReadingmmtr(value);
-      break;
-    case 4:
-      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-      msg.setReadingmmxu(value);
-      break;
-    case 5:
-      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-      msg.setSecondaryreadingmmxu(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
+        msg.setConductingequipmentterminalreading(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.PhaseMMTN;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
+        msg.setPhasemmtn(value);
+        break;
+      case 3:
+        var value = new commonmodule_commonmodule_pb.ReadingMMTR;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
+        msg.setReadingmmtr(value);
+        break;
+      case 4:
+        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+        msg.setReadingmmxu(value);
+        break;
+      case 5:
+        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+        msg.setSecondaryreadingmmxu(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -4587,7 +4593,7 @@ proto.capbankmodule.CapBankReading.deserializeBinaryFromReader = function(msg, r
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankReading.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankReading.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankReading.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4601,7 +4607,7 @@ proto.capbankmodule.CapBankReading.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankReading.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankReading.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getConductingequipmentterminalreading();
   if (f != null) {
@@ -4650,7 +4656,7 @@ proto.capbankmodule.CapBankReading.serializeBinaryToWriter = function(message, w
  * optional commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1;
  * @return {?proto.commonmodule.ConductingEquipmentTerminalReading}
  */
-proto.capbankmodule.CapBankReading.prototype.getConductingequipmentterminalreading = function() {
+proto.capbankmodule.CapBankReading.prototype.getConductingequipmentterminalreading = function () {
   return /** @type{?proto.commonmodule.ConductingEquipmentTerminalReading} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading, 1));
 };
@@ -4660,7 +4666,7 @@ proto.capbankmodule.CapBankReading.prototype.getConductingequipmentterminalreadi
  * @param {?proto.commonmodule.ConductingEquipmentTerminalReading|undefined} value
  * @return {!proto.capbankmodule.CapBankReading} returns this
 */
-proto.capbankmodule.CapBankReading.prototype.setConductingequipmentterminalreading = function(value) {
+proto.capbankmodule.CapBankReading.prototype.setConductingequipmentterminalreading = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4669,7 +4675,7 @@ proto.capbankmodule.CapBankReading.prototype.setConductingequipmentterminalreadi
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankReading} returns this
  */
-proto.capbankmodule.CapBankReading.prototype.clearConductingequipmentterminalreading = function() {
+proto.capbankmodule.CapBankReading.prototype.clearConductingequipmentterminalreading = function () {
   return this.setConductingequipmentterminalreading(undefined);
 };
 
@@ -4678,7 +4684,7 @@ proto.capbankmodule.CapBankReading.prototype.clearConductingequipmentterminalrea
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankReading.prototype.hasConductingequipmentterminalreading = function() {
+proto.capbankmodule.CapBankReading.prototype.hasConductingequipmentterminalreading = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -4687,7 +4693,7 @@ proto.capbankmodule.CapBankReading.prototype.hasConductingequipmentterminalreadi
  * optional commonmodule.PhaseMMTN phaseMMTN = 2;
  * @return {?proto.commonmodule.PhaseMMTN}
  */
-proto.capbankmodule.CapBankReading.prototype.getPhasemmtn = function() {
+proto.capbankmodule.CapBankReading.prototype.getPhasemmtn = function () {
   return /** @type{?proto.commonmodule.PhaseMMTN} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseMMTN, 2));
 };
@@ -4697,7 +4703,7 @@ proto.capbankmodule.CapBankReading.prototype.getPhasemmtn = function() {
  * @param {?proto.commonmodule.PhaseMMTN|undefined} value
  * @return {!proto.capbankmodule.CapBankReading} returns this
 */
-proto.capbankmodule.CapBankReading.prototype.setPhasemmtn = function(value) {
+proto.capbankmodule.CapBankReading.prototype.setPhasemmtn = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -4706,7 +4712,7 @@ proto.capbankmodule.CapBankReading.prototype.setPhasemmtn = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankReading} returns this
  */
-proto.capbankmodule.CapBankReading.prototype.clearPhasemmtn = function() {
+proto.capbankmodule.CapBankReading.prototype.clearPhasemmtn = function () {
   return this.setPhasemmtn(undefined);
 };
 
@@ -4715,7 +4721,7 @@ proto.capbankmodule.CapBankReading.prototype.clearPhasemmtn = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankReading.prototype.hasPhasemmtn = function() {
+proto.capbankmodule.CapBankReading.prototype.hasPhasemmtn = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -4724,7 +4730,7 @@ proto.capbankmodule.CapBankReading.prototype.hasPhasemmtn = function() {
  * optional commonmodule.ReadingMMTR readingMMTR = 3;
  * @return {?proto.commonmodule.ReadingMMTR}
  */
-proto.capbankmodule.CapBankReading.prototype.getReadingmmtr = function() {
+proto.capbankmodule.CapBankReading.prototype.getReadingmmtr = function () {
   return /** @type{?proto.commonmodule.ReadingMMTR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMTR, 3));
 };
@@ -4734,7 +4740,7 @@ proto.capbankmodule.CapBankReading.prototype.getReadingmmtr = function() {
  * @param {?proto.commonmodule.ReadingMMTR|undefined} value
  * @return {!proto.capbankmodule.CapBankReading} returns this
 */
-proto.capbankmodule.CapBankReading.prototype.setReadingmmtr = function(value) {
+proto.capbankmodule.CapBankReading.prototype.setReadingmmtr = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -4743,7 +4749,7 @@ proto.capbankmodule.CapBankReading.prototype.setReadingmmtr = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankReading} returns this
  */
-proto.capbankmodule.CapBankReading.prototype.clearReadingmmtr = function() {
+proto.capbankmodule.CapBankReading.prototype.clearReadingmmtr = function () {
   return this.setReadingmmtr(undefined);
 };
 
@@ -4752,7 +4758,7 @@ proto.capbankmodule.CapBankReading.prototype.clearReadingmmtr = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankReading.prototype.hasReadingmmtr = function() {
+proto.capbankmodule.CapBankReading.prototype.hasReadingmmtr = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -4761,7 +4767,7 @@ proto.capbankmodule.CapBankReading.prototype.hasReadingmmtr = function() {
  * optional commonmodule.ReadingMMXU readingMMXU = 4;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.capbankmodule.CapBankReading.prototype.getReadingmmxu = function() {
+proto.capbankmodule.CapBankReading.prototype.getReadingmmxu = function () {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 4));
 };
@@ -4771,7 +4777,7 @@ proto.capbankmodule.CapBankReading.prototype.getReadingmmxu = function() {
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.capbankmodule.CapBankReading} returns this
 */
-proto.capbankmodule.CapBankReading.prototype.setReadingmmxu = function(value) {
+proto.capbankmodule.CapBankReading.prototype.setReadingmmxu = function (value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -4780,7 +4786,7 @@ proto.capbankmodule.CapBankReading.prototype.setReadingmmxu = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankReading} returns this
  */
-proto.capbankmodule.CapBankReading.prototype.clearReadingmmxu = function() {
+proto.capbankmodule.CapBankReading.prototype.clearReadingmmxu = function () {
   return this.setReadingmmxu(undefined);
 };
 
@@ -4789,7 +4795,7 @@ proto.capbankmodule.CapBankReading.prototype.clearReadingmmxu = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankReading.prototype.hasReadingmmxu = function() {
+proto.capbankmodule.CapBankReading.prototype.hasReadingmmxu = function () {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -4798,7 +4804,7 @@ proto.capbankmodule.CapBankReading.prototype.hasReadingmmxu = function() {
  * optional commonmodule.ReadingMMXU secondaryReadingMMXU = 5;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.capbankmodule.CapBankReading.prototype.getSecondaryreadingmmxu = function() {
+proto.capbankmodule.CapBankReading.prototype.getSecondaryreadingmmxu = function () {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 5));
 };
@@ -4808,7 +4814,7 @@ proto.capbankmodule.CapBankReading.prototype.getSecondaryreadingmmxu = function(
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.capbankmodule.CapBankReading} returns this
 */
-proto.capbankmodule.CapBankReading.prototype.setSecondaryreadingmmxu = function(value) {
+proto.capbankmodule.CapBankReading.prototype.setSecondaryreadingmmxu = function (value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -4817,7 +4823,7 @@ proto.capbankmodule.CapBankReading.prototype.setSecondaryreadingmmxu = function(
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankReading} returns this
  */
-proto.capbankmodule.CapBankReading.prototype.clearSecondaryreadingmmxu = function() {
+proto.capbankmodule.CapBankReading.prototype.clearSecondaryreadingmmxu = function () {
   return this.setSecondaryreadingmmxu(undefined);
 };
 
@@ -4826,7 +4832,7 @@ proto.capbankmodule.CapBankReading.prototype.clearSecondaryreadingmmxu = functio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankReading.prototype.hasSecondaryreadingmmxu = function() {
+proto.capbankmodule.CapBankReading.prototype.hasSecondaryreadingmmxu = function () {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -4835,44 +4841,44 @@ proto.capbankmodule.CapBankReading.prototype.hasSecondaryreadingmmxu = function(
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankReadingProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankReadingProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankReadingProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankReadingProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
-    capbankreading: (f = msg.getCapbankreading()) && proto.capbankmodule.CapBankReading.toObject(includeInstance, f),
-    capbanksystem: (f = msg.getCapbanksystem()) && proto.capbankmodule.CapBankSystem.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankReadingProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankReadingProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankReadingProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankReadingProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
+      capbankreading: (f = msg.getCapbankreading()) && proto.capbankmodule.CapBankReading.toObject(includeInstance, f),
+      capbanksystem: (f = msg.getCapbanksystem()) && proto.capbankmodule.CapBankSystem.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -4881,7 +4887,7 @@ proto.capbankmodule.CapBankReadingProfile.toObject = function(includeInstance, m
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankReadingProfile}
  */
-proto.capbankmodule.CapBankReadingProfile.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankReadingProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankReadingProfile;
   return proto.capbankmodule.CapBankReadingProfile.deserializeBinaryFromReader(msg, reader);
@@ -4895,31 +4901,31 @@ proto.capbankmodule.CapBankReadingProfile.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankReadingProfile}
  */
-proto.capbankmodule.CapBankReadingProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankReadingProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
-      msg.setReadingmessageinfo(value);
-      break;
-    case 2:
-      var value = new proto.capbankmodule.CapBankReading;
-      reader.readMessage(value,proto.capbankmodule.CapBankReading.deserializeBinaryFromReader);
-      msg.setCapbankreading(value);
-      break;
-    case 3:
-      var value = new proto.capbankmodule.CapBankSystem;
-      reader.readMessage(value,proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader);
-      msg.setCapbanksystem(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
+        msg.setReadingmessageinfo(value);
+        break;
+      case 2:
+        var value = new proto.capbankmodule.CapBankReading;
+        reader.readMessage(value, proto.capbankmodule.CapBankReading.deserializeBinaryFromReader);
+        msg.setCapbankreading(value);
+        break;
+      case 3:
+        var value = new proto.capbankmodule.CapBankSystem;
+        reader.readMessage(value, proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader);
+        msg.setCapbanksystem(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -4930,7 +4936,7 @@ proto.capbankmodule.CapBankReadingProfile.deserializeBinaryFromReader = function
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankReadingProfile.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankReadingProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankReadingProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4944,7 +4950,7 @@ proto.capbankmodule.CapBankReadingProfile.prototype.serializeBinary = function()
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankReadingProfile.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankReadingProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getReadingmessageinfo();
   if (f != null) {
@@ -4977,7 +4983,7 @@ proto.capbankmodule.CapBankReadingProfile.serializeBinaryToWriter = function(mes
  * optional commonmodule.ReadingMessageInfo readingMessageInfo = 1;
  * @return {?proto.commonmodule.ReadingMessageInfo}
  */
-proto.capbankmodule.CapBankReadingProfile.prototype.getReadingmessageinfo = function() {
+proto.capbankmodule.CapBankReadingProfile.prototype.getReadingmessageinfo = function () {
   return /** @type{?proto.commonmodule.ReadingMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMessageInfo, 1));
 };
@@ -4987,7 +4993,7 @@ proto.capbankmodule.CapBankReadingProfile.prototype.getReadingmessageinfo = func
  * @param {?proto.commonmodule.ReadingMessageInfo|undefined} value
  * @return {!proto.capbankmodule.CapBankReadingProfile} returns this
 */
-proto.capbankmodule.CapBankReadingProfile.prototype.setReadingmessageinfo = function(value) {
+proto.capbankmodule.CapBankReadingProfile.prototype.setReadingmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4996,7 +5002,7 @@ proto.capbankmodule.CapBankReadingProfile.prototype.setReadingmessageinfo = func
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankReadingProfile} returns this
  */
-proto.capbankmodule.CapBankReadingProfile.prototype.clearReadingmessageinfo = function() {
+proto.capbankmodule.CapBankReadingProfile.prototype.clearReadingmessageinfo = function () {
   return this.setReadingmessageinfo(undefined);
 };
 
@@ -5005,7 +5011,7 @@ proto.capbankmodule.CapBankReadingProfile.prototype.clearReadingmessageinfo = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankReadingProfile.prototype.hasReadingmessageinfo = function() {
+proto.capbankmodule.CapBankReadingProfile.prototype.hasReadingmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -5014,7 +5020,7 @@ proto.capbankmodule.CapBankReadingProfile.prototype.hasReadingmessageinfo = func
  * optional CapBankReading capBankReading = 2;
  * @return {?proto.capbankmodule.CapBankReading}
  */
-proto.capbankmodule.CapBankReadingProfile.prototype.getCapbankreading = function() {
+proto.capbankmodule.CapBankReadingProfile.prototype.getCapbankreading = function () {
   return /** @type{?proto.capbankmodule.CapBankReading} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankReading, 2));
 };
@@ -5024,7 +5030,7 @@ proto.capbankmodule.CapBankReadingProfile.prototype.getCapbankreading = function
  * @param {?proto.capbankmodule.CapBankReading|undefined} value
  * @return {!proto.capbankmodule.CapBankReadingProfile} returns this
 */
-proto.capbankmodule.CapBankReadingProfile.prototype.setCapbankreading = function(value) {
+proto.capbankmodule.CapBankReadingProfile.prototype.setCapbankreading = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -5033,7 +5039,7 @@ proto.capbankmodule.CapBankReadingProfile.prototype.setCapbankreading = function
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankReadingProfile} returns this
  */
-proto.capbankmodule.CapBankReadingProfile.prototype.clearCapbankreading = function() {
+proto.capbankmodule.CapBankReadingProfile.prototype.clearCapbankreading = function () {
   return this.setCapbankreading(undefined);
 };
 
@@ -5042,7 +5048,7 @@ proto.capbankmodule.CapBankReadingProfile.prototype.clearCapbankreading = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankReadingProfile.prototype.hasCapbankreading = function() {
+proto.capbankmodule.CapBankReadingProfile.prototype.hasCapbankreading = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -5051,7 +5057,7 @@ proto.capbankmodule.CapBankReadingProfile.prototype.hasCapbankreading = function
  * optional CapBankSystem capBankSystem = 3;
  * @return {?proto.capbankmodule.CapBankSystem}
  */
-proto.capbankmodule.CapBankReadingProfile.prototype.getCapbanksystem = function() {
+proto.capbankmodule.CapBankReadingProfile.prototype.getCapbanksystem = function () {
   return /** @type{?proto.capbankmodule.CapBankSystem} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankSystem, 3));
 };
@@ -5061,7 +5067,7 @@ proto.capbankmodule.CapBankReadingProfile.prototype.getCapbanksystem = function(
  * @param {?proto.capbankmodule.CapBankSystem|undefined} value
  * @return {!proto.capbankmodule.CapBankReadingProfile} returns this
 */
-proto.capbankmodule.CapBankReadingProfile.prototype.setCapbanksystem = function(value) {
+proto.capbankmodule.CapBankReadingProfile.prototype.setCapbanksystem = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -5070,7 +5076,7 @@ proto.capbankmodule.CapBankReadingProfile.prototype.setCapbanksystem = function(
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankReadingProfile} returns this
  */
-proto.capbankmodule.CapBankReadingProfile.prototype.clearCapbanksystem = function() {
+proto.capbankmodule.CapBankReadingProfile.prototype.clearCapbanksystem = function () {
   return this.setCapbanksystem(undefined);
 };
 
@@ -5079,7 +5085,7 @@ proto.capbankmodule.CapBankReadingProfile.prototype.clearCapbanksystem = functio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankReadingProfile.prototype.hasCapbanksystem = function() {
+proto.capbankmodule.CapBankReadingProfile.prototype.hasCapbanksystem = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -5088,43 +5094,43 @@ proto.capbankmodule.CapBankReadingProfile.prototype.hasCapbanksystem = function(
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankStatus.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankStatus.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankStatus} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankStatus.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
-    capbankeventandstatusypsh: (f = msg.getCapbankeventandstatusypsh()) && proto.capbankmodule.CapBankEventAndStatusYPSH.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankStatus.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankStatus.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankStatus} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankStatus.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
+      capbankeventandstatusypsh: (f = msg.getCapbankeventandstatusypsh()) && proto.capbankmodule.CapBankEventAndStatusYPSH.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -5133,7 +5139,7 @@ proto.capbankmodule.CapBankStatus.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankStatus}
  */
-proto.capbankmodule.CapBankStatus.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankStatus.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankStatus;
   return proto.capbankmodule.CapBankStatus.deserializeBinaryFromReader(msg, reader);
@@ -5147,26 +5153,26 @@ proto.capbankmodule.CapBankStatus.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankStatus}
  */
-proto.capbankmodule.CapBankStatus.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankStatus.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.StatusValue;
-      reader.readMessage(value,commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
-      msg.setStatusvalue(value);
-      break;
-    case 2:
-      var value = new proto.capbankmodule.CapBankEventAndStatusYPSH;
-      reader.readMessage(value,proto.capbankmodule.CapBankEventAndStatusYPSH.deserializeBinaryFromReader);
-      msg.setCapbankeventandstatusypsh(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.StatusValue;
+        reader.readMessage(value, commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
+        msg.setStatusvalue(value);
+        break;
+      case 2:
+        var value = new proto.capbankmodule.CapBankEventAndStatusYPSH;
+        reader.readMessage(value, proto.capbankmodule.CapBankEventAndStatusYPSH.deserializeBinaryFromReader);
+        msg.setCapbankeventandstatusypsh(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -5177,7 +5183,7 @@ proto.capbankmodule.CapBankStatus.deserializeBinaryFromReader = function(msg, re
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankStatus.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankStatus.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankStatus.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -5191,7 +5197,7 @@ proto.capbankmodule.CapBankStatus.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankStatus.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankStatus.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getStatusvalue();
   if (f != null) {
@@ -5216,7 +5222,7 @@ proto.capbankmodule.CapBankStatus.serializeBinaryToWriter = function(message, wr
  * optional commonmodule.StatusValue statusValue = 1;
  * @return {?proto.commonmodule.StatusValue}
  */
-proto.capbankmodule.CapBankStatus.prototype.getStatusvalue = function() {
+proto.capbankmodule.CapBankStatus.prototype.getStatusvalue = function () {
   return /** @type{?proto.commonmodule.StatusValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusValue, 1));
 };
@@ -5226,7 +5232,7 @@ proto.capbankmodule.CapBankStatus.prototype.getStatusvalue = function() {
  * @param {?proto.commonmodule.StatusValue|undefined} value
  * @return {!proto.capbankmodule.CapBankStatus} returns this
 */
-proto.capbankmodule.CapBankStatus.prototype.setStatusvalue = function(value) {
+proto.capbankmodule.CapBankStatus.prototype.setStatusvalue = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -5235,7 +5241,7 @@ proto.capbankmodule.CapBankStatus.prototype.setStatusvalue = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankStatus} returns this
  */
-proto.capbankmodule.CapBankStatus.prototype.clearStatusvalue = function() {
+proto.capbankmodule.CapBankStatus.prototype.clearStatusvalue = function () {
   return this.setStatusvalue(undefined);
 };
 
@@ -5244,7 +5250,7 @@ proto.capbankmodule.CapBankStatus.prototype.clearStatusvalue = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankStatus.prototype.hasStatusvalue = function() {
+proto.capbankmodule.CapBankStatus.prototype.hasStatusvalue = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -5253,7 +5259,7 @@ proto.capbankmodule.CapBankStatus.prototype.hasStatusvalue = function() {
  * optional CapBankEventAndStatusYPSH capBankEventAndStatusYPSH = 2;
  * @return {?proto.capbankmodule.CapBankEventAndStatusYPSH}
  */
-proto.capbankmodule.CapBankStatus.prototype.getCapbankeventandstatusypsh = function() {
+proto.capbankmodule.CapBankStatus.prototype.getCapbankeventandstatusypsh = function () {
   return /** @type{?proto.capbankmodule.CapBankEventAndStatusYPSH} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankEventAndStatusYPSH, 2));
 };
@@ -5263,7 +5269,7 @@ proto.capbankmodule.CapBankStatus.prototype.getCapbankeventandstatusypsh = funct
  * @param {?proto.capbankmodule.CapBankEventAndStatusYPSH|undefined} value
  * @return {!proto.capbankmodule.CapBankStatus} returns this
 */
-proto.capbankmodule.CapBankStatus.prototype.setCapbankeventandstatusypsh = function(value) {
+proto.capbankmodule.CapBankStatus.prototype.setCapbankeventandstatusypsh = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -5272,7 +5278,7 @@ proto.capbankmodule.CapBankStatus.prototype.setCapbankeventandstatusypsh = funct
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankStatus} returns this
  */
-proto.capbankmodule.CapBankStatus.prototype.clearCapbankeventandstatusypsh = function() {
+proto.capbankmodule.CapBankStatus.prototype.clearCapbankeventandstatusypsh = function () {
   return this.setCapbankeventandstatusypsh(undefined);
 };
 
@@ -5281,7 +5287,7 @@ proto.capbankmodule.CapBankStatus.prototype.clearCapbankeventandstatusypsh = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankStatus.prototype.hasCapbankeventandstatusypsh = function() {
+proto.capbankmodule.CapBankStatus.prototype.hasCapbankeventandstatusypsh = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -5290,44 +5296,44 @@ proto.capbankmodule.CapBankStatus.prototype.hasCapbankeventandstatusypsh = funct
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.capbankmodule.CapBankStatusProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.capbankmodule.CapBankStatusProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.capbankmodule.CapBankStatusProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.capbankmodule.CapBankStatusProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
-    capbankstatus: (f = msg.getCapbankstatus()) && proto.capbankmodule.CapBankStatus.toObject(includeInstance, f),
-    capbanksystem: (f = msg.getCapbanksystem()) && proto.capbankmodule.CapBankSystem.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.capbankmodule.CapBankStatusProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.capbankmodule.CapBankStatusProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.capbankmodule.CapBankStatusProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.capbankmodule.CapBankStatusProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
+      capbankstatus: (f = msg.getCapbankstatus()) && proto.capbankmodule.CapBankStatus.toObject(includeInstance, f),
+      capbanksystem: (f = msg.getCapbanksystem()) && proto.capbankmodule.CapBankSystem.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -5336,7 +5342,7 @@ proto.capbankmodule.CapBankStatusProfile.toObject = function(includeInstance, ms
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.capbankmodule.CapBankStatusProfile}
  */
-proto.capbankmodule.CapBankStatusProfile.deserializeBinary = function(bytes) {
+proto.capbankmodule.CapBankStatusProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.capbankmodule.CapBankStatusProfile;
   return proto.capbankmodule.CapBankStatusProfile.deserializeBinaryFromReader(msg, reader);
@@ -5350,31 +5356,31 @@ proto.capbankmodule.CapBankStatusProfile.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.capbankmodule.CapBankStatusProfile}
  */
-proto.capbankmodule.CapBankStatusProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.capbankmodule.CapBankStatusProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
-      msg.setStatusmessageinfo(value);
-      break;
-    case 2:
-      var value = new proto.capbankmodule.CapBankStatus;
-      reader.readMessage(value,proto.capbankmodule.CapBankStatus.deserializeBinaryFromReader);
-      msg.setCapbankstatus(value);
-      break;
-    case 3:
-      var value = new proto.capbankmodule.CapBankSystem;
-      reader.readMessage(value,proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader);
-      msg.setCapbanksystem(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
+        msg.setStatusmessageinfo(value);
+        break;
+      case 2:
+        var value = new proto.capbankmodule.CapBankStatus;
+        reader.readMessage(value, proto.capbankmodule.CapBankStatus.deserializeBinaryFromReader);
+        msg.setCapbankstatus(value);
+        break;
+      case 3:
+        var value = new proto.capbankmodule.CapBankSystem;
+        reader.readMessage(value, proto.capbankmodule.CapBankSystem.deserializeBinaryFromReader);
+        msg.setCapbanksystem(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -5385,7 +5391,7 @@ proto.capbankmodule.CapBankStatusProfile.deserializeBinaryFromReader = function(
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.capbankmodule.CapBankStatusProfile.prototype.serializeBinary = function() {
+proto.capbankmodule.CapBankStatusProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.capbankmodule.CapBankStatusProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -5399,7 +5405,7 @@ proto.capbankmodule.CapBankStatusProfile.prototype.serializeBinary = function() 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.capbankmodule.CapBankStatusProfile.serializeBinaryToWriter = function(message, writer) {
+proto.capbankmodule.CapBankStatusProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getStatusmessageinfo();
   if (f != null) {
@@ -5432,7 +5438,7 @@ proto.capbankmodule.CapBankStatusProfile.serializeBinaryToWriter = function(mess
  * optional commonmodule.StatusMessageInfo statusMessageInfo = 1;
  * @return {?proto.commonmodule.StatusMessageInfo}
  */
-proto.capbankmodule.CapBankStatusProfile.prototype.getStatusmessageinfo = function() {
+proto.capbankmodule.CapBankStatusProfile.prototype.getStatusmessageinfo = function () {
   return /** @type{?proto.commonmodule.StatusMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusMessageInfo, 1));
 };
@@ -5442,7 +5448,7 @@ proto.capbankmodule.CapBankStatusProfile.prototype.getStatusmessageinfo = functi
  * @param {?proto.commonmodule.StatusMessageInfo|undefined} value
  * @return {!proto.capbankmodule.CapBankStatusProfile} returns this
 */
-proto.capbankmodule.CapBankStatusProfile.prototype.setStatusmessageinfo = function(value) {
+proto.capbankmodule.CapBankStatusProfile.prototype.setStatusmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -5451,7 +5457,7 @@ proto.capbankmodule.CapBankStatusProfile.prototype.setStatusmessageinfo = functi
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankStatusProfile} returns this
  */
-proto.capbankmodule.CapBankStatusProfile.prototype.clearStatusmessageinfo = function() {
+proto.capbankmodule.CapBankStatusProfile.prototype.clearStatusmessageinfo = function () {
   return this.setStatusmessageinfo(undefined);
 };
 
@@ -5460,7 +5466,7 @@ proto.capbankmodule.CapBankStatusProfile.prototype.clearStatusmessageinfo = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankStatusProfile.prototype.hasStatusmessageinfo = function() {
+proto.capbankmodule.CapBankStatusProfile.prototype.hasStatusmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -5469,7 +5475,7 @@ proto.capbankmodule.CapBankStatusProfile.prototype.hasStatusmessageinfo = functi
  * optional CapBankStatus capBankStatus = 2;
  * @return {?proto.capbankmodule.CapBankStatus}
  */
-proto.capbankmodule.CapBankStatusProfile.prototype.getCapbankstatus = function() {
+proto.capbankmodule.CapBankStatusProfile.prototype.getCapbankstatus = function () {
   return /** @type{?proto.capbankmodule.CapBankStatus} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankStatus, 2));
 };
@@ -5479,7 +5485,7 @@ proto.capbankmodule.CapBankStatusProfile.prototype.getCapbankstatus = function()
  * @param {?proto.capbankmodule.CapBankStatus|undefined} value
  * @return {!proto.capbankmodule.CapBankStatusProfile} returns this
 */
-proto.capbankmodule.CapBankStatusProfile.prototype.setCapbankstatus = function(value) {
+proto.capbankmodule.CapBankStatusProfile.prototype.setCapbankstatus = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -5488,7 +5494,7 @@ proto.capbankmodule.CapBankStatusProfile.prototype.setCapbankstatus = function(v
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankStatusProfile} returns this
  */
-proto.capbankmodule.CapBankStatusProfile.prototype.clearCapbankstatus = function() {
+proto.capbankmodule.CapBankStatusProfile.prototype.clearCapbankstatus = function () {
   return this.setCapbankstatus(undefined);
 };
 
@@ -5497,7 +5503,7 @@ proto.capbankmodule.CapBankStatusProfile.prototype.clearCapbankstatus = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankStatusProfile.prototype.hasCapbankstatus = function() {
+proto.capbankmodule.CapBankStatusProfile.prototype.hasCapbankstatus = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -5506,7 +5512,7 @@ proto.capbankmodule.CapBankStatusProfile.prototype.hasCapbankstatus = function()
  * optional CapBankSystem capBankSystem = 3;
  * @return {?proto.capbankmodule.CapBankSystem}
  */
-proto.capbankmodule.CapBankStatusProfile.prototype.getCapbanksystem = function() {
+proto.capbankmodule.CapBankStatusProfile.prototype.getCapbanksystem = function () {
   return /** @type{?proto.capbankmodule.CapBankSystem} */ (
     jspb.Message.getWrapperField(this, proto.capbankmodule.CapBankSystem, 3));
 };
@@ -5516,7 +5522,7 @@ proto.capbankmodule.CapBankStatusProfile.prototype.getCapbanksystem = function()
  * @param {?proto.capbankmodule.CapBankSystem|undefined} value
  * @return {!proto.capbankmodule.CapBankStatusProfile} returns this
 */
-proto.capbankmodule.CapBankStatusProfile.prototype.setCapbanksystem = function(value) {
+proto.capbankmodule.CapBankStatusProfile.prototype.setCapbanksystem = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -5525,7 +5531,7 @@ proto.capbankmodule.CapBankStatusProfile.prototype.setCapbanksystem = function(v
  * Clears the message field making it undefined.
  * @return {!proto.capbankmodule.CapBankStatusProfile} returns this
  */
-proto.capbankmodule.CapBankStatusProfile.prototype.clearCapbanksystem = function() {
+proto.capbankmodule.CapBankStatusProfile.prototype.clearCapbanksystem = function () {
   return this.setCapbanksystem(undefined);
 };
 
@@ -5534,7 +5540,7 @@ proto.capbankmodule.CapBankStatusProfile.prototype.clearCapbanksystem = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.capbankmodule.CapBankStatusProfile.prototype.hasCapbanksystem = function() {
+proto.capbankmodule.CapBankStatusProfile.prototype.hasCapbanksystem = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 

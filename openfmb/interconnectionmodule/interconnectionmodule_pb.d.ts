@@ -177,41 +177,41 @@ export namespace InterconnectionSchedule {
   }
 }
 
-export class PlannedInterconnectionScheduleProfile extends jspb.Message {
+export class InterconnectionPlannedScheduleProfile extends jspb.Message {
   getControlmessageinfo(): commonmodule_commonmodule_pb.ControlMessageInfo | undefined;
-  setControlmessageinfo(value?: commonmodule_commonmodule_pb.ControlMessageInfo): PlannedInterconnectionScheduleProfile;
+  setControlmessageinfo(value?: commonmodule_commonmodule_pb.ControlMessageInfo): InterconnectionPlannedScheduleProfile;
   hasControlmessageinfo(): boolean;
-  clearControlmessageinfo(): PlannedInterconnectionScheduleProfile;
+  clearControlmessageinfo(): InterconnectionPlannedScheduleProfile;
 
   getRequestercircuitsegmentservice(): commonmodule_commonmodule_pb.ApplicationSystem | undefined;
-  setRequestercircuitsegmentservice(value?: commonmodule_commonmodule_pb.ApplicationSystem): PlannedInterconnectionScheduleProfile;
+  setRequestercircuitsegmentservice(value?: commonmodule_commonmodule_pb.ApplicationSystem): InterconnectionPlannedScheduleProfile;
   hasRequestercircuitsegmentservice(): boolean;
-  clearRequestercircuitsegmentservice(): PlannedInterconnectionScheduleProfile;
+  clearRequestercircuitsegmentservice(): InterconnectionPlannedScheduleProfile;
 
   getInterconnectionschedule(): InterconnectionSchedule | undefined;
-  setInterconnectionschedule(value?: InterconnectionSchedule): PlannedInterconnectionScheduleProfile;
+  setInterconnectionschedule(value?: InterconnectionSchedule): InterconnectionPlannedScheduleProfile;
   hasInterconnectionschedule(): boolean;
-  clearInterconnectionschedule(): PlannedInterconnectionScheduleProfile;
+  clearInterconnectionschedule(): InterconnectionPlannedScheduleProfile;
 
   getTiepoint(): commonmodule_commonmodule_pb.ConductingEquipment | undefined;
-  setTiepoint(value?: commonmodule_commonmodule_pb.ConductingEquipment): PlannedInterconnectionScheduleProfile;
+  setTiepoint(value?: commonmodule_commonmodule_pb.ConductingEquipment): InterconnectionPlannedScheduleProfile;
   hasTiepoint(): boolean;
-  clearTiepoint(): PlannedInterconnectionScheduleProfile;
+  clearTiepoint(): InterconnectionPlannedScheduleProfile;
 
   getRespondercircuitsegmentservice(): commonmodule_commonmodule_pb.ApplicationSystem | undefined;
-  setRespondercircuitsegmentservice(value?: commonmodule_commonmodule_pb.ApplicationSystem): PlannedInterconnectionScheduleProfile;
+  setRespondercircuitsegmentservice(value?: commonmodule_commonmodule_pb.ApplicationSystem): InterconnectionPlannedScheduleProfile;
   hasRespondercircuitsegmentservice(): boolean;
-  clearRespondercircuitsegmentservice(): PlannedInterconnectionScheduleProfile;
+  clearRespondercircuitsegmentservice(): InterconnectionPlannedScheduleProfile;
 
   serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): PlannedInterconnectionScheduleProfile.AsObject;
-  static toObject(includeInstance: boolean, msg: PlannedInterconnectionScheduleProfile): PlannedInterconnectionScheduleProfile.AsObject;
-  static serializeBinaryToWriter(message: PlannedInterconnectionScheduleProfile, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): PlannedInterconnectionScheduleProfile;
-  static deserializeBinaryFromReader(message: PlannedInterconnectionScheduleProfile, reader: jspb.BinaryReader): PlannedInterconnectionScheduleProfile;
+  toObject(includeInstance?: boolean): InterconnectionPlannedScheduleProfile.AsObject;
+  static toObject(includeInstance: boolean, msg: InterconnectionPlannedScheduleProfile): InterconnectionPlannedScheduleProfile.AsObject;
+  static serializeBinaryToWriter(message: InterconnectionPlannedScheduleProfile, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): InterconnectionPlannedScheduleProfile;
+  static deserializeBinaryFromReader(message: InterconnectionPlannedScheduleProfile, reader: jspb.BinaryReader): InterconnectionPlannedScheduleProfile;
 }
 
-export namespace PlannedInterconnectionScheduleProfile {
+export namespace InterconnectionPlannedScheduleProfile {
   export type AsObject = {
     controlmessageinfo?: commonmodule_commonmodule_pb.ControlMessageInfo.AsObject,
     requestercircuitsegmentservice?: commonmodule_commonmodule_pb.ApplicationSystem.AsObject,
@@ -221,41 +221,41 @@ export namespace PlannedInterconnectionScheduleProfile {
   }
 }
 
-export class RequestedInterconnectionScheduleProfile extends jspb.Message {
+export class InterconnectionRequestedScheduleProfile extends jspb.Message {
   getControlmessageinfo(): commonmodule_commonmodule_pb.ControlMessageInfo | undefined;
-  setControlmessageinfo(value?: commonmodule_commonmodule_pb.ControlMessageInfo): RequestedInterconnectionScheduleProfile;
+  setControlmessageinfo(value?: commonmodule_commonmodule_pb.ControlMessageInfo): InterconnectionRequestedScheduleProfile;
   hasControlmessageinfo(): boolean;
-  clearControlmessageinfo(): RequestedInterconnectionScheduleProfile;
+  clearControlmessageinfo(): InterconnectionRequestedScheduleProfile;
 
   getRequestercircuitsegmentservice(): commonmodule_commonmodule_pb.ApplicationSystem | undefined;
-  setRequestercircuitsegmentservice(value?: commonmodule_commonmodule_pb.ApplicationSystem): RequestedInterconnectionScheduleProfile;
+  setRequestercircuitsegmentservice(value?: commonmodule_commonmodule_pb.ApplicationSystem): InterconnectionRequestedScheduleProfile;
   hasRequestercircuitsegmentservice(): boolean;
-  clearRequestercircuitsegmentservice(): RequestedInterconnectionScheduleProfile;
+  clearRequestercircuitsegmentservice(): InterconnectionRequestedScheduleProfile;
 
   getInterconnectionschedule(): InterconnectionSchedule | undefined;
-  setInterconnectionschedule(value?: InterconnectionSchedule): RequestedInterconnectionScheduleProfile;
+  setInterconnectionschedule(value?: InterconnectionSchedule): InterconnectionRequestedScheduleProfile;
   hasInterconnectionschedule(): boolean;
-  clearInterconnectionschedule(): RequestedInterconnectionScheduleProfile;
+  clearInterconnectionschedule(): InterconnectionRequestedScheduleProfile;
 
   getTiepoint(): commonmodule_commonmodule_pb.ConductingEquipment | undefined;
-  setTiepoint(value?: commonmodule_commonmodule_pb.ConductingEquipment): RequestedInterconnectionScheduleProfile;
+  setTiepoint(value?: commonmodule_commonmodule_pb.ConductingEquipment): InterconnectionRequestedScheduleProfile;
   hasTiepoint(): boolean;
-  clearTiepoint(): RequestedInterconnectionScheduleProfile;
+  clearTiepoint(): InterconnectionRequestedScheduleProfile;
 
   getRespondercircuitsegmentservice(): commonmodule_commonmodule_pb.ApplicationSystem | undefined;
-  setRespondercircuitsegmentservice(value?: commonmodule_commonmodule_pb.ApplicationSystem): RequestedInterconnectionScheduleProfile;
+  setRespondercircuitsegmentservice(value?: commonmodule_commonmodule_pb.ApplicationSystem): InterconnectionRequestedScheduleProfile;
   hasRespondercircuitsegmentservice(): boolean;
-  clearRespondercircuitsegmentservice(): RequestedInterconnectionScheduleProfile;
+  clearRespondercircuitsegmentservice(): InterconnectionRequestedScheduleProfile;
 
   serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): RequestedInterconnectionScheduleProfile.AsObject;
-  static toObject(includeInstance: boolean, msg: RequestedInterconnectionScheduleProfile): RequestedInterconnectionScheduleProfile.AsObject;
-  static serializeBinaryToWriter(message: RequestedInterconnectionScheduleProfile, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): RequestedInterconnectionScheduleProfile;
-  static deserializeBinaryFromReader(message: RequestedInterconnectionScheduleProfile, reader: jspb.BinaryReader): RequestedInterconnectionScheduleProfile;
+  toObject(includeInstance?: boolean): InterconnectionRequestedScheduleProfile.AsObject;
+  static toObject(includeInstance: boolean, msg: InterconnectionRequestedScheduleProfile): InterconnectionRequestedScheduleProfile.AsObject;
+  static serializeBinaryToWriter(message: InterconnectionRequestedScheduleProfile, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): InterconnectionRequestedScheduleProfile;
+  static deserializeBinaryFromReader(message: InterconnectionRequestedScheduleProfile, reader: jspb.BinaryReader): InterconnectionRequestedScheduleProfile;
 }
 
-export namespace RequestedInterconnectionScheduleProfile {
+export namespace InterconnectionRequestedScheduleProfile {
   export type AsObject = {
     controlmessageinfo?: commonmodule_commonmodule_pb.ControlMessageInfo.AsObject,
     requestercircuitsegmentservice?: commonmodule_commonmodule_pb.ApplicationSystem.AsObject,

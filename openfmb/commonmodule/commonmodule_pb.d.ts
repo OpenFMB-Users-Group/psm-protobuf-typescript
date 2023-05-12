@@ -726,6 +726,52 @@ export namespace BooleanEventAndStatusGGIO {
   }
 }
 
+export class MessageInfo extends jspb.Message {
+  getIdentifiedobject(): IdentifiedObject | undefined;
+  setIdentifiedobject(value?: IdentifiedObject): MessageInfo;
+  hasIdentifiedobject(): boolean;
+  clearIdentifiedobject(): MessageInfo;
+
+  getMessagetimestamp(): Timestamp | undefined;
+  setMessagetimestamp(value?: Timestamp): MessageInfo;
+  hasMessagetimestamp(): boolean;
+  clearMessagetimestamp(): MessageInfo;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): MessageInfo.AsObject;
+  static toObject(includeInstance: boolean, msg: MessageInfo): MessageInfo.AsObject;
+  static serializeBinaryToWriter(message: MessageInfo, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): MessageInfo;
+  static deserializeBinaryFromReader(message: MessageInfo, reader: jspb.BinaryReader): MessageInfo;
+}
+
+export namespace MessageInfo {
+  export type AsObject = {
+    identifiedobject?: IdentifiedObject.AsObject,
+    messagetimestamp?: Timestamp.AsObject,
+  }
+}
+
+export class CapabilityMessageInfo extends jspb.Message {
+  getMessageinfo(): MessageInfo | undefined;
+  setMessageinfo(value?: MessageInfo): CapabilityMessageInfo;
+  hasMessageinfo(): boolean;
+  clearMessageinfo(): CapabilityMessageInfo;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): CapabilityMessageInfo.AsObject;
+  static toObject(includeInstance: boolean, msg: CapabilityMessageInfo): CapabilityMessageInfo.AsObject;
+  static serializeBinaryToWriter(message: CapabilityMessageInfo, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): CapabilityMessageInfo;
+  static deserializeBinaryFromReader(message: CapabilityMessageInfo, reader: jspb.BinaryReader): CapabilityMessageInfo;
+}
+
+export namespace CapabilityMessageInfo {
+  export type AsObject = {
+    messageinfo?: MessageInfo.AsObject,
+  }
+}
+
 export class CheckConditions extends jspb.Message {
   getInterlockcheck(): google_protobuf_wrappers_pb.BoolValue | undefined;
   setInterlockcheck(value?: google_protobuf_wrappers_pb.BoolValue): CheckConditions;
@@ -749,6 +795,28 @@ export namespace CheckConditions {
   export type AsObject = {
     interlockcheck?: google_protobuf_wrappers_pb.BoolValue.AsObject,
     synchrocheck?: google_protobuf_wrappers_pb.BoolValue.AsObject,
+  }
+}
+
+export class ClearingTime extends jspb.Message {
+  getSeconds(): number;
+  setSeconds(value: number): ClearingTime;
+
+  getNanoseconds(): number;
+  setNanoseconds(value: number): ClearingTime;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ClearingTime.AsObject;
+  static toObject(includeInstance: boolean, msg: ClearingTime): ClearingTime.AsObject;
+  static serializeBinaryToWriter(message: ClearingTime, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ClearingTime;
+  static deserializeBinaryFromReader(message: ClearingTime, reader: jspb.BinaryReader): ClearingTime;
+}
+
+export namespace ClearingTime {
+  export type AsObject = {
+    seconds: number,
+    nanoseconds: number,
   }
 }
 
@@ -1154,32 +1222,6 @@ export namespace ControlISC {
   }
 }
 
-export class MessageInfo extends jspb.Message {
-  getIdentifiedobject(): IdentifiedObject | undefined;
-  setIdentifiedobject(value?: IdentifiedObject): MessageInfo;
-  hasIdentifiedobject(): boolean;
-  clearIdentifiedobject(): MessageInfo;
-
-  getMessagetimestamp(): Timestamp | undefined;
-  setMessagetimestamp(value?: Timestamp): MessageInfo;
-  hasMessagetimestamp(): boolean;
-  clearMessagetimestamp(): MessageInfo;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): MessageInfo.AsObject;
-  static toObject(includeInstance: boolean, msg: MessageInfo): MessageInfo.AsObject;
-  static serializeBinaryToWriter(message: MessageInfo, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): MessageInfo;
-  static deserializeBinaryFromReader(message: MessageInfo, reader: jspb.BinaryReader): MessageInfo;
-}
-
-export namespace MessageInfo {
-  export type AsObject = {
-    identifiedobject?: IdentifiedObject.AsObject,
-    messagetimestamp?: Timestamp.AsObject,
-  }
-}
-
 export class ControlMessageInfo extends jspb.Message {
   getMessageinfo(): MessageInfo | undefined;
   setMessageinfo(value?: MessageInfo): ControlMessageInfo;
@@ -1247,6 +1289,28 @@ export namespace ControlValue {
     identifiedobject?: IdentifiedObject.AsObject,
     modblk?: google_protobuf_wrappers_pb.BoolValue.AsObject,
     reset?: google_protobuf_wrappers_pb.BoolValue.AsObject,
+  }
+}
+
+export class CumulativeTime extends jspb.Message {
+  getSeconds(): number;
+  setSeconds(value: number): CumulativeTime;
+
+  getNanoseconds(): number;
+  setNanoseconds(value: number): CumulativeTime;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): CumulativeTime.AsObject;
+  static toObject(includeInstance: boolean, msg: CumulativeTime): CumulativeTime.AsObject;
+  static serializeBinaryToWriter(message: CumulativeTime, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): CumulativeTime;
+  static deserializeBinaryFromReader(message: CumulativeTime, reader: jspb.BinaryReader): CumulativeTime;
+}
+
+export namespace CumulativeTime {
+  export type AsObject = {
+    seconds: number,
+    nanoseconds: number,
   }
 }
 
@@ -1780,6 +1844,78 @@ export namespace ENS_SwitchingCapabilityKind {
   }
 }
 
+export class OperationDCTE extends jspb.Message {
+  getRnddltmms(): ControlING | undefined;
+  setRnddltmms(value?: ControlING): OperationDCTE;
+  hasRnddltmms(): boolean;
+  clearRnddltmms(): OperationDCTE;
+
+  getRtndltmms(): ControlING | undefined;
+  setRtndltmms(value?: ControlING): OperationDCTE;
+  hasRtndltmms(): boolean;
+  clearRtndltmms(): OperationDCTE;
+
+  getRtnrmptmms(): ControlING | undefined;
+  setRtnrmptmms(value?: ControlING): OperationDCTE;
+  hasRtnrmptmms(): boolean;
+  clearRtnrmptmms(): OperationDCTE;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): OperationDCTE.AsObject;
+  static toObject(includeInstance: boolean, msg: OperationDCTE): OperationDCTE.AsObject;
+  static serializeBinaryToWriter(message: OperationDCTE, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): OperationDCTE;
+  static deserializeBinaryFromReader(message: OperationDCTE, reader: jspb.BinaryReader): OperationDCTE;
+}
+
+export namespace OperationDCTE {
+  export type AsObject = {
+    rnddltmms?: ControlING.AsObject,
+    rtndltmms?: ControlING.AsObject,
+    rtnrmptmms?: ControlING.AsObject,
+  }
+}
+
+export class EnterServiceAPC extends jspb.Message {
+  getEnterserviceparameter(): OperationDCTE | undefined;
+  setEnterserviceparameter(value?: OperationDCTE): EnterServiceAPC;
+  hasEnterserviceparameter(): boolean;
+  clearEnterserviceparameter(): EnterServiceAPC;
+
+  getHzhilim(): number;
+  setHzhilim(value: number): EnterServiceAPC;
+
+  getHzlolim(): number;
+  setHzlolim(value: number): EnterServiceAPC;
+
+  getRtnsrvauto(): boolean;
+  setRtnsrvauto(value: boolean): EnterServiceAPC;
+
+  getVhilim(): number;
+  setVhilim(value: number): EnterServiceAPC;
+
+  getVlolim(): number;
+  setVlolim(value: number): EnterServiceAPC;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): EnterServiceAPC.AsObject;
+  static toObject(includeInstance: boolean, msg: EnterServiceAPC): EnterServiceAPC.AsObject;
+  static serializeBinaryToWriter(message: EnterServiceAPC, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): EnterServiceAPC;
+  static deserializeBinaryFromReader(message: EnterServiceAPC, reader: jspb.BinaryReader): EnterServiceAPC;
+}
+
+export namespace EnterServiceAPC {
+  export type AsObject = {
+    enterserviceparameter?: OperationDCTE.AsObject,
+    hzhilim: number,
+    hzlolim: number,
+    rtnsrvauto: boolean,
+    vhilim: number,
+    vlolim: number,
+  }
+}
+
 export class ESS extends jspb.Message {
   getConductingequipment(): ConductingEquipment | undefined;
   setConductingequipment(value?: ConductingEquipment): ESS;
@@ -1914,6 +2050,114 @@ export namespace ForecastValue {
   }
 }
 
+export class OperationDHFW extends jspb.Message {
+  getModena(): boolean;
+  setModena(value: boolean): OperationDHFW;
+
+  getOpltmmsmax(): ClearingTime | undefined;
+  setOpltmmsmax(value?: ClearingTime): OperationDHFW;
+  hasOpltmmsmax(): boolean;
+  clearOpltmmsmax(): OperationDHFW;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): OperationDHFW.AsObject;
+  static toObject(includeInstance: boolean, msg: OperationDHFW): OperationDHFW.AsObject;
+  static serializeBinaryToWriter(message: OperationDHFW, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): OperationDHFW;
+  static deserializeBinaryFromReader(message: OperationDHFW, reader: jspb.BinaryReader): OperationDHFW;
+}
+
+export namespace OperationDHFW {
+  export type AsObject = {
+    modena: boolean,
+    opltmmsmax?: ClearingTime.AsObject,
+  }
+}
+
+export class OperationDLFW extends jspb.Message {
+  getModena(): boolean;
+  setModena(value: boolean): OperationDLFW;
+
+  getOpltmmsmax(): ClearingTime | undefined;
+  setOpltmmsmax(value?: ClearingTime): OperationDLFW;
+  hasOpltmmsmax(): boolean;
+  clearOpltmmsmax(): OperationDLFW;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): OperationDLFW.AsObject;
+  static toObject(includeInstance: boolean, msg: OperationDLFW): OperationDLFW.AsObject;
+  static serializeBinaryToWriter(message: OperationDLFW, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): OperationDLFW;
+  static deserializeBinaryFromReader(message: OperationDLFW, reader: jspb.BinaryReader): OperationDLFW;
+}
+
+export namespace OperationDLFW {
+  export type AsObject = {
+    modena: boolean,
+    opltmmsmax?: ClearingTime.AsObject,
+  }
+}
+
+export class HzWPoint extends jspb.Message {
+  getDeadbandhzval(): number;
+  setDeadbandhzval(value: number): HzWPoint;
+
+  getSlopeval(): number;
+  setSlopeval(value: number): HzWPoint;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): HzWPoint.AsObject;
+  static toObject(includeInstance: boolean, msg: HzWPoint): HzWPoint.AsObject;
+  static serializeBinaryToWriter(message: HzWPoint, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): HzWPoint;
+  static deserializeBinaryFromReader(message: HzWPoint, reader: jspb.BinaryReader): HzWPoint;
+}
+
+export namespace HzWPoint {
+  export type AsObject = {
+    deadbandhzval: number,
+    slopeval: number,
+  }
+}
+
+export class HzWAPC extends jspb.Message {
+  getOverhzwpt(): HzWPoint | undefined;
+  setOverhzwpt(value?: HzWPoint): HzWAPC;
+  hasOverhzwpt(): boolean;
+  clearOverhzwpt(): HzWAPC;
+
+  getOverhzwparameter(): OperationDHFW | undefined;
+  setOverhzwparameter(value?: OperationDHFW): HzWAPC;
+  hasOverhzwparameter(): boolean;
+  clearOverhzwparameter(): HzWAPC;
+
+  getUnderhzwpt(): HzWPoint | undefined;
+  setUnderhzwpt(value?: HzWPoint): HzWAPC;
+  hasUnderhzwpt(): boolean;
+  clearUnderhzwpt(): HzWAPC;
+
+  getUnderhzwparameter(): OperationDLFW | undefined;
+  setUnderhzwparameter(value?: OperationDLFW): HzWAPC;
+  hasUnderhzwparameter(): boolean;
+  clearUnderhzwparameter(): HzWAPC;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): HzWAPC.AsObject;
+  static toObject(includeInstance: boolean, msg: HzWAPC): HzWAPC.AsObject;
+  static serializeBinaryToWriter(message: HzWAPC, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): HzWAPC;
+  static deserializeBinaryFromReader(message: HzWAPC, reader: jspb.BinaryReader): HzWAPC;
+}
+
+export namespace HzWAPC {
+  export type AsObject = {
+    overhzwpt?: HzWPoint.AsObject,
+    overhzwparameter?: OperationDHFW.AsObject,
+    underhzwpt?: HzWPoint.AsObject,
+    underhzwparameter?: OperationDLFW.AsObject,
+  }
+}
+
 export class StatusINS extends jspb.Message {
   getQ(): Quality | undefined;
   setQ(value?: Quality): StatusINS;
@@ -1973,6 +2217,76 @@ export namespace IntegerEventAndStatusGGIO {
     logicalnode?: LogicalNode.AsObject,
     intin?: StatusINS.AsObject,
     phase?: Optional_PhaseCodeKind.AsObject,
+  }
+}
+
+export class OperationDWMX extends jspb.Message {
+  getModena(): boolean;
+  setModena(value: boolean): OperationDWMX;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): OperationDWMX.AsObject;
+  static toObject(includeInstance: boolean, msg: OperationDWMX): OperationDWMX.AsObject;
+  static serializeBinaryToWriter(message: OperationDWMX, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): OperationDWMX;
+  static deserializeBinaryFromReader(message: OperationDWMX, reader: jspb.BinaryReader): OperationDWMX;
+}
+
+export namespace OperationDWMX {
+  export type AsObject = {
+    modena: boolean,
+  }
+}
+
+export class OperationDWMN extends jspb.Message {
+  getModena(): boolean;
+  setModena(value: boolean): OperationDWMN;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): OperationDWMN.AsObject;
+  static toObject(includeInstance: boolean, msg: OperationDWMN): OperationDWMN.AsObject;
+  static serializeBinaryToWriter(message: OperationDWMN, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): OperationDWMN;
+  static deserializeBinaryFromReader(message: OperationDWMN, reader: jspb.BinaryReader): OperationDWMN;
+}
+
+export namespace OperationDWMN {
+  export type AsObject = {
+    modena: boolean,
+  }
+}
+
+export class LimitWAPC extends jspb.Message {
+  getMaxlimparameter(): OperationDWMX | undefined;
+  setMaxlimparameter(value?: OperationDWMX): LimitWAPC;
+  hasMaxlimparameter(): boolean;
+  clearMaxlimparameter(): LimitWAPC;
+
+  getMinlimparameter(): OperationDWMN | undefined;
+  setMinlimparameter(value?: OperationDWMN): LimitWAPC;
+  hasMinlimparameter(): boolean;
+  clearMinlimparameter(): LimitWAPC;
+
+  getWmaxsptval(): number;
+  setWmaxsptval(value: number): LimitWAPC;
+
+  getWminsptval(): number;
+  setWminsptval(value: number): LimitWAPC;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): LimitWAPC.AsObject;
+  static toObject(includeInstance: boolean, msg: LimitWAPC): LimitWAPC.AsObject;
+  static serializeBinaryToWriter(message: LimitWAPC, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): LimitWAPC;
+  static deserializeBinaryFromReader(message: LimitWAPC, reader: jspb.BinaryReader): LimitWAPC;
+}
+
+export namespace LimitWAPC {
+  export type AsObject = {
+    maxlimparameter?: OperationDWMX.AsObject,
+    minlimparameter?: OperationDWMN.AsObject,
+    wmaxsptval: number,
+    wminsptval: number,
   }
 }
 
@@ -2060,6 +2374,192 @@ export namespace Meter {
   }
 }
 
+export class NameplateValue extends jspb.Message {
+  getIdentifiedobject(): IdentifiedObject | undefined;
+  setIdentifiedobject(value?: IdentifiedObject): NameplateValue;
+  hasIdentifiedobject(): boolean;
+  clearIdentifiedobject(): NameplateValue;
+
+  getModel(): google_protobuf_wrappers_pb.StringValue | undefined;
+  setModel(value?: google_protobuf_wrappers_pb.StringValue): NameplateValue;
+  hasModel(): boolean;
+  clearModel(): NameplateValue;
+
+  getSernum(): google_protobuf_wrappers_pb.StringValue | undefined;
+  setSernum(value?: google_protobuf_wrappers_pb.StringValue): NameplateValue;
+  hasSernum(): boolean;
+  clearSernum(): NameplateValue;
+
+  getSwrev(): google_protobuf_wrappers_pb.StringValue | undefined;
+  setSwrev(value?: google_protobuf_wrappers_pb.StringValue): NameplateValue;
+  hasSwrev(): boolean;
+  clearSwrev(): NameplateValue;
+
+  getVendor(): google_protobuf_wrappers_pb.StringValue | undefined;
+  setVendor(value?: google_protobuf_wrappers_pb.StringValue): NameplateValue;
+  hasVendor(): boolean;
+  clearVendor(): NameplateValue;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): NameplateValue.AsObject;
+  static toObject(includeInstance: boolean, msg: NameplateValue): NameplateValue.AsObject;
+  static serializeBinaryToWriter(message: NameplateValue, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): NameplateValue;
+  static deserializeBinaryFromReader(message: NameplateValue, reader: jspb.BinaryReader): NameplateValue;
+}
+
+export namespace NameplateValue {
+  export type AsObject = {
+    identifiedobject?: IdentifiedObject.AsObject,
+    model?: google_protobuf_wrappers_pb.StringValue.AsObject,
+    sernum?: google_protobuf_wrappers_pb.StringValue.AsObject,
+    swrev?: google_protobuf_wrappers_pb.StringValue.AsObject,
+    vendor?: google_protobuf_wrappers_pb.StringValue.AsObject,
+  }
+}
+
+export class OperationDFPF extends jspb.Message {
+  getModena(): boolean;
+  setModena(value: boolean): OperationDFPF;
+
+  getPfextset(): boolean;
+  setPfextset(value: boolean): OperationDFPF;
+
+  getPfgntgtmxval(): number;
+  setPfgntgtmxval(value: number): OperationDFPF;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): OperationDFPF.AsObject;
+  static toObject(includeInstance: boolean, msg: OperationDFPF): OperationDFPF.AsObject;
+  static serializeBinaryToWriter(message: OperationDFPF, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): OperationDFPF;
+  static deserializeBinaryFromReader(message: OperationDFPF, reader: jspb.BinaryReader): OperationDFPF;
+}
+
+export namespace OperationDFPF {
+  export type AsObject = {
+    modena: boolean,
+    pfextset: boolean,
+    pfgntgtmxval: number,
+  }
+}
+
+export class OperationDVAR extends jspb.Message {
+  getVartgtspt(): number;
+  setVartgtspt(value: number): OperationDVAR;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): OperationDVAR.AsObject;
+  static toObject(includeInstance: boolean, msg: OperationDVAR): OperationDVAR.AsObject;
+  static serializeBinaryToWriter(message: OperationDVAR, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): OperationDVAR;
+  static deserializeBinaryFromReader(message: OperationDVAR, reader: jspb.BinaryReader): OperationDVAR;
+}
+
+export namespace OperationDVAR {
+  export type AsObject = {
+    vartgtspt: number,
+  }
+}
+
+export class OperationDVVR extends jspb.Message {
+  getModena(): boolean;
+  setModena(value: boolean): OperationDVVR;
+
+  getOpltmmsmax(): ClearingTime | undefined;
+  setOpltmmsmax(value?: ClearingTime): OperationDVVR;
+  hasOpltmmsmax(): boolean;
+  clearOpltmmsmax(): OperationDVVR;
+
+  getVref(): number;
+  setVref(value: number): OperationDVVR;
+
+  getVrefadjena(): boolean;
+  setVrefadjena(value: boolean): OperationDVVR;
+
+  getVreftmms(): ControlING | undefined;
+  setVreftmms(value?: ControlING): OperationDVVR;
+  hasVreftmms(): boolean;
+  clearVreftmms(): OperationDVVR;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): OperationDVVR.AsObject;
+  static toObject(includeInstance: boolean, msg: OperationDVVR): OperationDVVR.AsObject;
+  static serializeBinaryToWriter(message: OperationDVVR, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): OperationDVVR;
+  static deserializeBinaryFromReader(message: OperationDVVR, reader: jspb.BinaryReader): OperationDVVR;
+}
+
+export namespace OperationDVVR {
+  export type AsObject = {
+    modena: boolean,
+    opltmmsmax?: ClearingTime.AsObject,
+    vref: number,
+    vrefadjena: boolean,
+    vreftmms?: ControlING.AsObject,
+  }
+}
+
+export class OperationDVWC extends jspb.Message {
+  getModena(): boolean;
+  setModena(value: boolean): OperationDVWC;
+
+  getOpltmmsmax(): ClearingTime | undefined;
+  setOpltmmsmax(value?: ClearingTime): OperationDVWC;
+  hasOpltmmsmax(): boolean;
+  clearOpltmmsmax(): OperationDVWC;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): OperationDVWC.AsObject;
+  static toObject(includeInstance: boolean, msg: OperationDVWC): OperationDVWC.AsObject;
+  static serializeBinaryToWriter(message: OperationDVWC, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): OperationDVWC;
+  static deserializeBinaryFromReader(message: OperationDVWC, reader: jspb.BinaryReader): OperationDVWC;
+}
+
+export namespace OperationDVWC {
+  export type AsObject = {
+    modena: boolean,
+    opltmmsmax?: ClearingTime.AsObject,
+  }
+}
+
+export class OperationDWGC extends jspb.Message {
+  getWspt(): number;
+  setWspt(value: number): OperationDWGC;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): OperationDWGC.AsObject;
+  static toObject(includeInstance: boolean, msg: OperationDWGC): OperationDWGC.AsObject;
+  static serializeBinaryToWriter(message: OperationDWGC, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): OperationDWGC;
+  static deserializeBinaryFromReader(message: OperationDWGC, reader: jspb.BinaryReader): OperationDWGC;
+}
+
+export namespace OperationDWGC {
+  export type AsObject = {
+    wspt: number,
+  }
+}
+
+export class OperationDWVR extends jspb.Message {
+  getModena(): boolean;
+  setModena(value: boolean): OperationDWVR;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): OperationDWVR.AsObject;
+  static toObject(includeInstance: boolean, msg: OperationDWVR): OperationDWVR.AsObject;
+  static serializeBinaryToWriter(message: OperationDWVR, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): OperationDWVR;
+  static deserializeBinaryFromReader(message: OperationDWVR, reader: jspb.BinaryReader): OperationDWVR;
+}
+
+export namespace OperationDWVR {
+  export type AsObject = {
+    modena: boolean,
+  }
+}
+
 export class OptimizationMessageInfo extends jspb.Message {
   getMessageinfo(): MessageInfo | undefined;
   setMessageinfo(value?: MessageInfo): OptimizationMessageInfo;
@@ -2077,6 +2577,30 @@ export class OptimizationMessageInfo extends jspb.Message {
 export namespace OptimizationMessageInfo {
   export type AsObject = {
     messageinfo?: MessageInfo.AsObject,
+  }
+}
+
+export class PFSPC extends jspb.Message {
+  getCtlval(): boolean;
+  setCtlval(value: boolean): PFSPC;
+
+  getPfparameter(): OperationDFPF | undefined;
+  setPfparameter(value?: OperationDFPF): PFSPC;
+  hasPfparameter(): boolean;
+  clearPfparameter(): PFSPC;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): PFSPC.AsObject;
+  static toObject(includeInstance: boolean, msg: PFSPC): PFSPC.AsObject;
+  static serializeBinaryToWriter(message: PFSPC, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): PFSPC;
+  static deserializeBinaryFromReader(message: PFSPC, reader: jspb.BinaryReader): PFSPC;
+}
+
+export namespace PFSPC {
+  export type AsObject = {
+    ctlval: boolean,
+    pfparameter?: OperationDFPF.AsObject,
   }
 }
 
@@ -2732,6 +3256,11 @@ export class WYE extends jspb.Message {
   hasPhsc(): boolean;
   clearPhsc(): WYE;
 
+  getRes(): CMV | undefined;
+  setRes(value?: CMV): WYE;
+  hasRes(): boolean;
+  clearRes(): WYE;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): WYE.AsObject;
   static toObject(includeInstance: boolean, msg: WYE): WYE.AsObject;
@@ -2747,6 +3276,7 @@ export namespace WYE {
     phsa?: CMV.AsObject,
     phsb?: CMV.AsObject,
     phsc?: CMV.AsObject,
+    res?: CMV.AsObject,
   }
 }
 
@@ -2827,6 +3357,246 @@ export namespace ReadingMMXU {
     va?: WYE.AsObject,
     pb_var?: WYE.AsObject,
     w?: WYE.AsObject,
+  }
+}
+
+export class SourceCapabilityConfiguration extends jspb.Message {
+  getLogicalnode(): LogicalNode | undefined;
+  setLogicalnode(value?: LogicalNode): SourceCapabilityConfiguration;
+  hasLogicalnode(): boolean;
+  clearLogicalnode(): SourceCapabilityConfiguration;
+
+  getAmax(): ASG | undefined;
+  setAmax(value?: ASG): SourceCapabilityConfiguration;
+  hasAmax(): boolean;
+  clearAmax(): SourceCapabilityConfiguration;
+
+  getVamax(): ASG | undefined;
+  setVamax(value?: ASG): SourceCapabilityConfiguration;
+  hasVamax(): boolean;
+  clearVamax(): SourceCapabilityConfiguration;
+
+  getVarmaxabs(): ASG | undefined;
+  setVarmaxabs(value?: ASG): SourceCapabilityConfiguration;
+  hasVarmaxabs(): boolean;
+  clearVarmaxabs(): SourceCapabilityConfiguration;
+
+  getVarmaxinj(): ASG | undefined;
+  setVarmaxinj(value?: ASG): SourceCapabilityConfiguration;
+  hasVarmaxinj(): boolean;
+  clearVarmaxinj(): SourceCapabilityConfiguration;
+
+  getVmax(): ASG | undefined;
+  setVmax(value?: ASG): SourceCapabilityConfiguration;
+  hasVmax(): boolean;
+  clearVmax(): SourceCapabilityConfiguration;
+
+  getVmin(): ASG | undefined;
+  setVmin(value?: ASG): SourceCapabilityConfiguration;
+  hasVmin(): boolean;
+  clearVmin(): SourceCapabilityConfiguration;
+
+  getVnom(): ASG | undefined;
+  setVnom(value?: ASG): SourceCapabilityConfiguration;
+  hasVnom(): boolean;
+  clearVnom(): SourceCapabilityConfiguration;
+
+  getWmax(): ASG | undefined;
+  setWmax(value?: ASG): SourceCapabilityConfiguration;
+  hasWmax(): boolean;
+  clearWmax(): SourceCapabilityConfiguration;
+
+  getWovrext(): ASG | undefined;
+  setWovrext(value?: ASG): SourceCapabilityConfiguration;
+  hasWovrext(): boolean;
+  clearWovrext(): SourceCapabilityConfiguration;
+
+  getWovrextpf(): ASG | undefined;
+  setWovrextpf(value?: ASG): SourceCapabilityConfiguration;
+  hasWovrextpf(): boolean;
+  clearWovrextpf(): SourceCapabilityConfiguration;
+
+  getWundext(): ASG | undefined;
+  setWundext(value?: ASG): SourceCapabilityConfiguration;
+  hasWundext(): boolean;
+  clearWundext(): SourceCapabilityConfiguration;
+
+  getWundextpf(): ASG | undefined;
+  setWundextpf(value?: ASG): SourceCapabilityConfiguration;
+  hasWundextpf(): boolean;
+  clearWundextpf(): SourceCapabilityConfiguration;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): SourceCapabilityConfiguration.AsObject;
+  static toObject(includeInstance: boolean, msg: SourceCapabilityConfiguration): SourceCapabilityConfiguration.AsObject;
+  static serializeBinaryToWriter(message: SourceCapabilityConfiguration, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): SourceCapabilityConfiguration;
+  static deserializeBinaryFromReader(message: SourceCapabilityConfiguration, reader: jspb.BinaryReader): SourceCapabilityConfiguration;
+}
+
+export namespace SourceCapabilityConfiguration {
+  export type AsObject = {
+    logicalnode?: LogicalNode.AsObject,
+    amax?: ASG.AsObject,
+    vamax?: ASG.AsObject,
+    varmaxabs?: ASG.AsObject,
+    varmaxinj?: ASG.AsObject,
+    vmax?: ASG.AsObject,
+    vmin?: ASG.AsObject,
+    vnom?: ASG.AsObject,
+    wmax?: ASG.AsObject,
+    wovrext?: ASG.AsObject,
+    wovrextpf?: ASG.AsObject,
+    wundext?: ASG.AsObject,
+    wundextpf?: ASG.AsObject,
+  }
+}
+
+export class Optional_NorOpCatKind extends jspb.Message {
+  getValue(): NorOpCatKind;
+  setValue(value: NorOpCatKind): Optional_NorOpCatKind;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): Optional_NorOpCatKind.AsObject;
+  static toObject(includeInstance: boolean, msg: Optional_NorOpCatKind): Optional_NorOpCatKind.AsObject;
+  static serializeBinaryToWriter(message: Optional_NorOpCatKind, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): Optional_NorOpCatKind;
+  static deserializeBinaryFromReader(message: Optional_NorOpCatKind, reader: jspb.BinaryReader): Optional_NorOpCatKind;
+}
+
+export namespace Optional_NorOpCatKind {
+  export type AsObject = {
+    value: NorOpCatKind,
+  }
+}
+
+export class Optional_AbnOpCatKind extends jspb.Message {
+  getValue(): AbnOpCatKind;
+  setValue(value: AbnOpCatKind): Optional_AbnOpCatKind;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): Optional_AbnOpCatKind.AsObject;
+  static toObject(includeInstance: boolean, msg: Optional_AbnOpCatKind): Optional_AbnOpCatKind.AsObject;
+  static serializeBinaryToWriter(message: Optional_AbnOpCatKind, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): Optional_AbnOpCatKind;
+  static deserializeBinaryFromReader(message: Optional_AbnOpCatKind, reader: jspb.BinaryReader): Optional_AbnOpCatKind;
+}
+
+export namespace Optional_AbnOpCatKind {
+  export type AsObject = {
+    value: AbnOpCatKind,
+  }
+}
+
+export class SourceCapabilityRatings extends jspb.Message {
+  getLogicalnode(): LogicalNode | undefined;
+  setLogicalnode(value?: LogicalNode): SourceCapabilityRatings;
+  hasLogicalnode(): boolean;
+  clearLogicalnode(): SourceCapabilityRatings;
+
+  getAbnopcatrtg(): AbnOpCatKind;
+  setAbnopcatrtg(value: AbnOpCatKind): SourceCapabilityRatings;
+
+  getAmaxrtg(): ASG | undefined;
+  setAmaxrtg(value?: ASG): SourceCapabilityRatings;
+  hasAmaxrtg(): boolean;
+  clearAmaxrtg(): SourceCapabilityRatings;
+
+  getFreqnomrtg(): ASG | undefined;
+  setFreqnomrtg(value?: ASG): SourceCapabilityRatings;
+  hasFreqnomrtg(): boolean;
+  clearFreqnomrtg(): SourceCapabilityRatings;
+
+  getNoropcatrtg(): NorOpCatKind;
+  setNoropcatrtg(value: NorOpCatKind): SourceCapabilityRatings;
+
+  getReactsusceptrtg(): ASG | undefined;
+  setReactsusceptrtg(value?: ASG): SourceCapabilityRatings;
+  hasReactsusceptrtg(): boolean;
+  clearReactsusceptrtg(): SourceCapabilityRatings;
+
+  getVamaxrtg(): ASG | undefined;
+  setVamaxrtg(value?: ASG): SourceCapabilityRatings;
+  hasVamaxrtg(): boolean;
+  clearVamaxrtg(): SourceCapabilityRatings;
+
+  getVarmaxabsrtg(): ASG | undefined;
+  setVarmaxabsrtg(value?: ASG): SourceCapabilityRatings;
+  hasVarmaxabsrtg(): boolean;
+  clearVarmaxabsrtg(): SourceCapabilityRatings;
+
+  getVarmaxinjrtg(): ASG | undefined;
+  setVarmaxinjrtg(value?: ASG): SourceCapabilityRatings;
+  hasVarmaxinjrtg(): boolean;
+  clearVarmaxinjrtg(): SourceCapabilityRatings;
+
+  getVmaxrtg(): ASG | undefined;
+  setVmaxrtg(value?: ASG): SourceCapabilityRatings;
+  hasVmaxrtg(): boolean;
+  clearVmaxrtg(): SourceCapabilityRatings;
+
+  getVminrtg(): ASG | undefined;
+  setVminrtg(value?: ASG): SourceCapabilityRatings;
+  hasVminrtg(): boolean;
+  clearVminrtg(): SourceCapabilityRatings;
+
+  getVnomrtg(): ASG | undefined;
+  setVnomrtg(value?: ASG): SourceCapabilityRatings;
+  hasVnomrtg(): boolean;
+  clearVnomrtg(): SourceCapabilityRatings;
+
+  getWmaxrtg(): ASG | undefined;
+  setWmaxrtg(value?: ASG): SourceCapabilityRatings;
+  hasWmaxrtg(): boolean;
+  clearWmaxrtg(): SourceCapabilityRatings;
+
+  getWovrextrtg(): ASG | undefined;
+  setWovrextrtg(value?: ASG): SourceCapabilityRatings;
+  hasWovrextrtg(): boolean;
+  clearWovrextrtg(): SourceCapabilityRatings;
+
+  getWovrextrtgpf(): ASG | undefined;
+  setWovrextrtgpf(value?: ASG): SourceCapabilityRatings;
+  hasWovrextrtgpf(): boolean;
+  clearWovrextrtgpf(): SourceCapabilityRatings;
+
+  getWundextrtg(): ASG | undefined;
+  setWundextrtg(value?: ASG): SourceCapabilityRatings;
+  hasWundextrtg(): boolean;
+  clearWundextrtg(): SourceCapabilityRatings;
+
+  getWundextrtgpf(): ASG | undefined;
+  setWundextrtgpf(value?: ASG): SourceCapabilityRatings;
+  hasWundextrtgpf(): boolean;
+  clearWundextrtgpf(): SourceCapabilityRatings;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): SourceCapabilityRatings.AsObject;
+  static toObject(includeInstance: boolean, msg: SourceCapabilityRatings): SourceCapabilityRatings.AsObject;
+  static serializeBinaryToWriter(message: SourceCapabilityRatings, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): SourceCapabilityRatings;
+  static deserializeBinaryFromReader(message: SourceCapabilityRatings, reader: jspb.BinaryReader): SourceCapabilityRatings;
+}
+
+export namespace SourceCapabilityRatings {
+  export type AsObject = {
+    logicalnode?: LogicalNode.AsObject,
+    abnopcatrtg: AbnOpCatKind,
+    amaxrtg?: ASG.AsObject,
+    freqnomrtg?: ASG.AsObject,
+    noropcatrtg: NorOpCatKind,
+    reactsusceptrtg?: ASG.AsObject,
+    vamaxrtg?: ASG.AsObject,
+    varmaxabsrtg?: ASG.AsObject,
+    varmaxinjrtg?: ASG.AsObject,
+    vmaxrtg?: ASG.AsObject,
+    vminrtg?: ASG.AsObject,
+    vnomrtg?: ASG.AsObject,
+    wmaxrtg?: ASG.AsObject,
+    wovrextrtg?: ASG.AsObject,
+    wovrextrtgpf?: ASG.AsObject,
+    wundextrtg?: ASG.AsObject,
+    wundextrtgpf?: ASG.AsObject,
   }
 }
 
@@ -3100,6 +3870,226 @@ export namespace SwitchCSG {
   }
 }
 
+export class TmHzPoint extends jspb.Message {
+  getHzval(): number;
+  setHzval(value: number): TmHzPoint;
+
+  getTmval(): ClearingTime | undefined;
+  setTmval(value?: ClearingTime): TmHzPoint;
+  hasTmval(): boolean;
+  clearTmval(): TmHzPoint;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): TmHzPoint.AsObject;
+  static toObject(includeInstance: boolean, msg: TmHzPoint): TmHzPoint.AsObject;
+  static serializeBinaryToWriter(message: TmHzPoint, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): TmHzPoint;
+  static deserializeBinaryFromReader(message: TmHzPoint, reader: jspb.BinaryReader): TmHzPoint;
+}
+
+export namespace TmHzPoint {
+  export type AsObject = {
+    hzval: number,
+    tmval?: ClearingTime.AsObject,
+  }
+}
+
+export class TmHzCSG extends jspb.Message {
+  getOvercrvptsList(): Array<TmHzPoint>;
+  setOvercrvptsList(value: Array<TmHzPoint>): TmHzCSG;
+  clearOvercrvptsList(): TmHzCSG;
+  addOvercrvpts(value?: TmHzPoint, index?: number): TmHzPoint;
+
+  getUndercrvptsList(): Array<TmHzPoint>;
+  setUndercrvptsList(value: Array<TmHzPoint>): TmHzCSG;
+  clearUndercrvptsList(): TmHzCSG;
+  addUndercrvpts(value?: TmHzPoint, index?: number): TmHzPoint;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): TmHzCSG.AsObject;
+  static toObject(includeInstance: boolean, msg: TmHzCSG): TmHzCSG.AsObject;
+  static serializeBinaryToWriter(message: TmHzCSG, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): TmHzCSG;
+  static deserializeBinaryFromReader(message: TmHzCSG, reader: jspb.BinaryReader): TmHzCSG;
+}
+
+export namespace TmHzCSG {
+  export type AsObject = {
+    overcrvptsList: Array<TmHzPoint.AsObject>,
+    undercrvptsList: Array<TmHzPoint.AsObject>,
+  }
+}
+
+export class TmVoltPoint extends jspb.Message {
+  getTmval(): ClearingTime | undefined;
+  setTmval(value?: ClearingTime): TmVoltPoint;
+  hasTmval(): boolean;
+  clearTmval(): TmVoltPoint;
+
+  getVoltval(): number;
+  setVoltval(value: number): TmVoltPoint;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): TmVoltPoint.AsObject;
+  static toObject(includeInstance: boolean, msg: TmVoltPoint): TmVoltPoint.AsObject;
+  static serializeBinaryToWriter(message: TmVoltPoint, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): TmVoltPoint;
+  static deserializeBinaryFromReader(message: TmVoltPoint, reader: jspb.BinaryReader): TmVoltPoint;
+}
+
+export namespace TmVoltPoint {
+  export type AsObject = {
+    tmval?: ClearingTime.AsObject,
+    voltval: number,
+  }
+}
+
+export class TmVoltCSG extends jspb.Message {
+  getOvercrvptsList(): Array<TmVoltPoint>;
+  setOvercrvptsList(value: Array<TmVoltPoint>): TmVoltCSG;
+  clearOvercrvptsList(): TmVoltCSG;
+  addOvercrvpts(value?: TmVoltPoint, index?: number): TmVoltPoint;
+
+  getUndercrvptsList(): Array<TmVoltPoint>;
+  setUndercrvptsList(value: Array<TmVoltPoint>): TmVoltCSG;
+  clearUndercrvptsList(): TmVoltCSG;
+  addUndercrvpts(value?: TmVoltPoint, index?: number): TmVoltPoint;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): TmVoltCSG.AsObject;
+  static toObject(includeInstance: boolean, msg: TmVoltCSG): TmVoltCSG.AsObject;
+  static serializeBinaryToWriter(message: TmVoltCSG, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): TmVoltCSG;
+  static deserializeBinaryFromReader(message: TmVoltCSG, reader: jspb.BinaryReader): TmVoltCSG;
+}
+
+export namespace TmVoltCSG {
+  export type AsObject = {
+    overcrvptsList: Array<TmVoltPoint.AsObject>,
+    undercrvptsList: Array<TmVoltPoint.AsObject>,
+  }
+}
+
+export class VarSPC extends jspb.Message {
+  getModena(): boolean;
+  setModena(value: boolean): VarSPC;
+
+  getVarparameter(): OperationDVAR | undefined;
+  setVarparameter(value?: OperationDVAR): VarSPC;
+  hasVarparameter(): boolean;
+  clearVarparameter(): VarSPC;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): VarSPC.AsObject;
+  static toObject(includeInstance: boolean, msg: VarSPC): VarSPC.AsObject;
+  static serializeBinaryToWriter(message: VarSPC, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): VarSPC;
+  static deserializeBinaryFromReader(message: VarSPC, reader: jspb.BinaryReader): VarSPC;
+}
+
+export namespace VarSPC {
+  export type AsObject = {
+    modena: boolean,
+    varparameter?: OperationDVAR.AsObject,
+  }
+}
+
+export class VoltVarPoint extends jspb.Message {
+  getVarval(): number;
+  setVarval(value: number): VoltVarPoint;
+
+  getVoltval(): number;
+  setVoltval(value: number): VoltVarPoint;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): VoltVarPoint.AsObject;
+  static toObject(includeInstance: boolean, msg: VoltVarPoint): VoltVarPoint.AsObject;
+  static serializeBinaryToWriter(message: VoltVarPoint, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): VoltVarPoint;
+  static deserializeBinaryFromReader(message: VoltVarPoint, reader: jspb.BinaryReader): VoltVarPoint;
+}
+
+export namespace VoltVarPoint {
+  export type AsObject = {
+    varval: number,
+    voltval: number,
+  }
+}
+
+export class VoltVarCSG extends jspb.Message {
+  getCrvptsList(): Array<VoltVarPoint>;
+  setCrvptsList(value: Array<VoltVarPoint>): VoltVarCSG;
+  clearCrvptsList(): VoltVarCSG;
+  addCrvpts(value?: VoltVarPoint, index?: number): VoltVarPoint;
+
+  getVvarparameter(): OperationDVVR | undefined;
+  setVvarparameter(value?: OperationDVVR): VoltVarCSG;
+  hasVvarparameter(): boolean;
+  clearVvarparameter(): VoltVarCSG;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): VoltVarCSG.AsObject;
+  static toObject(includeInstance: boolean, msg: VoltVarCSG): VoltVarCSG.AsObject;
+  static serializeBinaryToWriter(message: VoltVarCSG, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): VoltVarCSG;
+  static deserializeBinaryFromReader(message: VoltVarCSG, reader: jspb.BinaryReader): VoltVarCSG;
+}
+
+export namespace VoltVarCSG {
+  export type AsObject = {
+    crvptsList: Array<VoltVarPoint.AsObject>,
+    vvarparameter?: OperationDVVR.AsObject,
+  }
+}
+
+export class VoltWPoint extends jspb.Message {
+  getVoltval(): number;
+  setVoltval(value: number): VoltWPoint;
+
+  getWval(): number;
+  setWval(value: number): VoltWPoint;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): VoltWPoint.AsObject;
+  static toObject(includeInstance: boolean, msg: VoltWPoint): VoltWPoint.AsObject;
+  static serializeBinaryToWriter(message: VoltWPoint, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): VoltWPoint;
+  static deserializeBinaryFromReader(message: VoltWPoint, reader: jspb.BinaryReader): VoltWPoint;
+}
+
+export namespace VoltWPoint {
+  export type AsObject = {
+    voltval: number,
+    wval: number,
+  }
+}
+
+export class VoltWCSG extends jspb.Message {
+  getCrvptsList(): Array<VoltWPoint>;
+  setCrvptsList(value: Array<VoltWPoint>): VoltWCSG;
+  clearCrvptsList(): VoltWCSG;
+  addCrvpts(value?: VoltWPoint, index?: number): VoltWPoint;
+
+  getVoltwparameter(): OperationDVWC | undefined;
+  setVoltwparameter(value?: OperationDVWC): VoltWCSG;
+  hasVoltwparameter(): boolean;
+  clearVoltwparameter(): VoltWCSG;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): VoltWCSG.AsObject;
+  static toObject(includeInstance: boolean, msg: VoltWCSG): VoltWCSG.AsObject;
+  static serializeBinaryToWriter(message: VoltWCSG, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): VoltWCSG;
+  static deserializeBinaryFromReader(message: VoltWCSG, reader: jspb.BinaryReader): VoltWCSG;
+}
+
+export namespace VoltWCSG {
+  export type AsObject = {
+    crvptsList: Array<VoltWPoint.AsObject>,
+    voltwparameter?: OperationDVWC.AsObject,
+  }
+}
+
 export class VSC extends jspb.Message {
   getCtlval(): string;
   setCtlval(value: string): VSC;
@@ -3115,6 +4105,96 @@ export class VSC extends jspb.Message {
 export namespace VSC {
   export type AsObject = {
     ctlval: string,
+  }
+}
+
+export class WSPC extends jspb.Message {
+  getModena(): boolean;
+  setModena(value: boolean): WSPC;
+
+  getWparameter(): OperationDWGC | undefined;
+  setWparameter(value?: OperationDWGC): WSPC;
+  hasWparameter(): boolean;
+  clearWparameter(): WSPC;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): WSPC.AsObject;
+  static toObject(includeInstance: boolean, msg: WSPC): WSPC.AsObject;
+  static serializeBinaryToWriter(message: WSPC, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): WSPC;
+  static deserializeBinaryFromReader(message: WSPC, reader: jspb.BinaryReader): WSPC;
+}
+
+export namespace WSPC {
+  export type AsObject = {
+    modena: boolean,
+    wparameter?: OperationDWGC.AsObject,
+  }
+}
+
+export class WVarPoint extends jspb.Message {
+  getVarval(): number;
+  setVarval(value: number): WVarPoint;
+
+  getWval(): number;
+  setWval(value: number): WVarPoint;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): WVarPoint.AsObject;
+  static toObject(includeInstance: boolean, msg: WVarPoint): WVarPoint.AsObject;
+  static serializeBinaryToWriter(message: WVarPoint, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): WVarPoint;
+  static deserializeBinaryFromReader(message: WVarPoint, reader: jspb.BinaryReader): WVarPoint;
+}
+
+export namespace WVarPoint {
+  export type AsObject = {
+    varval: number,
+    wval: number,
+  }
+}
+
+export class WVarCSG extends jspb.Message {
+  getCrvptsList(): Array<WVarPoint>;
+  setCrvptsList(value: Array<WVarPoint>): WVarCSG;
+  clearCrvptsList(): WVarCSG;
+  addCrvpts(value?: WVarPoint, index?: number): WVarPoint;
+
+  getWvarparameter(): OperationDWVR | undefined;
+  setWvarparameter(value?: OperationDWVR): WVarCSG;
+  hasWvarparameter(): boolean;
+  clearWvarparameter(): WVarCSG;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): WVarCSG.AsObject;
+  static toObject(includeInstance: boolean, msg: WVarCSG): WVarCSG.AsObject;
+  static serializeBinaryToWriter(message: WVarCSG, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): WVarCSG;
+  static deserializeBinaryFromReader(message: WVarCSG, reader: jspb.BinaryReader): WVarCSG;
+}
+
+export namespace WVarCSG {
+  export type AsObject = {
+    crvptsList: Array<WVarPoint.AsObject>,
+    wvarparameter?: OperationDWVR.AsObject,
+  }
+}
+
+export class Optional_AlrmKind extends jspb.Message {
+  getValue(): AlrmKind;
+  setValue(value: AlrmKind): Optional_AlrmKind;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): Optional_AlrmKind.AsObject;
+  static toObject(includeInstance: boolean, msg: Optional_AlrmKind): Optional_AlrmKind.AsObject;
+  static serializeBinaryToWriter(message: Optional_AlrmKind, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): Optional_AlrmKind;
+  static deserializeBinaryFromReader(message: Optional_AlrmKind, reader: jspb.BinaryReader): Optional_AlrmKind;
+}
+
+export namespace Optional_AlrmKind {
+  export type AsObject = {
+    value: AlrmKind,
   }
 }
 
@@ -3151,6 +4231,42 @@ export class Optional_DirectionModeKind extends jspb.Message {
 export namespace Optional_DirectionModeKind {
   export type AsObject = {
     value: DirectionModeKind,
+  }
+}
+
+export class Optional_GridConnectionStateKind extends jspb.Message {
+  getValue(): GridConnectionStateKind;
+  setValue(value: GridConnectionStateKind): Optional_GridConnectionStateKind;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): Optional_GridConnectionStateKind.AsObject;
+  static toObject(includeInstance: boolean, msg: Optional_GridConnectionStateKind): Optional_GridConnectionStateKind.AsObject;
+  static serializeBinaryToWriter(message: Optional_GridConnectionStateKind, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): Optional_GridConnectionStateKind;
+  static deserializeBinaryFromReader(message: Optional_GridConnectionStateKind, reader: jspb.BinaryReader): Optional_GridConnectionStateKind;
+}
+
+export namespace Optional_GridConnectionStateKind {
+  export type AsObject = {
+    value: GridConnectionStateKind,
+  }
+}
+
+export class Optional_OperatingStateKind extends jspb.Message {
+  getValue(): OperatingStateKind;
+  setValue(value: OperatingStateKind): Optional_OperatingStateKind;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): Optional_OperatingStateKind.AsObject;
+  static toObject(includeInstance: boolean, msg: Optional_OperatingStateKind): Optional_OperatingStateKind.AsObject;
+  static serializeBinaryToWriter(message: Optional_OperatingStateKind, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): Optional_OperatingStateKind;
+  static deserializeBinaryFromReader(message: Optional_OperatingStateKind, reader: jspb.BinaryReader): Optional_OperatingStateKind;
+}
+
+export namespace Optional_OperatingStateKind {
+  export type AsObject = {
+    value: OperatingStateKind,
   }
 }
 
@@ -3226,20 +4342,20 @@ export namespace Optional_VoltLimitModeKind {
   }
 }
 
-export enum FaultDirectionKind { 
+export enum FaultDirectionKind {
   FAULTDIRECTIONKIND_UNDEFINED = 0,
   FAULTDIRECTIONKIND_UNKNOWN = 1,
   FAULTDIRECTIONKIND_FORWARD = 2,
   FAULTDIRECTIONKIND_BACKWARD = 3,
   FAULTDIRECTIONKIND_BOTH = 4,
 }
-export enum PhaseFaultDirectionKind { 
+export enum PhaseFaultDirectionKind {
   PHASEFAULTDIRECTIONKIND_UNDEFINED = 0,
   PHASEFAULTDIRECTIONKIND_UNKNOWN = 1,
   PHASEFAULTDIRECTIONKIND_FORWARD = 2,
   PHASEFAULTDIRECTIONKIND_BACKWARD = 3,
 }
-export enum UnitSymbolKind { 
+export enum UnitSymbolKind {
   UNITSYMBOLKIND_NONE = 0,
   UNITSYMBOLKIND_METER = 2,
   UNITSYMBOLKIND_GRAM = 3,
@@ -3276,7 +4392,7 @@ export enum UnitSymbolKind {
   UNITSYMBOLKIND_DEGF = 279,
   UNITSYMBOLKIND_MPH = 500,
 }
-export enum UnitMultiplierKind { 
+export enum UnitMultiplierKind {
   UNITMULTIPLIERKIND_UNDEFINED = 0,
   UNITMULTIPLIERKIND_NONE = 1,
   UNITMULTIPLIERKIND_OTHER = 2,
@@ -3291,7 +4407,7 @@ export enum UnitMultiplierKind {
   UNITMULTIPLIERKIND_PICO = 11,
   UNITMULTIPLIERKIND_TERA = 12,
 }
-export enum PhaseCodeKind { 
+export enum PhaseCodeKind {
   PHASECODEKIND_NONE = 0,
   PHASECODEKIND_OTHER = 1,
   PHASECODEKIND_N = 16,
@@ -3316,19 +4432,19 @@ export enum PhaseCodeKind {
   PHASECODEKIND_S12 = 768,
   PHASECODEKIND_S12N = 769,
 }
-export enum ValidityKind { 
+export enum ValidityKind {
   VALIDITYKIND_UNDEFINED = 0,
   VALIDITYKIND_GOOD = 1,
   VALIDITYKIND_INVALID = 2,
   VALIDITYKIND_RESERVED = 3,
   VALIDITYKIND_QUESTIONABLE = 4,
 }
-export enum SourceKind { 
+export enum SourceKind {
   SOURCEKIND_UNDEFINED = 0,
   SOURCEKIND_PROCESS = 1,
   SOURCEKIND_SUBSTITUTED = 2,
 }
-export enum TimeAccuracyKind { 
+export enum TimeAccuracyKind {
   TIMEACCURACYKIND_UNDEFINED = 0,
   TIMEACCURACYKIND_T0 = 7,
   TIMEACCURACYKIND_T1 = 10,
@@ -3338,7 +4454,7 @@ export enum TimeAccuracyKind {
   TIMEACCURACYKIND_T5 = 20,
   TIMEACCURACYKIND_UNSPECIFIED = 31,
 }
-export enum ScheduleParameterKind { 
+export enum ScheduleParameterKind {
   SCHEDULEPARAMETERKIND_UNDEFINED = 0,
   SCHEDULEPARAMETERKIND_NONE = 1,
   SCHEDULEPARAMETERKIND_OTHER = 2,
@@ -3385,13 +4501,13 @@ export enum ScheduleParameterKind {
   SCHEDULEPARAMETERKIND_W_PHSB_MAG = 43,
   SCHEDULEPARAMETERKIND_W_PHSC_MAG = 44,
 }
-export enum CalcMethodKind { 
+export enum CalcMethodKind {
   CALCMETHODKIND_UNDEFINED = 0,
   CALCMETHODKIND_P_CLASS = 11,
   CALCMETHODKIND_M_CLASS = 12,
   CALCMETHODKIND_DIFF = 13,
 }
-export enum GridConnectModeKind { 
+export enum GridConnectModeKind {
   GRIDCONNECTMODEKIND_UNDEFINED = 0,
   GRIDCONNECTMODEKIND_CSI = 1,
   GRIDCONNECTMODEKIND_VC_VSI = 2,
@@ -3402,12 +4518,12 @@ export enum GridConnectModeKind {
   GRIDCONNECTMODEKIND_VSI_VF = 2001,
   GRIDCONNECTMODEKIND_VSI_ISO = 2002,
 }
-export enum PFSignKind { 
+export enum PFSignKind {
   PFSIGNKIND_UNDEFINED = 0,
   PFSIGNKIND_IEC = 1,
   PFSIGNKIND_EEI = 2,
 }
-export enum BehaviourModeKind { 
+export enum BehaviourModeKind {
   BEHAVIOURMODEKIND_UNDEFINED = 0,
   BEHAVIOURMODEKIND_ON = 1,
   BEHAVIOURMODEKIND_BLOCKED = 2,
@@ -3415,7 +4531,7 @@ export enum BehaviourModeKind {
   BEHAVIOURMODEKIND_TEST_BLOCKED = 4,
   BEHAVIOURMODEKIND_OFF = 5,
 }
-export enum DERGeneratorStateKind { 
+export enum DERGeneratorStateKind {
   DERGENERATORSTATEKIND_UNDEFINED = 0,
   DERGENERATORSTATEKIND_NOT_OPERATING = 1,
   DERGENERATORSTATEKIND_OPERATING = 2,
@@ -3428,48 +4544,78 @@ export enum DERGeneratorStateKind {
   DERGENERATORSTATEKIND_NOT_APPLICABLE_UNKNOWN = 98,
   DERGENERATORSTATEKIND_OTHER = 99,
 }
-export enum DynamicTestKind { 
+export enum DynamicTestKind {
   DYNAMICTESTKIND_UNDEFINED = 0,
   DYNAMICTESTKIND_NONE = 1,
   DYNAMICTESTKIND_TESTING = 2,
   DYNAMICTESTKIND_OPERATING = 3,
   DYNAMICTESTKIND_FAILED = 4,
 }
-export enum HealthKind { 
+export enum HealthKind {
   HEALTHKIND_UNDEFINED = 0,
   HEALTHKIND_NONE = 1,
   HEALTHKIND_OK = 2,
   HEALTHKIND_WARNING = 3,
   HEALTHKIND_ALARM = 4,
 }
-export enum SwitchingCapabilityKind { 
+export enum SwitchingCapabilityKind {
   SWITCHINGCAPABILITYKIND_UNDEFINED = 0,
   SWITCHINGCAPABILITYKIND_NONE = 1,
   SWITCHINGCAPABILITYKIND_OPEN = 2,
   SWITCHINGCAPABILITYKIND_CLOSE = 3,
   SWITCHINGCAPABILITYKIND_OPEN_AND_CLOSE = 4,
 }
-export enum DbPosKind { 
+export enum DbPosKind {
   DBPOSKIND_UNDEFINED = 0,
   DBPOSKIND_TRANSIENT = 1,
   DBPOSKIND_CLOSED = 2,
   DBPOSKIND_OPEN = 3,
   DBPOSKIND_INVALID = 4,
 }
-export enum RecloseActionKind { 
+export enum RecloseActionKind {
   RECLOSEACTIONKIND_UNDEFINED = 0,
   RECLOSEACTIONKIND_IDLE = 1,
   RECLOSEACTIONKIND_CYCLING = 2,
   RECLOSEACTIONKIND_LOCKOUT = 3,
 }
-export enum ControlModeKind { 
+export enum NorOpCatKind {
+  NOROPCATKIND_UNDEFINED = 0,
+  NOROPCATKIND_A = 1,
+  NOROPCATKIND_B = 2,
+}
+export enum AbnOpCatKind {
+  ABNOPCATKIND_UNDEFINED = 0,
+  ABNOPCATKIND_I = 1,
+  ABNOPCATKIND_II = 2,
+  ABNOPCATKIND_III = 3,
+}
+export enum AlrmKind {
+  ALRMKIND_GROUND_FAULT = 0,
+  ALRMKIND_DC_OVER_VOLTAGE = 1,
+  ALRMKIND_AC_DISCONNECT_OPEN = 2,
+  ALRMKIND_DC_DISCONNECT_OPEN = 3,
+  ALRMKIND_GRID_DISCONNECT = 4,
+  ALRMKIND_CABINET_OPEN = 5,
+  ALRMKIND_MANUAL_SHUTDOWN = 6,
+  ALRMKIND_OVER_TEMPERATURE = 7,
+  ALRMKIND_FREQUENCY_ABOVE_LIMIT = 8,
+  ALRMKIND_FREQUENCY_UNDER_LIMIT = 9,
+  ALRMKIND_AC_VOLTAGE_ABOVE_LIMIT = 10,
+  ALRMKIND_AC_VOLTAGE_UNDER_LIMIT = 11,
+  ALRMKIND_BLOWN_STRING_FUSE_ON_INPUT = 12,
+  ALRMKIND_UNDER_TEMPERATURE = 13,
+  ALRMKIND_GENERIC_MEMORY_OR_COMMUNICATION_ERROR = 14,
+  ALRMKIND_HARDWARE_TEST_FAILURE = 15,
+  ALRMKIND_MANUFACTURER_ALARM = 16,
+}
+export enum ControlModeKind {
   CONTROLMODEKIND_UNDEFINED = 0,
   CONTROLMODEKIND_AUTO = 1,
   CONTROLMODEKIND_MANUAL = 2,
   CONTROLMODEKIND_OVERRIDE = 3,
   CONTROLMODEKIND_REMOTE = 4,
 }
-export enum DirectionModeKind { 
+export enum DirectionModeKind {
   DIRECTIONMODEKIND_UNDEFINED = 0,
   DIRECTIONMODEKIND_LOCKED_FORWARD = 1,
   DIRECTIONMODEKIND_LOCKED_REVERSE = 2,
@@ -3482,7 +4628,27 @@ export enum DirectionModeKind {
   DIRECTIONMODEKIND_BIAS_COGENERATION = 9,
   DIRECTIONMODEKIND_REVERSE_COGENERATION = 10,
 }
-export enum ReactivePowerControlKind { 
+export enum GridConnectionStateKind {
+  GRIDCONNECTIONSTATEKIND_DISCONNECTED = 0,
+  GRIDCONNECTIONSTATEKIND_CONNECTED = 1,
+}
+export enum OperatingStateKind {
+  OPERATINGSTATEKIND_UNDEFINED = 0,
+  OPERATINGSTATEKIND_OFF = 1,
+  OPERATINGSTATEKIND_DISCONNECTED_AND_STANDBY = 2,
+  OPERATINGSTATEKIND_DISCONNECTED_AND_AVAILABLE = 3,
+  OPERATINGSTATEKIND_DISCONNECTED_AND_AUTHORIZED = 4,
+  OPERATINGSTATEKIND_STARTING_AND_SYNCHRONIZING = 5,
+  OPERATINGSTATEKIND_CONNECTED_AND_IDLE = 6,
+  OPERATINGSTATEKIND_CONNECTED_AND_GENERATING = 7,
+  OPERATINGSTATEKIND_CONNECTED_AND_CONSUMING = 8,
+  OPERATINGSTATEKIND_STOPPING = 9,
+  OPERATINGSTATEKIND_DISCONNECTED_AND_BLOCKED = 10,
+  OPERATINGSTATEKIND_DISCONNECTED_AND_IN_MAINTENANCE = 11,
+  OPERATINGSTATEKIND_CEASED_TO_ENERGIZE = 12,
+  OPERATINGSTATEKIND_FAILED = 13,
+}
+export enum ReactivePowerControlKind {
   REACTIVEPOWERCONTROLKIND_UNDEFINED = 0,
   REACTIVEPOWERCONTROLKIND_ADVANCED = 1,
   REACTIVEPOWERCONTROLKIND_DROOP = 2,
@@ -3490,20 +4656,20 @@ export enum ReactivePowerControlKind {
   REACTIVEPOWERCONTROLKIND_REACTIVEPOWER = 4,
   REACTIVEPOWERCONTROLKIND_POWERFACTOR = 5,
 }
-export enum RealPowerControlKind { 
+export enum RealPowerControlKind {
   REALPOWERCONTROLKIND_UNDEFINED = 0,
   REALPOWERCONTROLKIND_ADVANCED = 1,
   REALPOWERCONTROLKIND_DROOP = 2,
   REALPOWERCONTROLKIND_ISOCHRONOUS = 3,
   REALPOWERCONTROLKIND_REALPOWER = 4,
 }
-export enum StateKind { 
+export enum StateKind {
   STATEKIND_UNDEFINED = 0,
   STATEKIND_OFF = 1,
   STATEKIND_ON = 2,
   STATEKIND_STANDBY = 3,
 }
-export enum VoltLimitModeKind { 
+export enum VoltLimitModeKind {
   VOLTLIMITMODEKIND_UNDEFINED = 0,
   VOLTLIMITMODEKIND_OFF = 1,
   VOLTLIMITMODEKIND_HIGH_LIMIT_ONLY = 2,

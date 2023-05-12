@@ -5,53 +5,219 @@ import * as google_protobuf_wrappers_pb from 'google-protobuf/google/protobuf/wr
 import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb';
 
 
-export class EssEventZBAT extends jspb.Message {
-  getLogicalnodeforeventandstatus(): commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus | undefined;
-  setLogicalnodeforeventandstatus(value?: commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus): EssEventZBAT;
-  hasLogicalnodeforeventandstatus(): boolean;
-  clearLogicalnodeforeventandstatus(): EssEventZBAT;
+export class ESSCapabilityConfiguration extends jspb.Message {
+  getSourcecapabilityconfiguration(): commonmodule_commonmodule_pb.SourceCapabilityConfiguration | undefined;
+  setSourcecapabilityconfiguration(value?: commonmodule_commonmodule_pb.SourceCapabilityConfiguration): ESSCapabilityConfiguration;
+  hasSourcecapabilityconfiguration(): boolean;
+  clearSourcecapabilityconfiguration(): ESSCapabilityConfiguration;
 
-  getBathi(): commonmodule_commonmodule_pb.StatusSPS | undefined;
-  setBathi(value?: commonmodule_commonmodule_pb.StatusSPS): EssEventZBAT;
-  hasBathi(): boolean;
-  clearBathi(): EssEventZBAT;
+  getVachartemax(): commonmodule_commonmodule_pb.ASG | undefined;
+  setVachartemax(value?: commonmodule_commonmodule_pb.ASG): ESSCapabilityConfiguration;
+  hasVachartemax(): boolean;
+  clearVachartemax(): ESSCapabilityConfiguration;
 
-  getBatlo(): commonmodule_commonmodule_pb.StatusSPS | undefined;
-  setBatlo(value?: commonmodule_commonmodule_pb.StatusSPS): EssEventZBAT;
-  hasBatlo(): boolean;
-  clearBatlo(): EssEventZBAT;
+  getVadischartemax(): commonmodule_commonmodule_pb.ASG | undefined;
+  setVadischartemax(value?: commonmodule_commonmodule_pb.ASG): ESSCapabilityConfiguration;
+  hasVadischartemax(): boolean;
+  clearVadischartemax(): ESSCapabilityConfiguration;
 
-  getBatst(): commonmodule_commonmodule_pb.StatusSPS | undefined;
-  setBatst(value?: commonmodule_commonmodule_pb.StatusSPS): EssEventZBAT;
-  hasBatst(): boolean;
-  clearBatst(): EssEventZBAT;
+  getWchartemax(): commonmodule_commonmodule_pb.ASG | undefined;
+  setWchartemax(value?: commonmodule_commonmodule_pb.ASG): ESSCapabilityConfiguration;
+  hasWchartemax(): boolean;
+  clearWchartemax(): ESSCapabilityConfiguration;
 
-  getSoc(): commonmodule_commonmodule_pb.MV | undefined;
-  setSoc(value?: commonmodule_commonmodule_pb.MV): EssEventZBAT;
-  hasSoc(): boolean;
-  clearSoc(): EssEventZBAT;
-
-  getStdby(): commonmodule_commonmodule_pb.StatusSPS | undefined;
-  setStdby(value?: commonmodule_commonmodule_pb.StatusSPS): EssEventZBAT;
-  hasStdby(): boolean;
-  clearStdby(): EssEventZBAT;
+  getWdischartemax(): commonmodule_commonmodule_pb.ASG | undefined;
+  setWdischartemax(value?: commonmodule_commonmodule_pb.ASG): ESSCapabilityConfiguration;
+  hasWdischartemax(): boolean;
+  clearWdischartemax(): ESSCapabilityConfiguration;
 
   serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): EssEventZBAT.AsObject;
-  static toObject(includeInstance: boolean, msg: EssEventZBAT): EssEventZBAT.AsObject;
-  static serializeBinaryToWriter(message: EssEventZBAT, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): EssEventZBAT;
-  static deserializeBinaryFromReader(message: EssEventZBAT, reader: jspb.BinaryReader): EssEventZBAT;
+  toObject(includeInstance?: boolean): ESSCapabilityConfiguration.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSCapabilityConfiguration): ESSCapabilityConfiguration.AsObject;
+  static serializeBinaryToWriter(message: ESSCapabilityConfiguration, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSCapabilityConfiguration;
+  static deserializeBinaryFromReader(message: ESSCapabilityConfiguration, reader: jspb.BinaryReader): ESSCapabilityConfiguration;
 }
 
-export namespace EssEventZBAT {
+export namespace ESSCapabilityConfiguration {
   export type AsObject = {
-    logicalnodeforeventandstatus?: commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.AsObject,
-    bathi?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
-    batlo?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
-    batst?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
-    soc?: commonmodule_commonmodule_pb.MV.AsObject,
-    stdby?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
+    sourcecapabilityconfiguration?: commonmodule_commonmodule_pb.SourceCapabilityConfiguration.AsObject,
+    vachartemax?: commonmodule_commonmodule_pb.ASG.AsObject,
+    vadischartemax?: commonmodule_commonmodule_pb.ASG.AsObject,
+    wchartemax?: commonmodule_commonmodule_pb.ASG.AsObject,
+    wdischartemax?: commonmodule_commonmodule_pb.ASG.AsObject,
+  }
+}
+
+export class ESSCapabilityOverride extends jspb.Message {
+  getNameplatevalue(): commonmodule_commonmodule_pb.NameplateValue | undefined;
+  setNameplatevalue(value?: commonmodule_commonmodule_pb.NameplateValue): ESSCapabilityOverride;
+  hasNameplatevalue(): boolean;
+  clearNameplatevalue(): ESSCapabilityOverride;
+
+  getEsscapabilityconfiguration(): ESSCapabilityConfiguration | undefined;
+  setEsscapabilityconfiguration(value?: ESSCapabilityConfiguration): ESSCapabilityOverride;
+  hasEsscapabilityconfiguration(): boolean;
+  clearEsscapabilityconfiguration(): ESSCapabilityOverride;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSCapabilityOverride.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSCapabilityOverride): ESSCapabilityOverride.AsObject;
+  static serializeBinaryToWriter(message: ESSCapabilityOverride, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSCapabilityOverride;
+  static deserializeBinaryFromReader(message: ESSCapabilityOverride, reader: jspb.BinaryReader): ESSCapabilityOverride;
+}
+
+export namespace ESSCapabilityOverride {
+  export type AsObject = {
+    nameplatevalue?: commonmodule_commonmodule_pb.NameplateValue.AsObject,
+    esscapabilityconfiguration?: ESSCapabilityConfiguration.AsObject,
+  }
+}
+
+export class ESSCapabilityOverrideProfile extends jspb.Message {
+  getCapabilitymessageinfo(): commonmodule_commonmodule_pb.CapabilityMessageInfo | undefined;
+  setCapabilitymessageinfo(value?: commonmodule_commonmodule_pb.CapabilityMessageInfo): ESSCapabilityOverrideProfile;
+  hasCapabilitymessageinfo(): boolean;
+  clearCapabilitymessageinfo(): ESSCapabilityOverrideProfile;
+
+  getEss(): commonmodule_commonmodule_pb.ESS | undefined;
+  setEss(value?: commonmodule_commonmodule_pb.ESS): ESSCapabilityOverrideProfile;
+  hasEss(): boolean;
+  clearEss(): ESSCapabilityOverrideProfile;
+
+  getEsscapabilityoverride(): ESSCapabilityOverride | undefined;
+  setEsscapabilityoverride(value?: ESSCapabilityOverride): ESSCapabilityOverrideProfile;
+  hasEsscapabilityoverride(): boolean;
+  clearEsscapabilityoverride(): ESSCapabilityOverrideProfile;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSCapabilityOverrideProfile.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSCapabilityOverrideProfile): ESSCapabilityOverrideProfile.AsObject;
+  static serializeBinaryToWriter(message: ESSCapabilityOverrideProfile, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSCapabilityOverrideProfile;
+  static deserializeBinaryFromReader(message: ESSCapabilityOverrideProfile, reader: jspb.BinaryReader): ESSCapabilityOverrideProfile;
+}
+
+export namespace ESSCapabilityOverrideProfile {
+  export type AsObject = {
+    capabilitymessageinfo?: commonmodule_commonmodule_pb.CapabilityMessageInfo.AsObject,
+    ess?: commonmodule_commonmodule_pb.ESS.AsObject,
+    esscapabilityoverride?: ESSCapabilityOverride.AsObject,
+  }
+}
+
+export class ESSCapabilityRatings extends jspb.Message {
+  getSourcecapabilityratings(): commonmodule_commonmodule_pb.SourceCapabilityRatings | undefined;
+  setSourcecapabilityratings(value?: commonmodule_commonmodule_pb.SourceCapabilityRatings): ESSCapabilityRatings;
+  hasSourcecapabilityratings(): boolean;
+  clearSourcecapabilityratings(): ESSCapabilityRatings;
+
+  getVachartemaxrtg(): commonmodule_commonmodule_pb.ASG | undefined;
+  setVachartemaxrtg(value?: commonmodule_commonmodule_pb.ASG): ESSCapabilityRatings;
+  hasVachartemaxrtg(): boolean;
+  clearVachartemaxrtg(): ESSCapabilityRatings;
+
+  getVadischartemaxrtg(): commonmodule_commonmodule_pb.ASG | undefined;
+  setVadischartemaxrtg(value?: commonmodule_commonmodule_pb.ASG): ESSCapabilityRatings;
+  hasVadischartemaxrtg(): boolean;
+  clearVadischartemaxrtg(): ESSCapabilityRatings;
+
+  getWchartemaxrtg(): commonmodule_commonmodule_pb.ASG | undefined;
+  setWchartemaxrtg(value?: commonmodule_commonmodule_pb.ASG): ESSCapabilityRatings;
+  hasWchartemaxrtg(): boolean;
+  clearWchartemaxrtg(): ESSCapabilityRatings;
+
+  getWdischartemaxrtg(): commonmodule_commonmodule_pb.ASG | undefined;
+  setWdischartemaxrtg(value?: commonmodule_commonmodule_pb.ASG): ESSCapabilityRatings;
+  hasWdischartemaxrtg(): boolean;
+  clearWdischartemaxrtg(): ESSCapabilityRatings;
+
+  getWhrtg(): commonmodule_commonmodule_pb.ASG | undefined;
+  setWhrtg(value?: commonmodule_commonmodule_pb.ASG): ESSCapabilityRatings;
+  hasWhrtg(): boolean;
+  clearWhrtg(): ESSCapabilityRatings;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSCapabilityRatings.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSCapabilityRatings): ESSCapabilityRatings.AsObject;
+  static serializeBinaryToWriter(message: ESSCapabilityRatings, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSCapabilityRatings;
+  static deserializeBinaryFromReader(message: ESSCapabilityRatings, reader: jspb.BinaryReader): ESSCapabilityRatings;
+}
+
+export namespace ESSCapabilityRatings {
+  export type AsObject = {
+    sourcecapabilityratings?: commonmodule_commonmodule_pb.SourceCapabilityRatings.AsObject,
+    vachartemaxrtg?: commonmodule_commonmodule_pb.ASG.AsObject,
+    vadischartemaxrtg?: commonmodule_commonmodule_pb.ASG.AsObject,
+    wchartemaxrtg?: commonmodule_commonmodule_pb.ASG.AsObject,
+    wdischartemaxrtg?: commonmodule_commonmodule_pb.ASG.AsObject,
+    whrtg?: commonmodule_commonmodule_pb.ASG.AsObject,
+  }
+}
+
+export class ESSCapability extends jspb.Message {
+  getNameplatevalue(): commonmodule_commonmodule_pb.NameplateValue | undefined;
+  setNameplatevalue(value?: commonmodule_commonmodule_pb.NameplateValue): ESSCapability;
+  hasNameplatevalue(): boolean;
+  clearNameplatevalue(): ESSCapability;
+
+  getEsscapabilityratings(): ESSCapabilityRatings | undefined;
+  setEsscapabilityratings(value?: ESSCapabilityRatings): ESSCapability;
+  hasEsscapabilityratings(): boolean;
+  clearEsscapabilityratings(): ESSCapability;
+
+  getEsscapabilityconfiguration(): ESSCapabilityConfiguration | undefined;
+  setEsscapabilityconfiguration(value?: ESSCapabilityConfiguration): ESSCapability;
+  hasEsscapabilityconfiguration(): boolean;
+  clearEsscapabilityconfiguration(): ESSCapability;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSCapability.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSCapability): ESSCapability.AsObject;
+  static serializeBinaryToWriter(message: ESSCapability, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSCapability;
+  static deserializeBinaryFromReader(message: ESSCapability, reader: jspb.BinaryReader): ESSCapability;
+}
+
+export namespace ESSCapability {
+  export type AsObject = {
+    nameplatevalue?: commonmodule_commonmodule_pb.NameplateValue.AsObject,
+    esscapabilityratings?: ESSCapabilityRatings.AsObject,
+    esscapabilityconfiguration?: ESSCapabilityConfiguration.AsObject,
+  }
+}
+
+export class ESSCapabilityProfile extends jspb.Message {
+  getCapabilitymessageinfo(): commonmodule_commonmodule_pb.CapabilityMessageInfo | undefined;
+  setCapabilitymessageinfo(value?: commonmodule_commonmodule_pb.CapabilityMessageInfo): ESSCapabilityProfile;
+  hasCapabilitymessageinfo(): boolean;
+  clearCapabilitymessageinfo(): ESSCapabilityProfile;
+
+  getEss(): commonmodule_commonmodule_pb.ESS | undefined;
+  setEss(value?: commonmodule_commonmodule_pb.ESS): ESSCapabilityProfile;
+  hasEss(): boolean;
+  clearEss(): ESSCapabilityProfile;
+
+  getEsscapability(): ESSCapability | undefined;
+  setEsscapability(value?: ESSCapability): ESSCapabilityProfile;
+  hasEsscapability(): boolean;
+  clearEsscapability(): ESSCapabilityProfile;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSCapabilityProfile.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSCapabilityProfile): ESSCapabilityProfile.AsObject;
+  static serializeBinaryToWriter(message: ESSCapabilityProfile, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSCapabilityProfile;
+  static deserializeBinaryFromReader(message: ESSCapabilityProfile, reader: jspb.BinaryReader): ESSCapabilityProfile;
+}
+
+export namespace ESSCapabilityProfile {
+  export type AsObject = {
+    capabilitymessageinfo?: commonmodule_commonmodule_pb.CapabilityMessageInfo.AsObject,
+    ess?: commonmodule_commonmodule_pb.ESS.AsObject,
+    esscapability?: ESSCapability.AsObject,
   }
 }
 
@@ -433,6 +599,436 @@ export namespace ESSFunction {
   }
 }
 
+export class ESSPoint extends jspb.Message {
+  getBlackstartenabled(): commonmodule_commonmodule_pb.ControlSPC | undefined;
+  setBlackstartenabled(value?: commonmodule_commonmodule_pb.ControlSPC): ESSPoint;
+  hasBlackstartenabled(): boolean;
+  clearBlackstartenabled(): ESSPoint;
+
+  getFunction(): ESSFunction | undefined;
+  setFunction(value?: ESSFunction): ESSPoint;
+  hasFunction(): boolean;
+  clearFunction(): ESSPoint;
+
+  getMode(): commonmodule_commonmodule_pb.ENG_GridConnectModeKind | undefined;
+  setMode(value?: commonmodule_commonmodule_pb.ENG_GridConnectModeKind): ESSPoint;
+  hasMode(): boolean;
+  clearMode(): ESSPoint;
+
+  getRamprates(): commonmodule_commonmodule_pb.RampRate | undefined;
+  setRamprates(value?: commonmodule_commonmodule_pb.RampRate): ESSPoint;
+  hasRamprates(): boolean;
+  clearRamprates(): ESSPoint;
+
+  getReset(): commonmodule_commonmodule_pb.ControlSPC | undefined;
+  setReset(value?: commonmodule_commonmodule_pb.ControlSPC): ESSPoint;
+  hasReset(): boolean;
+  clearReset(): ESSPoint;
+
+  getState(): commonmodule_commonmodule_pb.Optional_StateKind | undefined;
+  setState(value?: commonmodule_commonmodule_pb.Optional_StateKind): ESSPoint;
+  hasState(): boolean;
+  clearState(): ESSPoint;
+
+  getTranstoislndongridlossenabled(): commonmodule_commonmodule_pb.ControlSPC | undefined;
+  setTranstoislndongridlossenabled(value?: commonmodule_commonmodule_pb.ControlSPC): ESSPoint;
+  hasTranstoislndongridlossenabled(): boolean;
+  clearTranstoislndongridlossenabled(): ESSPoint;
+
+  getEnterserviceoperation(): commonmodule_commonmodule_pb.EnterServiceAPC | undefined;
+  setEnterserviceoperation(value?: commonmodule_commonmodule_pb.EnterServiceAPC): ESSPoint;
+  hasEnterserviceoperation(): boolean;
+  clearEnterserviceoperation(): ESSPoint;
+
+  getHzwoperation(): commonmodule_commonmodule_pb.HzWAPC | undefined;
+  setHzwoperation(value?: commonmodule_commonmodule_pb.HzWAPC): ESSPoint;
+  hasHzwoperation(): boolean;
+  clearHzwoperation(): ESSPoint;
+
+  getLimitwoperation(): commonmodule_commonmodule_pb.LimitWAPC | undefined;
+  setLimitwoperation(value?: commonmodule_commonmodule_pb.LimitWAPC): ESSPoint;
+  hasLimitwoperation(): boolean;
+  clearLimitwoperation(): ESSPoint;
+
+  getPfoperation(): commonmodule_commonmodule_pb.PFSPC | undefined;
+  setPfoperation(value?: commonmodule_commonmodule_pb.PFSPC): ESSPoint;
+  hasPfoperation(): boolean;
+  clearPfoperation(): ESSPoint;
+
+  getTmhztripoperation(): commonmodule_commonmodule_pb.TmHzCSG | undefined;
+  setTmhztripoperation(value?: commonmodule_commonmodule_pb.TmHzCSG): ESSPoint;
+  hasTmhztripoperation(): boolean;
+  clearTmhztripoperation(): ESSPoint;
+
+  getTmvolttripoperation(): commonmodule_commonmodule_pb.TmVoltCSG | undefined;
+  setTmvolttripoperation(value?: commonmodule_commonmodule_pb.TmVoltCSG): ESSPoint;
+  hasTmvolttripoperation(): boolean;
+  clearTmvolttripoperation(): ESSPoint;
+
+  getVaroperation(): commonmodule_commonmodule_pb.VarSPC | undefined;
+  setVaroperation(value?: commonmodule_commonmodule_pb.VarSPC): ESSPoint;
+  hasVaroperation(): boolean;
+  clearVaroperation(): ESSPoint;
+
+  getVoltvaroperation(): commonmodule_commonmodule_pb.VoltVarCSG | undefined;
+  setVoltvaroperation(value?: commonmodule_commonmodule_pb.VoltVarCSG): ESSPoint;
+  hasVoltvaroperation(): boolean;
+  clearVoltvaroperation(): ESSPoint;
+
+  getVoltwoperation(): commonmodule_commonmodule_pb.VoltWCSG | undefined;
+  setVoltwoperation(value?: commonmodule_commonmodule_pb.VoltWCSG): ESSPoint;
+  hasVoltwoperation(): boolean;
+  clearVoltwoperation(): ESSPoint;
+
+  getWvaroperation(): commonmodule_commonmodule_pb.WVarCSG | undefined;
+  setWvaroperation(value?: commonmodule_commonmodule_pb.WVarCSG): ESSPoint;
+  hasWvaroperation(): boolean;
+  clearWvaroperation(): ESSPoint;
+
+  getWoperation(): commonmodule_commonmodule_pb.WSPC | undefined;
+  setWoperation(value?: commonmodule_commonmodule_pb.WSPC): ESSPoint;
+  hasWoperation(): boolean;
+  clearWoperation(): ESSPoint;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSPoint.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSPoint): ESSPoint.AsObject;
+  static serializeBinaryToWriter(message: ESSPoint, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSPoint;
+  static deserializeBinaryFromReader(message: ESSPoint, reader: jspb.BinaryReader): ESSPoint;
+}
+
+export namespace ESSPoint {
+  export type AsObject = {
+    blackstartenabled?: commonmodule_commonmodule_pb.ControlSPC.AsObject,
+    pb_function?: ESSFunction.AsObject,
+    mode?: commonmodule_commonmodule_pb.ENG_GridConnectModeKind.AsObject,
+    ramprates?: commonmodule_commonmodule_pb.RampRate.AsObject,
+    reset?: commonmodule_commonmodule_pb.ControlSPC.AsObject,
+    state?: commonmodule_commonmodule_pb.Optional_StateKind.AsObject,
+    transtoislndongridlossenabled?: commonmodule_commonmodule_pb.ControlSPC.AsObject,
+    enterserviceoperation?: commonmodule_commonmodule_pb.EnterServiceAPC.AsObject,
+    hzwoperation?: commonmodule_commonmodule_pb.HzWAPC.AsObject,
+    limitwoperation?: commonmodule_commonmodule_pb.LimitWAPC.AsObject,
+    pfoperation?: commonmodule_commonmodule_pb.PFSPC.AsObject,
+    tmhztripoperation?: commonmodule_commonmodule_pb.TmHzCSG.AsObject,
+    tmvolttripoperation?: commonmodule_commonmodule_pb.TmVoltCSG.AsObject,
+    varoperation?: commonmodule_commonmodule_pb.VarSPC.AsObject,
+    voltvaroperation?: commonmodule_commonmodule_pb.VoltVarCSG.AsObject,
+    voltwoperation?: commonmodule_commonmodule_pb.VoltWCSG.AsObject,
+    wvaroperation?: commonmodule_commonmodule_pb.WVarCSG.AsObject,
+    woperation?: commonmodule_commonmodule_pb.WSPC.AsObject,
+  }
+}
+
+export class ESSCurvePoint extends jspb.Message {
+  getControl(): ESSPoint | undefined;
+  setControl(value?: ESSPoint): ESSCurvePoint;
+  hasControl(): boolean;
+  clearControl(): ESSCurvePoint;
+
+  getStarttime(): commonmodule_commonmodule_pb.ControlTimestamp | undefined;
+  setStarttime(value?: commonmodule_commonmodule_pb.ControlTimestamp): ESSCurvePoint;
+  hasStarttime(): boolean;
+  clearStarttime(): ESSCurvePoint;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSCurvePoint.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSCurvePoint): ESSCurvePoint.AsObject;
+  static serializeBinaryToWriter(message: ESSCurvePoint, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSCurvePoint;
+  static deserializeBinaryFromReader(message: ESSCurvePoint, reader: jspb.BinaryReader): ESSCurvePoint;
+}
+
+export namespace ESSCurvePoint {
+  export type AsObject = {
+    control?: ESSPoint.AsObject,
+    starttime?: commonmodule_commonmodule_pb.ControlTimestamp.AsObject,
+  }
+}
+
+export class ESSCSG extends jspb.Message {
+  getCrvptsList(): Array<ESSCurvePoint>;
+  setCrvptsList(value: Array<ESSCurvePoint>): ESSCSG;
+  clearCrvptsList(): ESSCSG;
+  addCrvpts(value?: ESSCurvePoint, index?: number): ESSCurvePoint;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSCSG.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSCSG): ESSCSG.AsObject;
+  static serializeBinaryToWriter(message: ESSCSG, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSCSG;
+  static deserializeBinaryFromReader(message: ESSCSG, reader: jspb.BinaryReader): ESSCSG;
+}
+
+export namespace ESSCSG {
+  export type AsObject = {
+    crvptsList: Array<ESSCurvePoint.AsObject>,
+  }
+}
+
+export class ESSControlScheduleFSCH extends jspb.Message {
+  getValdcsg(): ESSCSG | undefined;
+  setValdcsg(value?: ESSCSG): ESSControlScheduleFSCH;
+  hasValdcsg(): boolean;
+  clearValdcsg(): ESSControlScheduleFSCH;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSControlScheduleFSCH.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSControlScheduleFSCH): ESSControlScheduleFSCH.AsObject;
+  static serializeBinaryToWriter(message: ESSControlScheduleFSCH, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSControlScheduleFSCH;
+  static deserializeBinaryFromReader(message: ESSControlScheduleFSCH, reader: jspb.BinaryReader): ESSControlScheduleFSCH;
+}
+
+export namespace ESSControlScheduleFSCH {
+  export type AsObject = {
+    valdcsg?: ESSCSG.AsObject,
+  }
+}
+
+export class EssControlFSCC extends jspb.Message {
+  getControlfscc(): commonmodule_commonmodule_pb.ControlFSCC | undefined;
+  setControlfscc(value?: commonmodule_commonmodule_pb.ControlFSCC): EssControlFSCC;
+  hasControlfscc(): boolean;
+  clearControlfscc(): EssControlFSCC;
+
+  getEsscontrolschedulefsch(): ESSControlScheduleFSCH | undefined;
+  setEsscontrolschedulefsch(value?: ESSControlScheduleFSCH): EssControlFSCC;
+  hasEsscontrolschedulefsch(): boolean;
+  clearEsscontrolschedulefsch(): EssControlFSCC;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): EssControlFSCC.AsObject;
+  static toObject(includeInstance: boolean, msg: EssControlFSCC): EssControlFSCC.AsObject;
+  static serializeBinaryToWriter(message: EssControlFSCC, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): EssControlFSCC;
+  static deserializeBinaryFromReader(message: EssControlFSCC, reader: jspb.BinaryReader): EssControlFSCC;
+}
+
+export namespace EssControlFSCC {
+  export type AsObject = {
+    controlfscc?: commonmodule_commonmodule_pb.ControlFSCC.AsObject,
+    esscontrolschedulefsch?: ESSControlScheduleFSCH.AsObject,
+  }
+}
+
+export class ESSControl extends jspb.Message {
+  getControlvalue(): commonmodule_commonmodule_pb.ControlValue | undefined;
+  setControlvalue(value?: commonmodule_commonmodule_pb.ControlValue): ESSControl;
+  hasControlvalue(): boolean;
+  clearControlvalue(): ESSControl;
+
+  getCheck(): commonmodule_commonmodule_pb.CheckConditions | undefined;
+  setCheck(value?: commonmodule_commonmodule_pb.CheckConditions): ESSControl;
+  hasCheck(): boolean;
+  clearCheck(): ESSControl;
+
+  getEsscontrolfscc(): EssControlFSCC | undefined;
+  setEsscontrolfscc(value?: EssControlFSCC): ESSControl;
+  hasEsscontrolfscc(): boolean;
+  clearEsscontrolfscc(): ESSControl;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSControl.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSControl): ESSControl.AsObject;
+  static serializeBinaryToWriter(message: ESSControl, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSControl;
+  static deserializeBinaryFromReader(message: ESSControl, reader: jspb.BinaryReader): ESSControl;
+}
+
+export namespace ESSControl {
+  export type AsObject = {
+    controlvalue?: commonmodule_commonmodule_pb.ControlValue.AsObject,
+    check?: commonmodule_commonmodule_pb.CheckConditions.AsObject,
+    esscontrolfscc?: EssControlFSCC.AsObject,
+  }
+}
+
+export class ESSControlProfile extends jspb.Message {
+  getControlmessageinfo(): commonmodule_commonmodule_pb.ControlMessageInfo | undefined;
+  setControlmessageinfo(value?: commonmodule_commonmodule_pb.ControlMessageInfo): ESSControlProfile;
+  hasControlmessageinfo(): boolean;
+  clearControlmessageinfo(): ESSControlProfile;
+
+  getEss(): commonmodule_commonmodule_pb.ESS | undefined;
+  setEss(value?: commonmodule_commonmodule_pb.ESS): ESSControlProfile;
+  hasEss(): boolean;
+  clearEss(): ESSControlProfile;
+
+  getEsscontrol(): ESSControl | undefined;
+  setEsscontrol(value?: ESSControl): ESSControlProfile;
+  hasEsscontrol(): boolean;
+  clearEsscontrol(): ESSControlProfile;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSControlProfile.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSControlProfile): ESSControlProfile.AsObject;
+  static serializeBinaryToWriter(message: ESSControlProfile, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSControlProfile;
+  static deserializeBinaryFromReader(message: ESSControlProfile, reader: jspb.BinaryReader): ESSControlProfile;
+}
+
+export namespace ESSControlProfile {
+  export type AsObject = {
+    controlmessageinfo?: commonmodule_commonmodule_pb.ControlMessageInfo.AsObject,
+    ess?: commonmodule_commonmodule_pb.ESS.AsObject,
+    esscontrol?: ESSControl.AsObject,
+  }
+}
+
+export class ESSDiscreteControlDBAT extends jspb.Message {
+  getLogicalnodeforcontrol(): commonmodule_commonmodule_pb.LogicalNodeForControl | undefined;
+  setLogicalnodeforcontrol(value?: commonmodule_commonmodule_pb.LogicalNodeForControl): ESSDiscreteControlDBAT;
+  hasLogicalnodeforcontrol(): boolean;
+  clearLogicalnodeforcontrol(): ESSDiscreteControlDBAT;
+
+  getControl(): ESSPoint | undefined;
+  setControl(value?: ESSPoint): ESSDiscreteControlDBAT;
+  hasControl(): boolean;
+  clearControl(): ESSDiscreteControlDBAT;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSDiscreteControlDBAT.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSDiscreteControlDBAT): ESSDiscreteControlDBAT.AsObject;
+  static serializeBinaryToWriter(message: ESSDiscreteControlDBAT, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSDiscreteControlDBAT;
+  static deserializeBinaryFromReader(message: ESSDiscreteControlDBAT, reader: jspb.BinaryReader): ESSDiscreteControlDBAT;
+}
+
+export namespace ESSDiscreteControlDBAT {
+  export type AsObject = {
+    logicalnodeforcontrol?: commonmodule_commonmodule_pb.LogicalNodeForControl.AsObject,
+    control?: ESSPoint.AsObject,
+  }
+}
+
+export class ESSDiscreteControl extends jspb.Message {
+  getControlvalue(): commonmodule_commonmodule_pb.ControlValue | undefined;
+  setControlvalue(value?: commonmodule_commonmodule_pb.ControlValue): ESSDiscreteControl;
+  hasControlvalue(): boolean;
+  clearControlvalue(): ESSDiscreteControl;
+
+  getCheck(): commonmodule_commonmodule_pb.CheckConditions | undefined;
+  setCheck(value?: commonmodule_commonmodule_pb.CheckConditions): ESSDiscreteControl;
+  hasCheck(): boolean;
+  clearCheck(): ESSDiscreteControl;
+
+  getEssdiscretecontroldbat(): ESSDiscreteControlDBAT | undefined;
+  setEssdiscretecontroldbat(value?: ESSDiscreteControlDBAT): ESSDiscreteControl;
+  hasEssdiscretecontroldbat(): boolean;
+  clearEssdiscretecontroldbat(): ESSDiscreteControl;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSDiscreteControl.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSDiscreteControl): ESSDiscreteControl.AsObject;
+  static serializeBinaryToWriter(message: ESSDiscreteControl, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSDiscreteControl;
+  static deserializeBinaryFromReader(message: ESSDiscreteControl, reader: jspb.BinaryReader): ESSDiscreteControl;
+}
+
+export namespace ESSDiscreteControl {
+  export type AsObject = {
+    controlvalue?: commonmodule_commonmodule_pb.ControlValue.AsObject,
+    check?: commonmodule_commonmodule_pb.CheckConditions.AsObject,
+    essdiscretecontroldbat?: ESSDiscreteControlDBAT.AsObject,
+  }
+}
+
+export class ESSDiscreteControlProfile extends jspb.Message {
+  getControlmessageinfo(): commonmodule_commonmodule_pb.ControlMessageInfo | undefined;
+  setControlmessageinfo(value?: commonmodule_commonmodule_pb.ControlMessageInfo): ESSDiscreteControlProfile;
+  hasControlmessageinfo(): boolean;
+  clearControlmessageinfo(): ESSDiscreteControlProfile;
+
+  getEss(): commonmodule_commonmodule_pb.ESS | undefined;
+  setEss(value?: commonmodule_commonmodule_pb.ESS): ESSDiscreteControlProfile;
+  hasEss(): boolean;
+  clearEss(): ESSDiscreteControlProfile;
+
+  getEssdiscretecontrol(): ESSDiscreteControl | undefined;
+  setEssdiscretecontrol(value?: ESSDiscreteControl): ESSDiscreteControlProfile;
+  hasEssdiscretecontrol(): boolean;
+  clearEssdiscretecontrol(): ESSDiscreteControlProfile;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): ESSDiscreteControlProfile.AsObject;
+  static toObject(includeInstance: boolean, msg: ESSDiscreteControlProfile): ESSDiscreteControlProfile.AsObject;
+  static serializeBinaryToWriter(message: ESSDiscreteControlProfile, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): ESSDiscreteControlProfile;
+  static deserializeBinaryFromReader(message: ESSDiscreteControlProfile, reader: jspb.BinaryReader): ESSDiscreteControlProfile;
+}
+
+export namespace ESSDiscreteControlProfile {
+  export type AsObject = {
+    controlmessageinfo?: commonmodule_commonmodule_pb.ControlMessageInfo.AsObject,
+    ess?: commonmodule_commonmodule_pb.ESS.AsObject,
+    essdiscretecontrol?: ESSDiscreteControl.AsObject,
+  }
+}
+
+export class EssEventZBAT extends jspb.Message {
+  getLogicalnodeforeventandstatus(): commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus | undefined;
+  setLogicalnodeforeventandstatus(value?: commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus): EssEventZBAT;
+  hasLogicalnodeforeventandstatus(): boolean;
+  clearLogicalnodeforeventandstatus(): EssEventZBAT;
+
+  getBathi(): commonmodule_commonmodule_pb.StatusSPS | undefined;
+  setBathi(value?: commonmodule_commonmodule_pb.StatusSPS): EssEventZBAT;
+  hasBathi(): boolean;
+  clearBathi(): EssEventZBAT;
+
+  getBatlo(): commonmodule_commonmodule_pb.StatusSPS | undefined;
+  setBatlo(value?: commonmodule_commonmodule_pb.StatusSPS): EssEventZBAT;
+  hasBatlo(): boolean;
+  clearBatlo(): EssEventZBAT;
+
+  getBatst(): commonmodule_commonmodule_pb.StatusSPS | undefined;
+  setBatst(value?: commonmodule_commonmodule_pb.StatusSPS): EssEventZBAT;
+  hasBatst(): boolean;
+  clearBatst(): EssEventZBAT;
+
+  getSoc(): commonmodule_commonmodule_pb.MV | undefined;
+  setSoc(value?: commonmodule_commonmodule_pb.MV): EssEventZBAT;
+  hasSoc(): boolean;
+  clearSoc(): EssEventZBAT;
+
+  getStdby(): commonmodule_commonmodule_pb.StatusSPS | undefined;
+  setStdby(value?: commonmodule_commonmodule_pb.StatusSPS): EssEventZBAT;
+  hasStdby(): boolean;
+  clearStdby(): EssEventZBAT;
+
+  getSoh(): commonmodule_commonmodule_pb.MV | undefined;
+  setSoh(value?: commonmodule_commonmodule_pb.MV): EssEventZBAT;
+  hasSoh(): boolean;
+  clearSoh(): EssEventZBAT;
+
+  getWhavail(): commonmodule_commonmodule_pb.MV | undefined;
+  setWhavail(value?: commonmodule_commonmodule_pb.MV): EssEventZBAT;
+  hasWhavail(): boolean;
+  clearWhavail(): EssEventZBAT;
+
+  serializeBinary(): Uint8Array;
+  toObject(includeInstance?: boolean): EssEventZBAT.AsObject;
+  static toObject(includeInstance: boolean, msg: EssEventZBAT): EssEventZBAT.AsObject;
+  static serializeBinaryToWriter(message: EssEventZBAT, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): EssEventZBAT;
+  static deserializeBinaryFromReader(message: EssEventZBAT, reader: jspb.BinaryReader): EssEventZBAT;
+}
+
+export namespace EssEventZBAT {
+  export type AsObject = {
+    logicalnodeforeventandstatus?: commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.AsObject,
+    bathi?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
+    batlo?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
+    batst?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
+    soc?: commonmodule_commonmodule_pb.MV.AsObject,
+    stdby?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
+    soh?: commonmodule_commonmodule_pb.MV.AsObject,
+    whavail?: commonmodule_commonmodule_pb.MV.AsObject,
+  }
+}
+
 export class ESSPointStatus extends jspb.Message {
   getBlackstartenabled(): commonmodule_commonmodule_pb.StatusSPS | undefined;
   setBlackstartenabled(value?: commonmodule_commonmodule_pb.StatusSPS): ESSPointStatus;
@@ -499,6 +1095,56 @@ export class ESSPointStatus extends jspb.Message {
   hasVoltagesetpointenabled(): boolean;
   clearVoltagesetpointenabled(): ESSPointStatus;
 
+  getEnterserviceoperation(): commonmodule_commonmodule_pb.EnterServiceAPC | undefined;
+  setEnterserviceoperation(value?: commonmodule_commonmodule_pb.EnterServiceAPC): ESSPointStatus;
+  hasEnterserviceoperation(): boolean;
+  clearEnterserviceoperation(): ESSPointStatus;
+
+  getHzwoperation(): commonmodule_commonmodule_pb.HzWAPC | undefined;
+  setHzwoperation(value?: commonmodule_commonmodule_pb.HzWAPC): ESSPointStatus;
+  hasHzwoperation(): boolean;
+  clearHzwoperation(): ESSPointStatus;
+
+  getLimitwoperation(): commonmodule_commonmodule_pb.LimitWAPC | undefined;
+  setLimitwoperation(value?: commonmodule_commonmodule_pb.LimitWAPC): ESSPointStatus;
+  hasLimitwoperation(): boolean;
+  clearLimitwoperation(): ESSPointStatus;
+
+  getPfoperation(): commonmodule_commonmodule_pb.PFSPC | undefined;
+  setPfoperation(value?: commonmodule_commonmodule_pb.PFSPC): ESSPointStatus;
+  hasPfoperation(): boolean;
+  clearPfoperation(): ESSPointStatus;
+
+  getTmhztripoperation(): commonmodule_commonmodule_pb.TmHzCSG | undefined;
+  setTmhztripoperation(value?: commonmodule_commonmodule_pb.TmHzCSG): ESSPointStatus;
+  hasTmhztripoperation(): boolean;
+  clearTmhztripoperation(): ESSPointStatus;
+
+  getTmvolttripoperation(): commonmodule_commonmodule_pb.TmVoltCSG | undefined;
+  setTmvolttripoperation(value?: commonmodule_commonmodule_pb.TmVoltCSG): ESSPointStatus;
+  hasTmvolttripoperation(): boolean;
+  clearTmvolttripoperation(): ESSPointStatus;
+
+  getVaroperation(): commonmodule_commonmodule_pb.VarSPC | undefined;
+  setVaroperation(value?: commonmodule_commonmodule_pb.VarSPC): ESSPointStatus;
+  hasVaroperation(): boolean;
+  clearVaroperation(): ESSPointStatus;
+
+  getVoltvaroperation(): commonmodule_commonmodule_pb.VoltVarCSG | undefined;
+  setVoltvaroperation(value?: commonmodule_commonmodule_pb.VoltVarCSG): ESSPointStatus;
+  hasVoltvaroperation(): boolean;
+  clearVoltvaroperation(): ESSPointStatus;
+
+  getVoltwoperation(): commonmodule_commonmodule_pb.VoltWCSG | undefined;
+  setVoltwoperation(value?: commonmodule_commonmodule_pb.VoltWCSG): ESSPointStatus;
+  hasVoltwoperation(): boolean;
+  clearVoltwoperation(): ESSPointStatus;
+
+  getWvaroperation(): commonmodule_commonmodule_pb.WVarCSG | undefined;
+  setWvaroperation(value?: commonmodule_commonmodule_pb.WVarCSG): ESSPointStatus;
+  hasWvaroperation(): boolean;
+  clearWvaroperation(): ESSPointStatus;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): ESSPointStatus.AsObject;
   static toObject(includeInstance: boolean, msg: ESSPointStatus): ESSPointStatus.AsObject;
@@ -522,6 +1168,16 @@ export namespace ESSPointStatus {
     syncbacktogrid?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
     transtoislndongridlossenabled?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
     voltagesetpointenabled?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
+    enterserviceoperation?: commonmodule_commonmodule_pb.EnterServiceAPC.AsObject,
+    hzwoperation?: commonmodule_commonmodule_pb.HzWAPC.AsObject,
+    limitwoperation?: commonmodule_commonmodule_pb.LimitWAPC.AsObject,
+    pfoperation?: commonmodule_commonmodule_pb.PFSPC.AsObject,
+    tmhztripoperation?: commonmodule_commonmodule_pb.TmHzCSG.AsObject,
+    tmvolttripoperation?: commonmodule_commonmodule_pb.TmVoltCSG.AsObject,
+    varoperation?: commonmodule_commonmodule_pb.VarSPC.AsObject,
+    voltvaroperation?: commonmodule_commonmodule_pb.VoltVarCSG.AsObject,
+    voltwoperation?: commonmodule_commonmodule_pb.VoltWCSG.AsObject,
+    wvaroperation?: commonmodule_commonmodule_pb.WVarCSG.AsObject,
   }
 }
 
@@ -755,6 +1411,16 @@ export class EssStatusZBAT extends jspb.Message {
   hasStdby(): boolean;
   clearStdby(): EssStatusZBAT;
 
+  getSoh(): commonmodule_commonmodule_pb.MV | undefined;
+  setSoh(value?: commonmodule_commonmodule_pb.MV): EssStatusZBAT;
+  hasSoh(): boolean;
+  clearSoh(): EssStatusZBAT;
+
+  getWhavail(): commonmodule_commonmodule_pb.MV | undefined;
+  setWhavail(value?: commonmodule_commonmodule_pb.MV): EssStatusZBAT;
+  hasWhavail(): boolean;
+  clearWhavail(): EssStatusZBAT;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): EssStatusZBAT.AsObject;
   static toObject(includeInstance: boolean, msg: EssStatusZBAT): EssStatusZBAT.AsObject;
@@ -770,6 +1436,8 @@ export namespace EssStatusZBAT {
     grimod?: commonmodule_commonmodule_pb.ENG_GridConnectModeKind.AsObject,
     soc?: commonmodule_commonmodule_pb.MV.AsObject,
     stdby?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
+    soh?: commonmodule_commonmodule_pb.MV.AsObject,
+    whavail?: commonmodule_commonmodule_pb.MV.AsObject,
   }
 }
 
@@ -854,240 +1522,6 @@ export namespace ESSStatusProfile {
     statusmessageinfo?: commonmodule_commonmodule_pb.StatusMessageInfo.AsObject,
     ess?: commonmodule_commonmodule_pb.ESS.AsObject,
     essstatus?: ESSStatus.AsObject,
-  }
-}
-
-export class ESSPoint extends jspb.Message {
-  getBlackstartenabled(): commonmodule_commonmodule_pb.ControlSPC | undefined;
-  setBlackstartenabled(value?: commonmodule_commonmodule_pb.ControlSPC): ESSPoint;
-  hasBlackstartenabled(): boolean;
-  clearBlackstartenabled(): ESSPoint;
-
-  getFrequencysetpointenabled(): commonmodule_commonmodule_pb.ControlSPC | undefined;
-  setFrequencysetpointenabled(value?: commonmodule_commonmodule_pb.ControlSPC): ESSPoint;
-  hasFrequencysetpointenabled(): boolean;
-  clearFrequencysetpointenabled(): ESSPoint;
-
-  getFunction(): ESSFunction | undefined;
-  setFunction(value?: ESSFunction): ESSPoint;
-  hasFunction(): boolean;
-  clearFunction(): ESSPoint;
-
-  getMode(): commonmodule_commonmodule_pb.ENG_GridConnectModeKind | undefined;
-  setMode(value?: commonmodule_commonmodule_pb.ENG_GridConnectModeKind): ESSPoint;
-  hasMode(): boolean;
-  clearMode(): ESSPoint;
-
-  getPcthzdroop(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setPcthzdroop(value?: google_protobuf_wrappers_pb.FloatValue): ESSPoint;
-  hasPcthzdroop(): boolean;
-  clearPcthzdroop(): ESSPoint;
-
-  getPctvdroop(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setPctvdroop(value?: google_protobuf_wrappers_pb.FloatValue): ESSPoint;
-  hasPctvdroop(): boolean;
-  clearPctvdroop(): ESSPoint;
-
-  getRamprates(): commonmodule_commonmodule_pb.RampRate | undefined;
-  setRamprates(value?: commonmodule_commonmodule_pb.RampRate): ESSPoint;
-  hasRamprates(): boolean;
-  clearRamprates(): ESSPoint;
-
-  getReactivepwrsetpointenabled(): commonmodule_commonmodule_pb.ControlSPC | undefined;
-  setReactivepwrsetpointenabled(value?: commonmodule_commonmodule_pb.ControlSPC): ESSPoint;
-  hasReactivepwrsetpointenabled(): boolean;
-  clearReactivepwrsetpointenabled(): ESSPoint;
-
-  getRealpwrsetpointenabled(): commonmodule_commonmodule_pb.ControlSPC | undefined;
-  setRealpwrsetpointenabled(value?: commonmodule_commonmodule_pb.ControlSPC): ESSPoint;
-  hasRealpwrsetpointenabled(): boolean;
-  clearRealpwrsetpointenabled(): ESSPoint;
-
-  getReset(): commonmodule_commonmodule_pb.ControlSPC | undefined;
-  setReset(value?: commonmodule_commonmodule_pb.ControlSPC): ESSPoint;
-  hasReset(): boolean;
-  clearReset(): ESSPoint;
-
-  getState(): commonmodule_commonmodule_pb.Optional_StateKind | undefined;
-  setState(value?: commonmodule_commonmodule_pb.Optional_StateKind): ESSPoint;
-  hasState(): boolean;
-  clearState(): ESSPoint;
-
-  getSyncbacktogrid(): commonmodule_commonmodule_pb.ControlSPC | undefined;
-  setSyncbacktogrid(value?: commonmodule_commonmodule_pb.ControlSPC): ESSPoint;
-  hasSyncbacktogrid(): boolean;
-  clearSyncbacktogrid(): ESSPoint;
-
-  getTranstoislndongridlossenabled(): commonmodule_commonmodule_pb.ControlSPC | undefined;
-  setTranstoislndongridlossenabled(value?: commonmodule_commonmodule_pb.ControlSPC): ESSPoint;
-  hasTranstoislndongridlossenabled(): boolean;
-  clearTranstoislndongridlossenabled(): ESSPoint;
-
-  getVoltagesetpointenabled(): commonmodule_commonmodule_pb.ControlSPC | undefined;
-  setVoltagesetpointenabled(value?: commonmodule_commonmodule_pb.ControlSPC): ESSPoint;
-  hasVoltagesetpointenabled(): boolean;
-  clearVoltagesetpointenabled(): ESSPoint;
-
-  getStarttime(): commonmodule_commonmodule_pb.ControlTimestamp | undefined;
-  setStarttime(value?: commonmodule_commonmodule_pb.ControlTimestamp): ESSPoint;
-  hasStarttime(): boolean;
-  clearStarttime(): ESSPoint;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): ESSPoint.AsObject;
-  static toObject(includeInstance: boolean, msg: ESSPoint): ESSPoint.AsObject;
-  static serializeBinaryToWriter(message: ESSPoint, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): ESSPoint;
-  static deserializeBinaryFromReader(message: ESSPoint, reader: jspb.BinaryReader): ESSPoint;
-}
-
-export namespace ESSPoint {
-  export type AsObject = {
-    blackstartenabled?: commonmodule_commonmodule_pb.ControlSPC.AsObject,
-    frequencysetpointenabled?: commonmodule_commonmodule_pb.ControlSPC.AsObject,
-    pb_function?: ESSFunction.AsObject,
-    mode?: commonmodule_commonmodule_pb.ENG_GridConnectModeKind.AsObject,
-    pcthzdroop?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    pctvdroop?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    ramprates?: commonmodule_commonmodule_pb.RampRate.AsObject,
-    reactivepwrsetpointenabled?: commonmodule_commonmodule_pb.ControlSPC.AsObject,
-    realpwrsetpointenabled?: commonmodule_commonmodule_pb.ControlSPC.AsObject,
-    reset?: commonmodule_commonmodule_pb.ControlSPC.AsObject,
-    state?: commonmodule_commonmodule_pb.Optional_StateKind.AsObject,
-    syncbacktogrid?: commonmodule_commonmodule_pb.ControlSPC.AsObject,
-    transtoislndongridlossenabled?: commonmodule_commonmodule_pb.ControlSPC.AsObject,
-    voltagesetpointenabled?: commonmodule_commonmodule_pb.ControlSPC.AsObject,
-    starttime?: commonmodule_commonmodule_pb.ControlTimestamp.AsObject,
-  }
-}
-
-export class ESSCSG extends jspb.Message {
-  getCrvptsList(): Array<ESSPoint>;
-  setCrvptsList(value: Array<ESSPoint>): ESSCSG;
-  clearCrvptsList(): ESSCSG;
-  addCrvpts(value?: ESSPoint, index?: number): ESSPoint;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): ESSCSG.AsObject;
-  static toObject(includeInstance: boolean, msg: ESSCSG): ESSCSG.AsObject;
-  static serializeBinaryToWriter(message: ESSCSG, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): ESSCSG;
-  static deserializeBinaryFromReader(message: ESSCSG, reader: jspb.BinaryReader): ESSCSG;
-}
-
-export namespace ESSCSG {
-  export type AsObject = {
-    crvptsList: Array<ESSPoint.AsObject>,
-  }
-}
-
-export class ESSControlScheduleFSCH extends jspb.Message {
-  getValdcsg(): ESSCSG | undefined;
-  setValdcsg(value?: ESSCSG): ESSControlScheduleFSCH;
-  hasValdcsg(): boolean;
-  clearValdcsg(): ESSControlScheduleFSCH;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): ESSControlScheduleFSCH.AsObject;
-  static toObject(includeInstance: boolean, msg: ESSControlScheduleFSCH): ESSControlScheduleFSCH.AsObject;
-  static serializeBinaryToWriter(message: ESSControlScheduleFSCH, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): ESSControlScheduleFSCH;
-  static deserializeBinaryFromReader(message: ESSControlScheduleFSCH, reader: jspb.BinaryReader): ESSControlScheduleFSCH;
-}
-
-export namespace ESSControlScheduleFSCH {
-  export type AsObject = {
-    valdcsg?: ESSCSG.AsObject,
-  }
-}
-
-export class EssControlFSCC extends jspb.Message {
-  getControlfscc(): commonmodule_commonmodule_pb.ControlFSCC | undefined;
-  setControlfscc(value?: commonmodule_commonmodule_pb.ControlFSCC): EssControlFSCC;
-  hasControlfscc(): boolean;
-  clearControlfscc(): EssControlFSCC;
-
-  getEsscontrolschedulefsch(): ESSControlScheduleFSCH | undefined;
-  setEsscontrolschedulefsch(value?: ESSControlScheduleFSCH): EssControlFSCC;
-  hasEsscontrolschedulefsch(): boolean;
-  clearEsscontrolschedulefsch(): EssControlFSCC;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): EssControlFSCC.AsObject;
-  static toObject(includeInstance: boolean, msg: EssControlFSCC): EssControlFSCC.AsObject;
-  static serializeBinaryToWriter(message: EssControlFSCC, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): EssControlFSCC;
-  static deserializeBinaryFromReader(message: EssControlFSCC, reader: jspb.BinaryReader): EssControlFSCC;
-}
-
-export namespace EssControlFSCC {
-  export type AsObject = {
-    controlfscc?: commonmodule_commonmodule_pb.ControlFSCC.AsObject,
-    esscontrolschedulefsch?: ESSControlScheduleFSCH.AsObject,
-  }
-}
-
-export class ESSControl extends jspb.Message {
-  getControlvalue(): commonmodule_commonmodule_pb.ControlValue | undefined;
-  setControlvalue(value?: commonmodule_commonmodule_pb.ControlValue): ESSControl;
-  hasControlvalue(): boolean;
-  clearControlvalue(): ESSControl;
-
-  getCheck(): commonmodule_commonmodule_pb.CheckConditions | undefined;
-  setCheck(value?: commonmodule_commonmodule_pb.CheckConditions): ESSControl;
-  hasCheck(): boolean;
-  clearCheck(): ESSControl;
-
-  getEsscontrolfscc(): EssControlFSCC | undefined;
-  setEsscontrolfscc(value?: EssControlFSCC): ESSControl;
-  hasEsscontrolfscc(): boolean;
-  clearEsscontrolfscc(): ESSControl;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): ESSControl.AsObject;
-  static toObject(includeInstance: boolean, msg: ESSControl): ESSControl.AsObject;
-  static serializeBinaryToWriter(message: ESSControl, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): ESSControl;
-  static deserializeBinaryFromReader(message: ESSControl, reader: jspb.BinaryReader): ESSControl;
-}
-
-export namespace ESSControl {
-  export type AsObject = {
-    controlvalue?: commonmodule_commonmodule_pb.ControlValue.AsObject,
-    check?: commonmodule_commonmodule_pb.CheckConditions.AsObject,
-    esscontrolfscc?: EssControlFSCC.AsObject,
-  }
-}
-
-export class ESSControlProfile extends jspb.Message {
-  getControlmessageinfo(): commonmodule_commonmodule_pb.ControlMessageInfo | undefined;
-  setControlmessageinfo(value?: commonmodule_commonmodule_pb.ControlMessageInfo): ESSControlProfile;
-  hasControlmessageinfo(): boolean;
-  clearControlmessageinfo(): ESSControlProfile;
-
-  getEss(): commonmodule_commonmodule_pb.ESS | undefined;
-  setEss(value?: commonmodule_commonmodule_pb.ESS): ESSControlProfile;
-  hasEss(): boolean;
-  clearEss(): ESSControlProfile;
-
-  getEsscontrol(): ESSControl | undefined;
-  setEsscontrol(value?: ESSControl): ESSControlProfile;
-  hasEsscontrol(): boolean;
-  clearEsscontrol(): ESSControlProfile;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): ESSControlProfile.AsObject;
-  static toObject(includeInstance: boolean, msg: ESSControlProfile): ESSControlProfile.AsObject;
-  static serializeBinaryToWriter(message: ESSControlProfile, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): ESSControlProfile;
-  static deserializeBinaryFromReader(message: ESSControlProfile, reader: jspb.BinaryReader): ESSControlProfile;
-}
-
-export namespace ESSControlProfile {
-  export type AsObject = {
-    controlmessageinfo?: commonmodule_commonmodule_pb.ControlMessageInfo.AsObject,
-    ess?: commonmodule_commonmodule_pb.ESS.AsObject,
-    esscontrol?: ESSControl.AsObject,
   }
 }
 

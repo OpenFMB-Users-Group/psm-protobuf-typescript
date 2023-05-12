@@ -352,10 +352,10 @@ export namespace CircuitSegmentStatus {
 }
 
 export class CircuitSegmentStatusProfile extends jspb.Message {
-  getEventmessageinfo(): commonmodule_commonmodule_pb.EventMessageInfo | undefined;
-  setEventmessageinfo(value?: commonmodule_commonmodule_pb.EventMessageInfo): CircuitSegmentStatusProfile;
-  hasEventmessageinfo(): boolean;
-  clearEventmessageinfo(): CircuitSegmentStatusProfile;
+  getStatusmessageinfo(): commonmodule_commonmodule_pb.StatusMessageInfo | undefined;
+  setStatusmessageinfo(value?: commonmodule_commonmodule_pb.StatusMessageInfo): CircuitSegmentStatusProfile;
+  hasStatusmessageinfo(): boolean;
+  clearStatusmessageinfo(): CircuitSegmentStatusProfile;
 
   getApplicationsystem(): commonmodule_commonmodule_pb.ApplicationSystem | undefined;
   setApplicationsystem(value?: commonmodule_commonmodule_pb.ApplicationSystem): CircuitSegmentStatusProfile;
@@ -377,13 +377,13 @@ export class CircuitSegmentStatusProfile extends jspb.Message {
 
 export namespace CircuitSegmentStatusProfile {
   export type AsObject = {
-    eventmessageinfo?: commonmodule_commonmodule_pb.EventMessageInfo.AsObject,
+    statusmessageinfo?: commonmodule_commonmodule_pb.StatusMessageInfo.AsObject,
     applicationsystem?: commonmodule_commonmodule_pb.ApplicationSystem.AsObject,
     circuitsegmentstatus?: CircuitSegmentStatus.AsObject,
   }
 }
 
-export enum CircuitSegmentServiceModeKind { 
+export enum CircuitSegmentServiceModeKind {
   CIRCUITSEGMENTSERVICEMODEKIND_UNDEFINED = 0,
   CIRCUITSEGMENTSERVICEMODEKIND_NONE = 1,
   CIRCUITSEGMENTSERVICEMODEKIND_AUTO = 2,

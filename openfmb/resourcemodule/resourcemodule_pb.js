@@ -13,7 +13,13 @@
 
 var jspb = require('google-protobuf');
 var goog = jspb;
-var global = Function('return this')();
+var global =
+  (typeof globalThis !== 'undefined' && globalThis) ||
+  (typeof window !== 'undefined' && window) ||
+  (typeof global !== 'undefined' && global) ||
+  (typeof self !== 'undefined' && self) ||
+  (function () { return this; }).call(null) ||
+  Function('return this')();
 
 var uml_pb = require('../uml_pb.js');
 goog.object.extend(proto, uml_pb);
@@ -41,7 +47,7 @@ goog.exportSymbol('proto.resourcemodule.StringControlGGIO', null, global);
  * @extends {jspb.Message}
  * @constructor
  */
-proto.resourcemodule.BooleanControlGGIO = function(opt_data) {
+proto.resourcemodule.BooleanControlGGIO = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.resourcemodule.BooleanControlGGIO, jspb.Message);
@@ -62,7 +68,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.resourcemodule.IntegerControlGGIO = function(opt_data) {
+proto.resourcemodule.IntegerControlGGIO = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.resourcemodule.IntegerControlGGIO, jspb.Message);
@@ -83,7 +89,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.resourcemodule.StringControlGGIO = function(opt_data) {
+proto.resourcemodule.StringControlGGIO = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.resourcemodule.StringControlGGIO, jspb.Message);
@@ -104,7 +110,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.resourcemodule.AnalogControlGGIO = function(opt_data) {
+proto.resourcemodule.AnalogControlGGIO = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.resourcemodule.AnalogControlGGIO, jspb.Message);
@@ -125,7 +131,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.resourcemodule.ResourceDiscreteControl = function(opt_data) {
+proto.resourcemodule.ResourceDiscreteControl = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, proto.resourcemodule.ResourceDiscreteControl.repeatedFields_, null);
 };
 goog.inherits(proto.resourcemodule.ResourceDiscreteControl, jspb.Message);
@@ -146,7 +152,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.resourcemodule.ResourceDiscreteControlProfile = function(opt_data) {
+proto.resourcemodule.ResourceDiscreteControlProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.resourcemodule.ResourceDiscreteControlProfile, jspb.Message);
@@ -167,7 +173,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.resourcemodule.ResourceReading = function(opt_data) {
+proto.resourcemodule.ResourceReading = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.resourcemodule.ResourceReading, jspb.Message);
@@ -188,7 +194,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.resourcemodule.ResourceReadingProfile = function(opt_data) {
+proto.resourcemodule.ResourceReadingProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.resourcemodule.ResourceReadingProfile, jspb.Message);
@@ -209,7 +215,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.resourcemodule.ResourceEvent = function(opt_data) {
+proto.resourcemodule.ResourceEvent = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, proto.resourcemodule.ResourceEvent.repeatedFields_, null);
 };
 goog.inherits(proto.resourcemodule.ResourceEvent, jspb.Message);
@@ -230,7 +236,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.resourcemodule.ResourceEventProfile = function(opt_data) {
+proto.resourcemodule.ResourceEventProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.resourcemodule.ResourceEventProfile, jspb.Message);
@@ -251,7 +257,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.resourcemodule.ResourceStatus = function(opt_data) {
+proto.resourcemodule.ResourceStatus = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, proto.resourcemodule.ResourceStatus.repeatedFields_, null);
 };
 goog.inherits(proto.resourcemodule.ResourceStatus, jspb.Message);
@@ -272,7 +278,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.resourcemodule.ResourceStatusProfile = function(opt_data) {
+proto.resourcemodule.ResourceStatusProfile = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.resourcemodule.ResourceStatusProfile, jspb.Message);
@@ -287,44 +293,44 @@ if (goog.DEBUG && !COMPILED) {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.resourcemodule.BooleanControlGGIO.prototype.toObject = function(opt_includeInstance) {
-  return proto.resourcemodule.BooleanControlGGIO.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.resourcemodule.BooleanControlGGIO} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.resourcemodule.BooleanControlGGIO.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    logicalnode: (f = msg.getLogicalnode()) && commonmodule_commonmodule_pb.LogicalNode.toObject(includeInstance, f),
-    phase: (f = msg.getPhase()) && commonmodule_commonmodule_pb.Optional_PhaseCodeKind.toObject(includeInstance, f),
-    spcso: (f = msg.getSpcso()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.resourcemodule.BooleanControlGGIO.prototype.toObject = function (opt_includeInstance) {
+    return proto.resourcemodule.BooleanControlGGIO.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.resourcemodule.BooleanControlGGIO} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.resourcemodule.BooleanControlGGIO.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      logicalnode: (f = msg.getLogicalnode()) && commonmodule_commonmodule_pb.LogicalNode.toObject(includeInstance, f),
+      phase: (f = msg.getPhase()) && commonmodule_commonmodule_pb.Optional_PhaseCodeKind.toObject(includeInstance, f),
+      spcso: (f = msg.getSpcso()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -333,7 +339,7 @@ proto.resourcemodule.BooleanControlGGIO.toObject = function(includeInstance, msg
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.resourcemodule.BooleanControlGGIO}
  */
-proto.resourcemodule.BooleanControlGGIO.deserializeBinary = function(bytes) {
+proto.resourcemodule.BooleanControlGGIO.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.resourcemodule.BooleanControlGGIO;
   return proto.resourcemodule.BooleanControlGGIO.deserializeBinaryFromReader(msg, reader);
@@ -347,31 +353,31 @@ proto.resourcemodule.BooleanControlGGIO.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.resourcemodule.BooleanControlGGIO}
  */
-proto.resourcemodule.BooleanControlGGIO.deserializeBinaryFromReader = function(msg, reader) {
+proto.resourcemodule.BooleanControlGGIO.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.LogicalNode;
-      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNode.deserializeBinaryFromReader);
-      msg.setLogicalnode(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.Optional_PhaseCodeKind;
-      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_PhaseCodeKind.deserializeBinaryFromReader);
-      msg.setPhase(value);
-      break;
-    case 3:
-      var value = new commonmodule_commonmodule_pb.ControlSPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-      msg.setSpcso(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.LogicalNode;
+        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNode.deserializeBinaryFromReader);
+        msg.setLogicalnode(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.Optional_PhaseCodeKind;
+        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_PhaseCodeKind.deserializeBinaryFromReader);
+        msg.setPhase(value);
+        break;
+      case 3:
+        var value = new commonmodule_commonmodule_pb.ControlSPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+        msg.setSpcso(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -382,7 +388,7 @@ proto.resourcemodule.BooleanControlGGIO.deserializeBinaryFromReader = function(m
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.resourcemodule.BooleanControlGGIO.prototype.serializeBinary = function() {
+proto.resourcemodule.BooleanControlGGIO.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.resourcemodule.BooleanControlGGIO.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -396,7 +402,7 @@ proto.resourcemodule.BooleanControlGGIO.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.resourcemodule.BooleanControlGGIO.serializeBinaryToWriter = function(message, writer) {
+proto.resourcemodule.BooleanControlGGIO.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getLogicalnode();
   if (f != null) {
@@ -429,7 +435,7 @@ proto.resourcemodule.BooleanControlGGIO.serializeBinaryToWriter = function(messa
  * optional commonmodule.LogicalNode logicalNode = 1;
  * @return {?proto.commonmodule.LogicalNode}
  */
-proto.resourcemodule.BooleanControlGGIO.prototype.getLogicalnode = function() {
+proto.resourcemodule.BooleanControlGGIO.prototype.getLogicalnode = function () {
   return /** @type{?proto.commonmodule.LogicalNode} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNode, 1));
 };
@@ -439,7 +445,7 @@ proto.resourcemodule.BooleanControlGGIO.prototype.getLogicalnode = function() {
  * @param {?proto.commonmodule.LogicalNode|undefined} value
  * @return {!proto.resourcemodule.BooleanControlGGIO} returns this
 */
-proto.resourcemodule.BooleanControlGGIO.prototype.setLogicalnode = function(value) {
+proto.resourcemodule.BooleanControlGGIO.prototype.setLogicalnode = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -448,7 +454,7 @@ proto.resourcemodule.BooleanControlGGIO.prototype.setLogicalnode = function(valu
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.BooleanControlGGIO} returns this
  */
-proto.resourcemodule.BooleanControlGGIO.prototype.clearLogicalnode = function() {
+proto.resourcemodule.BooleanControlGGIO.prototype.clearLogicalnode = function () {
   return this.setLogicalnode(undefined);
 };
 
@@ -457,7 +463,7 @@ proto.resourcemodule.BooleanControlGGIO.prototype.clearLogicalnode = function() 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.BooleanControlGGIO.prototype.hasLogicalnode = function() {
+proto.resourcemodule.BooleanControlGGIO.prototype.hasLogicalnode = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -466,7 +472,7 @@ proto.resourcemodule.BooleanControlGGIO.prototype.hasLogicalnode = function() {
  * optional commonmodule.Optional_PhaseCodeKind Phase = 2;
  * @return {?proto.commonmodule.Optional_PhaseCodeKind}
  */
-proto.resourcemodule.BooleanControlGGIO.prototype.getPhase = function() {
+proto.resourcemodule.BooleanControlGGIO.prototype.getPhase = function () {
   return /** @type{?proto.commonmodule.Optional_PhaseCodeKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_PhaseCodeKind, 2));
 };
@@ -476,7 +482,7 @@ proto.resourcemodule.BooleanControlGGIO.prototype.getPhase = function() {
  * @param {?proto.commonmodule.Optional_PhaseCodeKind|undefined} value
  * @return {!proto.resourcemodule.BooleanControlGGIO} returns this
 */
-proto.resourcemodule.BooleanControlGGIO.prototype.setPhase = function(value) {
+proto.resourcemodule.BooleanControlGGIO.prototype.setPhase = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -485,7 +491,7 @@ proto.resourcemodule.BooleanControlGGIO.prototype.setPhase = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.BooleanControlGGIO} returns this
  */
-proto.resourcemodule.BooleanControlGGIO.prototype.clearPhase = function() {
+proto.resourcemodule.BooleanControlGGIO.prototype.clearPhase = function () {
   return this.setPhase(undefined);
 };
 
@@ -494,7 +500,7 @@ proto.resourcemodule.BooleanControlGGIO.prototype.clearPhase = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.BooleanControlGGIO.prototype.hasPhase = function() {
+proto.resourcemodule.BooleanControlGGIO.prototype.hasPhase = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -503,7 +509,7 @@ proto.resourcemodule.BooleanControlGGIO.prototype.hasPhase = function() {
  * optional commonmodule.ControlSPC SPCSO = 3;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.resourcemodule.BooleanControlGGIO.prototype.getSpcso = function() {
+proto.resourcemodule.BooleanControlGGIO.prototype.getSpcso = function () {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 3));
 };
@@ -513,7 +519,7 @@ proto.resourcemodule.BooleanControlGGIO.prototype.getSpcso = function() {
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.resourcemodule.BooleanControlGGIO} returns this
 */
-proto.resourcemodule.BooleanControlGGIO.prototype.setSpcso = function(value) {
+proto.resourcemodule.BooleanControlGGIO.prototype.setSpcso = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -522,7 +528,7 @@ proto.resourcemodule.BooleanControlGGIO.prototype.setSpcso = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.BooleanControlGGIO} returns this
  */
-proto.resourcemodule.BooleanControlGGIO.prototype.clearSpcso = function() {
+proto.resourcemodule.BooleanControlGGIO.prototype.clearSpcso = function () {
   return this.setSpcso(undefined);
 };
 
@@ -531,7 +537,7 @@ proto.resourcemodule.BooleanControlGGIO.prototype.clearSpcso = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.BooleanControlGGIO.prototype.hasSpcso = function() {
+proto.resourcemodule.BooleanControlGGIO.prototype.hasSpcso = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -540,44 +546,44 @@ proto.resourcemodule.BooleanControlGGIO.prototype.hasSpcso = function() {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.resourcemodule.IntegerControlGGIO.prototype.toObject = function(opt_includeInstance) {
-  return proto.resourcemodule.IntegerControlGGIO.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.resourcemodule.IntegerControlGGIO} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.resourcemodule.IntegerControlGGIO.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    logicalnode: (f = msg.getLogicalnode()) && commonmodule_commonmodule_pb.LogicalNode.toObject(includeInstance, f),
-    iscso: (f = msg.getIscso()) && commonmodule_commonmodule_pb.ControlINC.toObject(includeInstance, f),
-    phase: (f = msg.getPhase()) && commonmodule_commonmodule_pb.Optional_PhaseCodeKind.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.resourcemodule.IntegerControlGGIO.prototype.toObject = function (opt_includeInstance) {
+    return proto.resourcemodule.IntegerControlGGIO.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.resourcemodule.IntegerControlGGIO} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.resourcemodule.IntegerControlGGIO.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      logicalnode: (f = msg.getLogicalnode()) && commonmodule_commonmodule_pb.LogicalNode.toObject(includeInstance, f),
+      iscso: (f = msg.getIscso()) && commonmodule_commonmodule_pb.ControlINC.toObject(includeInstance, f),
+      phase: (f = msg.getPhase()) && commonmodule_commonmodule_pb.Optional_PhaseCodeKind.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -586,7 +592,7 @@ proto.resourcemodule.IntegerControlGGIO.toObject = function(includeInstance, msg
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.resourcemodule.IntegerControlGGIO}
  */
-proto.resourcemodule.IntegerControlGGIO.deserializeBinary = function(bytes) {
+proto.resourcemodule.IntegerControlGGIO.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.resourcemodule.IntegerControlGGIO;
   return proto.resourcemodule.IntegerControlGGIO.deserializeBinaryFromReader(msg, reader);
@@ -600,31 +606,31 @@ proto.resourcemodule.IntegerControlGGIO.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.resourcemodule.IntegerControlGGIO}
  */
-proto.resourcemodule.IntegerControlGGIO.deserializeBinaryFromReader = function(msg, reader) {
+proto.resourcemodule.IntegerControlGGIO.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.LogicalNode;
-      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNode.deserializeBinaryFromReader);
-      msg.setLogicalnode(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.ControlINC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlINC.deserializeBinaryFromReader);
-      msg.setIscso(value);
-      break;
-    case 3:
-      var value = new commonmodule_commonmodule_pb.Optional_PhaseCodeKind;
-      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_PhaseCodeKind.deserializeBinaryFromReader);
-      msg.setPhase(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.LogicalNode;
+        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNode.deserializeBinaryFromReader);
+        msg.setLogicalnode(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.ControlINC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlINC.deserializeBinaryFromReader);
+        msg.setIscso(value);
+        break;
+      case 3:
+        var value = new commonmodule_commonmodule_pb.Optional_PhaseCodeKind;
+        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_PhaseCodeKind.deserializeBinaryFromReader);
+        msg.setPhase(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -635,7 +641,7 @@ proto.resourcemodule.IntegerControlGGIO.deserializeBinaryFromReader = function(m
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.resourcemodule.IntegerControlGGIO.prototype.serializeBinary = function() {
+proto.resourcemodule.IntegerControlGGIO.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.resourcemodule.IntegerControlGGIO.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -649,7 +655,7 @@ proto.resourcemodule.IntegerControlGGIO.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.resourcemodule.IntegerControlGGIO.serializeBinaryToWriter = function(message, writer) {
+proto.resourcemodule.IntegerControlGGIO.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getLogicalnode();
   if (f != null) {
@@ -682,7 +688,7 @@ proto.resourcemodule.IntegerControlGGIO.serializeBinaryToWriter = function(messa
  * optional commonmodule.LogicalNode logicalNode = 1;
  * @return {?proto.commonmodule.LogicalNode}
  */
-proto.resourcemodule.IntegerControlGGIO.prototype.getLogicalnode = function() {
+proto.resourcemodule.IntegerControlGGIO.prototype.getLogicalnode = function () {
   return /** @type{?proto.commonmodule.LogicalNode} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNode, 1));
 };
@@ -692,7 +698,7 @@ proto.resourcemodule.IntegerControlGGIO.prototype.getLogicalnode = function() {
  * @param {?proto.commonmodule.LogicalNode|undefined} value
  * @return {!proto.resourcemodule.IntegerControlGGIO} returns this
 */
-proto.resourcemodule.IntegerControlGGIO.prototype.setLogicalnode = function(value) {
+proto.resourcemodule.IntegerControlGGIO.prototype.setLogicalnode = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -701,7 +707,7 @@ proto.resourcemodule.IntegerControlGGIO.prototype.setLogicalnode = function(valu
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.IntegerControlGGIO} returns this
  */
-proto.resourcemodule.IntegerControlGGIO.prototype.clearLogicalnode = function() {
+proto.resourcemodule.IntegerControlGGIO.prototype.clearLogicalnode = function () {
   return this.setLogicalnode(undefined);
 };
 
@@ -710,7 +716,7 @@ proto.resourcemodule.IntegerControlGGIO.prototype.clearLogicalnode = function() 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.IntegerControlGGIO.prototype.hasLogicalnode = function() {
+proto.resourcemodule.IntegerControlGGIO.prototype.hasLogicalnode = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -719,7 +725,7 @@ proto.resourcemodule.IntegerControlGGIO.prototype.hasLogicalnode = function() {
  * optional commonmodule.ControlINC ISCSO = 2;
  * @return {?proto.commonmodule.ControlINC}
  */
-proto.resourcemodule.IntegerControlGGIO.prototype.getIscso = function() {
+proto.resourcemodule.IntegerControlGGIO.prototype.getIscso = function () {
   return /** @type{?proto.commonmodule.ControlINC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlINC, 2));
 };
@@ -729,7 +735,7 @@ proto.resourcemodule.IntegerControlGGIO.prototype.getIscso = function() {
  * @param {?proto.commonmodule.ControlINC|undefined} value
  * @return {!proto.resourcemodule.IntegerControlGGIO} returns this
 */
-proto.resourcemodule.IntegerControlGGIO.prototype.setIscso = function(value) {
+proto.resourcemodule.IntegerControlGGIO.prototype.setIscso = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -738,7 +744,7 @@ proto.resourcemodule.IntegerControlGGIO.prototype.setIscso = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.IntegerControlGGIO} returns this
  */
-proto.resourcemodule.IntegerControlGGIO.prototype.clearIscso = function() {
+proto.resourcemodule.IntegerControlGGIO.prototype.clearIscso = function () {
   return this.setIscso(undefined);
 };
 
@@ -747,7 +753,7 @@ proto.resourcemodule.IntegerControlGGIO.prototype.clearIscso = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.IntegerControlGGIO.prototype.hasIscso = function() {
+proto.resourcemodule.IntegerControlGGIO.prototype.hasIscso = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -756,7 +762,7 @@ proto.resourcemodule.IntegerControlGGIO.prototype.hasIscso = function() {
  * optional commonmodule.Optional_PhaseCodeKind Phase = 3;
  * @return {?proto.commonmodule.Optional_PhaseCodeKind}
  */
-proto.resourcemodule.IntegerControlGGIO.prototype.getPhase = function() {
+proto.resourcemodule.IntegerControlGGIO.prototype.getPhase = function () {
   return /** @type{?proto.commonmodule.Optional_PhaseCodeKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_PhaseCodeKind, 3));
 };
@@ -766,7 +772,7 @@ proto.resourcemodule.IntegerControlGGIO.prototype.getPhase = function() {
  * @param {?proto.commonmodule.Optional_PhaseCodeKind|undefined} value
  * @return {!proto.resourcemodule.IntegerControlGGIO} returns this
 */
-proto.resourcemodule.IntegerControlGGIO.prototype.setPhase = function(value) {
+proto.resourcemodule.IntegerControlGGIO.prototype.setPhase = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -775,7 +781,7 @@ proto.resourcemodule.IntegerControlGGIO.prototype.setPhase = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.IntegerControlGGIO} returns this
  */
-proto.resourcemodule.IntegerControlGGIO.prototype.clearPhase = function() {
+proto.resourcemodule.IntegerControlGGIO.prototype.clearPhase = function () {
   return this.setPhase(undefined);
 };
 
@@ -784,7 +790,7 @@ proto.resourcemodule.IntegerControlGGIO.prototype.clearPhase = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.IntegerControlGGIO.prototype.hasPhase = function() {
+proto.resourcemodule.IntegerControlGGIO.prototype.hasPhase = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -793,44 +799,44 @@ proto.resourcemodule.IntegerControlGGIO.prototype.hasPhase = function() {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.resourcemodule.StringControlGGIO.prototype.toObject = function(opt_includeInstance) {
-  return proto.resourcemodule.StringControlGGIO.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.resourcemodule.StringControlGGIO} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.resourcemodule.StringControlGGIO.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    logicalnode: (f = msg.getLogicalnode()) && commonmodule_commonmodule_pb.LogicalNode.toObject(includeInstance, f),
-    phase: (f = msg.getPhase()) && commonmodule_commonmodule_pb.Optional_PhaseCodeKind.toObject(includeInstance, f),
-    strout: (f = msg.getStrout()) && commonmodule_commonmodule_pb.VSC.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.resourcemodule.StringControlGGIO.prototype.toObject = function (opt_includeInstance) {
+    return proto.resourcemodule.StringControlGGIO.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.resourcemodule.StringControlGGIO} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.resourcemodule.StringControlGGIO.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      logicalnode: (f = msg.getLogicalnode()) && commonmodule_commonmodule_pb.LogicalNode.toObject(includeInstance, f),
+      phase: (f = msg.getPhase()) && commonmodule_commonmodule_pb.Optional_PhaseCodeKind.toObject(includeInstance, f),
+      strout: (f = msg.getStrout()) && commonmodule_commonmodule_pb.VSC.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -839,7 +845,7 @@ proto.resourcemodule.StringControlGGIO.toObject = function(includeInstance, msg)
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.resourcemodule.StringControlGGIO}
  */
-proto.resourcemodule.StringControlGGIO.deserializeBinary = function(bytes) {
+proto.resourcemodule.StringControlGGIO.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.resourcemodule.StringControlGGIO;
   return proto.resourcemodule.StringControlGGIO.deserializeBinaryFromReader(msg, reader);
@@ -853,31 +859,31 @@ proto.resourcemodule.StringControlGGIO.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.resourcemodule.StringControlGGIO}
  */
-proto.resourcemodule.StringControlGGIO.deserializeBinaryFromReader = function(msg, reader) {
+proto.resourcemodule.StringControlGGIO.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.LogicalNode;
-      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNode.deserializeBinaryFromReader);
-      msg.setLogicalnode(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.Optional_PhaseCodeKind;
-      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_PhaseCodeKind.deserializeBinaryFromReader);
-      msg.setPhase(value);
-      break;
-    case 3:
-      var value = new commonmodule_commonmodule_pb.VSC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.VSC.deserializeBinaryFromReader);
-      msg.setStrout(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.LogicalNode;
+        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNode.deserializeBinaryFromReader);
+        msg.setLogicalnode(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.Optional_PhaseCodeKind;
+        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_PhaseCodeKind.deserializeBinaryFromReader);
+        msg.setPhase(value);
+        break;
+      case 3:
+        var value = new commonmodule_commonmodule_pb.VSC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.VSC.deserializeBinaryFromReader);
+        msg.setStrout(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -888,7 +894,7 @@ proto.resourcemodule.StringControlGGIO.deserializeBinaryFromReader = function(ms
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.resourcemodule.StringControlGGIO.prototype.serializeBinary = function() {
+proto.resourcemodule.StringControlGGIO.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.resourcemodule.StringControlGGIO.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -902,7 +908,7 @@ proto.resourcemodule.StringControlGGIO.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.resourcemodule.StringControlGGIO.serializeBinaryToWriter = function(message, writer) {
+proto.resourcemodule.StringControlGGIO.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getLogicalnode();
   if (f != null) {
@@ -935,7 +941,7 @@ proto.resourcemodule.StringControlGGIO.serializeBinaryToWriter = function(messag
  * optional commonmodule.LogicalNode logicalNode = 1;
  * @return {?proto.commonmodule.LogicalNode}
  */
-proto.resourcemodule.StringControlGGIO.prototype.getLogicalnode = function() {
+proto.resourcemodule.StringControlGGIO.prototype.getLogicalnode = function () {
   return /** @type{?proto.commonmodule.LogicalNode} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNode, 1));
 };
@@ -945,7 +951,7 @@ proto.resourcemodule.StringControlGGIO.prototype.getLogicalnode = function() {
  * @param {?proto.commonmodule.LogicalNode|undefined} value
  * @return {!proto.resourcemodule.StringControlGGIO} returns this
 */
-proto.resourcemodule.StringControlGGIO.prototype.setLogicalnode = function(value) {
+proto.resourcemodule.StringControlGGIO.prototype.setLogicalnode = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -954,7 +960,7 @@ proto.resourcemodule.StringControlGGIO.prototype.setLogicalnode = function(value
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.StringControlGGIO} returns this
  */
-proto.resourcemodule.StringControlGGIO.prototype.clearLogicalnode = function() {
+proto.resourcemodule.StringControlGGIO.prototype.clearLogicalnode = function () {
   return this.setLogicalnode(undefined);
 };
 
@@ -963,7 +969,7 @@ proto.resourcemodule.StringControlGGIO.prototype.clearLogicalnode = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.StringControlGGIO.prototype.hasLogicalnode = function() {
+proto.resourcemodule.StringControlGGIO.prototype.hasLogicalnode = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -972,7 +978,7 @@ proto.resourcemodule.StringControlGGIO.prototype.hasLogicalnode = function() {
  * optional commonmodule.Optional_PhaseCodeKind Phase = 2;
  * @return {?proto.commonmodule.Optional_PhaseCodeKind}
  */
-proto.resourcemodule.StringControlGGIO.prototype.getPhase = function() {
+proto.resourcemodule.StringControlGGIO.prototype.getPhase = function () {
   return /** @type{?proto.commonmodule.Optional_PhaseCodeKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_PhaseCodeKind, 2));
 };
@@ -982,7 +988,7 @@ proto.resourcemodule.StringControlGGIO.prototype.getPhase = function() {
  * @param {?proto.commonmodule.Optional_PhaseCodeKind|undefined} value
  * @return {!proto.resourcemodule.StringControlGGIO} returns this
 */
-proto.resourcemodule.StringControlGGIO.prototype.setPhase = function(value) {
+proto.resourcemodule.StringControlGGIO.prototype.setPhase = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -991,7 +997,7 @@ proto.resourcemodule.StringControlGGIO.prototype.setPhase = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.StringControlGGIO} returns this
  */
-proto.resourcemodule.StringControlGGIO.prototype.clearPhase = function() {
+proto.resourcemodule.StringControlGGIO.prototype.clearPhase = function () {
   return this.setPhase(undefined);
 };
 
@@ -1000,7 +1006,7 @@ proto.resourcemodule.StringControlGGIO.prototype.clearPhase = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.StringControlGGIO.prototype.hasPhase = function() {
+proto.resourcemodule.StringControlGGIO.prototype.hasPhase = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1009,7 +1015,7 @@ proto.resourcemodule.StringControlGGIO.prototype.hasPhase = function() {
  * optional commonmodule.VSC StrOut = 3;
  * @return {?proto.commonmodule.VSC}
  */
-proto.resourcemodule.StringControlGGIO.prototype.getStrout = function() {
+proto.resourcemodule.StringControlGGIO.prototype.getStrout = function () {
   return /** @type{?proto.commonmodule.VSC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.VSC, 3));
 };
@@ -1019,7 +1025,7 @@ proto.resourcemodule.StringControlGGIO.prototype.getStrout = function() {
  * @param {?proto.commonmodule.VSC|undefined} value
  * @return {!proto.resourcemodule.StringControlGGIO} returns this
 */
-proto.resourcemodule.StringControlGGIO.prototype.setStrout = function(value) {
+proto.resourcemodule.StringControlGGIO.prototype.setStrout = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1028,7 +1034,7 @@ proto.resourcemodule.StringControlGGIO.prototype.setStrout = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.StringControlGGIO} returns this
  */
-proto.resourcemodule.StringControlGGIO.prototype.clearStrout = function() {
+proto.resourcemodule.StringControlGGIO.prototype.clearStrout = function () {
   return this.setStrout(undefined);
 };
 
@@ -1037,7 +1043,7 @@ proto.resourcemodule.StringControlGGIO.prototype.clearStrout = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.StringControlGGIO.prototype.hasStrout = function() {
+proto.resourcemodule.StringControlGGIO.prototype.hasStrout = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1046,44 +1052,44 @@ proto.resourcemodule.StringControlGGIO.prototype.hasStrout = function() {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.resourcemodule.AnalogControlGGIO.prototype.toObject = function(opt_includeInstance) {
-  return proto.resourcemodule.AnalogControlGGIO.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.resourcemodule.AnalogControlGGIO} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.resourcemodule.AnalogControlGGIO.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    logicalnode: (f = msg.getLogicalnode()) && commonmodule_commonmodule_pb.LogicalNode.toObject(includeInstance, f),
-    anout: (f = msg.getAnout()) && commonmodule_commonmodule_pb.ControlAPC.toObject(includeInstance, f),
-    phase: (f = msg.getPhase()) && commonmodule_commonmodule_pb.Optional_PhaseCodeKind.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.resourcemodule.AnalogControlGGIO.prototype.toObject = function (opt_includeInstance) {
+    return proto.resourcemodule.AnalogControlGGIO.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.resourcemodule.AnalogControlGGIO} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.resourcemodule.AnalogControlGGIO.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      logicalnode: (f = msg.getLogicalnode()) && commonmodule_commonmodule_pb.LogicalNode.toObject(includeInstance, f),
+      anout: (f = msg.getAnout()) && commonmodule_commonmodule_pb.ControlAPC.toObject(includeInstance, f),
+      phase: (f = msg.getPhase()) && commonmodule_commonmodule_pb.Optional_PhaseCodeKind.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -1092,7 +1098,7 @@ proto.resourcemodule.AnalogControlGGIO.toObject = function(includeInstance, msg)
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.resourcemodule.AnalogControlGGIO}
  */
-proto.resourcemodule.AnalogControlGGIO.deserializeBinary = function(bytes) {
+proto.resourcemodule.AnalogControlGGIO.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.resourcemodule.AnalogControlGGIO;
   return proto.resourcemodule.AnalogControlGGIO.deserializeBinaryFromReader(msg, reader);
@@ -1106,31 +1112,31 @@ proto.resourcemodule.AnalogControlGGIO.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.resourcemodule.AnalogControlGGIO}
  */
-proto.resourcemodule.AnalogControlGGIO.deserializeBinaryFromReader = function(msg, reader) {
+proto.resourcemodule.AnalogControlGGIO.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.LogicalNode;
-      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNode.deserializeBinaryFromReader);
-      msg.setLogicalnode(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.ControlAPC;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlAPC.deserializeBinaryFromReader);
-      msg.setAnout(value);
-      break;
-    case 3:
-      var value = new commonmodule_commonmodule_pb.Optional_PhaseCodeKind;
-      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_PhaseCodeKind.deserializeBinaryFromReader);
-      msg.setPhase(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.LogicalNode;
+        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNode.deserializeBinaryFromReader);
+        msg.setLogicalnode(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.ControlAPC;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlAPC.deserializeBinaryFromReader);
+        msg.setAnout(value);
+        break;
+      case 3:
+        var value = new commonmodule_commonmodule_pb.Optional_PhaseCodeKind;
+        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_PhaseCodeKind.deserializeBinaryFromReader);
+        msg.setPhase(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -1141,7 +1147,7 @@ proto.resourcemodule.AnalogControlGGIO.deserializeBinaryFromReader = function(ms
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.resourcemodule.AnalogControlGGIO.prototype.serializeBinary = function() {
+proto.resourcemodule.AnalogControlGGIO.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.resourcemodule.AnalogControlGGIO.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1155,7 +1161,7 @@ proto.resourcemodule.AnalogControlGGIO.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.resourcemodule.AnalogControlGGIO.serializeBinaryToWriter = function(message, writer) {
+proto.resourcemodule.AnalogControlGGIO.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getLogicalnode();
   if (f != null) {
@@ -1188,7 +1194,7 @@ proto.resourcemodule.AnalogControlGGIO.serializeBinaryToWriter = function(messag
  * optional commonmodule.LogicalNode logicalNode = 1;
  * @return {?proto.commonmodule.LogicalNode}
  */
-proto.resourcemodule.AnalogControlGGIO.prototype.getLogicalnode = function() {
+proto.resourcemodule.AnalogControlGGIO.prototype.getLogicalnode = function () {
   return /** @type{?proto.commonmodule.LogicalNode} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNode, 1));
 };
@@ -1198,7 +1204,7 @@ proto.resourcemodule.AnalogControlGGIO.prototype.getLogicalnode = function() {
  * @param {?proto.commonmodule.LogicalNode|undefined} value
  * @return {!proto.resourcemodule.AnalogControlGGIO} returns this
 */
-proto.resourcemodule.AnalogControlGGIO.prototype.setLogicalnode = function(value) {
+proto.resourcemodule.AnalogControlGGIO.prototype.setLogicalnode = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1207,7 +1213,7 @@ proto.resourcemodule.AnalogControlGGIO.prototype.setLogicalnode = function(value
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.AnalogControlGGIO} returns this
  */
-proto.resourcemodule.AnalogControlGGIO.prototype.clearLogicalnode = function() {
+proto.resourcemodule.AnalogControlGGIO.prototype.clearLogicalnode = function () {
   return this.setLogicalnode(undefined);
 };
 
@@ -1216,7 +1222,7 @@ proto.resourcemodule.AnalogControlGGIO.prototype.clearLogicalnode = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.AnalogControlGGIO.prototype.hasLogicalnode = function() {
+proto.resourcemodule.AnalogControlGGIO.prototype.hasLogicalnode = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1225,7 +1231,7 @@ proto.resourcemodule.AnalogControlGGIO.prototype.hasLogicalnode = function() {
  * optional commonmodule.ControlAPC AnOut = 2;
  * @return {?proto.commonmodule.ControlAPC}
  */
-proto.resourcemodule.AnalogControlGGIO.prototype.getAnout = function() {
+proto.resourcemodule.AnalogControlGGIO.prototype.getAnout = function () {
   return /** @type{?proto.commonmodule.ControlAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlAPC, 2));
 };
@@ -1235,7 +1241,7 @@ proto.resourcemodule.AnalogControlGGIO.prototype.getAnout = function() {
  * @param {?proto.commonmodule.ControlAPC|undefined} value
  * @return {!proto.resourcemodule.AnalogControlGGIO} returns this
 */
-proto.resourcemodule.AnalogControlGGIO.prototype.setAnout = function(value) {
+proto.resourcemodule.AnalogControlGGIO.prototype.setAnout = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1244,7 +1250,7 @@ proto.resourcemodule.AnalogControlGGIO.prototype.setAnout = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.AnalogControlGGIO} returns this
  */
-proto.resourcemodule.AnalogControlGGIO.prototype.clearAnout = function() {
+proto.resourcemodule.AnalogControlGGIO.prototype.clearAnout = function () {
   return this.setAnout(undefined);
 };
 
@@ -1253,7 +1259,7 @@ proto.resourcemodule.AnalogControlGGIO.prototype.clearAnout = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.AnalogControlGGIO.prototype.hasAnout = function() {
+proto.resourcemodule.AnalogControlGGIO.prototype.hasAnout = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1262,7 +1268,7 @@ proto.resourcemodule.AnalogControlGGIO.prototype.hasAnout = function() {
  * optional commonmodule.Optional_PhaseCodeKind Phase = 3;
  * @return {?proto.commonmodule.Optional_PhaseCodeKind}
  */
-proto.resourcemodule.AnalogControlGGIO.prototype.getPhase = function() {
+proto.resourcemodule.AnalogControlGGIO.prototype.getPhase = function () {
   return /** @type{?proto.commonmodule.Optional_PhaseCodeKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_PhaseCodeKind, 3));
 };
@@ -1272,7 +1278,7 @@ proto.resourcemodule.AnalogControlGGIO.prototype.getPhase = function() {
  * @param {?proto.commonmodule.Optional_PhaseCodeKind|undefined} value
  * @return {!proto.resourcemodule.AnalogControlGGIO} returns this
 */
-proto.resourcemodule.AnalogControlGGIO.prototype.setPhase = function(value) {
+proto.resourcemodule.AnalogControlGGIO.prototype.setPhase = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1281,7 +1287,7 @@ proto.resourcemodule.AnalogControlGGIO.prototype.setPhase = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.AnalogControlGGIO} returns this
  */
-proto.resourcemodule.AnalogControlGGIO.prototype.clearPhase = function() {
+proto.resourcemodule.AnalogControlGGIO.prototype.clearPhase = function () {
   return this.setPhase(undefined);
 };
 
@@ -1290,7 +1296,7 @@ proto.resourcemodule.AnalogControlGGIO.prototype.clearPhase = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.AnalogControlGGIO.prototype.hasPhase = function() {
+proto.resourcemodule.AnalogControlGGIO.prototype.hasPhase = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1301,56 +1307,56 @@ proto.resourcemodule.AnalogControlGGIO.prototype.hasPhase = function() {
  * @private {!Array<number>}
  * @const
  */
-proto.resourcemodule.ResourceDiscreteControl.repeatedFields_ = [3,4,5,6];
+proto.resourcemodule.ResourceDiscreteControl.repeatedFields_ = [3, 4, 5, 6];
 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.resourcemodule.ResourceDiscreteControl.prototype.toObject = function(opt_includeInstance) {
-  return proto.resourcemodule.ResourceDiscreteControl.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.resourcemodule.ResourceDiscreteControl} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.resourcemodule.ResourceDiscreteControl.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    identifiedobject: (f = msg.getIdentifiedobject()) && commonmodule_commonmodule_pb.IdentifiedObject.toObject(includeInstance, f),
-    check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
-    analogcontrolggioList: jspb.Message.toObjectList(msg.getAnalogcontrolggioList(),
-    proto.resourcemodule.AnalogControlGGIO.toObject, includeInstance),
-    booleancontrolggioList: jspb.Message.toObjectList(msg.getBooleancontrolggioList(),
-    proto.resourcemodule.BooleanControlGGIO.toObject, includeInstance),
-    integercontrolggioList: jspb.Message.toObjectList(msg.getIntegercontrolggioList(),
-    proto.resourcemodule.IntegerControlGGIO.toObject, includeInstance),
-    stringcontrolggioList: jspb.Message.toObjectList(msg.getStringcontrolggioList(),
-    proto.resourcemodule.StringControlGGIO.toObject, includeInstance)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.resourcemodule.ResourceDiscreteControl.prototype.toObject = function (opt_includeInstance) {
+    return proto.resourcemodule.ResourceDiscreteControl.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.resourcemodule.ResourceDiscreteControl} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.resourcemodule.ResourceDiscreteControl.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      identifiedobject: (f = msg.getIdentifiedobject()) && commonmodule_commonmodule_pb.IdentifiedObject.toObject(includeInstance, f),
+      check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
+      analogcontrolggioList: jspb.Message.toObjectList(msg.getAnalogcontrolggioList(),
+        proto.resourcemodule.AnalogControlGGIO.toObject, includeInstance),
+      booleancontrolggioList: jspb.Message.toObjectList(msg.getBooleancontrolggioList(),
+        proto.resourcemodule.BooleanControlGGIO.toObject, includeInstance),
+      integercontrolggioList: jspb.Message.toObjectList(msg.getIntegercontrolggioList(),
+        proto.resourcemodule.IntegerControlGGIO.toObject, includeInstance),
+      stringcontrolggioList: jspb.Message.toObjectList(msg.getStringcontrolggioList(),
+        proto.resourcemodule.StringControlGGIO.toObject, includeInstance)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -1359,7 +1365,7 @@ proto.resourcemodule.ResourceDiscreteControl.toObject = function(includeInstance
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.resourcemodule.ResourceDiscreteControl}
  */
-proto.resourcemodule.ResourceDiscreteControl.deserializeBinary = function(bytes) {
+proto.resourcemodule.ResourceDiscreteControl.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.resourcemodule.ResourceDiscreteControl;
   return proto.resourcemodule.ResourceDiscreteControl.deserializeBinaryFromReader(msg, reader);
@@ -1373,46 +1379,46 @@ proto.resourcemodule.ResourceDiscreteControl.deserializeBinary = function(bytes)
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.resourcemodule.ResourceDiscreteControl}
  */
-proto.resourcemodule.ResourceDiscreteControl.deserializeBinaryFromReader = function(msg, reader) {
+proto.resourcemodule.ResourceDiscreteControl.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.IdentifiedObject;
-      reader.readMessage(value,commonmodule_commonmodule_pb.IdentifiedObject.deserializeBinaryFromReader);
-      msg.setIdentifiedobject(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.CheckConditions;
-      reader.readMessage(value,commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
-      msg.setCheck(value);
-      break;
-    case 3:
-      var value = new proto.resourcemodule.AnalogControlGGIO;
-      reader.readMessage(value,proto.resourcemodule.AnalogControlGGIO.deserializeBinaryFromReader);
-      msg.addAnalogcontrolggio(value);
-      break;
-    case 4:
-      var value = new proto.resourcemodule.BooleanControlGGIO;
-      reader.readMessage(value,proto.resourcemodule.BooleanControlGGIO.deserializeBinaryFromReader);
-      msg.addBooleancontrolggio(value);
-      break;
-    case 5:
-      var value = new proto.resourcemodule.IntegerControlGGIO;
-      reader.readMessage(value,proto.resourcemodule.IntegerControlGGIO.deserializeBinaryFromReader);
-      msg.addIntegercontrolggio(value);
-      break;
-    case 6:
-      var value = new proto.resourcemodule.StringControlGGIO;
-      reader.readMessage(value,proto.resourcemodule.StringControlGGIO.deserializeBinaryFromReader);
-      msg.addStringcontrolggio(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.IdentifiedObject;
+        reader.readMessage(value, commonmodule_commonmodule_pb.IdentifiedObject.deserializeBinaryFromReader);
+        msg.setIdentifiedobject(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.CheckConditions;
+        reader.readMessage(value, commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
+        msg.setCheck(value);
+        break;
+      case 3:
+        var value = new proto.resourcemodule.AnalogControlGGIO;
+        reader.readMessage(value, proto.resourcemodule.AnalogControlGGIO.deserializeBinaryFromReader);
+        msg.addAnalogcontrolggio(value);
+        break;
+      case 4:
+        var value = new proto.resourcemodule.BooleanControlGGIO;
+        reader.readMessage(value, proto.resourcemodule.BooleanControlGGIO.deserializeBinaryFromReader);
+        msg.addBooleancontrolggio(value);
+        break;
+      case 5:
+        var value = new proto.resourcemodule.IntegerControlGGIO;
+        reader.readMessage(value, proto.resourcemodule.IntegerControlGGIO.deserializeBinaryFromReader);
+        msg.addIntegercontrolggio(value);
+        break;
+      case 6:
+        var value = new proto.resourcemodule.StringControlGGIO;
+        reader.readMessage(value, proto.resourcemodule.StringControlGGIO.deserializeBinaryFromReader);
+        msg.addStringcontrolggio(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -1423,7 +1429,7 @@ proto.resourcemodule.ResourceDiscreteControl.deserializeBinaryFromReader = funct
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.serializeBinary = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.resourcemodule.ResourceDiscreteControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1437,7 +1443,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.serializeBinary = functio
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.resourcemodule.ResourceDiscreteControl.serializeBinaryToWriter = function(message, writer) {
+proto.resourcemodule.ResourceDiscreteControl.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getIdentifiedobject();
   if (f != null) {
@@ -1494,7 +1500,7 @@ proto.resourcemodule.ResourceDiscreteControl.serializeBinaryToWriter = function(
  * optional commonmodule.IdentifiedObject identifiedObject = 1;
  * @return {?proto.commonmodule.IdentifiedObject}
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.getIdentifiedobject = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.getIdentifiedobject = function () {
   return /** @type{?proto.commonmodule.IdentifiedObject} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.IdentifiedObject, 1));
 };
@@ -1504,7 +1510,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.getIdentifiedobject = fun
  * @param {?proto.commonmodule.IdentifiedObject|undefined} value
  * @return {!proto.resourcemodule.ResourceDiscreteControl} returns this
 */
-proto.resourcemodule.ResourceDiscreteControl.prototype.setIdentifiedobject = function(value) {
+proto.resourcemodule.ResourceDiscreteControl.prototype.setIdentifiedobject = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1513,7 +1519,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.setIdentifiedobject = fun
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceDiscreteControl} returns this
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.clearIdentifiedobject = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.clearIdentifiedobject = function () {
   return this.setIdentifiedobject(undefined);
 };
 
@@ -1522,7 +1528,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.clearIdentifiedobject = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.hasIdentifiedobject = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.hasIdentifiedobject = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1531,7 +1537,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.hasIdentifiedobject = fun
  * optional commonmodule.CheckConditions check = 2;
  * @return {?proto.commonmodule.CheckConditions}
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.getCheck = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.getCheck = function () {
   return /** @type{?proto.commonmodule.CheckConditions} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CheckConditions, 2));
 };
@@ -1541,7 +1547,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.getCheck = function() {
  * @param {?proto.commonmodule.CheckConditions|undefined} value
  * @return {!proto.resourcemodule.ResourceDiscreteControl} returns this
 */
-proto.resourcemodule.ResourceDiscreteControl.prototype.setCheck = function(value) {
+proto.resourcemodule.ResourceDiscreteControl.prototype.setCheck = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1550,7 +1556,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.setCheck = function(value
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceDiscreteControl} returns this
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.clearCheck = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.clearCheck = function () {
   return this.setCheck(undefined);
 };
 
@@ -1559,7 +1565,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.clearCheck = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.hasCheck = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.hasCheck = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1568,7 +1574,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.hasCheck = function() {
  * repeated AnalogControlGGIO analogControlGGIO = 3;
  * @return {!Array<!proto.resourcemodule.AnalogControlGGIO>}
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.getAnalogcontrolggioList = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.getAnalogcontrolggioList = function () {
   return /** @type{!Array<!proto.resourcemodule.AnalogControlGGIO>} */ (
     jspb.Message.getRepeatedWrapperField(this, proto.resourcemodule.AnalogControlGGIO, 3));
 };
@@ -1578,7 +1584,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.getAnalogcontrolggioList 
  * @param {!Array<!proto.resourcemodule.AnalogControlGGIO>} value
  * @return {!proto.resourcemodule.ResourceDiscreteControl} returns this
 */
-proto.resourcemodule.ResourceDiscreteControl.prototype.setAnalogcontrolggioList = function(value) {
+proto.resourcemodule.ResourceDiscreteControl.prototype.setAnalogcontrolggioList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 3, value);
 };
 
@@ -1588,7 +1594,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.setAnalogcontrolggioList 
  * @param {number=} opt_index
  * @return {!proto.resourcemodule.AnalogControlGGIO}
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.addAnalogcontrolggio = function(opt_value, opt_index) {
+proto.resourcemodule.ResourceDiscreteControl.prototype.addAnalogcontrolggio = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 3, opt_value, proto.resourcemodule.AnalogControlGGIO, opt_index);
 };
 
@@ -1597,7 +1603,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.addAnalogcontrolggio = fu
  * Clears the list making it empty but non-null.
  * @return {!proto.resourcemodule.ResourceDiscreteControl} returns this
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.clearAnalogcontrolggioList = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.clearAnalogcontrolggioList = function () {
   return this.setAnalogcontrolggioList([]);
 };
 
@@ -1606,7 +1612,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.clearAnalogcontrolggioLis
  * repeated BooleanControlGGIO booleanControlGGIO = 4;
  * @return {!Array<!proto.resourcemodule.BooleanControlGGIO>}
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.getBooleancontrolggioList = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.getBooleancontrolggioList = function () {
   return /** @type{!Array<!proto.resourcemodule.BooleanControlGGIO>} */ (
     jspb.Message.getRepeatedWrapperField(this, proto.resourcemodule.BooleanControlGGIO, 4));
 };
@@ -1616,7 +1622,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.getBooleancontrolggioList
  * @param {!Array<!proto.resourcemodule.BooleanControlGGIO>} value
  * @return {!proto.resourcemodule.ResourceDiscreteControl} returns this
 */
-proto.resourcemodule.ResourceDiscreteControl.prototype.setBooleancontrolggioList = function(value) {
+proto.resourcemodule.ResourceDiscreteControl.prototype.setBooleancontrolggioList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 4, value);
 };
 
@@ -1626,7 +1632,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.setBooleancontrolggioList
  * @param {number=} opt_index
  * @return {!proto.resourcemodule.BooleanControlGGIO}
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.addBooleancontrolggio = function(opt_value, opt_index) {
+proto.resourcemodule.ResourceDiscreteControl.prototype.addBooleancontrolggio = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 4, opt_value, proto.resourcemodule.BooleanControlGGIO, opt_index);
 };
 
@@ -1635,7 +1641,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.addBooleancontrolggio = f
  * Clears the list making it empty but non-null.
  * @return {!proto.resourcemodule.ResourceDiscreteControl} returns this
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.clearBooleancontrolggioList = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.clearBooleancontrolggioList = function () {
   return this.setBooleancontrolggioList([]);
 };
 
@@ -1644,7 +1650,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.clearBooleancontrolggioLi
  * repeated IntegerControlGGIO integerControlGGIO = 5;
  * @return {!Array<!proto.resourcemodule.IntegerControlGGIO>}
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.getIntegercontrolggioList = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.getIntegercontrolggioList = function () {
   return /** @type{!Array<!proto.resourcemodule.IntegerControlGGIO>} */ (
     jspb.Message.getRepeatedWrapperField(this, proto.resourcemodule.IntegerControlGGIO, 5));
 };
@@ -1654,7 +1660,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.getIntegercontrolggioList
  * @param {!Array<!proto.resourcemodule.IntegerControlGGIO>} value
  * @return {!proto.resourcemodule.ResourceDiscreteControl} returns this
 */
-proto.resourcemodule.ResourceDiscreteControl.prototype.setIntegercontrolggioList = function(value) {
+proto.resourcemodule.ResourceDiscreteControl.prototype.setIntegercontrolggioList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 5, value);
 };
 
@@ -1664,7 +1670,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.setIntegercontrolggioList
  * @param {number=} opt_index
  * @return {!proto.resourcemodule.IntegerControlGGIO}
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.addIntegercontrolggio = function(opt_value, opt_index) {
+proto.resourcemodule.ResourceDiscreteControl.prototype.addIntegercontrolggio = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 5, opt_value, proto.resourcemodule.IntegerControlGGIO, opt_index);
 };
 
@@ -1673,7 +1679,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.addIntegercontrolggio = f
  * Clears the list making it empty but non-null.
  * @return {!proto.resourcemodule.ResourceDiscreteControl} returns this
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.clearIntegercontrolggioList = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.clearIntegercontrolggioList = function () {
   return this.setIntegercontrolggioList([]);
 };
 
@@ -1682,7 +1688,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.clearIntegercontrolggioLi
  * repeated StringControlGGIO stringControlGGIO = 6;
  * @return {!Array<!proto.resourcemodule.StringControlGGIO>}
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.getStringcontrolggioList = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.getStringcontrolggioList = function () {
   return /** @type{!Array<!proto.resourcemodule.StringControlGGIO>} */ (
     jspb.Message.getRepeatedWrapperField(this, proto.resourcemodule.StringControlGGIO, 6));
 };
@@ -1692,7 +1698,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.getStringcontrolggioList 
  * @param {!Array<!proto.resourcemodule.StringControlGGIO>} value
  * @return {!proto.resourcemodule.ResourceDiscreteControl} returns this
 */
-proto.resourcemodule.ResourceDiscreteControl.prototype.setStringcontrolggioList = function(value) {
+proto.resourcemodule.ResourceDiscreteControl.prototype.setStringcontrolggioList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 6, value);
 };
 
@@ -1702,7 +1708,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.setStringcontrolggioList 
  * @param {number=} opt_index
  * @return {!proto.resourcemodule.StringControlGGIO}
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.addStringcontrolggio = function(opt_value, opt_index) {
+proto.resourcemodule.ResourceDiscreteControl.prototype.addStringcontrolggio = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 6, opt_value, proto.resourcemodule.StringControlGGIO, opt_index);
 };
 
@@ -1711,7 +1717,7 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.addStringcontrolggio = fu
  * Clears the list making it empty but non-null.
  * @return {!proto.resourcemodule.ResourceDiscreteControl} returns this
  */
-proto.resourcemodule.ResourceDiscreteControl.prototype.clearStringcontrolggioList = function() {
+proto.resourcemodule.ResourceDiscreteControl.prototype.clearStringcontrolggioList = function () {
   return this.setStringcontrolggioList([]);
 };
 
@@ -1720,44 +1726,44 @@ proto.resourcemodule.ResourceDiscreteControl.prototype.clearStringcontrolggioLis
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.resourcemodule.ResourceDiscreteControlProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.resourcemodule.ResourceDiscreteControlProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.resourcemodule.ResourceDiscreteControlProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-    conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f),
-    resourcediscretecontrol: (f = msg.getResourcediscretecontrol()) && proto.resourcemodule.ResourceDiscreteControl.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.resourcemodule.ResourceDiscreteControlProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.resourcemodule.ResourceDiscreteControlProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.resourcemodule.ResourceDiscreteControlProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.resourcemodule.ResourceDiscreteControlProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+      conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f),
+      resourcediscretecontrol: (f = msg.getResourcediscretecontrol()) && proto.resourcemodule.ResourceDiscreteControl.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -1766,7 +1772,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.toObject = function(includeI
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.resourcemodule.ResourceDiscreteControlProfile}
  */
-proto.resourcemodule.ResourceDiscreteControlProfile.deserializeBinary = function(bytes) {
+proto.resourcemodule.ResourceDiscreteControlProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.resourcemodule.ResourceDiscreteControlProfile;
   return proto.resourcemodule.ResourceDiscreteControlProfile.deserializeBinaryFromReader(msg, reader);
@@ -1780,31 +1786,31 @@ proto.resourcemodule.ResourceDiscreteControlProfile.deserializeBinary = function
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.resourcemodule.ResourceDiscreteControlProfile}
  */
-proto.resourcemodule.ResourceDiscreteControlProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.resourcemodule.ResourceDiscreteControlProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-      msg.setControlmessageinfo(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.ConductingEquipment;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
-      msg.setConductingequipment(value);
-      break;
-    case 3:
-      var value = new proto.resourcemodule.ResourceDiscreteControl;
-      reader.readMessage(value,proto.resourcemodule.ResourceDiscreteControl.deserializeBinaryFromReader);
-      msg.setResourcediscretecontrol(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+        msg.setControlmessageinfo(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.ConductingEquipment;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
+        msg.setConductingequipment(value);
+        break;
+      case 3:
+        var value = new proto.resourcemodule.ResourceDiscreteControl;
+        reader.readMessage(value, proto.resourcemodule.ResourceDiscreteControl.deserializeBinaryFromReader);
+        msg.setResourcediscretecontrol(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -1815,7 +1821,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.deserializeBinaryFromReader 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.serializeBinary = function() {
+proto.resourcemodule.ResourceDiscreteControlProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.resourcemodule.ResourceDiscreteControlProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1829,7 +1835,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.prototype.serializeBinary = 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.resourcemodule.ResourceDiscreteControlProfile.serializeBinaryToWriter = function(message, writer) {
+proto.resourcemodule.ResourceDiscreteControlProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -1862,7 +1868,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.serializeBinaryToWriter = fu
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.getControlmessageinfo = function() {
+proto.resourcemodule.ResourceDiscreteControlProfile.prototype.getControlmessageinfo = function () {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -1872,7 +1878,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.prototype.getControlmessagei
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.resourcemodule.ResourceDiscreteControlProfile} returns this
 */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.setControlmessageinfo = function(value) {
+proto.resourcemodule.ResourceDiscreteControlProfile.prototype.setControlmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1881,7 +1887,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.prototype.setControlmessagei
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceDiscreteControlProfile} returns this
  */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.clearControlmessageinfo = function() {
+proto.resourcemodule.ResourceDiscreteControlProfile.prototype.clearControlmessageinfo = function () {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -1890,7 +1896,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.prototype.clearControlmessag
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.hasControlmessageinfo = function() {
+proto.resourcemodule.ResourceDiscreteControlProfile.prototype.hasControlmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1899,7 +1905,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.prototype.hasControlmessagei
  * optional commonmodule.ConductingEquipment conductingEquipment = 2;
  * @return {?proto.commonmodule.ConductingEquipment}
  */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.getConductingequipment = function() {
+proto.resourcemodule.ResourceDiscreteControlProfile.prototype.getConductingequipment = function () {
   return /** @type{?proto.commonmodule.ConductingEquipment} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipment, 2));
 };
@@ -1909,7 +1915,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.prototype.getConductingequip
  * @param {?proto.commonmodule.ConductingEquipment|undefined} value
  * @return {!proto.resourcemodule.ResourceDiscreteControlProfile} returns this
 */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.setConductingequipment = function(value) {
+proto.resourcemodule.ResourceDiscreteControlProfile.prototype.setConductingequipment = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1918,7 +1924,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.prototype.setConductingequip
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceDiscreteControlProfile} returns this
  */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.clearConductingequipment = function() {
+proto.resourcemodule.ResourceDiscreteControlProfile.prototype.clearConductingequipment = function () {
   return this.setConductingequipment(undefined);
 };
 
@@ -1927,7 +1933,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.prototype.clearConductingequ
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.hasConductingequipment = function() {
+proto.resourcemodule.ResourceDiscreteControlProfile.prototype.hasConductingequipment = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1936,7 +1942,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.prototype.hasConductingequip
  * optional ResourceDiscreteControl resourceDiscreteControl = 3;
  * @return {?proto.resourcemodule.ResourceDiscreteControl}
  */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.getResourcediscretecontrol = function() {
+proto.resourcemodule.ResourceDiscreteControlProfile.prototype.getResourcediscretecontrol = function () {
   return /** @type{?proto.resourcemodule.ResourceDiscreteControl} */ (
     jspb.Message.getWrapperField(this, proto.resourcemodule.ResourceDiscreteControl, 3));
 };
@@ -1946,7 +1952,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.prototype.getResourcediscret
  * @param {?proto.resourcemodule.ResourceDiscreteControl|undefined} value
  * @return {!proto.resourcemodule.ResourceDiscreteControlProfile} returns this
 */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.setResourcediscretecontrol = function(value) {
+proto.resourcemodule.ResourceDiscreteControlProfile.prototype.setResourcediscretecontrol = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1955,7 +1961,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.prototype.setResourcediscret
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceDiscreteControlProfile} returns this
  */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.clearResourcediscretecontrol = function() {
+proto.resourcemodule.ResourceDiscreteControlProfile.prototype.clearResourcediscretecontrol = function () {
   return this.setResourcediscretecontrol(undefined);
 };
 
@@ -1964,7 +1970,7 @@ proto.resourcemodule.ResourceDiscreteControlProfile.prototype.clearResourcediscr
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceDiscreteControlProfile.prototype.hasResourcediscretecontrol = function() {
+proto.resourcemodule.ResourceDiscreteControlProfile.prototype.hasResourcediscretecontrol = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1973,45 +1979,45 @@ proto.resourcemodule.ResourceDiscreteControlProfile.prototype.hasResourcediscret
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.resourcemodule.ResourceReading.prototype.toObject = function(opt_includeInstance) {
-  return proto.resourcemodule.ResourceReading.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.resourcemodule.ResourceReading} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.resourcemodule.ResourceReading.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
-    phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
-    readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
-    readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.resourcemodule.ResourceReading.prototype.toObject = function (opt_includeInstance) {
+    return proto.resourcemodule.ResourceReading.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.resourcemodule.ResourceReading} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.resourcemodule.ResourceReading.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
+      phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
+      readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
+      readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -2020,7 +2026,7 @@ proto.resourcemodule.ResourceReading.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.resourcemodule.ResourceReading}
  */
-proto.resourcemodule.ResourceReading.deserializeBinary = function(bytes) {
+proto.resourcemodule.ResourceReading.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.resourcemodule.ResourceReading;
   return proto.resourcemodule.ResourceReading.deserializeBinaryFromReader(msg, reader);
@@ -2034,36 +2040,36 @@ proto.resourcemodule.ResourceReading.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.resourcemodule.ResourceReading}
  */
-proto.resourcemodule.ResourceReading.deserializeBinaryFromReader = function(msg, reader) {
+proto.resourcemodule.ResourceReading.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
-      msg.setConductingequipmentterminalreading(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.PhaseMMTN;
-      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
-      msg.setPhasemmtn(value);
-      break;
-    case 3:
-      var value = new commonmodule_commonmodule_pb.ReadingMMTR;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
-      msg.setReadingmmtr(value);
-      break;
-    case 4:
-      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-      msg.setReadingmmxu(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
+        msg.setConductingequipmentterminalreading(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.PhaseMMTN;
+        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
+        msg.setPhasemmtn(value);
+        break;
+      case 3:
+        var value = new commonmodule_commonmodule_pb.ReadingMMTR;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
+        msg.setReadingmmtr(value);
+        break;
+      case 4:
+        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+        msg.setReadingmmxu(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -2074,7 +2080,7 @@ proto.resourcemodule.ResourceReading.deserializeBinaryFromReader = function(msg,
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.resourcemodule.ResourceReading.prototype.serializeBinary = function() {
+proto.resourcemodule.ResourceReading.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.resourcemodule.ResourceReading.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2088,7 +2094,7 @@ proto.resourcemodule.ResourceReading.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.resourcemodule.ResourceReading.serializeBinaryToWriter = function(message, writer) {
+proto.resourcemodule.ResourceReading.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getConductingequipmentterminalreading();
   if (f != null) {
@@ -2129,7 +2135,7 @@ proto.resourcemodule.ResourceReading.serializeBinaryToWriter = function(message,
  * optional commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1;
  * @return {?proto.commonmodule.ConductingEquipmentTerminalReading}
  */
-proto.resourcemodule.ResourceReading.prototype.getConductingequipmentterminalreading = function() {
+proto.resourcemodule.ResourceReading.prototype.getConductingequipmentterminalreading = function () {
   return /** @type{?proto.commonmodule.ConductingEquipmentTerminalReading} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading, 1));
 };
@@ -2139,7 +2145,7 @@ proto.resourcemodule.ResourceReading.prototype.getConductingequipmentterminalrea
  * @param {?proto.commonmodule.ConductingEquipmentTerminalReading|undefined} value
  * @return {!proto.resourcemodule.ResourceReading} returns this
 */
-proto.resourcemodule.ResourceReading.prototype.setConductingequipmentterminalreading = function(value) {
+proto.resourcemodule.ResourceReading.prototype.setConductingequipmentterminalreading = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2148,7 +2154,7 @@ proto.resourcemodule.ResourceReading.prototype.setConductingequipmentterminalrea
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceReading} returns this
  */
-proto.resourcemodule.ResourceReading.prototype.clearConductingequipmentterminalreading = function() {
+proto.resourcemodule.ResourceReading.prototype.clearConductingequipmentterminalreading = function () {
   return this.setConductingequipmentterminalreading(undefined);
 };
 
@@ -2157,7 +2163,7 @@ proto.resourcemodule.ResourceReading.prototype.clearConductingequipmentterminalr
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceReading.prototype.hasConductingequipmentterminalreading = function() {
+proto.resourcemodule.ResourceReading.prototype.hasConductingequipmentterminalreading = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2166,7 +2172,7 @@ proto.resourcemodule.ResourceReading.prototype.hasConductingequipmentterminalrea
  * optional commonmodule.PhaseMMTN phaseMMTN = 2;
  * @return {?proto.commonmodule.PhaseMMTN}
  */
-proto.resourcemodule.ResourceReading.prototype.getPhasemmtn = function() {
+proto.resourcemodule.ResourceReading.prototype.getPhasemmtn = function () {
   return /** @type{?proto.commonmodule.PhaseMMTN} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseMMTN, 2));
 };
@@ -2176,7 +2182,7 @@ proto.resourcemodule.ResourceReading.prototype.getPhasemmtn = function() {
  * @param {?proto.commonmodule.PhaseMMTN|undefined} value
  * @return {!proto.resourcemodule.ResourceReading} returns this
 */
-proto.resourcemodule.ResourceReading.prototype.setPhasemmtn = function(value) {
+proto.resourcemodule.ResourceReading.prototype.setPhasemmtn = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2185,7 +2191,7 @@ proto.resourcemodule.ResourceReading.prototype.setPhasemmtn = function(value) {
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceReading} returns this
  */
-proto.resourcemodule.ResourceReading.prototype.clearPhasemmtn = function() {
+proto.resourcemodule.ResourceReading.prototype.clearPhasemmtn = function () {
   return this.setPhasemmtn(undefined);
 };
 
@@ -2194,7 +2200,7 @@ proto.resourcemodule.ResourceReading.prototype.clearPhasemmtn = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceReading.prototype.hasPhasemmtn = function() {
+proto.resourcemodule.ResourceReading.prototype.hasPhasemmtn = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2203,7 +2209,7 @@ proto.resourcemodule.ResourceReading.prototype.hasPhasemmtn = function() {
  * optional commonmodule.ReadingMMTR readingMMTR = 3;
  * @return {?proto.commonmodule.ReadingMMTR}
  */
-proto.resourcemodule.ResourceReading.prototype.getReadingmmtr = function() {
+proto.resourcemodule.ResourceReading.prototype.getReadingmmtr = function () {
   return /** @type{?proto.commonmodule.ReadingMMTR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMTR, 3));
 };
@@ -2213,7 +2219,7 @@ proto.resourcemodule.ResourceReading.prototype.getReadingmmtr = function() {
  * @param {?proto.commonmodule.ReadingMMTR|undefined} value
  * @return {!proto.resourcemodule.ResourceReading} returns this
 */
-proto.resourcemodule.ResourceReading.prototype.setReadingmmtr = function(value) {
+proto.resourcemodule.ResourceReading.prototype.setReadingmmtr = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -2222,7 +2228,7 @@ proto.resourcemodule.ResourceReading.prototype.setReadingmmtr = function(value) 
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceReading} returns this
  */
-proto.resourcemodule.ResourceReading.prototype.clearReadingmmtr = function() {
+proto.resourcemodule.ResourceReading.prototype.clearReadingmmtr = function () {
   return this.setReadingmmtr(undefined);
 };
 
@@ -2231,7 +2237,7 @@ proto.resourcemodule.ResourceReading.prototype.clearReadingmmtr = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceReading.prototype.hasReadingmmtr = function() {
+proto.resourcemodule.ResourceReading.prototype.hasReadingmmtr = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -2240,7 +2246,7 @@ proto.resourcemodule.ResourceReading.prototype.hasReadingmmtr = function() {
  * optional commonmodule.ReadingMMXU readingMMXU = 4;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.resourcemodule.ResourceReading.prototype.getReadingmmxu = function() {
+proto.resourcemodule.ResourceReading.prototype.getReadingmmxu = function () {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 4));
 };
@@ -2250,7 +2256,7 @@ proto.resourcemodule.ResourceReading.prototype.getReadingmmxu = function() {
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.resourcemodule.ResourceReading} returns this
 */
-proto.resourcemodule.ResourceReading.prototype.setReadingmmxu = function(value) {
+proto.resourcemodule.ResourceReading.prototype.setReadingmmxu = function (value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -2259,7 +2265,7 @@ proto.resourcemodule.ResourceReading.prototype.setReadingmmxu = function(value) 
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceReading} returns this
  */
-proto.resourcemodule.ResourceReading.prototype.clearReadingmmxu = function() {
+proto.resourcemodule.ResourceReading.prototype.clearReadingmmxu = function () {
   return this.setReadingmmxu(undefined);
 };
 
@@ -2268,7 +2274,7 @@ proto.resourcemodule.ResourceReading.prototype.clearReadingmmxu = function() {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceReading.prototype.hasReadingmmxu = function() {
+proto.resourcemodule.ResourceReading.prototype.hasReadingmmxu = function () {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -2277,44 +2283,44 @@ proto.resourcemodule.ResourceReading.prototype.hasReadingmmxu = function() {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.resourcemodule.ResourceReadingProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.resourcemodule.ResourceReadingProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.resourcemodule.ResourceReadingProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.resourcemodule.ResourceReadingProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
-    conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f),
-    resourcereading: (f = msg.getResourcereading()) && proto.resourcemodule.ResourceReading.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.resourcemodule.ResourceReadingProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.resourcemodule.ResourceReadingProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.resourcemodule.ResourceReadingProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.resourcemodule.ResourceReadingProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
+      conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f),
+      resourcereading: (f = msg.getResourcereading()) && proto.resourcemodule.ResourceReading.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -2323,7 +2329,7 @@ proto.resourcemodule.ResourceReadingProfile.toObject = function(includeInstance,
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.resourcemodule.ResourceReadingProfile}
  */
-proto.resourcemodule.ResourceReadingProfile.deserializeBinary = function(bytes) {
+proto.resourcemodule.ResourceReadingProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.resourcemodule.ResourceReadingProfile;
   return proto.resourcemodule.ResourceReadingProfile.deserializeBinaryFromReader(msg, reader);
@@ -2337,31 +2343,31 @@ proto.resourcemodule.ResourceReadingProfile.deserializeBinary = function(bytes) 
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.resourcemodule.ResourceReadingProfile}
  */
-proto.resourcemodule.ResourceReadingProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.resourcemodule.ResourceReadingProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
-      msg.setReadingmessageinfo(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.ConductingEquipment;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
-      msg.setConductingequipment(value);
-      break;
-    case 3:
-      var value = new proto.resourcemodule.ResourceReading;
-      reader.readMessage(value,proto.resourcemodule.ResourceReading.deserializeBinaryFromReader);
-      msg.setResourcereading(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
+        msg.setReadingmessageinfo(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.ConductingEquipment;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
+        msg.setConductingequipment(value);
+        break;
+      case 3:
+        var value = new proto.resourcemodule.ResourceReading;
+        reader.readMessage(value, proto.resourcemodule.ResourceReading.deserializeBinaryFromReader);
+        msg.setResourcereading(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -2372,7 +2378,7 @@ proto.resourcemodule.ResourceReadingProfile.deserializeBinaryFromReader = functi
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.resourcemodule.ResourceReadingProfile.prototype.serializeBinary = function() {
+proto.resourcemodule.ResourceReadingProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.resourcemodule.ResourceReadingProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2386,7 +2392,7 @@ proto.resourcemodule.ResourceReadingProfile.prototype.serializeBinary = function
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.resourcemodule.ResourceReadingProfile.serializeBinaryToWriter = function(message, writer) {
+proto.resourcemodule.ResourceReadingProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getReadingmessageinfo();
   if (f != null) {
@@ -2419,7 +2425,7 @@ proto.resourcemodule.ResourceReadingProfile.serializeBinaryToWriter = function(m
  * optional commonmodule.ReadingMessageInfo readingMessageInfo = 1;
  * @return {?proto.commonmodule.ReadingMessageInfo}
  */
-proto.resourcemodule.ResourceReadingProfile.prototype.getReadingmessageinfo = function() {
+proto.resourcemodule.ResourceReadingProfile.prototype.getReadingmessageinfo = function () {
   return /** @type{?proto.commonmodule.ReadingMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMessageInfo, 1));
 };
@@ -2429,7 +2435,7 @@ proto.resourcemodule.ResourceReadingProfile.prototype.getReadingmessageinfo = fu
  * @param {?proto.commonmodule.ReadingMessageInfo|undefined} value
  * @return {!proto.resourcemodule.ResourceReadingProfile} returns this
 */
-proto.resourcemodule.ResourceReadingProfile.prototype.setReadingmessageinfo = function(value) {
+proto.resourcemodule.ResourceReadingProfile.prototype.setReadingmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2438,7 +2444,7 @@ proto.resourcemodule.ResourceReadingProfile.prototype.setReadingmessageinfo = fu
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceReadingProfile} returns this
  */
-proto.resourcemodule.ResourceReadingProfile.prototype.clearReadingmessageinfo = function() {
+proto.resourcemodule.ResourceReadingProfile.prototype.clearReadingmessageinfo = function () {
   return this.setReadingmessageinfo(undefined);
 };
 
@@ -2447,7 +2453,7 @@ proto.resourcemodule.ResourceReadingProfile.prototype.clearReadingmessageinfo = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceReadingProfile.prototype.hasReadingmessageinfo = function() {
+proto.resourcemodule.ResourceReadingProfile.prototype.hasReadingmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2456,7 +2462,7 @@ proto.resourcemodule.ResourceReadingProfile.prototype.hasReadingmessageinfo = fu
  * optional commonmodule.ConductingEquipment conductingEquipment = 2;
  * @return {?proto.commonmodule.ConductingEquipment}
  */
-proto.resourcemodule.ResourceReadingProfile.prototype.getConductingequipment = function() {
+proto.resourcemodule.ResourceReadingProfile.prototype.getConductingequipment = function () {
   return /** @type{?proto.commonmodule.ConductingEquipment} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipment, 2));
 };
@@ -2466,7 +2472,7 @@ proto.resourcemodule.ResourceReadingProfile.prototype.getConductingequipment = f
  * @param {?proto.commonmodule.ConductingEquipment|undefined} value
  * @return {!proto.resourcemodule.ResourceReadingProfile} returns this
 */
-proto.resourcemodule.ResourceReadingProfile.prototype.setConductingequipment = function(value) {
+proto.resourcemodule.ResourceReadingProfile.prototype.setConductingequipment = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2475,7 +2481,7 @@ proto.resourcemodule.ResourceReadingProfile.prototype.setConductingequipment = f
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceReadingProfile} returns this
  */
-proto.resourcemodule.ResourceReadingProfile.prototype.clearConductingequipment = function() {
+proto.resourcemodule.ResourceReadingProfile.prototype.clearConductingequipment = function () {
   return this.setConductingequipment(undefined);
 };
 
@@ -2484,7 +2490,7 @@ proto.resourcemodule.ResourceReadingProfile.prototype.clearConductingequipment =
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceReadingProfile.prototype.hasConductingequipment = function() {
+proto.resourcemodule.ResourceReadingProfile.prototype.hasConductingequipment = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2493,7 +2499,7 @@ proto.resourcemodule.ResourceReadingProfile.prototype.hasConductingequipment = f
  * optional ResourceReading resourceReading = 3;
  * @return {?proto.resourcemodule.ResourceReading}
  */
-proto.resourcemodule.ResourceReadingProfile.prototype.getResourcereading = function() {
+proto.resourcemodule.ResourceReadingProfile.prototype.getResourcereading = function () {
   return /** @type{?proto.resourcemodule.ResourceReading} */ (
     jspb.Message.getWrapperField(this, proto.resourcemodule.ResourceReading, 3));
 };
@@ -2503,7 +2509,7 @@ proto.resourcemodule.ResourceReadingProfile.prototype.getResourcereading = funct
  * @param {?proto.resourcemodule.ResourceReading|undefined} value
  * @return {!proto.resourcemodule.ResourceReadingProfile} returns this
 */
-proto.resourcemodule.ResourceReadingProfile.prototype.setResourcereading = function(value) {
+proto.resourcemodule.ResourceReadingProfile.prototype.setResourcereading = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -2512,7 +2518,7 @@ proto.resourcemodule.ResourceReadingProfile.prototype.setResourcereading = funct
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceReadingProfile} returns this
  */
-proto.resourcemodule.ResourceReadingProfile.prototype.clearResourcereading = function() {
+proto.resourcemodule.ResourceReadingProfile.prototype.clearResourcereading = function () {
   return this.setResourcereading(undefined);
 };
 
@@ -2521,7 +2527,7 @@ proto.resourcemodule.ResourceReadingProfile.prototype.clearResourcereading = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceReadingProfile.prototype.hasResourcereading = function() {
+proto.resourcemodule.ResourceReadingProfile.prototype.hasResourcereading = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -2532,55 +2538,55 @@ proto.resourcemodule.ResourceReadingProfile.prototype.hasResourcereading = funct
  * @private {!Array<number>}
  * @const
  */
-proto.resourcemodule.ResourceEvent.repeatedFields_ = [2,3,4,5];
+proto.resourcemodule.ResourceEvent.repeatedFields_ = [2, 3, 4, 5];
 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.resourcemodule.ResourceEvent.prototype.toObject = function(opt_includeInstance) {
-  return proto.resourcemodule.ResourceEvent.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.resourcemodule.ResourceEvent} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.resourcemodule.ResourceEvent.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    identifiedobject: (f = msg.getIdentifiedobject()) && commonmodule_commonmodule_pb.IdentifiedObject.toObject(includeInstance, f),
-    analogeventandstatusggioList: jspb.Message.toObjectList(msg.getAnalogeventandstatusggioList(),
-    commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO.toObject, includeInstance),
-    booleaneventandstatusggioList: jspb.Message.toObjectList(msg.getBooleaneventandstatusggioList(),
-    commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO.toObject, includeInstance),
-    integereventandstatusggioList: jspb.Message.toObjectList(msg.getIntegereventandstatusggioList(),
-    commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO.toObject, includeInstance),
-    stringeventandstatusggioList: jspb.Message.toObjectList(msg.getStringeventandstatusggioList(),
-    commonmodule_commonmodule_pb.StringEventAndStatusGGIO.toObject, includeInstance)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.resourcemodule.ResourceEvent.prototype.toObject = function (opt_includeInstance) {
+    return proto.resourcemodule.ResourceEvent.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.resourcemodule.ResourceEvent} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.resourcemodule.ResourceEvent.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      identifiedobject: (f = msg.getIdentifiedobject()) && commonmodule_commonmodule_pb.IdentifiedObject.toObject(includeInstance, f),
+      analogeventandstatusggioList: jspb.Message.toObjectList(msg.getAnalogeventandstatusggioList(),
+        commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO.toObject, includeInstance),
+      booleaneventandstatusggioList: jspb.Message.toObjectList(msg.getBooleaneventandstatusggioList(),
+        commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO.toObject, includeInstance),
+      integereventandstatusggioList: jspb.Message.toObjectList(msg.getIntegereventandstatusggioList(),
+        commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO.toObject, includeInstance),
+      stringeventandstatusggioList: jspb.Message.toObjectList(msg.getStringeventandstatusggioList(),
+        commonmodule_commonmodule_pb.StringEventAndStatusGGIO.toObject, includeInstance)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -2589,7 +2595,7 @@ proto.resourcemodule.ResourceEvent.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.resourcemodule.ResourceEvent}
  */
-proto.resourcemodule.ResourceEvent.deserializeBinary = function(bytes) {
+proto.resourcemodule.ResourceEvent.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.resourcemodule.ResourceEvent;
   return proto.resourcemodule.ResourceEvent.deserializeBinaryFromReader(msg, reader);
@@ -2603,41 +2609,41 @@ proto.resourcemodule.ResourceEvent.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.resourcemodule.ResourceEvent}
  */
-proto.resourcemodule.ResourceEvent.deserializeBinaryFromReader = function(msg, reader) {
+proto.resourcemodule.ResourceEvent.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.IdentifiedObject;
-      reader.readMessage(value,commonmodule_commonmodule_pb.IdentifiedObject.deserializeBinaryFromReader);
-      msg.setIdentifiedobject(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO;
-      reader.readMessage(value,commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO.deserializeBinaryFromReader);
-      msg.addAnalogeventandstatusggio(value);
-      break;
-    case 3:
-      var value = new commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO;
-      reader.readMessage(value,commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO.deserializeBinaryFromReader);
-      msg.addBooleaneventandstatusggio(value);
-      break;
-    case 4:
-      var value = new commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO;
-      reader.readMessage(value,commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO.deserializeBinaryFromReader);
-      msg.addIntegereventandstatusggio(value);
-      break;
-    case 5:
-      var value = new commonmodule_commonmodule_pb.StringEventAndStatusGGIO;
-      reader.readMessage(value,commonmodule_commonmodule_pb.StringEventAndStatusGGIO.deserializeBinaryFromReader);
-      msg.addStringeventandstatusggio(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.IdentifiedObject;
+        reader.readMessage(value, commonmodule_commonmodule_pb.IdentifiedObject.deserializeBinaryFromReader);
+        msg.setIdentifiedobject(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO;
+        reader.readMessage(value, commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO.deserializeBinaryFromReader);
+        msg.addAnalogeventandstatusggio(value);
+        break;
+      case 3:
+        var value = new commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO;
+        reader.readMessage(value, commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO.deserializeBinaryFromReader);
+        msg.addBooleaneventandstatusggio(value);
+        break;
+      case 4:
+        var value = new commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO;
+        reader.readMessage(value, commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO.deserializeBinaryFromReader);
+        msg.addIntegereventandstatusggio(value);
+        break;
+      case 5:
+        var value = new commonmodule_commonmodule_pb.StringEventAndStatusGGIO;
+        reader.readMessage(value, commonmodule_commonmodule_pb.StringEventAndStatusGGIO.deserializeBinaryFromReader);
+        msg.addStringeventandstatusggio(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -2648,7 +2654,7 @@ proto.resourcemodule.ResourceEvent.deserializeBinaryFromReader = function(msg, r
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.resourcemodule.ResourceEvent.prototype.serializeBinary = function() {
+proto.resourcemodule.ResourceEvent.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.resourcemodule.ResourceEvent.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2662,7 +2668,7 @@ proto.resourcemodule.ResourceEvent.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.resourcemodule.ResourceEvent.serializeBinaryToWriter = function(message, writer) {
+proto.resourcemodule.ResourceEvent.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getIdentifiedobject();
   if (f != null) {
@@ -2711,7 +2717,7 @@ proto.resourcemodule.ResourceEvent.serializeBinaryToWriter = function(message, w
  * optional commonmodule.IdentifiedObject identifiedObject = 1;
  * @return {?proto.commonmodule.IdentifiedObject}
  */
-proto.resourcemodule.ResourceEvent.prototype.getIdentifiedobject = function() {
+proto.resourcemodule.ResourceEvent.prototype.getIdentifiedobject = function () {
   return /** @type{?proto.commonmodule.IdentifiedObject} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.IdentifiedObject, 1));
 };
@@ -2721,7 +2727,7 @@ proto.resourcemodule.ResourceEvent.prototype.getIdentifiedobject = function() {
  * @param {?proto.commonmodule.IdentifiedObject|undefined} value
  * @return {!proto.resourcemodule.ResourceEvent} returns this
 */
-proto.resourcemodule.ResourceEvent.prototype.setIdentifiedobject = function(value) {
+proto.resourcemodule.ResourceEvent.prototype.setIdentifiedobject = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2730,7 +2736,7 @@ proto.resourcemodule.ResourceEvent.prototype.setIdentifiedobject = function(valu
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceEvent} returns this
  */
-proto.resourcemodule.ResourceEvent.prototype.clearIdentifiedobject = function() {
+proto.resourcemodule.ResourceEvent.prototype.clearIdentifiedobject = function () {
   return this.setIdentifiedobject(undefined);
 };
 
@@ -2739,7 +2745,7 @@ proto.resourcemodule.ResourceEvent.prototype.clearIdentifiedobject = function() 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceEvent.prototype.hasIdentifiedobject = function() {
+proto.resourcemodule.ResourceEvent.prototype.hasIdentifiedobject = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2748,7 +2754,7 @@ proto.resourcemodule.ResourceEvent.prototype.hasIdentifiedobject = function() {
  * repeated commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2;
  * @return {!Array<!proto.commonmodule.AnalogEventAndStatusGGIO>}
  */
-proto.resourcemodule.ResourceEvent.prototype.getAnalogeventandstatusggioList = function() {
+proto.resourcemodule.ResourceEvent.prototype.getAnalogeventandstatusggioList = function () {
   return /** @type{!Array<!proto.commonmodule.AnalogEventAndStatusGGIO>} */ (
     jspb.Message.getRepeatedWrapperField(this, commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO, 2));
 };
@@ -2758,7 +2764,7 @@ proto.resourcemodule.ResourceEvent.prototype.getAnalogeventandstatusggioList = f
  * @param {!Array<!proto.commonmodule.AnalogEventAndStatusGGIO>} value
  * @return {!proto.resourcemodule.ResourceEvent} returns this
 */
-proto.resourcemodule.ResourceEvent.prototype.setAnalogeventandstatusggioList = function(value) {
+proto.resourcemodule.ResourceEvent.prototype.setAnalogeventandstatusggioList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 2, value);
 };
 
@@ -2768,7 +2774,7 @@ proto.resourcemodule.ResourceEvent.prototype.setAnalogeventandstatusggioList = f
  * @param {number=} opt_index
  * @return {!proto.commonmodule.AnalogEventAndStatusGGIO}
  */
-proto.resourcemodule.ResourceEvent.prototype.addAnalogeventandstatusggio = function(opt_value, opt_index) {
+proto.resourcemodule.ResourceEvent.prototype.addAnalogeventandstatusggio = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 2, opt_value, proto.commonmodule.AnalogEventAndStatusGGIO, opt_index);
 };
 
@@ -2777,7 +2783,7 @@ proto.resourcemodule.ResourceEvent.prototype.addAnalogeventandstatusggio = funct
  * Clears the list making it empty but non-null.
  * @return {!proto.resourcemodule.ResourceEvent} returns this
  */
-proto.resourcemodule.ResourceEvent.prototype.clearAnalogeventandstatusggioList = function() {
+proto.resourcemodule.ResourceEvent.prototype.clearAnalogeventandstatusggioList = function () {
   return this.setAnalogeventandstatusggioList([]);
 };
 
@@ -2786,7 +2792,7 @@ proto.resourcemodule.ResourceEvent.prototype.clearAnalogeventandstatusggioList =
  * repeated commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3;
  * @return {!Array<!proto.commonmodule.BooleanEventAndStatusGGIO>}
  */
-proto.resourcemodule.ResourceEvent.prototype.getBooleaneventandstatusggioList = function() {
+proto.resourcemodule.ResourceEvent.prototype.getBooleaneventandstatusggioList = function () {
   return /** @type{!Array<!proto.commonmodule.BooleanEventAndStatusGGIO>} */ (
     jspb.Message.getRepeatedWrapperField(this, commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO, 3));
 };
@@ -2796,7 +2802,7 @@ proto.resourcemodule.ResourceEvent.prototype.getBooleaneventandstatusggioList = 
  * @param {!Array<!proto.commonmodule.BooleanEventAndStatusGGIO>} value
  * @return {!proto.resourcemodule.ResourceEvent} returns this
 */
-proto.resourcemodule.ResourceEvent.prototype.setBooleaneventandstatusggioList = function(value) {
+proto.resourcemodule.ResourceEvent.prototype.setBooleaneventandstatusggioList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 3, value);
 };
 
@@ -2806,7 +2812,7 @@ proto.resourcemodule.ResourceEvent.prototype.setBooleaneventandstatusggioList = 
  * @param {number=} opt_index
  * @return {!proto.commonmodule.BooleanEventAndStatusGGIO}
  */
-proto.resourcemodule.ResourceEvent.prototype.addBooleaneventandstatusggio = function(opt_value, opt_index) {
+proto.resourcemodule.ResourceEvent.prototype.addBooleaneventandstatusggio = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 3, opt_value, proto.commonmodule.BooleanEventAndStatusGGIO, opt_index);
 };
 
@@ -2815,7 +2821,7 @@ proto.resourcemodule.ResourceEvent.prototype.addBooleaneventandstatusggio = func
  * Clears the list making it empty but non-null.
  * @return {!proto.resourcemodule.ResourceEvent} returns this
  */
-proto.resourcemodule.ResourceEvent.prototype.clearBooleaneventandstatusggioList = function() {
+proto.resourcemodule.ResourceEvent.prototype.clearBooleaneventandstatusggioList = function () {
   return this.setBooleaneventandstatusggioList([]);
 };
 
@@ -2824,7 +2830,7 @@ proto.resourcemodule.ResourceEvent.prototype.clearBooleaneventandstatusggioList 
  * repeated commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4;
  * @return {!Array<!proto.commonmodule.IntegerEventAndStatusGGIO>}
  */
-proto.resourcemodule.ResourceEvent.prototype.getIntegereventandstatusggioList = function() {
+proto.resourcemodule.ResourceEvent.prototype.getIntegereventandstatusggioList = function () {
   return /** @type{!Array<!proto.commonmodule.IntegerEventAndStatusGGIO>} */ (
     jspb.Message.getRepeatedWrapperField(this, commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO, 4));
 };
@@ -2834,7 +2840,7 @@ proto.resourcemodule.ResourceEvent.prototype.getIntegereventandstatusggioList = 
  * @param {!Array<!proto.commonmodule.IntegerEventAndStatusGGIO>} value
  * @return {!proto.resourcemodule.ResourceEvent} returns this
 */
-proto.resourcemodule.ResourceEvent.prototype.setIntegereventandstatusggioList = function(value) {
+proto.resourcemodule.ResourceEvent.prototype.setIntegereventandstatusggioList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 4, value);
 };
 
@@ -2844,7 +2850,7 @@ proto.resourcemodule.ResourceEvent.prototype.setIntegereventandstatusggioList = 
  * @param {number=} opt_index
  * @return {!proto.commonmodule.IntegerEventAndStatusGGIO}
  */
-proto.resourcemodule.ResourceEvent.prototype.addIntegereventandstatusggio = function(opt_value, opt_index) {
+proto.resourcemodule.ResourceEvent.prototype.addIntegereventandstatusggio = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 4, opt_value, proto.commonmodule.IntegerEventAndStatusGGIO, opt_index);
 };
 
@@ -2853,7 +2859,7 @@ proto.resourcemodule.ResourceEvent.prototype.addIntegereventandstatusggio = func
  * Clears the list making it empty but non-null.
  * @return {!proto.resourcemodule.ResourceEvent} returns this
  */
-proto.resourcemodule.ResourceEvent.prototype.clearIntegereventandstatusggioList = function() {
+proto.resourcemodule.ResourceEvent.prototype.clearIntegereventandstatusggioList = function () {
   return this.setIntegereventandstatusggioList([]);
 };
 
@@ -2862,7 +2868,7 @@ proto.resourcemodule.ResourceEvent.prototype.clearIntegereventandstatusggioList 
  * repeated commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5;
  * @return {!Array<!proto.commonmodule.StringEventAndStatusGGIO>}
  */
-proto.resourcemodule.ResourceEvent.prototype.getStringeventandstatusggioList = function() {
+proto.resourcemodule.ResourceEvent.prototype.getStringeventandstatusggioList = function () {
   return /** @type{!Array<!proto.commonmodule.StringEventAndStatusGGIO>} */ (
     jspb.Message.getRepeatedWrapperField(this, commonmodule_commonmodule_pb.StringEventAndStatusGGIO, 5));
 };
@@ -2872,7 +2878,7 @@ proto.resourcemodule.ResourceEvent.prototype.getStringeventandstatusggioList = f
  * @param {!Array<!proto.commonmodule.StringEventAndStatusGGIO>} value
  * @return {!proto.resourcemodule.ResourceEvent} returns this
 */
-proto.resourcemodule.ResourceEvent.prototype.setStringeventandstatusggioList = function(value) {
+proto.resourcemodule.ResourceEvent.prototype.setStringeventandstatusggioList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 5, value);
 };
 
@@ -2882,7 +2888,7 @@ proto.resourcemodule.ResourceEvent.prototype.setStringeventandstatusggioList = f
  * @param {number=} opt_index
  * @return {!proto.commonmodule.StringEventAndStatusGGIO}
  */
-proto.resourcemodule.ResourceEvent.prototype.addStringeventandstatusggio = function(opt_value, opt_index) {
+proto.resourcemodule.ResourceEvent.prototype.addStringeventandstatusggio = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 5, opt_value, proto.commonmodule.StringEventAndStatusGGIO, opt_index);
 };
 
@@ -2891,7 +2897,7 @@ proto.resourcemodule.ResourceEvent.prototype.addStringeventandstatusggio = funct
  * Clears the list making it empty but non-null.
  * @return {!proto.resourcemodule.ResourceEvent} returns this
  */
-proto.resourcemodule.ResourceEvent.prototype.clearStringeventandstatusggioList = function() {
+proto.resourcemodule.ResourceEvent.prototype.clearStringeventandstatusggioList = function () {
   return this.setStringeventandstatusggioList([]);
 };
 
@@ -2900,44 +2906,44 @@ proto.resourcemodule.ResourceEvent.prototype.clearStringeventandstatusggioList =
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.resourcemodule.ResourceEventProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.resourcemodule.ResourceEventProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.resourcemodule.ResourceEventProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.resourcemodule.ResourceEventProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
-    conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f),
-    resourceevent: (f = msg.getResourceevent()) && proto.resourcemodule.ResourceEvent.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.resourcemodule.ResourceEventProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.resourcemodule.ResourceEventProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.resourcemodule.ResourceEventProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.resourcemodule.ResourceEventProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
+      conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f),
+      resourceevent: (f = msg.getResourceevent()) && proto.resourcemodule.ResourceEvent.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -2946,7 +2952,7 @@ proto.resourcemodule.ResourceEventProfile.toObject = function(includeInstance, m
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.resourcemodule.ResourceEventProfile}
  */
-proto.resourcemodule.ResourceEventProfile.deserializeBinary = function(bytes) {
+proto.resourcemodule.ResourceEventProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.resourcemodule.ResourceEventProfile;
   return proto.resourcemodule.ResourceEventProfile.deserializeBinaryFromReader(msg, reader);
@@ -2960,31 +2966,31 @@ proto.resourcemodule.ResourceEventProfile.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.resourcemodule.ResourceEventProfile}
  */
-proto.resourcemodule.ResourceEventProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.resourcemodule.ResourceEventProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.EventMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
-      msg.setEventmessageinfo(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.ConductingEquipment;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
-      msg.setConductingequipment(value);
-      break;
-    case 3:
-      var value = new proto.resourcemodule.ResourceEvent;
-      reader.readMessage(value,proto.resourcemodule.ResourceEvent.deserializeBinaryFromReader);
-      msg.setResourceevent(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.EventMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
+        msg.setEventmessageinfo(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.ConductingEquipment;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
+        msg.setConductingequipment(value);
+        break;
+      case 3:
+        var value = new proto.resourcemodule.ResourceEvent;
+        reader.readMessage(value, proto.resourcemodule.ResourceEvent.deserializeBinaryFromReader);
+        msg.setResourceevent(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -2995,7 +3001,7 @@ proto.resourcemodule.ResourceEventProfile.deserializeBinaryFromReader = function
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.resourcemodule.ResourceEventProfile.prototype.serializeBinary = function() {
+proto.resourcemodule.ResourceEventProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.resourcemodule.ResourceEventProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3009,7 +3015,7 @@ proto.resourcemodule.ResourceEventProfile.prototype.serializeBinary = function()
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.resourcemodule.ResourceEventProfile.serializeBinaryToWriter = function(message, writer) {
+proto.resourcemodule.ResourceEventProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getEventmessageinfo();
   if (f != null) {
@@ -3042,7 +3048,7 @@ proto.resourcemodule.ResourceEventProfile.serializeBinaryToWriter = function(mes
  * optional commonmodule.EventMessageInfo eventMessageInfo = 1;
  * @return {?proto.commonmodule.EventMessageInfo}
  */
-proto.resourcemodule.ResourceEventProfile.prototype.getEventmessageinfo = function() {
+proto.resourcemodule.ResourceEventProfile.prototype.getEventmessageinfo = function () {
   return /** @type{?proto.commonmodule.EventMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventMessageInfo, 1));
 };
@@ -3052,7 +3058,7 @@ proto.resourcemodule.ResourceEventProfile.prototype.getEventmessageinfo = functi
  * @param {?proto.commonmodule.EventMessageInfo|undefined} value
  * @return {!proto.resourcemodule.ResourceEventProfile} returns this
 */
-proto.resourcemodule.ResourceEventProfile.prototype.setEventmessageinfo = function(value) {
+proto.resourcemodule.ResourceEventProfile.prototype.setEventmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3061,7 +3067,7 @@ proto.resourcemodule.ResourceEventProfile.prototype.setEventmessageinfo = functi
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceEventProfile} returns this
  */
-proto.resourcemodule.ResourceEventProfile.prototype.clearEventmessageinfo = function() {
+proto.resourcemodule.ResourceEventProfile.prototype.clearEventmessageinfo = function () {
   return this.setEventmessageinfo(undefined);
 };
 
@@ -3070,7 +3076,7 @@ proto.resourcemodule.ResourceEventProfile.prototype.clearEventmessageinfo = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceEventProfile.prototype.hasEventmessageinfo = function() {
+proto.resourcemodule.ResourceEventProfile.prototype.hasEventmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3079,7 +3085,7 @@ proto.resourcemodule.ResourceEventProfile.prototype.hasEventmessageinfo = functi
  * optional commonmodule.ConductingEquipment conductingEquipment = 2;
  * @return {?proto.commonmodule.ConductingEquipment}
  */
-proto.resourcemodule.ResourceEventProfile.prototype.getConductingequipment = function() {
+proto.resourcemodule.ResourceEventProfile.prototype.getConductingequipment = function () {
   return /** @type{?proto.commonmodule.ConductingEquipment} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipment, 2));
 };
@@ -3089,7 +3095,7 @@ proto.resourcemodule.ResourceEventProfile.prototype.getConductingequipment = fun
  * @param {?proto.commonmodule.ConductingEquipment|undefined} value
  * @return {!proto.resourcemodule.ResourceEventProfile} returns this
 */
-proto.resourcemodule.ResourceEventProfile.prototype.setConductingequipment = function(value) {
+proto.resourcemodule.ResourceEventProfile.prototype.setConductingequipment = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3098,7 +3104,7 @@ proto.resourcemodule.ResourceEventProfile.prototype.setConductingequipment = fun
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceEventProfile} returns this
  */
-proto.resourcemodule.ResourceEventProfile.prototype.clearConductingequipment = function() {
+proto.resourcemodule.ResourceEventProfile.prototype.clearConductingequipment = function () {
   return this.setConductingequipment(undefined);
 };
 
@@ -3107,7 +3113,7 @@ proto.resourcemodule.ResourceEventProfile.prototype.clearConductingequipment = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceEventProfile.prototype.hasConductingequipment = function() {
+proto.resourcemodule.ResourceEventProfile.prototype.hasConductingequipment = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3116,7 +3122,7 @@ proto.resourcemodule.ResourceEventProfile.prototype.hasConductingequipment = fun
  * optional ResourceEvent resourceEvent = 3;
  * @return {?proto.resourcemodule.ResourceEvent}
  */
-proto.resourcemodule.ResourceEventProfile.prototype.getResourceevent = function() {
+proto.resourcemodule.ResourceEventProfile.prototype.getResourceevent = function () {
   return /** @type{?proto.resourcemodule.ResourceEvent} */ (
     jspb.Message.getWrapperField(this, proto.resourcemodule.ResourceEvent, 3));
 };
@@ -3126,7 +3132,7 @@ proto.resourcemodule.ResourceEventProfile.prototype.getResourceevent = function(
  * @param {?proto.resourcemodule.ResourceEvent|undefined} value
  * @return {!proto.resourcemodule.ResourceEventProfile} returns this
 */
-proto.resourcemodule.ResourceEventProfile.prototype.setResourceevent = function(value) {
+proto.resourcemodule.ResourceEventProfile.prototype.setResourceevent = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -3135,7 +3141,7 @@ proto.resourcemodule.ResourceEventProfile.prototype.setResourceevent = function(
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceEventProfile} returns this
  */
-proto.resourcemodule.ResourceEventProfile.prototype.clearResourceevent = function() {
+proto.resourcemodule.ResourceEventProfile.prototype.clearResourceevent = function () {
   return this.setResourceevent(undefined);
 };
 
@@ -3144,7 +3150,7 @@ proto.resourcemodule.ResourceEventProfile.prototype.clearResourceevent = functio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceEventProfile.prototype.hasResourceevent = function() {
+proto.resourcemodule.ResourceEventProfile.prototype.hasResourceevent = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -3155,55 +3161,55 @@ proto.resourcemodule.ResourceEventProfile.prototype.hasResourceevent = function(
  * @private {!Array<number>}
  * @const
  */
-proto.resourcemodule.ResourceStatus.repeatedFields_ = [2,3,4,5];
+proto.resourcemodule.ResourceStatus.repeatedFields_ = [2, 3, 4, 5];
 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.resourcemodule.ResourceStatus.prototype.toObject = function(opt_includeInstance) {
-  return proto.resourcemodule.ResourceStatus.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.resourcemodule.ResourceStatus} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.resourcemodule.ResourceStatus.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    identifiedobject: (f = msg.getIdentifiedobject()) && commonmodule_commonmodule_pb.IdentifiedObject.toObject(includeInstance, f),
-    analogeventandstatusggioList: jspb.Message.toObjectList(msg.getAnalogeventandstatusggioList(),
-    commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO.toObject, includeInstance),
-    booleaneventandstatusggioList: jspb.Message.toObjectList(msg.getBooleaneventandstatusggioList(),
-    commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO.toObject, includeInstance),
-    integereventandstatusggioList: jspb.Message.toObjectList(msg.getIntegereventandstatusggioList(),
-    commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO.toObject, includeInstance),
-    stringeventandstatusggioList: jspb.Message.toObjectList(msg.getStringeventandstatusggioList(),
-    commonmodule_commonmodule_pb.StringEventAndStatusGGIO.toObject, includeInstance)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.resourcemodule.ResourceStatus.prototype.toObject = function (opt_includeInstance) {
+    return proto.resourcemodule.ResourceStatus.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.resourcemodule.ResourceStatus} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.resourcemodule.ResourceStatus.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      identifiedobject: (f = msg.getIdentifiedobject()) && commonmodule_commonmodule_pb.IdentifiedObject.toObject(includeInstance, f),
+      analogeventandstatusggioList: jspb.Message.toObjectList(msg.getAnalogeventandstatusggioList(),
+        commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO.toObject, includeInstance),
+      booleaneventandstatusggioList: jspb.Message.toObjectList(msg.getBooleaneventandstatusggioList(),
+        commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO.toObject, includeInstance),
+      integereventandstatusggioList: jspb.Message.toObjectList(msg.getIntegereventandstatusggioList(),
+        commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO.toObject, includeInstance),
+      stringeventandstatusggioList: jspb.Message.toObjectList(msg.getStringeventandstatusggioList(),
+        commonmodule_commonmodule_pb.StringEventAndStatusGGIO.toObject, includeInstance)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -3212,7 +3218,7 @@ proto.resourcemodule.ResourceStatus.toObject = function(includeInstance, msg) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.resourcemodule.ResourceStatus}
  */
-proto.resourcemodule.ResourceStatus.deserializeBinary = function(bytes) {
+proto.resourcemodule.ResourceStatus.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.resourcemodule.ResourceStatus;
   return proto.resourcemodule.ResourceStatus.deserializeBinaryFromReader(msg, reader);
@@ -3226,41 +3232,41 @@ proto.resourcemodule.ResourceStatus.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.resourcemodule.ResourceStatus}
  */
-proto.resourcemodule.ResourceStatus.deserializeBinaryFromReader = function(msg, reader) {
+proto.resourcemodule.ResourceStatus.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.IdentifiedObject;
-      reader.readMessage(value,commonmodule_commonmodule_pb.IdentifiedObject.deserializeBinaryFromReader);
-      msg.setIdentifiedobject(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO;
-      reader.readMessage(value,commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO.deserializeBinaryFromReader);
-      msg.addAnalogeventandstatusggio(value);
-      break;
-    case 3:
-      var value = new commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO;
-      reader.readMessage(value,commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO.deserializeBinaryFromReader);
-      msg.addBooleaneventandstatusggio(value);
-      break;
-    case 4:
-      var value = new commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO;
-      reader.readMessage(value,commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO.deserializeBinaryFromReader);
-      msg.addIntegereventandstatusggio(value);
-      break;
-    case 5:
-      var value = new commonmodule_commonmodule_pb.StringEventAndStatusGGIO;
-      reader.readMessage(value,commonmodule_commonmodule_pb.StringEventAndStatusGGIO.deserializeBinaryFromReader);
-      msg.addStringeventandstatusggio(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.IdentifiedObject;
+        reader.readMessage(value, commonmodule_commonmodule_pb.IdentifiedObject.deserializeBinaryFromReader);
+        msg.setIdentifiedobject(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO;
+        reader.readMessage(value, commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO.deserializeBinaryFromReader);
+        msg.addAnalogeventandstatusggio(value);
+        break;
+      case 3:
+        var value = new commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO;
+        reader.readMessage(value, commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO.deserializeBinaryFromReader);
+        msg.addBooleaneventandstatusggio(value);
+        break;
+      case 4:
+        var value = new commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO;
+        reader.readMessage(value, commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO.deserializeBinaryFromReader);
+        msg.addIntegereventandstatusggio(value);
+        break;
+      case 5:
+        var value = new commonmodule_commonmodule_pb.StringEventAndStatusGGIO;
+        reader.readMessage(value, commonmodule_commonmodule_pb.StringEventAndStatusGGIO.deserializeBinaryFromReader);
+        msg.addStringeventandstatusggio(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -3271,7 +3277,7 @@ proto.resourcemodule.ResourceStatus.deserializeBinaryFromReader = function(msg, 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.resourcemodule.ResourceStatus.prototype.serializeBinary = function() {
+proto.resourcemodule.ResourceStatus.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.resourcemodule.ResourceStatus.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3285,7 +3291,7 @@ proto.resourcemodule.ResourceStatus.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.resourcemodule.ResourceStatus.serializeBinaryToWriter = function(message, writer) {
+proto.resourcemodule.ResourceStatus.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getIdentifiedobject();
   if (f != null) {
@@ -3334,7 +3340,7 @@ proto.resourcemodule.ResourceStatus.serializeBinaryToWriter = function(message, 
  * optional commonmodule.IdentifiedObject identifiedObject = 1;
  * @return {?proto.commonmodule.IdentifiedObject}
  */
-proto.resourcemodule.ResourceStatus.prototype.getIdentifiedobject = function() {
+proto.resourcemodule.ResourceStatus.prototype.getIdentifiedobject = function () {
   return /** @type{?proto.commonmodule.IdentifiedObject} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.IdentifiedObject, 1));
 };
@@ -3344,7 +3350,7 @@ proto.resourcemodule.ResourceStatus.prototype.getIdentifiedobject = function() {
  * @param {?proto.commonmodule.IdentifiedObject|undefined} value
  * @return {!proto.resourcemodule.ResourceStatus} returns this
 */
-proto.resourcemodule.ResourceStatus.prototype.setIdentifiedobject = function(value) {
+proto.resourcemodule.ResourceStatus.prototype.setIdentifiedobject = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3353,7 +3359,7 @@ proto.resourcemodule.ResourceStatus.prototype.setIdentifiedobject = function(val
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceStatus} returns this
  */
-proto.resourcemodule.ResourceStatus.prototype.clearIdentifiedobject = function() {
+proto.resourcemodule.ResourceStatus.prototype.clearIdentifiedobject = function () {
   return this.setIdentifiedobject(undefined);
 };
 
@@ -3362,7 +3368,7 @@ proto.resourcemodule.ResourceStatus.prototype.clearIdentifiedobject = function()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceStatus.prototype.hasIdentifiedobject = function() {
+proto.resourcemodule.ResourceStatus.prototype.hasIdentifiedobject = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3371,7 +3377,7 @@ proto.resourcemodule.ResourceStatus.prototype.hasIdentifiedobject = function() {
  * repeated commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2;
  * @return {!Array<!proto.commonmodule.AnalogEventAndStatusGGIO>}
  */
-proto.resourcemodule.ResourceStatus.prototype.getAnalogeventandstatusggioList = function() {
+proto.resourcemodule.ResourceStatus.prototype.getAnalogeventandstatusggioList = function () {
   return /** @type{!Array<!proto.commonmodule.AnalogEventAndStatusGGIO>} */ (
     jspb.Message.getRepeatedWrapperField(this, commonmodule_commonmodule_pb.AnalogEventAndStatusGGIO, 2));
 };
@@ -3381,7 +3387,7 @@ proto.resourcemodule.ResourceStatus.prototype.getAnalogeventandstatusggioList = 
  * @param {!Array<!proto.commonmodule.AnalogEventAndStatusGGIO>} value
  * @return {!proto.resourcemodule.ResourceStatus} returns this
 */
-proto.resourcemodule.ResourceStatus.prototype.setAnalogeventandstatusggioList = function(value) {
+proto.resourcemodule.ResourceStatus.prototype.setAnalogeventandstatusggioList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 2, value);
 };
 
@@ -3391,7 +3397,7 @@ proto.resourcemodule.ResourceStatus.prototype.setAnalogeventandstatusggioList = 
  * @param {number=} opt_index
  * @return {!proto.commonmodule.AnalogEventAndStatusGGIO}
  */
-proto.resourcemodule.ResourceStatus.prototype.addAnalogeventandstatusggio = function(opt_value, opt_index) {
+proto.resourcemodule.ResourceStatus.prototype.addAnalogeventandstatusggio = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 2, opt_value, proto.commonmodule.AnalogEventAndStatusGGIO, opt_index);
 };
 
@@ -3400,7 +3406,7 @@ proto.resourcemodule.ResourceStatus.prototype.addAnalogeventandstatusggio = func
  * Clears the list making it empty but non-null.
  * @return {!proto.resourcemodule.ResourceStatus} returns this
  */
-proto.resourcemodule.ResourceStatus.prototype.clearAnalogeventandstatusggioList = function() {
+proto.resourcemodule.ResourceStatus.prototype.clearAnalogeventandstatusggioList = function () {
   return this.setAnalogeventandstatusggioList([]);
 };
 
@@ -3409,7 +3415,7 @@ proto.resourcemodule.ResourceStatus.prototype.clearAnalogeventandstatusggioList 
  * repeated commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3;
  * @return {!Array<!proto.commonmodule.BooleanEventAndStatusGGIO>}
  */
-proto.resourcemodule.ResourceStatus.prototype.getBooleaneventandstatusggioList = function() {
+proto.resourcemodule.ResourceStatus.prototype.getBooleaneventandstatusggioList = function () {
   return /** @type{!Array<!proto.commonmodule.BooleanEventAndStatusGGIO>} */ (
     jspb.Message.getRepeatedWrapperField(this, commonmodule_commonmodule_pb.BooleanEventAndStatusGGIO, 3));
 };
@@ -3419,7 +3425,7 @@ proto.resourcemodule.ResourceStatus.prototype.getBooleaneventandstatusggioList =
  * @param {!Array<!proto.commonmodule.BooleanEventAndStatusGGIO>} value
  * @return {!proto.resourcemodule.ResourceStatus} returns this
 */
-proto.resourcemodule.ResourceStatus.prototype.setBooleaneventandstatusggioList = function(value) {
+proto.resourcemodule.ResourceStatus.prototype.setBooleaneventandstatusggioList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 3, value);
 };
 
@@ -3429,7 +3435,7 @@ proto.resourcemodule.ResourceStatus.prototype.setBooleaneventandstatusggioList =
  * @param {number=} opt_index
  * @return {!proto.commonmodule.BooleanEventAndStatusGGIO}
  */
-proto.resourcemodule.ResourceStatus.prototype.addBooleaneventandstatusggio = function(opt_value, opt_index) {
+proto.resourcemodule.ResourceStatus.prototype.addBooleaneventandstatusggio = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 3, opt_value, proto.commonmodule.BooleanEventAndStatusGGIO, opt_index);
 };
 
@@ -3438,7 +3444,7 @@ proto.resourcemodule.ResourceStatus.prototype.addBooleaneventandstatusggio = fun
  * Clears the list making it empty but non-null.
  * @return {!proto.resourcemodule.ResourceStatus} returns this
  */
-proto.resourcemodule.ResourceStatus.prototype.clearBooleaneventandstatusggioList = function() {
+proto.resourcemodule.ResourceStatus.prototype.clearBooleaneventandstatusggioList = function () {
   return this.setBooleaneventandstatusggioList([]);
 };
 
@@ -3447,7 +3453,7 @@ proto.resourcemodule.ResourceStatus.prototype.clearBooleaneventandstatusggioList
  * repeated commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4;
  * @return {!Array<!proto.commonmodule.IntegerEventAndStatusGGIO>}
  */
-proto.resourcemodule.ResourceStatus.prototype.getIntegereventandstatusggioList = function() {
+proto.resourcemodule.ResourceStatus.prototype.getIntegereventandstatusggioList = function () {
   return /** @type{!Array<!proto.commonmodule.IntegerEventAndStatusGGIO>} */ (
     jspb.Message.getRepeatedWrapperField(this, commonmodule_commonmodule_pb.IntegerEventAndStatusGGIO, 4));
 };
@@ -3457,7 +3463,7 @@ proto.resourcemodule.ResourceStatus.prototype.getIntegereventandstatusggioList =
  * @param {!Array<!proto.commonmodule.IntegerEventAndStatusGGIO>} value
  * @return {!proto.resourcemodule.ResourceStatus} returns this
 */
-proto.resourcemodule.ResourceStatus.prototype.setIntegereventandstatusggioList = function(value) {
+proto.resourcemodule.ResourceStatus.prototype.setIntegereventandstatusggioList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 4, value);
 };
 
@@ -3467,7 +3473,7 @@ proto.resourcemodule.ResourceStatus.prototype.setIntegereventandstatusggioList =
  * @param {number=} opt_index
  * @return {!proto.commonmodule.IntegerEventAndStatusGGIO}
  */
-proto.resourcemodule.ResourceStatus.prototype.addIntegereventandstatusggio = function(opt_value, opt_index) {
+proto.resourcemodule.ResourceStatus.prototype.addIntegereventandstatusggio = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 4, opt_value, proto.commonmodule.IntegerEventAndStatusGGIO, opt_index);
 };
 
@@ -3476,7 +3482,7 @@ proto.resourcemodule.ResourceStatus.prototype.addIntegereventandstatusggio = fun
  * Clears the list making it empty but non-null.
  * @return {!proto.resourcemodule.ResourceStatus} returns this
  */
-proto.resourcemodule.ResourceStatus.prototype.clearIntegereventandstatusggioList = function() {
+proto.resourcemodule.ResourceStatus.prototype.clearIntegereventandstatusggioList = function () {
   return this.setIntegereventandstatusggioList([]);
 };
 
@@ -3485,7 +3491,7 @@ proto.resourcemodule.ResourceStatus.prototype.clearIntegereventandstatusggioList
  * repeated commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5;
  * @return {!Array<!proto.commonmodule.StringEventAndStatusGGIO>}
  */
-proto.resourcemodule.ResourceStatus.prototype.getStringeventandstatusggioList = function() {
+proto.resourcemodule.ResourceStatus.prototype.getStringeventandstatusggioList = function () {
   return /** @type{!Array<!proto.commonmodule.StringEventAndStatusGGIO>} */ (
     jspb.Message.getRepeatedWrapperField(this, commonmodule_commonmodule_pb.StringEventAndStatusGGIO, 5));
 };
@@ -3495,7 +3501,7 @@ proto.resourcemodule.ResourceStatus.prototype.getStringeventandstatusggioList = 
  * @param {!Array<!proto.commonmodule.StringEventAndStatusGGIO>} value
  * @return {!proto.resourcemodule.ResourceStatus} returns this
 */
-proto.resourcemodule.ResourceStatus.prototype.setStringeventandstatusggioList = function(value) {
+proto.resourcemodule.ResourceStatus.prototype.setStringeventandstatusggioList = function (value) {
   return jspb.Message.setRepeatedWrapperField(this, 5, value);
 };
 
@@ -3505,7 +3511,7 @@ proto.resourcemodule.ResourceStatus.prototype.setStringeventandstatusggioList = 
  * @param {number=} opt_index
  * @return {!proto.commonmodule.StringEventAndStatusGGIO}
  */
-proto.resourcemodule.ResourceStatus.prototype.addStringeventandstatusggio = function(opt_value, opt_index) {
+proto.resourcemodule.ResourceStatus.prototype.addStringeventandstatusggio = function (opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 5, opt_value, proto.commonmodule.StringEventAndStatusGGIO, opt_index);
 };
 
@@ -3514,7 +3520,7 @@ proto.resourcemodule.ResourceStatus.prototype.addStringeventandstatusggio = func
  * Clears the list making it empty but non-null.
  * @return {!proto.resourcemodule.ResourceStatus} returns this
  */
-proto.resourcemodule.ResourceStatus.prototype.clearStringeventandstatusggioList = function() {
+proto.resourcemodule.ResourceStatus.prototype.clearStringeventandstatusggioList = function () {
   return this.setStringeventandstatusggioList([]);
 };
 
@@ -3523,44 +3529,44 @@ proto.resourcemodule.ResourceStatus.prototype.clearStringeventandstatusggioList 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.resourcemodule.ResourceStatusProfile.prototype.toObject = function(opt_includeInstance) {
-  return proto.resourcemodule.ResourceStatusProfile.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.resourcemodule.ResourceStatusProfile} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.resourcemodule.ResourceStatusProfile.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
-    conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f),
-    resourcestatus: (f = msg.getResourcestatus()) && proto.resourcemodule.ResourceStatus.toObject(includeInstance, f)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.resourcemodule.ResourceStatusProfile.prototype.toObject = function (opt_includeInstance) {
+    return proto.resourcemodule.ResourceStatusProfile.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.resourcemodule.ResourceStatusProfile} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.resourcemodule.ResourceStatusProfile.toObject = function (includeInstance, msg) {
+    var f, obj = {
+      statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
+      conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f),
+      resourcestatus: (f = msg.getResourcestatus()) && proto.resourcemodule.ResourceStatus.toObject(includeInstance, f)
+    };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
 }
 
 
@@ -3569,7 +3575,7 @@ proto.resourcemodule.ResourceStatusProfile.toObject = function(includeInstance, 
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.resourcemodule.ResourceStatusProfile}
  */
-proto.resourcemodule.ResourceStatusProfile.deserializeBinary = function(bytes) {
+proto.resourcemodule.ResourceStatusProfile.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.resourcemodule.ResourceStatusProfile;
   return proto.resourcemodule.ResourceStatusProfile.deserializeBinaryFromReader(msg, reader);
@@ -3583,31 +3589,31 @@ proto.resourcemodule.ResourceStatusProfile.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.resourcemodule.ResourceStatusProfile}
  */
-proto.resourcemodule.ResourceStatusProfile.deserializeBinaryFromReader = function(msg, reader) {
+proto.resourcemodule.ResourceStatusProfile.deserializeBinaryFromReader = function (msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
-      reader.readMessage(value,commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
-      msg.setStatusmessageinfo(value);
-      break;
-    case 2:
-      var value = new commonmodule_commonmodule_pb.ConductingEquipment;
-      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
-      msg.setConductingequipment(value);
-      break;
-    case 3:
-      var value = new proto.resourcemodule.ResourceStatus;
-      reader.readMessage(value,proto.resourcemodule.ResourceStatus.deserializeBinaryFromReader);
-      msg.setResourcestatus(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
+        reader.readMessage(value, commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
+        msg.setStatusmessageinfo(value);
+        break;
+      case 2:
+        var value = new commonmodule_commonmodule_pb.ConductingEquipment;
+        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
+        msg.setConductingequipment(value);
+        break;
+      case 3:
+        var value = new proto.resourcemodule.ResourceStatus;
+        reader.readMessage(value, proto.resourcemodule.ResourceStatus.deserializeBinaryFromReader);
+        msg.setResourcestatus(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
@@ -3618,7 +3624,7 @@ proto.resourcemodule.ResourceStatusProfile.deserializeBinaryFromReader = functio
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.resourcemodule.ResourceStatusProfile.prototype.serializeBinary = function() {
+proto.resourcemodule.ResourceStatusProfile.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.resourcemodule.ResourceStatusProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3632,7 +3638,7 @@ proto.resourcemodule.ResourceStatusProfile.prototype.serializeBinary = function(
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.resourcemodule.ResourceStatusProfile.serializeBinaryToWriter = function(message, writer) {
+proto.resourcemodule.ResourceStatusProfile.serializeBinaryToWriter = function (message, writer) {
   var f = undefined;
   f = message.getStatusmessageinfo();
   if (f != null) {
@@ -3665,7 +3671,7 @@ proto.resourcemodule.ResourceStatusProfile.serializeBinaryToWriter = function(me
  * optional commonmodule.StatusMessageInfo statusMessageInfo = 1;
  * @return {?proto.commonmodule.StatusMessageInfo}
  */
-proto.resourcemodule.ResourceStatusProfile.prototype.getStatusmessageinfo = function() {
+proto.resourcemodule.ResourceStatusProfile.prototype.getStatusmessageinfo = function () {
   return /** @type{?proto.commonmodule.StatusMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusMessageInfo, 1));
 };
@@ -3675,7 +3681,7 @@ proto.resourcemodule.ResourceStatusProfile.prototype.getStatusmessageinfo = func
  * @param {?proto.commonmodule.StatusMessageInfo|undefined} value
  * @return {!proto.resourcemodule.ResourceStatusProfile} returns this
 */
-proto.resourcemodule.ResourceStatusProfile.prototype.setStatusmessageinfo = function(value) {
+proto.resourcemodule.ResourceStatusProfile.prototype.setStatusmessageinfo = function (value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3684,7 +3690,7 @@ proto.resourcemodule.ResourceStatusProfile.prototype.setStatusmessageinfo = func
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceStatusProfile} returns this
  */
-proto.resourcemodule.ResourceStatusProfile.prototype.clearStatusmessageinfo = function() {
+proto.resourcemodule.ResourceStatusProfile.prototype.clearStatusmessageinfo = function () {
   return this.setStatusmessageinfo(undefined);
 };
 
@@ -3693,7 +3699,7 @@ proto.resourcemodule.ResourceStatusProfile.prototype.clearStatusmessageinfo = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceStatusProfile.prototype.hasStatusmessageinfo = function() {
+proto.resourcemodule.ResourceStatusProfile.prototype.hasStatusmessageinfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3702,7 +3708,7 @@ proto.resourcemodule.ResourceStatusProfile.prototype.hasStatusmessageinfo = func
  * optional commonmodule.ConductingEquipment conductingEquipment = 2;
  * @return {?proto.commonmodule.ConductingEquipment}
  */
-proto.resourcemodule.ResourceStatusProfile.prototype.getConductingequipment = function() {
+proto.resourcemodule.ResourceStatusProfile.prototype.getConductingequipment = function () {
   return /** @type{?proto.commonmodule.ConductingEquipment} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipment, 2));
 };
@@ -3712,7 +3718,7 @@ proto.resourcemodule.ResourceStatusProfile.prototype.getConductingequipment = fu
  * @param {?proto.commonmodule.ConductingEquipment|undefined} value
  * @return {!proto.resourcemodule.ResourceStatusProfile} returns this
 */
-proto.resourcemodule.ResourceStatusProfile.prototype.setConductingequipment = function(value) {
+proto.resourcemodule.ResourceStatusProfile.prototype.setConductingequipment = function (value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3721,7 +3727,7 @@ proto.resourcemodule.ResourceStatusProfile.prototype.setConductingequipment = fu
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceStatusProfile} returns this
  */
-proto.resourcemodule.ResourceStatusProfile.prototype.clearConductingequipment = function() {
+proto.resourcemodule.ResourceStatusProfile.prototype.clearConductingequipment = function () {
   return this.setConductingequipment(undefined);
 };
 
@@ -3730,7 +3736,7 @@ proto.resourcemodule.ResourceStatusProfile.prototype.clearConductingequipment = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceStatusProfile.prototype.hasConductingequipment = function() {
+proto.resourcemodule.ResourceStatusProfile.prototype.hasConductingequipment = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3739,7 +3745,7 @@ proto.resourcemodule.ResourceStatusProfile.prototype.hasConductingequipment = fu
  * optional ResourceStatus resourceStatus = 3;
  * @return {?proto.resourcemodule.ResourceStatus}
  */
-proto.resourcemodule.ResourceStatusProfile.prototype.getResourcestatus = function() {
+proto.resourcemodule.ResourceStatusProfile.prototype.getResourcestatus = function () {
   return /** @type{?proto.resourcemodule.ResourceStatus} */ (
     jspb.Message.getWrapperField(this, proto.resourcemodule.ResourceStatus, 3));
 };
@@ -3749,7 +3755,7 @@ proto.resourcemodule.ResourceStatusProfile.prototype.getResourcestatus = functio
  * @param {?proto.resourcemodule.ResourceStatus|undefined} value
  * @return {!proto.resourcemodule.ResourceStatusProfile} returns this
 */
-proto.resourcemodule.ResourceStatusProfile.prototype.setResourcestatus = function(value) {
+proto.resourcemodule.ResourceStatusProfile.prototype.setResourcestatus = function (value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -3758,7 +3764,7 @@ proto.resourcemodule.ResourceStatusProfile.prototype.setResourcestatus = functio
  * Clears the message field making it undefined.
  * @return {!proto.resourcemodule.ResourceStatusProfile} returns this
  */
-proto.resourcemodule.ResourceStatusProfile.prototype.clearResourcestatus = function() {
+proto.resourcemodule.ResourceStatusProfile.prototype.clearResourcestatus = function () {
   return this.setResourcestatus(undefined);
 };
 
@@ -3767,7 +3773,7 @@ proto.resourcemodule.ResourceStatusProfile.prototype.clearResourcestatus = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.resourcemodule.ResourceStatusProfile.prototype.hasResourcestatus = function() {
+proto.resourcemodule.ResourceStatusProfile.prototype.hasResourcestatus = function () {
   return jspb.Message.getField(this, 3) != null;
 };
 
