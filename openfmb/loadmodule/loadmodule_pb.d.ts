@@ -1,8 +1,8 @@
 import * as jspb from 'google-protobuf'
 
-import * as uml_pb from '../uml_pb';
-import * as google_protobuf_wrappers_pb from 'google-protobuf/google/protobuf/wrappers_pb';
-import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb';
+import * as uml_pb from '../uml_pb'; // proto import: "uml.proto"
+import * as google_protobuf_wrappers_pb from 'google-protobuf/google/protobuf/wrappers_pb'; // proto import: "google/protobuf/wrappers.proto"
+import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb'; // proto import: "commonmodule/commonmodule.proto"
 
 
 export class LoadPoint extends jspb.Message {
@@ -366,6 +366,11 @@ export class LoadReading extends jspb.Message {
   hasReadingmmxu(): boolean;
   clearReadingmmxu(): LoadReading;
 
+  getReadingmmdc(): commonmodule_commonmodule_pb.ReadingMMDC | undefined;
+  setReadingmmdc(value?: commonmodule_commonmodule_pb.ReadingMMDC): LoadReading;
+  hasReadingmmdc(): boolean;
+  clearReadingmmdc(): LoadReading;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): LoadReading.AsObject;
   static toObject(includeInstance: boolean, msg: LoadReading): LoadReading.AsObject;
@@ -380,6 +385,7 @@ export namespace LoadReading {
     phasemmtn?: commonmodule_commonmodule_pb.PhaseMMTN.AsObject,
     readingmmtr?: commonmodule_commonmodule_pb.ReadingMMTR.AsObject,
     readingmmxu?: commonmodule_commonmodule_pb.ReadingMMXU.AsObject,
+    readingmmdc?: commonmodule_commonmodule_pb.ReadingMMDC.AsObject,
   }
 }
 

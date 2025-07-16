@@ -14,12 +14,12 @@
 var jspb = require('google-protobuf');
 var goog = jspb;
 var global =
-  (typeof globalThis !== 'undefined' && globalThis) ||
-  (typeof window !== 'undefined' && window) ||
-  (typeof global !== 'undefined' && global) ||
-  (typeof self !== 'undefined' && self) ||
-  (function () { return this; }).call(null) ||
-  Function('return this')();
+    (typeof globalThis !== 'undefined' && globalThis) ||
+    (typeof window !== 'undefined' && window) ||
+    (typeof global !== 'undefined' && global) ||
+    (typeof self !== 'undefined' && self) ||
+    (function () { return this; }).call(null) ||
+    Function('return this')();
 
 var uml_pb = require('../uml_pb.js');
 goog.object.extend(proto, uml_pb);
@@ -45,7 +45,7 @@ goog.exportSymbol('proto.breakermodule.BreakerStatusProfile', null, global);
  * @extends {jspb.Message}
  * @constructor
  */
-proto.breakermodule.BreakerDiscreteControlXCBR = function (opt_data) {
+proto.breakermodule.BreakerDiscreteControlXCBR = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.breakermodule.BreakerDiscreteControlXCBR, jspb.Message);
@@ -66,7 +66,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.breakermodule.BreakerDiscreteControl = function (opt_data) {
+proto.breakermodule.BreakerDiscreteControl = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.breakermodule.BreakerDiscreteControl, jspb.Message);
@@ -87,7 +87,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.breakermodule.Breaker = function (opt_data) {
+proto.breakermodule.Breaker = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.breakermodule.Breaker, jspb.Message);
@@ -108,7 +108,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.breakermodule.BreakerDiscreteControlProfile = function (opt_data) {
+proto.breakermodule.BreakerDiscreteControlProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.breakermodule.BreakerDiscreteControlProfile, jspb.Message);
@@ -129,7 +129,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.breakermodule.BreakerEvent = function (opt_data) {
+proto.breakermodule.BreakerEvent = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.breakermodule.BreakerEvent, jspb.Message);
@@ -150,7 +150,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.breakermodule.BreakerEventProfile = function (opt_data) {
+proto.breakermodule.BreakerEventProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.breakermodule.BreakerEventProfile, jspb.Message);
@@ -171,7 +171,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.breakermodule.BreakerReading = function (opt_data) {
+proto.breakermodule.BreakerReading = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.breakermodule.BreakerReading, jspb.Message);
@@ -192,7 +192,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.breakermodule.BreakerReadingProfile = function (opt_data) {
+proto.breakermodule.BreakerReadingProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, proto.breakermodule.BreakerReadingProfile.repeatedFields_, null);
 };
 goog.inherits(proto.breakermodule.BreakerReadingProfile, jspb.Message);
@@ -213,7 +213,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.breakermodule.BreakerStatus = function (opt_data) {
+proto.breakermodule.BreakerStatus = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.breakermodule.BreakerStatus, jspb.Message);
@@ -234,7 +234,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.breakermodule.BreakerStatusProfile = function (opt_data) {
+proto.breakermodule.BreakerStatusProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.breakermodule.BreakerStatusProfile, jspb.Message);
@@ -249,42 +249,42 @@ if (goog.DEBUG && !COMPILED) {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.breakermodule.BreakerDiscreteControlXCBR.prototype.toObject = function (opt_includeInstance) {
-    return proto.breakermodule.BreakerDiscreteControlXCBR.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.breakermodule.BreakerDiscreteControlXCBR.prototype.toObject = function(opt_includeInstance) {
+  return proto.breakermodule.BreakerDiscreteControlXCBR.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.breakermodule.BreakerDiscreteControlXCBR} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.breakermodule.BreakerDiscreteControlXCBR.toObject = function(includeInstance, msg) {
+  var f, obj = {
+discretecontrolxcbr: (f = msg.getDiscretecontrolxcbr()) && commonmodule_commonmodule_pb.DiscreteControlXCBR.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.breakermodule.BreakerDiscreteControlXCBR} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.breakermodule.BreakerDiscreteControlXCBR.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      discretecontrolxcbr: (f = msg.getDiscretecontrolxcbr()) && commonmodule_commonmodule_pb.DiscreteControlXCBR.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -293,7 +293,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.breakermodule.BreakerDiscreteControlXCBR}
  */
-proto.breakermodule.BreakerDiscreteControlXCBR.deserializeBinary = function (bytes) {
+proto.breakermodule.BreakerDiscreteControlXCBR.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.breakermodule.BreakerDiscreteControlXCBR;
   return proto.breakermodule.BreakerDiscreteControlXCBR.deserializeBinaryFromReader(msg, reader);
@@ -307,21 +307,21 @@ proto.breakermodule.BreakerDiscreteControlXCBR.deserializeBinary = function (byt
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.breakermodule.BreakerDiscreteControlXCBR}
  */
-proto.breakermodule.BreakerDiscreteControlXCBR.deserializeBinaryFromReader = function (msg, reader) {
+proto.breakermodule.BreakerDiscreteControlXCBR.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.DiscreteControlXCBR;
-        reader.readMessage(value, commonmodule_commonmodule_pb.DiscreteControlXCBR.deserializeBinaryFromReader);
-        msg.setDiscretecontrolxcbr(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.DiscreteControlXCBR;
+      reader.readMessage(value,commonmodule_commonmodule_pb.DiscreteControlXCBR.deserializeBinaryFromReader);
+      msg.setDiscretecontrolxcbr(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -332,7 +332,7 @@ proto.breakermodule.BreakerDiscreteControlXCBR.deserializeBinaryFromReader = fun
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.breakermodule.BreakerDiscreteControlXCBR.prototype.serializeBinary = function () {
+proto.breakermodule.BreakerDiscreteControlXCBR.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.breakermodule.BreakerDiscreteControlXCBR.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -346,7 +346,7 @@ proto.breakermodule.BreakerDiscreteControlXCBR.prototype.serializeBinary = funct
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.breakermodule.BreakerDiscreteControlXCBR.serializeBinaryToWriter = function (message, writer) {
+proto.breakermodule.BreakerDiscreteControlXCBR.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getDiscretecontrolxcbr();
   if (f != null) {
@@ -363,7 +363,7 @@ proto.breakermodule.BreakerDiscreteControlXCBR.serializeBinaryToWriter = functio
  * optional commonmodule.DiscreteControlXCBR discreteControlXCBR = 1;
  * @return {?proto.commonmodule.DiscreteControlXCBR}
  */
-proto.breakermodule.BreakerDiscreteControlXCBR.prototype.getDiscretecontrolxcbr = function () {
+proto.breakermodule.BreakerDiscreteControlXCBR.prototype.getDiscretecontrolxcbr = function() {
   return /** @type{?proto.commonmodule.DiscreteControlXCBR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.DiscreteControlXCBR, 1));
 };
@@ -373,7 +373,7 @@ proto.breakermodule.BreakerDiscreteControlXCBR.prototype.getDiscretecontrolxcbr 
  * @param {?proto.commonmodule.DiscreteControlXCBR|undefined} value
  * @return {!proto.breakermodule.BreakerDiscreteControlXCBR} returns this
 */
-proto.breakermodule.BreakerDiscreteControlXCBR.prototype.setDiscretecontrolxcbr = function (value) {
+proto.breakermodule.BreakerDiscreteControlXCBR.prototype.setDiscretecontrolxcbr = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -382,7 +382,7 @@ proto.breakermodule.BreakerDiscreteControlXCBR.prototype.setDiscretecontrolxcbr 
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerDiscreteControlXCBR} returns this
  */
-proto.breakermodule.BreakerDiscreteControlXCBR.prototype.clearDiscretecontrolxcbr = function () {
+proto.breakermodule.BreakerDiscreteControlXCBR.prototype.clearDiscretecontrolxcbr = function() {
   return this.setDiscretecontrolxcbr(undefined);
 };
 
@@ -391,7 +391,7 @@ proto.breakermodule.BreakerDiscreteControlXCBR.prototype.clearDiscretecontrolxcb
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerDiscreteControlXCBR.prototype.hasDiscretecontrolxcbr = function () {
+proto.breakermodule.BreakerDiscreteControlXCBR.prototype.hasDiscretecontrolxcbr = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -400,44 +400,44 @@ proto.breakermodule.BreakerDiscreteControlXCBR.prototype.hasDiscretecontrolxcbr 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.breakermodule.BreakerDiscreteControl.prototype.toObject = function (opt_includeInstance) {
-    return proto.breakermodule.BreakerDiscreteControl.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.breakermodule.BreakerDiscreteControl.prototype.toObject = function(opt_includeInstance) {
+  return proto.breakermodule.BreakerDiscreteControl.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.breakermodule.BreakerDiscreteControl} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.breakermodule.BreakerDiscreteControl.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
+check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
+breakerdiscretecontrolxcbr: (f = msg.getBreakerdiscretecontrolxcbr()) && proto.breakermodule.BreakerDiscreteControlXCBR.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.breakermodule.BreakerDiscreteControl} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.breakermodule.BreakerDiscreteControl.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
-      check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
-      breakerdiscretecontrolxcbr: (f = msg.getBreakerdiscretecontrolxcbr()) && proto.breakermodule.BreakerDiscreteControlXCBR.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -446,7 +446,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.breakermodule.BreakerDiscreteControl}
  */
-proto.breakermodule.BreakerDiscreteControl.deserializeBinary = function (bytes) {
+proto.breakermodule.BreakerDiscreteControl.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.breakermodule.BreakerDiscreteControl;
   return proto.breakermodule.BreakerDiscreteControl.deserializeBinaryFromReader(msg, reader);
@@ -460,31 +460,31 @@ proto.breakermodule.BreakerDiscreteControl.deserializeBinary = function (bytes) 
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.breakermodule.BreakerDiscreteControl}
  */
-proto.breakermodule.BreakerDiscreteControl.deserializeBinaryFromReader = function (msg, reader) {
+proto.breakermodule.BreakerDiscreteControl.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
-        msg.setControlvalue(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.CheckConditions;
-        reader.readMessage(value, commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
-        msg.setCheck(value);
-        break;
-      case 3:
-        var value = new proto.breakermodule.BreakerDiscreteControlXCBR;
-        reader.readMessage(value, proto.breakermodule.BreakerDiscreteControlXCBR.deserializeBinaryFromReader);
-        msg.setBreakerdiscretecontrolxcbr(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
+      msg.setControlvalue(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.CheckConditions;
+      reader.readMessage(value,commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
+      msg.setCheck(value);
+      break;
+    case 3:
+      var value = new proto.breakermodule.BreakerDiscreteControlXCBR;
+      reader.readMessage(value,proto.breakermodule.BreakerDiscreteControlXCBR.deserializeBinaryFromReader);
+      msg.setBreakerdiscretecontrolxcbr(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -495,7 +495,7 @@ proto.breakermodule.BreakerDiscreteControl.deserializeBinaryFromReader = functio
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.breakermodule.BreakerDiscreteControl.prototype.serializeBinary = function () {
+proto.breakermodule.BreakerDiscreteControl.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.breakermodule.BreakerDiscreteControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -509,7 +509,7 @@ proto.breakermodule.BreakerDiscreteControl.prototype.serializeBinary = function 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.breakermodule.BreakerDiscreteControl.serializeBinaryToWriter = function (message, writer) {
+proto.breakermodule.BreakerDiscreteControl.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlvalue();
   if (f != null) {
@@ -542,7 +542,7 @@ proto.breakermodule.BreakerDiscreteControl.serializeBinaryToWriter = function (m
  * optional commonmodule.ControlValue controlValue = 1;
  * @return {?proto.commonmodule.ControlValue}
  */
-proto.breakermodule.BreakerDiscreteControl.prototype.getControlvalue = function () {
+proto.breakermodule.BreakerDiscreteControl.prototype.getControlvalue = function() {
   return /** @type{?proto.commonmodule.ControlValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlValue, 1));
 };
@@ -552,7 +552,7 @@ proto.breakermodule.BreakerDiscreteControl.prototype.getControlvalue = function 
  * @param {?proto.commonmodule.ControlValue|undefined} value
  * @return {!proto.breakermodule.BreakerDiscreteControl} returns this
 */
-proto.breakermodule.BreakerDiscreteControl.prototype.setControlvalue = function (value) {
+proto.breakermodule.BreakerDiscreteControl.prototype.setControlvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -561,7 +561,7 @@ proto.breakermodule.BreakerDiscreteControl.prototype.setControlvalue = function 
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerDiscreteControl} returns this
  */
-proto.breakermodule.BreakerDiscreteControl.prototype.clearControlvalue = function () {
+proto.breakermodule.BreakerDiscreteControl.prototype.clearControlvalue = function() {
   return this.setControlvalue(undefined);
 };
 
@@ -570,7 +570,7 @@ proto.breakermodule.BreakerDiscreteControl.prototype.clearControlvalue = functio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerDiscreteControl.prototype.hasControlvalue = function () {
+proto.breakermodule.BreakerDiscreteControl.prototype.hasControlvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -579,7 +579,7 @@ proto.breakermodule.BreakerDiscreteControl.prototype.hasControlvalue = function 
  * optional commonmodule.CheckConditions check = 2;
  * @return {?proto.commonmodule.CheckConditions}
  */
-proto.breakermodule.BreakerDiscreteControl.prototype.getCheck = function () {
+proto.breakermodule.BreakerDiscreteControl.prototype.getCheck = function() {
   return /** @type{?proto.commonmodule.CheckConditions} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CheckConditions, 2));
 };
@@ -589,7 +589,7 @@ proto.breakermodule.BreakerDiscreteControl.prototype.getCheck = function () {
  * @param {?proto.commonmodule.CheckConditions|undefined} value
  * @return {!proto.breakermodule.BreakerDiscreteControl} returns this
 */
-proto.breakermodule.BreakerDiscreteControl.prototype.setCheck = function (value) {
+proto.breakermodule.BreakerDiscreteControl.prototype.setCheck = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -598,7 +598,7 @@ proto.breakermodule.BreakerDiscreteControl.prototype.setCheck = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerDiscreteControl} returns this
  */
-proto.breakermodule.BreakerDiscreteControl.prototype.clearCheck = function () {
+proto.breakermodule.BreakerDiscreteControl.prototype.clearCheck = function() {
   return this.setCheck(undefined);
 };
 
@@ -607,7 +607,7 @@ proto.breakermodule.BreakerDiscreteControl.prototype.clearCheck = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerDiscreteControl.prototype.hasCheck = function () {
+proto.breakermodule.BreakerDiscreteControl.prototype.hasCheck = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -616,7 +616,7 @@ proto.breakermodule.BreakerDiscreteControl.prototype.hasCheck = function () {
  * optional BreakerDiscreteControlXCBR breakerDiscreteControlXCBR = 3;
  * @return {?proto.breakermodule.BreakerDiscreteControlXCBR}
  */
-proto.breakermodule.BreakerDiscreteControl.prototype.getBreakerdiscretecontrolxcbr = function () {
+proto.breakermodule.BreakerDiscreteControl.prototype.getBreakerdiscretecontrolxcbr = function() {
   return /** @type{?proto.breakermodule.BreakerDiscreteControlXCBR} */ (
     jspb.Message.getWrapperField(this, proto.breakermodule.BreakerDiscreteControlXCBR, 3));
 };
@@ -626,7 +626,7 @@ proto.breakermodule.BreakerDiscreteControl.prototype.getBreakerdiscretecontrolxc
  * @param {?proto.breakermodule.BreakerDiscreteControlXCBR|undefined} value
  * @return {!proto.breakermodule.BreakerDiscreteControl} returns this
 */
-proto.breakermodule.BreakerDiscreteControl.prototype.setBreakerdiscretecontrolxcbr = function (value) {
+proto.breakermodule.BreakerDiscreteControl.prototype.setBreakerdiscretecontrolxcbr = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -635,7 +635,7 @@ proto.breakermodule.BreakerDiscreteControl.prototype.setBreakerdiscretecontrolxc
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerDiscreteControl} returns this
  */
-proto.breakermodule.BreakerDiscreteControl.prototype.clearBreakerdiscretecontrolxcbr = function () {
+proto.breakermodule.BreakerDiscreteControl.prototype.clearBreakerdiscretecontrolxcbr = function() {
   return this.setBreakerdiscretecontrolxcbr(undefined);
 };
 
@@ -644,7 +644,7 @@ proto.breakermodule.BreakerDiscreteControl.prototype.clearBreakerdiscretecontrol
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerDiscreteControl.prototype.hasBreakerdiscretecontrolxcbr = function () {
+proto.breakermodule.BreakerDiscreteControl.prototype.hasBreakerdiscretecontrolxcbr = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -653,42 +653,42 @@ proto.breakermodule.BreakerDiscreteControl.prototype.hasBreakerdiscretecontrolxc
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.breakermodule.Breaker.prototype.toObject = function (opt_includeInstance) {
-    return proto.breakermodule.Breaker.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.breakermodule.Breaker.prototype.toObject = function(opt_includeInstance) {
+  return proto.breakermodule.Breaker.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.breakermodule.Breaker} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.breakermodule.Breaker.toObject = function(includeInstance, msg) {
+  var f, obj = {
+conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.breakermodule.Breaker} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.breakermodule.Breaker.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -697,7 +697,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.breakermodule.Breaker}
  */
-proto.breakermodule.Breaker.deserializeBinary = function (bytes) {
+proto.breakermodule.Breaker.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.breakermodule.Breaker;
   return proto.breakermodule.Breaker.deserializeBinaryFromReader(msg, reader);
@@ -711,21 +711,21 @@ proto.breakermodule.Breaker.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.breakermodule.Breaker}
  */
-proto.breakermodule.Breaker.deserializeBinaryFromReader = function (msg, reader) {
+proto.breakermodule.Breaker.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ConductingEquipment;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
-        msg.setConductingequipment(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ConductingEquipment;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
+      msg.setConductingequipment(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -736,7 +736,7 @@ proto.breakermodule.Breaker.deserializeBinaryFromReader = function (msg, reader)
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.breakermodule.Breaker.prototype.serializeBinary = function () {
+proto.breakermodule.Breaker.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.breakermodule.Breaker.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -750,7 +750,7 @@ proto.breakermodule.Breaker.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.breakermodule.Breaker.serializeBinaryToWriter = function (message, writer) {
+proto.breakermodule.Breaker.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getConductingequipment();
   if (f != null) {
@@ -767,7 +767,7 @@ proto.breakermodule.Breaker.serializeBinaryToWriter = function (message, writer)
  * optional commonmodule.ConductingEquipment conductingEquipment = 1;
  * @return {?proto.commonmodule.ConductingEquipment}
  */
-proto.breakermodule.Breaker.prototype.getConductingequipment = function () {
+proto.breakermodule.Breaker.prototype.getConductingequipment = function() {
   return /** @type{?proto.commonmodule.ConductingEquipment} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipment, 1));
 };
@@ -777,7 +777,7 @@ proto.breakermodule.Breaker.prototype.getConductingequipment = function () {
  * @param {?proto.commonmodule.ConductingEquipment|undefined} value
  * @return {!proto.breakermodule.Breaker} returns this
 */
-proto.breakermodule.Breaker.prototype.setConductingequipment = function (value) {
+proto.breakermodule.Breaker.prototype.setConductingequipment = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -786,7 +786,7 @@ proto.breakermodule.Breaker.prototype.setConductingequipment = function (value) 
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.Breaker} returns this
  */
-proto.breakermodule.Breaker.prototype.clearConductingequipment = function () {
+proto.breakermodule.Breaker.prototype.clearConductingequipment = function() {
   return this.setConductingequipment(undefined);
 };
 
@@ -795,7 +795,7 @@ proto.breakermodule.Breaker.prototype.clearConductingequipment = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.Breaker.prototype.hasConductingequipment = function () {
+proto.breakermodule.Breaker.prototype.hasConductingequipment = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -804,44 +804,44 @@ proto.breakermodule.Breaker.prototype.hasConductingequipment = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.breakermodule.BreakerDiscreteControlProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.breakermodule.BreakerDiscreteControlProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.breakermodule.BreakerDiscreteControlProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.breakermodule.BreakerDiscreteControlProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.breakermodule.BreakerDiscreteControlProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+breaker: (f = msg.getBreaker()) && proto.breakermodule.Breaker.toObject(includeInstance, f),
+breakerdiscretecontrol: (f = msg.getBreakerdiscretecontrol()) && proto.breakermodule.BreakerDiscreteControl.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.breakermodule.BreakerDiscreteControlProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.breakermodule.BreakerDiscreteControlProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-      breaker: (f = msg.getBreaker()) && proto.breakermodule.Breaker.toObject(includeInstance, f),
-      breakerdiscretecontrol: (f = msg.getBreakerdiscretecontrol()) && proto.breakermodule.BreakerDiscreteControl.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -850,7 +850,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.breakermodule.BreakerDiscreteControlProfile}
  */
-proto.breakermodule.BreakerDiscreteControlProfile.deserializeBinary = function (bytes) {
+proto.breakermodule.BreakerDiscreteControlProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.breakermodule.BreakerDiscreteControlProfile;
   return proto.breakermodule.BreakerDiscreteControlProfile.deserializeBinaryFromReader(msg, reader);
@@ -864,31 +864,31 @@ proto.breakermodule.BreakerDiscreteControlProfile.deserializeBinary = function (
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.breakermodule.BreakerDiscreteControlProfile}
  */
-proto.breakermodule.BreakerDiscreteControlProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.breakermodule.BreakerDiscreteControlProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-        msg.setControlmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.breakermodule.Breaker;
-        reader.readMessage(value, proto.breakermodule.Breaker.deserializeBinaryFromReader);
-        msg.setBreaker(value);
-        break;
-      case 3:
-        var value = new proto.breakermodule.BreakerDiscreteControl;
-        reader.readMessage(value, proto.breakermodule.BreakerDiscreteControl.deserializeBinaryFromReader);
-        msg.setBreakerdiscretecontrol(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+      msg.setControlmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.breakermodule.Breaker;
+      reader.readMessage(value,proto.breakermodule.Breaker.deserializeBinaryFromReader);
+      msg.setBreaker(value);
+      break;
+    case 3:
+      var value = new proto.breakermodule.BreakerDiscreteControl;
+      reader.readMessage(value,proto.breakermodule.BreakerDiscreteControl.deserializeBinaryFromReader);
+      msg.setBreakerdiscretecontrol(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -899,7 +899,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.deserializeBinaryFromReader = 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.breakermodule.BreakerDiscreteControlProfile.prototype.serializeBinary = function () {
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.breakermodule.BreakerDiscreteControlProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -913,7 +913,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.prototype.serializeBinary = fu
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.breakermodule.BreakerDiscreteControlProfile.serializeBinaryToWriter = function (message, writer) {
+proto.breakermodule.BreakerDiscreteControlProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -946,7 +946,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.serializeBinaryToWriter = func
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.breakermodule.BreakerDiscreteControlProfile.prototype.getControlmessageinfo = function () {
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.getControlmessageinfo = function() {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -956,7 +956,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.prototype.getControlmessageinf
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.breakermodule.BreakerDiscreteControlProfile} returns this
 */
-proto.breakermodule.BreakerDiscreteControlProfile.prototype.setControlmessageinfo = function (value) {
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.setControlmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -965,7 +965,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.prototype.setControlmessageinf
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerDiscreteControlProfile} returns this
  */
-proto.breakermodule.BreakerDiscreteControlProfile.prototype.clearControlmessageinfo = function () {
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.clearControlmessageinfo = function() {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -974,7 +974,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.prototype.clearControlmessagei
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerDiscreteControlProfile.prototype.hasControlmessageinfo = function () {
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.hasControlmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -983,7 +983,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.prototype.hasControlmessageinf
  * optional Breaker breaker = 2;
  * @return {?proto.breakermodule.Breaker}
  */
-proto.breakermodule.BreakerDiscreteControlProfile.prototype.getBreaker = function () {
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.getBreaker = function() {
   return /** @type{?proto.breakermodule.Breaker} */ (
     jspb.Message.getWrapperField(this, proto.breakermodule.Breaker, 2));
 };
@@ -993,7 +993,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.prototype.getBreaker = functio
  * @param {?proto.breakermodule.Breaker|undefined} value
  * @return {!proto.breakermodule.BreakerDiscreteControlProfile} returns this
 */
-proto.breakermodule.BreakerDiscreteControlProfile.prototype.setBreaker = function (value) {
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.setBreaker = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1002,7 +1002,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.prototype.setBreaker = functio
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerDiscreteControlProfile} returns this
  */
-proto.breakermodule.BreakerDiscreteControlProfile.prototype.clearBreaker = function () {
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.clearBreaker = function() {
   return this.setBreaker(undefined);
 };
 
@@ -1011,7 +1011,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.prototype.clearBreaker = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerDiscreteControlProfile.prototype.hasBreaker = function () {
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.hasBreaker = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1020,7 +1020,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.prototype.hasBreaker = functio
  * optional BreakerDiscreteControl breakerDiscreteControl = 3;
  * @return {?proto.breakermodule.BreakerDiscreteControl}
  */
-proto.breakermodule.BreakerDiscreteControlProfile.prototype.getBreakerdiscretecontrol = function () {
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.getBreakerdiscretecontrol = function() {
   return /** @type{?proto.breakermodule.BreakerDiscreteControl} */ (
     jspb.Message.getWrapperField(this, proto.breakermodule.BreakerDiscreteControl, 3));
 };
@@ -1030,7 +1030,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.prototype.getBreakerdiscreteco
  * @param {?proto.breakermodule.BreakerDiscreteControl|undefined} value
  * @return {!proto.breakermodule.BreakerDiscreteControlProfile} returns this
 */
-proto.breakermodule.BreakerDiscreteControlProfile.prototype.setBreakerdiscretecontrol = function (value) {
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.setBreakerdiscretecontrol = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1039,7 +1039,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.prototype.setBreakerdiscreteco
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerDiscreteControlProfile} returns this
  */
-proto.breakermodule.BreakerDiscreteControlProfile.prototype.clearBreakerdiscretecontrol = function () {
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.clearBreakerdiscretecontrol = function() {
   return this.setBreakerdiscretecontrol(undefined);
 };
 
@@ -1048,7 +1048,7 @@ proto.breakermodule.BreakerDiscreteControlProfile.prototype.clearBreakerdiscrete
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerDiscreteControlProfile.prototype.hasBreakerdiscretecontrol = function () {
+proto.breakermodule.BreakerDiscreteControlProfile.prototype.hasBreakerdiscretecontrol = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1057,43 +1057,43 @@ proto.breakermodule.BreakerDiscreteControlProfile.prototype.hasBreakerdiscreteco
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.breakermodule.BreakerEvent.prototype.toObject = function (opt_includeInstance) {
-    return proto.breakermodule.BreakerEvent.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.breakermodule.BreakerEvent.prototype.toObject = function(opt_includeInstance) {
+  return proto.breakermodule.BreakerEvent.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.breakermodule.BreakerEvent} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.breakermodule.BreakerEvent.toObject = function(includeInstance, msg) {
+  var f, obj = {
+eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
+statusandeventxcbr: (f = msg.getStatusandeventxcbr()) && commonmodule_commonmodule_pb.StatusAndEventXCBR.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.breakermodule.BreakerEvent} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.breakermodule.BreakerEvent.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
-      statusandeventxcbr: (f = msg.getStatusandeventxcbr()) && commonmodule_commonmodule_pb.StatusAndEventXCBR.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1102,7 +1102,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.breakermodule.BreakerEvent}
  */
-proto.breakermodule.BreakerEvent.deserializeBinary = function (bytes) {
+proto.breakermodule.BreakerEvent.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.breakermodule.BreakerEvent;
   return proto.breakermodule.BreakerEvent.deserializeBinaryFromReader(msg, reader);
@@ -1116,26 +1116,26 @@ proto.breakermodule.BreakerEvent.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.breakermodule.BreakerEvent}
  */
-proto.breakermodule.BreakerEvent.deserializeBinaryFromReader = function (msg, reader) {
+proto.breakermodule.BreakerEvent.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.EventValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
-        msg.setEventvalue(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.StatusAndEventXCBR;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusAndEventXCBR.deserializeBinaryFromReader);
-        msg.setStatusandeventxcbr(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.EventValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
+      msg.setEventvalue(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.StatusAndEventXCBR;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusAndEventXCBR.deserializeBinaryFromReader);
+      msg.setStatusandeventxcbr(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1146,7 +1146,7 @@ proto.breakermodule.BreakerEvent.deserializeBinaryFromReader = function (msg, re
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.breakermodule.BreakerEvent.prototype.serializeBinary = function () {
+proto.breakermodule.BreakerEvent.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.breakermodule.BreakerEvent.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1160,7 +1160,7 @@ proto.breakermodule.BreakerEvent.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.breakermodule.BreakerEvent.serializeBinaryToWriter = function (message, writer) {
+proto.breakermodule.BreakerEvent.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getEventvalue();
   if (f != null) {
@@ -1185,7 +1185,7 @@ proto.breakermodule.BreakerEvent.serializeBinaryToWriter = function (message, wr
  * optional commonmodule.EventValue eventValue = 1;
  * @return {?proto.commonmodule.EventValue}
  */
-proto.breakermodule.BreakerEvent.prototype.getEventvalue = function () {
+proto.breakermodule.BreakerEvent.prototype.getEventvalue = function() {
   return /** @type{?proto.commonmodule.EventValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventValue, 1));
 };
@@ -1195,7 +1195,7 @@ proto.breakermodule.BreakerEvent.prototype.getEventvalue = function () {
  * @param {?proto.commonmodule.EventValue|undefined} value
  * @return {!proto.breakermodule.BreakerEvent} returns this
 */
-proto.breakermodule.BreakerEvent.prototype.setEventvalue = function (value) {
+proto.breakermodule.BreakerEvent.prototype.setEventvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1204,7 +1204,7 @@ proto.breakermodule.BreakerEvent.prototype.setEventvalue = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerEvent} returns this
  */
-proto.breakermodule.BreakerEvent.prototype.clearEventvalue = function () {
+proto.breakermodule.BreakerEvent.prototype.clearEventvalue = function() {
   return this.setEventvalue(undefined);
 };
 
@@ -1213,7 +1213,7 @@ proto.breakermodule.BreakerEvent.prototype.clearEventvalue = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerEvent.prototype.hasEventvalue = function () {
+proto.breakermodule.BreakerEvent.prototype.hasEventvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1222,7 +1222,7 @@ proto.breakermodule.BreakerEvent.prototype.hasEventvalue = function () {
  * optional commonmodule.StatusAndEventXCBR statusAndEventXCBR = 2;
  * @return {?proto.commonmodule.StatusAndEventXCBR}
  */
-proto.breakermodule.BreakerEvent.prototype.getStatusandeventxcbr = function () {
+proto.breakermodule.BreakerEvent.prototype.getStatusandeventxcbr = function() {
   return /** @type{?proto.commonmodule.StatusAndEventXCBR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusAndEventXCBR, 2));
 };
@@ -1232,7 +1232,7 @@ proto.breakermodule.BreakerEvent.prototype.getStatusandeventxcbr = function () {
  * @param {?proto.commonmodule.StatusAndEventXCBR|undefined} value
  * @return {!proto.breakermodule.BreakerEvent} returns this
 */
-proto.breakermodule.BreakerEvent.prototype.setStatusandeventxcbr = function (value) {
+proto.breakermodule.BreakerEvent.prototype.setStatusandeventxcbr = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1241,7 +1241,7 @@ proto.breakermodule.BreakerEvent.prototype.setStatusandeventxcbr = function (val
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerEvent} returns this
  */
-proto.breakermodule.BreakerEvent.prototype.clearStatusandeventxcbr = function () {
+proto.breakermodule.BreakerEvent.prototype.clearStatusandeventxcbr = function() {
   return this.setStatusandeventxcbr(undefined);
 };
 
@@ -1250,7 +1250,7 @@ proto.breakermodule.BreakerEvent.prototype.clearStatusandeventxcbr = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerEvent.prototype.hasStatusandeventxcbr = function () {
+proto.breakermodule.BreakerEvent.prototype.hasStatusandeventxcbr = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1259,44 +1259,44 @@ proto.breakermodule.BreakerEvent.prototype.hasStatusandeventxcbr = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.breakermodule.BreakerEventProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.breakermodule.BreakerEventProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.breakermodule.BreakerEventProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.breakermodule.BreakerEventProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.breakermodule.BreakerEventProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.breakermodule.BreakerEventProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
+breaker: (f = msg.getBreaker()) && proto.breakermodule.Breaker.toObject(includeInstance, f),
+breakerevent: (f = msg.getBreakerevent()) && proto.breakermodule.BreakerEvent.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.breakermodule.BreakerEventProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.breakermodule.BreakerEventProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
-      breaker: (f = msg.getBreaker()) && proto.breakermodule.Breaker.toObject(includeInstance, f),
-      breakerevent: (f = msg.getBreakerevent()) && proto.breakermodule.BreakerEvent.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1305,7 +1305,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.breakermodule.BreakerEventProfile}
  */
-proto.breakermodule.BreakerEventProfile.deserializeBinary = function (bytes) {
+proto.breakermodule.BreakerEventProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.breakermodule.BreakerEventProfile;
   return proto.breakermodule.BreakerEventProfile.deserializeBinaryFromReader(msg, reader);
@@ -1319,31 +1319,31 @@ proto.breakermodule.BreakerEventProfile.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.breakermodule.BreakerEventProfile}
  */
-proto.breakermodule.BreakerEventProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.breakermodule.BreakerEventProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.EventMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
-        msg.setEventmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.breakermodule.Breaker;
-        reader.readMessage(value, proto.breakermodule.Breaker.deserializeBinaryFromReader);
-        msg.setBreaker(value);
-        break;
-      case 3:
-        var value = new proto.breakermodule.BreakerEvent;
-        reader.readMessage(value, proto.breakermodule.BreakerEvent.deserializeBinaryFromReader);
-        msg.setBreakerevent(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.EventMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
+      msg.setEventmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.breakermodule.Breaker;
+      reader.readMessage(value,proto.breakermodule.Breaker.deserializeBinaryFromReader);
+      msg.setBreaker(value);
+      break;
+    case 3:
+      var value = new proto.breakermodule.BreakerEvent;
+      reader.readMessage(value,proto.breakermodule.BreakerEvent.deserializeBinaryFromReader);
+      msg.setBreakerevent(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1354,7 +1354,7 @@ proto.breakermodule.BreakerEventProfile.deserializeBinaryFromReader = function (
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.breakermodule.BreakerEventProfile.prototype.serializeBinary = function () {
+proto.breakermodule.BreakerEventProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.breakermodule.BreakerEventProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1368,7 +1368,7 @@ proto.breakermodule.BreakerEventProfile.prototype.serializeBinary = function () 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.breakermodule.BreakerEventProfile.serializeBinaryToWriter = function (message, writer) {
+proto.breakermodule.BreakerEventProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getEventmessageinfo();
   if (f != null) {
@@ -1401,7 +1401,7 @@ proto.breakermodule.BreakerEventProfile.serializeBinaryToWriter = function (mess
  * optional commonmodule.EventMessageInfo eventMessageInfo = 1;
  * @return {?proto.commonmodule.EventMessageInfo}
  */
-proto.breakermodule.BreakerEventProfile.prototype.getEventmessageinfo = function () {
+proto.breakermodule.BreakerEventProfile.prototype.getEventmessageinfo = function() {
   return /** @type{?proto.commonmodule.EventMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventMessageInfo, 1));
 };
@@ -1411,7 +1411,7 @@ proto.breakermodule.BreakerEventProfile.prototype.getEventmessageinfo = function
  * @param {?proto.commonmodule.EventMessageInfo|undefined} value
  * @return {!proto.breakermodule.BreakerEventProfile} returns this
 */
-proto.breakermodule.BreakerEventProfile.prototype.setEventmessageinfo = function (value) {
+proto.breakermodule.BreakerEventProfile.prototype.setEventmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1420,7 +1420,7 @@ proto.breakermodule.BreakerEventProfile.prototype.setEventmessageinfo = function
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerEventProfile} returns this
  */
-proto.breakermodule.BreakerEventProfile.prototype.clearEventmessageinfo = function () {
+proto.breakermodule.BreakerEventProfile.prototype.clearEventmessageinfo = function() {
   return this.setEventmessageinfo(undefined);
 };
 
@@ -1429,7 +1429,7 @@ proto.breakermodule.BreakerEventProfile.prototype.clearEventmessageinfo = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerEventProfile.prototype.hasEventmessageinfo = function () {
+proto.breakermodule.BreakerEventProfile.prototype.hasEventmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1438,7 +1438,7 @@ proto.breakermodule.BreakerEventProfile.prototype.hasEventmessageinfo = function
  * optional Breaker breaker = 2;
  * @return {?proto.breakermodule.Breaker}
  */
-proto.breakermodule.BreakerEventProfile.prototype.getBreaker = function () {
+proto.breakermodule.BreakerEventProfile.prototype.getBreaker = function() {
   return /** @type{?proto.breakermodule.Breaker} */ (
     jspb.Message.getWrapperField(this, proto.breakermodule.Breaker, 2));
 };
@@ -1448,7 +1448,7 @@ proto.breakermodule.BreakerEventProfile.prototype.getBreaker = function () {
  * @param {?proto.breakermodule.Breaker|undefined} value
  * @return {!proto.breakermodule.BreakerEventProfile} returns this
 */
-proto.breakermodule.BreakerEventProfile.prototype.setBreaker = function (value) {
+proto.breakermodule.BreakerEventProfile.prototype.setBreaker = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1457,7 +1457,7 @@ proto.breakermodule.BreakerEventProfile.prototype.setBreaker = function (value) 
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerEventProfile} returns this
  */
-proto.breakermodule.BreakerEventProfile.prototype.clearBreaker = function () {
+proto.breakermodule.BreakerEventProfile.prototype.clearBreaker = function() {
   return this.setBreaker(undefined);
 };
 
@@ -1466,7 +1466,7 @@ proto.breakermodule.BreakerEventProfile.prototype.clearBreaker = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerEventProfile.prototype.hasBreaker = function () {
+proto.breakermodule.BreakerEventProfile.prototype.hasBreaker = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1475,7 +1475,7 @@ proto.breakermodule.BreakerEventProfile.prototype.hasBreaker = function () {
  * optional BreakerEvent breakerEvent = 3;
  * @return {?proto.breakermodule.BreakerEvent}
  */
-proto.breakermodule.BreakerEventProfile.prototype.getBreakerevent = function () {
+proto.breakermodule.BreakerEventProfile.prototype.getBreakerevent = function() {
   return /** @type{?proto.breakermodule.BreakerEvent} */ (
     jspb.Message.getWrapperField(this, proto.breakermodule.BreakerEvent, 3));
 };
@@ -1485,7 +1485,7 @@ proto.breakermodule.BreakerEventProfile.prototype.getBreakerevent = function () 
  * @param {?proto.breakermodule.BreakerEvent|undefined} value
  * @return {!proto.breakermodule.BreakerEventProfile} returns this
 */
-proto.breakermodule.BreakerEventProfile.prototype.setBreakerevent = function (value) {
+proto.breakermodule.BreakerEventProfile.prototype.setBreakerevent = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1494,7 +1494,7 @@ proto.breakermodule.BreakerEventProfile.prototype.setBreakerevent = function (va
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerEventProfile} returns this
  */
-proto.breakermodule.BreakerEventProfile.prototype.clearBreakerevent = function () {
+proto.breakermodule.BreakerEventProfile.prototype.clearBreakerevent = function() {
   return this.setBreakerevent(undefined);
 };
 
@@ -1503,7 +1503,7 @@ proto.breakermodule.BreakerEventProfile.prototype.clearBreakerevent = function (
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerEventProfile.prototype.hasBreakerevent = function () {
+proto.breakermodule.BreakerEventProfile.prototype.hasBreakerevent = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1512,46 +1512,47 @@ proto.breakermodule.BreakerEventProfile.prototype.hasBreakerevent = function () 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.breakermodule.BreakerReading.prototype.toObject = function (opt_includeInstance) {
-    return proto.breakermodule.BreakerReading.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.breakermodule.BreakerReading.prototype.toObject = function(opt_includeInstance) {
+  return proto.breakermodule.BreakerReading.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.breakermodule.BreakerReading} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.breakermodule.BreakerReading.toObject = function(includeInstance, msg) {
+  var f, obj = {
+conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
+diffreadingmmxu: (f = msg.getDiffreadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
+phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
+readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
+readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
+readingmmdc: (f = msg.getReadingmmdc()) && commonmodule_commonmodule_pb.ReadingMMDC.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.breakermodule.BreakerReading} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.breakermodule.BreakerReading.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
-      diffreadingmmxu: (f = msg.getDiffreadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
-      phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
-      readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
-      readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1560,7 +1561,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.breakermodule.BreakerReading}
  */
-proto.breakermodule.BreakerReading.deserializeBinary = function (bytes) {
+proto.breakermodule.BreakerReading.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.breakermodule.BreakerReading;
   return proto.breakermodule.BreakerReading.deserializeBinaryFromReader(msg, reader);
@@ -1574,41 +1575,46 @@ proto.breakermodule.BreakerReading.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.breakermodule.BreakerReading}
  */
-proto.breakermodule.BreakerReading.deserializeBinaryFromReader = function (msg, reader) {
+proto.breakermodule.BreakerReading.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
-        msg.setConductingequipmentterminalreading(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-        msg.setDiffreadingmmxu(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.PhaseMMTN;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
-        msg.setPhasemmtn(value);
-        break;
-      case 4:
-        var value = new commonmodule_commonmodule_pb.ReadingMMTR;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
-        msg.setReadingmmtr(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-        msg.setReadingmmxu(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
+      msg.setConductingequipmentterminalreading(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+      msg.setDiffreadingmmxu(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.PhaseMMTN;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
+      msg.setPhasemmtn(value);
+      break;
+    case 4:
+      var value = new commonmodule_commonmodule_pb.ReadingMMTR;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
+      msg.setReadingmmtr(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+      msg.setReadingmmxu(value);
+      break;
+    case 6:
+      var value = new commonmodule_commonmodule_pb.ReadingMMDC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMDC.deserializeBinaryFromReader);
+      msg.setReadingmmdc(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1619,7 +1625,7 @@ proto.breakermodule.BreakerReading.deserializeBinaryFromReader = function (msg, 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.breakermodule.BreakerReading.prototype.serializeBinary = function () {
+proto.breakermodule.BreakerReading.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.breakermodule.BreakerReading.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1633,7 +1639,7 @@ proto.breakermodule.BreakerReading.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.breakermodule.BreakerReading.serializeBinaryToWriter = function (message, writer) {
+proto.breakermodule.BreakerReading.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getConductingequipmentterminalreading();
   if (f != null) {
@@ -1675,6 +1681,14 @@ proto.breakermodule.BreakerReading.serializeBinaryToWriter = function (message, 
       commonmodule_commonmodule_pb.ReadingMMXU.serializeBinaryToWriter
     );
   }
+  f = message.getReadingmmdc();
+  if (f != null) {
+    writer.writeMessage(
+      6,
+      f,
+      commonmodule_commonmodule_pb.ReadingMMDC.serializeBinaryToWriter
+    );
+  }
 };
 
 
@@ -1682,7 +1696,7 @@ proto.breakermodule.BreakerReading.serializeBinaryToWriter = function (message, 
  * optional commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1;
  * @return {?proto.commonmodule.ConductingEquipmentTerminalReading}
  */
-proto.breakermodule.BreakerReading.prototype.getConductingequipmentterminalreading = function () {
+proto.breakermodule.BreakerReading.prototype.getConductingequipmentterminalreading = function() {
   return /** @type{?proto.commonmodule.ConductingEquipmentTerminalReading} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading, 1));
 };
@@ -1692,7 +1706,7 @@ proto.breakermodule.BreakerReading.prototype.getConductingequipmentterminalreadi
  * @param {?proto.commonmodule.ConductingEquipmentTerminalReading|undefined} value
  * @return {!proto.breakermodule.BreakerReading} returns this
 */
-proto.breakermodule.BreakerReading.prototype.setConductingequipmentterminalreading = function (value) {
+proto.breakermodule.BreakerReading.prototype.setConductingequipmentterminalreading = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1701,7 +1715,7 @@ proto.breakermodule.BreakerReading.prototype.setConductingequipmentterminalreadi
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerReading} returns this
  */
-proto.breakermodule.BreakerReading.prototype.clearConductingequipmentterminalreading = function () {
+proto.breakermodule.BreakerReading.prototype.clearConductingequipmentterminalreading = function() {
   return this.setConductingequipmentterminalreading(undefined);
 };
 
@@ -1710,7 +1724,7 @@ proto.breakermodule.BreakerReading.prototype.clearConductingequipmentterminalrea
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerReading.prototype.hasConductingequipmentterminalreading = function () {
+proto.breakermodule.BreakerReading.prototype.hasConductingequipmentterminalreading = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1719,7 +1733,7 @@ proto.breakermodule.BreakerReading.prototype.hasConductingequipmentterminalreadi
  * optional commonmodule.ReadingMMXU diffReadingMMXU = 2;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.breakermodule.BreakerReading.prototype.getDiffreadingmmxu = function () {
+proto.breakermodule.BreakerReading.prototype.getDiffreadingmmxu = function() {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 2));
 };
@@ -1729,7 +1743,7 @@ proto.breakermodule.BreakerReading.prototype.getDiffreadingmmxu = function () {
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.breakermodule.BreakerReading} returns this
 */
-proto.breakermodule.BreakerReading.prototype.setDiffreadingmmxu = function (value) {
+proto.breakermodule.BreakerReading.prototype.setDiffreadingmmxu = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1738,7 +1752,7 @@ proto.breakermodule.BreakerReading.prototype.setDiffreadingmmxu = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerReading} returns this
  */
-proto.breakermodule.BreakerReading.prototype.clearDiffreadingmmxu = function () {
+proto.breakermodule.BreakerReading.prototype.clearDiffreadingmmxu = function() {
   return this.setDiffreadingmmxu(undefined);
 };
 
@@ -1747,7 +1761,7 @@ proto.breakermodule.BreakerReading.prototype.clearDiffreadingmmxu = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerReading.prototype.hasDiffreadingmmxu = function () {
+proto.breakermodule.BreakerReading.prototype.hasDiffreadingmmxu = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1756,7 +1770,7 @@ proto.breakermodule.BreakerReading.prototype.hasDiffreadingmmxu = function () {
  * optional commonmodule.PhaseMMTN phaseMMTN = 3;
  * @return {?proto.commonmodule.PhaseMMTN}
  */
-proto.breakermodule.BreakerReading.prototype.getPhasemmtn = function () {
+proto.breakermodule.BreakerReading.prototype.getPhasemmtn = function() {
   return /** @type{?proto.commonmodule.PhaseMMTN} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseMMTN, 3));
 };
@@ -1766,7 +1780,7 @@ proto.breakermodule.BreakerReading.prototype.getPhasemmtn = function () {
  * @param {?proto.commonmodule.PhaseMMTN|undefined} value
  * @return {!proto.breakermodule.BreakerReading} returns this
 */
-proto.breakermodule.BreakerReading.prototype.setPhasemmtn = function (value) {
+proto.breakermodule.BreakerReading.prototype.setPhasemmtn = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1775,7 +1789,7 @@ proto.breakermodule.BreakerReading.prototype.setPhasemmtn = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerReading} returns this
  */
-proto.breakermodule.BreakerReading.prototype.clearPhasemmtn = function () {
+proto.breakermodule.BreakerReading.prototype.clearPhasemmtn = function() {
   return this.setPhasemmtn(undefined);
 };
 
@@ -1784,7 +1798,7 @@ proto.breakermodule.BreakerReading.prototype.clearPhasemmtn = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerReading.prototype.hasPhasemmtn = function () {
+proto.breakermodule.BreakerReading.prototype.hasPhasemmtn = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1793,7 +1807,7 @@ proto.breakermodule.BreakerReading.prototype.hasPhasemmtn = function () {
  * optional commonmodule.ReadingMMTR readingMMTR = 4;
  * @return {?proto.commonmodule.ReadingMMTR}
  */
-proto.breakermodule.BreakerReading.prototype.getReadingmmtr = function () {
+proto.breakermodule.BreakerReading.prototype.getReadingmmtr = function() {
   return /** @type{?proto.commonmodule.ReadingMMTR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMTR, 4));
 };
@@ -1803,7 +1817,7 @@ proto.breakermodule.BreakerReading.prototype.getReadingmmtr = function () {
  * @param {?proto.commonmodule.ReadingMMTR|undefined} value
  * @return {!proto.breakermodule.BreakerReading} returns this
 */
-proto.breakermodule.BreakerReading.prototype.setReadingmmtr = function (value) {
+proto.breakermodule.BreakerReading.prototype.setReadingmmtr = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -1812,7 +1826,7 @@ proto.breakermodule.BreakerReading.prototype.setReadingmmtr = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerReading} returns this
  */
-proto.breakermodule.BreakerReading.prototype.clearReadingmmtr = function () {
+proto.breakermodule.BreakerReading.prototype.clearReadingmmtr = function() {
   return this.setReadingmmtr(undefined);
 };
 
@@ -1821,7 +1835,7 @@ proto.breakermodule.BreakerReading.prototype.clearReadingmmtr = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerReading.prototype.hasReadingmmtr = function () {
+proto.breakermodule.BreakerReading.prototype.hasReadingmmtr = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -1830,7 +1844,7 @@ proto.breakermodule.BreakerReading.prototype.hasReadingmmtr = function () {
  * optional commonmodule.ReadingMMXU readingMMXU = 5;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.breakermodule.BreakerReading.prototype.getReadingmmxu = function () {
+proto.breakermodule.BreakerReading.prototype.getReadingmmxu = function() {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 5));
 };
@@ -1840,7 +1854,7 @@ proto.breakermodule.BreakerReading.prototype.getReadingmmxu = function () {
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.breakermodule.BreakerReading} returns this
 */
-proto.breakermodule.BreakerReading.prototype.setReadingmmxu = function (value) {
+proto.breakermodule.BreakerReading.prototype.setReadingmmxu = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -1849,7 +1863,7 @@ proto.breakermodule.BreakerReading.prototype.setReadingmmxu = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerReading} returns this
  */
-proto.breakermodule.BreakerReading.prototype.clearReadingmmxu = function () {
+proto.breakermodule.BreakerReading.prototype.clearReadingmmxu = function() {
   return this.setReadingmmxu(undefined);
 };
 
@@ -1858,8 +1872,45 @@ proto.breakermodule.BreakerReading.prototype.clearReadingmmxu = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerReading.prototype.hasReadingmmxu = function () {
+proto.breakermodule.BreakerReading.prototype.hasReadingmmxu = function() {
   return jspb.Message.getField(this, 5) != null;
+};
+
+
+/**
+ * optional commonmodule.ReadingMMDC readingMMDC = 6;
+ * @return {?proto.commonmodule.ReadingMMDC}
+ */
+proto.breakermodule.BreakerReading.prototype.getReadingmmdc = function() {
+  return /** @type{?proto.commonmodule.ReadingMMDC} */ (
+    jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMDC, 6));
+};
+
+
+/**
+ * @param {?proto.commonmodule.ReadingMMDC|undefined} value
+ * @return {!proto.breakermodule.BreakerReading} returns this
+*/
+proto.breakermodule.BreakerReading.prototype.setReadingmmdc = function(value) {
+  return jspb.Message.setWrapperField(this, 6, value);
+};
+
+
+/**
+ * Clears the message field making it undefined.
+ * @return {!proto.breakermodule.BreakerReading} returns this
+ */
+proto.breakermodule.BreakerReading.prototype.clearReadingmmdc = function() {
+  return this.setReadingmmdc(undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.breakermodule.BreakerReading.prototype.hasReadingmmdc = function() {
+  return jspb.Message.getField(this, 6) != null;
 };
 
 
@@ -1874,45 +1925,45 @@ proto.breakermodule.BreakerReadingProfile.repeatedFields_ = [3];
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.breakermodule.BreakerReadingProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.breakermodule.BreakerReadingProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.breakermodule.BreakerReadingProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.breakermodule.BreakerReadingProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.breakermodule.BreakerReadingProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.breakermodule.BreakerReadingProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
+breaker: (f = msg.getBreaker()) && proto.breakermodule.Breaker.toObject(includeInstance, f),
+breakerreadingList: jspb.Message.toObjectList(msg.getBreakerreadingList(),
+    proto.breakermodule.BreakerReading.toObject, includeInstance)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.breakermodule.BreakerReadingProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.breakermodule.BreakerReadingProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
-      breaker: (f = msg.getBreaker()) && proto.breakermodule.Breaker.toObject(includeInstance, f),
-      breakerreadingList: jspb.Message.toObjectList(msg.getBreakerreadingList(),
-        proto.breakermodule.BreakerReading.toObject, includeInstance)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1921,7 +1972,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.breakermodule.BreakerReadingProfile}
  */
-proto.breakermodule.BreakerReadingProfile.deserializeBinary = function (bytes) {
+proto.breakermodule.BreakerReadingProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.breakermodule.BreakerReadingProfile;
   return proto.breakermodule.BreakerReadingProfile.deserializeBinaryFromReader(msg, reader);
@@ -1935,31 +1986,31 @@ proto.breakermodule.BreakerReadingProfile.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.breakermodule.BreakerReadingProfile}
  */
-proto.breakermodule.BreakerReadingProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.breakermodule.BreakerReadingProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
-        msg.setReadingmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.breakermodule.Breaker;
-        reader.readMessage(value, proto.breakermodule.Breaker.deserializeBinaryFromReader);
-        msg.setBreaker(value);
-        break;
-      case 3:
-        var value = new proto.breakermodule.BreakerReading;
-        reader.readMessage(value, proto.breakermodule.BreakerReading.deserializeBinaryFromReader);
-        msg.addBreakerreading(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
+      msg.setReadingmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.breakermodule.Breaker;
+      reader.readMessage(value,proto.breakermodule.Breaker.deserializeBinaryFromReader);
+      msg.setBreaker(value);
+      break;
+    case 3:
+      var value = new proto.breakermodule.BreakerReading;
+      reader.readMessage(value,proto.breakermodule.BreakerReading.deserializeBinaryFromReader);
+      msg.addBreakerreading(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1970,7 +2021,7 @@ proto.breakermodule.BreakerReadingProfile.deserializeBinaryFromReader = function
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.breakermodule.BreakerReadingProfile.prototype.serializeBinary = function () {
+proto.breakermodule.BreakerReadingProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.breakermodule.BreakerReadingProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1984,7 +2035,7 @@ proto.breakermodule.BreakerReadingProfile.prototype.serializeBinary = function (
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.breakermodule.BreakerReadingProfile.serializeBinaryToWriter = function (message, writer) {
+proto.breakermodule.BreakerReadingProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getReadingmessageinfo();
   if (f != null) {
@@ -2017,7 +2068,7 @@ proto.breakermodule.BreakerReadingProfile.serializeBinaryToWriter = function (me
  * optional commonmodule.ReadingMessageInfo readingMessageInfo = 1;
  * @return {?proto.commonmodule.ReadingMessageInfo}
  */
-proto.breakermodule.BreakerReadingProfile.prototype.getReadingmessageinfo = function () {
+proto.breakermodule.BreakerReadingProfile.prototype.getReadingmessageinfo = function() {
   return /** @type{?proto.commonmodule.ReadingMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMessageInfo, 1));
 };
@@ -2027,7 +2078,7 @@ proto.breakermodule.BreakerReadingProfile.prototype.getReadingmessageinfo = func
  * @param {?proto.commonmodule.ReadingMessageInfo|undefined} value
  * @return {!proto.breakermodule.BreakerReadingProfile} returns this
 */
-proto.breakermodule.BreakerReadingProfile.prototype.setReadingmessageinfo = function (value) {
+proto.breakermodule.BreakerReadingProfile.prototype.setReadingmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2036,7 +2087,7 @@ proto.breakermodule.BreakerReadingProfile.prototype.setReadingmessageinfo = func
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerReadingProfile} returns this
  */
-proto.breakermodule.BreakerReadingProfile.prototype.clearReadingmessageinfo = function () {
+proto.breakermodule.BreakerReadingProfile.prototype.clearReadingmessageinfo = function() {
   return this.setReadingmessageinfo(undefined);
 };
 
@@ -2045,7 +2096,7 @@ proto.breakermodule.BreakerReadingProfile.prototype.clearReadingmessageinfo = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerReadingProfile.prototype.hasReadingmessageinfo = function () {
+proto.breakermodule.BreakerReadingProfile.prototype.hasReadingmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2054,7 +2105,7 @@ proto.breakermodule.BreakerReadingProfile.prototype.hasReadingmessageinfo = func
  * optional Breaker breaker = 2;
  * @return {?proto.breakermodule.Breaker}
  */
-proto.breakermodule.BreakerReadingProfile.prototype.getBreaker = function () {
+proto.breakermodule.BreakerReadingProfile.prototype.getBreaker = function() {
   return /** @type{?proto.breakermodule.Breaker} */ (
     jspb.Message.getWrapperField(this, proto.breakermodule.Breaker, 2));
 };
@@ -2064,7 +2115,7 @@ proto.breakermodule.BreakerReadingProfile.prototype.getBreaker = function () {
  * @param {?proto.breakermodule.Breaker|undefined} value
  * @return {!proto.breakermodule.BreakerReadingProfile} returns this
 */
-proto.breakermodule.BreakerReadingProfile.prototype.setBreaker = function (value) {
+proto.breakermodule.BreakerReadingProfile.prototype.setBreaker = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2073,7 +2124,7 @@ proto.breakermodule.BreakerReadingProfile.prototype.setBreaker = function (value
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerReadingProfile} returns this
  */
-proto.breakermodule.BreakerReadingProfile.prototype.clearBreaker = function () {
+proto.breakermodule.BreakerReadingProfile.prototype.clearBreaker = function() {
   return this.setBreaker(undefined);
 };
 
@@ -2082,7 +2133,7 @@ proto.breakermodule.BreakerReadingProfile.prototype.clearBreaker = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerReadingProfile.prototype.hasBreaker = function () {
+proto.breakermodule.BreakerReadingProfile.prototype.hasBreaker = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2091,7 +2142,7 @@ proto.breakermodule.BreakerReadingProfile.prototype.hasBreaker = function () {
  * repeated BreakerReading breakerReading = 3;
  * @return {!Array<!proto.breakermodule.BreakerReading>}
  */
-proto.breakermodule.BreakerReadingProfile.prototype.getBreakerreadingList = function () {
+proto.breakermodule.BreakerReadingProfile.prototype.getBreakerreadingList = function() {
   return /** @type{!Array<!proto.breakermodule.BreakerReading>} */ (
     jspb.Message.getRepeatedWrapperField(this, proto.breakermodule.BreakerReading, 3));
 };
@@ -2101,7 +2152,7 @@ proto.breakermodule.BreakerReadingProfile.prototype.getBreakerreadingList = func
  * @param {!Array<!proto.breakermodule.BreakerReading>} value
  * @return {!proto.breakermodule.BreakerReadingProfile} returns this
 */
-proto.breakermodule.BreakerReadingProfile.prototype.setBreakerreadingList = function (value) {
+proto.breakermodule.BreakerReadingProfile.prototype.setBreakerreadingList = function(value) {
   return jspb.Message.setRepeatedWrapperField(this, 3, value);
 };
 
@@ -2111,7 +2162,7 @@ proto.breakermodule.BreakerReadingProfile.prototype.setBreakerreadingList = func
  * @param {number=} opt_index
  * @return {!proto.breakermodule.BreakerReading}
  */
-proto.breakermodule.BreakerReadingProfile.prototype.addBreakerreading = function (opt_value, opt_index) {
+proto.breakermodule.BreakerReadingProfile.prototype.addBreakerreading = function(opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 3, opt_value, proto.breakermodule.BreakerReading, opt_index);
 };
 
@@ -2120,7 +2171,7 @@ proto.breakermodule.BreakerReadingProfile.prototype.addBreakerreading = function
  * Clears the list making it empty but non-null.
  * @return {!proto.breakermodule.BreakerReadingProfile} returns this
  */
-proto.breakermodule.BreakerReadingProfile.prototype.clearBreakerreadingList = function () {
+proto.breakermodule.BreakerReadingProfile.prototype.clearBreakerreadingList = function() {
   return this.setBreakerreadingList([]);
 };
 
@@ -2129,43 +2180,43 @@ proto.breakermodule.BreakerReadingProfile.prototype.clearBreakerreadingList = fu
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.breakermodule.BreakerStatus.prototype.toObject = function (opt_includeInstance) {
-    return proto.breakermodule.BreakerStatus.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.breakermodule.BreakerStatus.prototype.toObject = function(opt_includeInstance) {
+  return proto.breakermodule.BreakerStatus.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.breakermodule.BreakerStatus} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.breakermodule.BreakerStatus.toObject = function(includeInstance, msg) {
+  var f, obj = {
+statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
+statusandeventxcbr: (f = msg.getStatusandeventxcbr()) && commonmodule_commonmodule_pb.StatusAndEventXCBR.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.breakermodule.BreakerStatus} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.breakermodule.BreakerStatus.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
-      statusandeventxcbr: (f = msg.getStatusandeventxcbr()) && commonmodule_commonmodule_pb.StatusAndEventXCBR.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -2174,7 +2225,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.breakermodule.BreakerStatus}
  */
-proto.breakermodule.BreakerStatus.deserializeBinary = function (bytes) {
+proto.breakermodule.BreakerStatus.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.breakermodule.BreakerStatus;
   return proto.breakermodule.BreakerStatus.deserializeBinaryFromReader(msg, reader);
@@ -2188,26 +2239,26 @@ proto.breakermodule.BreakerStatus.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.breakermodule.BreakerStatus}
  */
-proto.breakermodule.BreakerStatus.deserializeBinaryFromReader = function (msg, reader) {
+proto.breakermodule.BreakerStatus.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.StatusValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
-        msg.setStatusvalue(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.StatusAndEventXCBR;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusAndEventXCBR.deserializeBinaryFromReader);
-        msg.setStatusandeventxcbr(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.StatusValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
+      msg.setStatusvalue(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.StatusAndEventXCBR;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusAndEventXCBR.deserializeBinaryFromReader);
+      msg.setStatusandeventxcbr(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -2218,7 +2269,7 @@ proto.breakermodule.BreakerStatus.deserializeBinaryFromReader = function (msg, r
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.breakermodule.BreakerStatus.prototype.serializeBinary = function () {
+proto.breakermodule.BreakerStatus.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.breakermodule.BreakerStatus.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2232,7 +2283,7 @@ proto.breakermodule.BreakerStatus.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.breakermodule.BreakerStatus.serializeBinaryToWriter = function (message, writer) {
+proto.breakermodule.BreakerStatus.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getStatusvalue();
   if (f != null) {
@@ -2257,7 +2308,7 @@ proto.breakermodule.BreakerStatus.serializeBinaryToWriter = function (message, w
  * optional commonmodule.StatusValue statusValue = 1;
  * @return {?proto.commonmodule.StatusValue}
  */
-proto.breakermodule.BreakerStatus.prototype.getStatusvalue = function () {
+proto.breakermodule.BreakerStatus.prototype.getStatusvalue = function() {
   return /** @type{?proto.commonmodule.StatusValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusValue, 1));
 };
@@ -2267,7 +2318,7 @@ proto.breakermodule.BreakerStatus.prototype.getStatusvalue = function () {
  * @param {?proto.commonmodule.StatusValue|undefined} value
  * @return {!proto.breakermodule.BreakerStatus} returns this
 */
-proto.breakermodule.BreakerStatus.prototype.setStatusvalue = function (value) {
+proto.breakermodule.BreakerStatus.prototype.setStatusvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2276,7 +2327,7 @@ proto.breakermodule.BreakerStatus.prototype.setStatusvalue = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerStatus} returns this
  */
-proto.breakermodule.BreakerStatus.prototype.clearStatusvalue = function () {
+proto.breakermodule.BreakerStatus.prototype.clearStatusvalue = function() {
   return this.setStatusvalue(undefined);
 };
 
@@ -2285,7 +2336,7 @@ proto.breakermodule.BreakerStatus.prototype.clearStatusvalue = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerStatus.prototype.hasStatusvalue = function () {
+proto.breakermodule.BreakerStatus.prototype.hasStatusvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2294,7 +2345,7 @@ proto.breakermodule.BreakerStatus.prototype.hasStatusvalue = function () {
  * optional commonmodule.StatusAndEventXCBR statusAndEventXCBR = 2;
  * @return {?proto.commonmodule.StatusAndEventXCBR}
  */
-proto.breakermodule.BreakerStatus.prototype.getStatusandeventxcbr = function () {
+proto.breakermodule.BreakerStatus.prototype.getStatusandeventxcbr = function() {
   return /** @type{?proto.commonmodule.StatusAndEventXCBR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusAndEventXCBR, 2));
 };
@@ -2304,7 +2355,7 @@ proto.breakermodule.BreakerStatus.prototype.getStatusandeventxcbr = function () 
  * @param {?proto.commonmodule.StatusAndEventXCBR|undefined} value
  * @return {!proto.breakermodule.BreakerStatus} returns this
 */
-proto.breakermodule.BreakerStatus.prototype.setStatusandeventxcbr = function (value) {
+proto.breakermodule.BreakerStatus.prototype.setStatusandeventxcbr = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2313,7 +2364,7 @@ proto.breakermodule.BreakerStatus.prototype.setStatusandeventxcbr = function (va
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerStatus} returns this
  */
-proto.breakermodule.BreakerStatus.prototype.clearStatusandeventxcbr = function () {
+proto.breakermodule.BreakerStatus.prototype.clearStatusandeventxcbr = function() {
   return this.setStatusandeventxcbr(undefined);
 };
 
@@ -2322,7 +2373,7 @@ proto.breakermodule.BreakerStatus.prototype.clearStatusandeventxcbr = function (
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerStatus.prototype.hasStatusandeventxcbr = function () {
+proto.breakermodule.BreakerStatus.prototype.hasStatusandeventxcbr = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2331,44 +2382,44 @@ proto.breakermodule.BreakerStatus.prototype.hasStatusandeventxcbr = function () 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.breakermodule.BreakerStatusProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.breakermodule.BreakerStatusProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.breakermodule.BreakerStatusProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.breakermodule.BreakerStatusProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.breakermodule.BreakerStatusProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.breakermodule.BreakerStatusProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
+breaker: (f = msg.getBreaker()) && proto.breakermodule.Breaker.toObject(includeInstance, f),
+breakerstatus: (f = msg.getBreakerstatus()) && proto.breakermodule.BreakerStatus.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.breakermodule.BreakerStatusProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.breakermodule.BreakerStatusProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
-      breaker: (f = msg.getBreaker()) && proto.breakermodule.Breaker.toObject(includeInstance, f),
-      breakerstatus: (f = msg.getBreakerstatus()) && proto.breakermodule.BreakerStatus.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -2377,7 +2428,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.breakermodule.BreakerStatusProfile}
  */
-proto.breakermodule.BreakerStatusProfile.deserializeBinary = function (bytes) {
+proto.breakermodule.BreakerStatusProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.breakermodule.BreakerStatusProfile;
   return proto.breakermodule.BreakerStatusProfile.deserializeBinaryFromReader(msg, reader);
@@ -2391,31 +2442,31 @@ proto.breakermodule.BreakerStatusProfile.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.breakermodule.BreakerStatusProfile}
  */
-proto.breakermodule.BreakerStatusProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.breakermodule.BreakerStatusProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
-        msg.setStatusmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.breakermodule.Breaker;
-        reader.readMessage(value, proto.breakermodule.Breaker.deserializeBinaryFromReader);
-        msg.setBreaker(value);
-        break;
-      case 3:
-        var value = new proto.breakermodule.BreakerStatus;
-        reader.readMessage(value, proto.breakermodule.BreakerStatus.deserializeBinaryFromReader);
-        msg.setBreakerstatus(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
+      msg.setStatusmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.breakermodule.Breaker;
+      reader.readMessage(value,proto.breakermodule.Breaker.deserializeBinaryFromReader);
+      msg.setBreaker(value);
+      break;
+    case 3:
+      var value = new proto.breakermodule.BreakerStatus;
+      reader.readMessage(value,proto.breakermodule.BreakerStatus.deserializeBinaryFromReader);
+      msg.setBreakerstatus(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -2426,7 +2477,7 @@ proto.breakermodule.BreakerStatusProfile.deserializeBinaryFromReader = function 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.breakermodule.BreakerStatusProfile.prototype.serializeBinary = function () {
+proto.breakermodule.BreakerStatusProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.breakermodule.BreakerStatusProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2440,7 +2491,7 @@ proto.breakermodule.BreakerStatusProfile.prototype.serializeBinary = function ()
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.breakermodule.BreakerStatusProfile.serializeBinaryToWriter = function (message, writer) {
+proto.breakermodule.BreakerStatusProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getStatusmessageinfo();
   if (f != null) {
@@ -2473,7 +2524,7 @@ proto.breakermodule.BreakerStatusProfile.serializeBinaryToWriter = function (mes
  * optional commonmodule.StatusMessageInfo statusMessageInfo = 1;
  * @return {?proto.commonmodule.StatusMessageInfo}
  */
-proto.breakermodule.BreakerStatusProfile.prototype.getStatusmessageinfo = function () {
+proto.breakermodule.BreakerStatusProfile.prototype.getStatusmessageinfo = function() {
   return /** @type{?proto.commonmodule.StatusMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusMessageInfo, 1));
 };
@@ -2483,7 +2534,7 @@ proto.breakermodule.BreakerStatusProfile.prototype.getStatusmessageinfo = functi
  * @param {?proto.commonmodule.StatusMessageInfo|undefined} value
  * @return {!proto.breakermodule.BreakerStatusProfile} returns this
 */
-proto.breakermodule.BreakerStatusProfile.prototype.setStatusmessageinfo = function (value) {
+proto.breakermodule.BreakerStatusProfile.prototype.setStatusmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2492,7 +2543,7 @@ proto.breakermodule.BreakerStatusProfile.prototype.setStatusmessageinfo = functi
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerStatusProfile} returns this
  */
-proto.breakermodule.BreakerStatusProfile.prototype.clearStatusmessageinfo = function () {
+proto.breakermodule.BreakerStatusProfile.prototype.clearStatusmessageinfo = function() {
   return this.setStatusmessageinfo(undefined);
 };
 
@@ -2501,7 +2552,7 @@ proto.breakermodule.BreakerStatusProfile.prototype.clearStatusmessageinfo = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerStatusProfile.prototype.hasStatusmessageinfo = function () {
+proto.breakermodule.BreakerStatusProfile.prototype.hasStatusmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2510,7 +2561,7 @@ proto.breakermodule.BreakerStatusProfile.prototype.hasStatusmessageinfo = functi
  * optional Breaker breaker = 2;
  * @return {?proto.breakermodule.Breaker}
  */
-proto.breakermodule.BreakerStatusProfile.prototype.getBreaker = function () {
+proto.breakermodule.BreakerStatusProfile.prototype.getBreaker = function() {
   return /** @type{?proto.breakermodule.Breaker} */ (
     jspb.Message.getWrapperField(this, proto.breakermodule.Breaker, 2));
 };
@@ -2520,7 +2571,7 @@ proto.breakermodule.BreakerStatusProfile.prototype.getBreaker = function () {
  * @param {?proto.breakermodule.Breaker|undefined} value
  * @return {!proto.breakermodule.BreakerStatusProfile} returns this
 */
-proto.breakermodule.BreakerStatusProfile.prototype.setBreaker = function (value) {
+proto.breakermodule.BreakerStatusProfile.prototype.setBreaker = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2529,7 +2580,7 @@ proto.breakermodule.BreakerStatusProfile.prototype.setBreaker = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerStatusProfile} returns this
  */
-proto.breakermodule.BreakerStatusProfile.prototype.clearBreaker = function () {
+proto.breakermodule.BreakerStatusProfile.prototype.clearBreaker = function() {
   return this.setBreaker(undefined);
 };
 
@@ -2538,7 +2589,7 @@ proto.breakermodule.BreakerStatusProfile.prototype.clearBreaker = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerStatusProfile.prototype.hasBreaker = function () {
+proto.breakermodule.BreakerStatusProfile.prototype.hasBreaker = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2547,7 +2598,7 @@ proto.breakermodule.BreakerStatusProfile.prototype.hasBreaker = function () {
  * optional BreakerStatus breakerStatus = 3;
  * @return {?proto.breakermodule.BreakerStatus}
  */
-proto.breakermodule.BreakerStatusProfile.prototype.getBreakerstatus = function () {
+proto.breakermodule.BreakerStatusProfile.prototype.getBreakerstatus = function() {
   return /** @type{?proto.breakermodule.BreakerStatus} */ (
     jspb.Message.getWrapperField(this, proto.breakermodule.BreakerStatus, 3));
 };
@@ -2557,7 +2608,7 @@ proto.breakermodule.BreakerStatusProfile.prototype.getBreakerstatus = function (
  * @param {?proto.breakermodule.BreakerStatus|undefined} value
  * @return {!proto.breakermodule.BreakerStatusProfile} returns this
 */
-proto.breakermodule.BreakerStatusProfile.prototype.setBreakerstatus = function (value) {
+proto.breakermodule.BreakerStatusProfile.prototype.setBreakerstatus = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -2566,7 +2617,7 @@ proto.breakermodule.BreakerStatusProfile.prototype.setBreakerstatus = function (
  * Clears the message field making it undefined.
  * @return {!proto.breakermodule.BreakerStatusProfile} returns this
  */
-proto.breakermodule.BreakerStatusProfile.prototype.clearBreakerstatus = function () {
+proto.breakermodule.BreakerStatusProfile.prototype.clearBreakerstatus = function() {
   return this.setBreakerstatus(undefined);
 };
 
@@ -2575,7 +2626,7 @@ proto.breakermodule.BreakerStatusProfile.prototype.clearBreakerstatus = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.breakermodule.BreakerStatusProfile.prototype.hasBreakerstatus = function () {
+proto.breakermodule.BreakerStatusProfile.prototype.hasBreakerstatus = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 

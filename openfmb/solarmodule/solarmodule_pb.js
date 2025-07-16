@@ -14,12 +14,12 @@
 var jspb = require('google-protobuf');
 var goog = jspb;
 var global =
-  (typeof globalThis !== 'undefined' && globalThis) ||
-  (typeof window !== 'undefined' && window) ||
-  (typeof global !== 'undefined' && global) ||
-  (typeof self !== 'undefined' && self) ||
-  (function () { return this; }).call(null) ||
-  Function('return this')();
+    (typeof globalThis !== 'undefined' && globalThis) ||
+    (typeof window !== 'undefined' && window) ||
+    (typeof global !== 'undefined' && global) ||
+    (typeof self !== 'undefined' && self) ||
+    (function () { return this; }).call(null) ||
+    Function('return this')();
 
 var uml_pb = require('../uml_pb.js');
 goog.object.extend(proto, uml_pb);
@@ -64,7 +64,7 @@ goog.exportSymbol('proto.solarmodule.SolarStatusZGEN', null, global);
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarInverter = function (opt_data) {
+proto.solarmodule.SolarInverter = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarInverter, jspb.Message);
@@ -85,7 +85,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarCapabilityConfiguration = function (opt_data) {
+proto.solarmodule.SolarCapabilityConfiguration = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarCapabilityConfiguration, jspb.Message);
@@ -106,7 +106,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarCapabilityOverride = function (opt_data) {
+proto.solarmodule.SolarCapabilityOverride = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarCapabilityOverride, jspb.Message);
@@ -127,7 +127,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarCapabilityOverrideProfile = function (opt_data) {
+proto.solarmodule.SolarCapabilityOverrideProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarCapabilityOverrideProfile, jspb.Message);
@@ -148,7 +148,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarCapabilityRatings = function (opt_data) {
+proto.solarmodule.SolarCapabilityRatings = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarCapabilityRatings, jspb.Message);
@@ -169,7 +169,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarCapability = function (opt_data) {
+proto.solarmodule.SolarCapability = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarCapability, jspb.Message);
@@ -190,7 +190,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarCapabilityProfile = function (opt_data) {
+proto.solarmodule.SolarCapabilityProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarCapabilityProfile, jspb.Message);
@@ -211,7 +211,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarPoint = function (opt_data) {
+proto.solarmodule.SolarPoint = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarPoint, jspb.Message);
@@ -232,7 +232,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarCurvePoint = function (opt_data) {
+proto.solarmodule.SolarCurvePoint = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarCurvePoint, jspb.Message);
@@ -253,7 +253,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarCSG = function (opt_data) {
+proto.solarmodule.SolarCSG = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, proto.solarmodule.SolarCSG.repeatedFields_, null);
 };
 goog.inherits(proto.solarmodule.SolarCSG, jspb.Message);
@@ -274,7 +274,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarControlScheduleFSCH = function (opt_data) {
+proto.solarmodule.SolarControlScheduleFSCH = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarControlScheduleFSCH, jspb.Message);
@@ -295,7 +295,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarControlFSCC = function (opt_data) {
+proto.solarmodule.SolarControlFSCC = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarControlFSCC, jspb.Message);
@@ -316,7 +316,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarControl = function (opt_data) {
+proto.solarmodule.SolarControl = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarControl, jspb.Message);
@@ -337,7 +337,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarControlProfile = function (opt_data) {
+proto.solarmodule.SolarControlProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarControlProfile, jspb.Message);
@@ -358,7 +358,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarDiscreteControlPV = function (opt_data) {
+proto.solarmodule.SolarDiscreteControlPV = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarDiscreteControlPV, jspb.Message);
@@ -379,7 +379,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarDiscreteControl = function (opt_data) {
+proto.solarmodule.SolarDiscreteControl = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarDiscreteControl, jspb.Message);
@@ -400,7 +400,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarDiscreteControlProfile = function (opt_data) {
+proto.solarmodule.SolarDiscreteControlProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarDiscreteControlProfile, jspb.Message);
@@ -421,7 +421,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarPointStatus = function (opt_data) {
+proto.solarmodule.SolarPointStatus = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarPointStatus, jspb.Message);
@@ -442,7 +442,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarEventAndStatusZGEN = function (opt_data) {
+proto.solarmodule.SolarEventAndStatusZGEN = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarEventAndStatusZGEN, jspb.Message);
@@ -463,7 +463,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarEventZGEN = function (opt_data) {
+proto.solarmodule.SolarEventZGEN = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarEventZGEN, jspb.Message);
@@ -484,7 +484,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarEvent = function (opt_data) {
+proto.solarmodule.SolarEvent = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarEvent, jspb.Message);
@@ -505,7 +505,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarEventProfile = function (opt_data) {
+proto.solarmodule.SolarEventProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarEventProfile, jspb.Message);
@@ -526,7 +526,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarReading = function (opt_data) {
+proto.solarmodule.SolarReading = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarReading, jspb.Message);
@@ -547,7 +547,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarReadingProfile = function (opt_data) {
+proto.solarmodule.SolarReadingProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarReadingProfile, jspb.Message);
@@ -568,7 +568,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarStatusZGEN = function (opt_data) {
+proto.solarmodule.SolarStatusZGEN = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarStatusZGEN, jspb.Message);
@@ -589,7 +589,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarStatus = function (opt_data) {
+proto.solarmodule.SolarStatus = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarStatus, jspb.Message);
@@ -610,7 +610,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.solarmodule.SolarStatusProfile = function (opt_data) {
+proto.solarmodule.SolarStatusProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.solarmodule.SolarStatusProfile, jspb.Message);
@@ -625,42 +625,42 @@ if (goog.DEBUG && !COMPILED) {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarInverter.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarInverter.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarInverter.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarInverter.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarInverter} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarInverter.toObject = function(includeInstance, msg) {
+  var f, obj = {
+conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarInverter} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarInverter.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -669,7 +669,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarInverter}
  */
-proto.solarmodule.SolarInverter.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarInverter.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarInverter;
   return proto.solarmodule.SolarInverter.deserializeBinaryFromReader(msg, reader);
@@ -683,21 +683,21 @@ proto.solarmodule.SolarInverter.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarInverter}
  */
-proto.solarmodule.SolarInverter.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarInverter.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ConductingEquipment;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
-        msg.setConductingequipment(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ConductingEquipment;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
+      msg.setConductingequipment(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -708,7 +708,7 @@ proto.solarmodule.SolarInverter.deserializeBinaryFromReader = function (msg, rea
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarInverter.prototype.serializeBinary = function () {
+proto.solarmodule.SolarInverter.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarInverter.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -722,7 +722,7 @@ proto.solarmodule.SolarInverter.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarInverter.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarInverter.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getConductingequipment();
   if (f != null) {
@@ -739,7 +739,7 @@ proto.solarmodule.SolarInverter.serializeBinaryToWriter = function (message, wri
  * optional commonmodule.ConductingEquipment conductingEquipment = 1;
  * @return {?proto.commonmodule.ConductingEquipment}
  */
-proto.solarmodule.SolarInverter.prototype.getConductingequipment = function () {
+proto.solarmodule.SolarInverter.prototype.getConductingequipment = function() {
   return /** @type{?proto.commonmodule.ConductingEquipment} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipment, 1));
 };
@@ -749,7 +749,7 @@ proto.solarmodule.SolarInverter.prototype.getConductingequipment = function () {
  * @param {?proto.commonmodule.ConductingEquipment|undefined} value
  * @return {!proto.solarmodule.SolarInverter} returns this
 */
-proto.solarmodule.SolarInverter.prototype.setConductingequipment = function (value) {
+proto.solarmodule.SolarInverter.prototype.setConductingequipment = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -758,7 +758,7 @@ proto.solarmodule.SolarInverter.prototype.setConductingequipment = function (val
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarInverter} returns this
  */
-proto.solarmodule.SolarInverter.prototype.clearConductingequipment = function () {
+proto.solarmodule.SolarInverter.prototype.clearConductingequipment = function() {
   return this.setConductingequipment(undefined);
 };
 
@@ -767,7 +767,7 @@ proto.solarmodule.SolarInverter.prototype.clearConductingequipment = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarInverter.prototype.hasConductingequipment = function () {
+proto.solarmodule.SolarInverter.prototype.hasConductingequipment = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -776,42 +776,42 @@ proto.solarmodule.SolarInverter.prototype.hasConductingequipment = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarCapabilityConfiguration.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarCapabilityConfiguration.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarCapabilityConfiguration.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarCapabilityConfiguration.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarCapabilityConfiguration} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarCapabilityConfiguration.toObject = function(includeInstance, msg) {
+  var f, obj = {
+sourcecapabilityconfiguration: (f = msg.getSourcecapabilityconfiguration()) && commonmodule_commonmodule_pb.SourceCapabilityConfiguration.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarCapabilityConfiguration} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarCapabilityConfiguration.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      sourcecapabilityconfiguration: (f = msg.getSourcecapabilityconfiguration()) && commonmodule_commonmodule_pb.SourceCapabilityConfiguration.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -820,7 +820,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarCapabilityConfiguration}
  */
-proto.solarmodule.SolarCapabilityConfiguration.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarCapabilityConfiguration.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarCapabilityConfiguration;
   return proto.solarmodule.SolarCapabilityConfiguration.deserializeBinaryFromReader(msg, reader);
@@ -834,21 +834,21 @@ proto.solarmodule.SolarCapabilityConfiguration.deserializeBinary = function (byt
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarCapabilityConfiguration}
  */
-proto.solarmodule.SolarCapabilityConfiguration.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarCapabilityConfiguration.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.SourceCapabilityConfiguration;
-        reader.readMessage(value, commonmodule_commonmodule_pb.SourceCapabilityConfiguration.deserializeBinaryFromReader);
-        msg.setSourcecapabilityconfiguration(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.SourceCapabilityConfiguration;
+      reader.readMessage(value,commonmodule_commonmodule_pb.SourceCapabilityConfiguration.deserializeBinaryFromReader);
+      msg.setSourcecapabilityconfiguration(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -859,7 +859,7 @@ proto.solarmodule.SolarCapabilityConfiguration.deserializeBinaryFromReader = fun
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarCapabilityConfiguration.prototype.serializeBinary = function () {
+proto.solarmodule.SolarCapabilityConfiguration.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarCapabilityConfiguration.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -873,7 +873,7 @@ proto.solarmodule.SolarCapabilityConfiguration.prototype.serializeBinary = funct
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarCapabilityConfiguration.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarCapabilityConfiguration.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getSourcecapabilityconfiguration();
   if (f != null) {
@@ -890,7 +890,7 @@ proto.solarmodule.SolarCapabilityConfiguration.serializeBinaryToWriter = functio
  * optional commonmodule.SourceCapabilityConfiguration sourceCapabilityConfiguration = 1;
  * @return {?proto.commonmodule.SourceCapabilityConfiguration}
  */
-proto.solarmodule.SolarCapabilityConfiguration.prototype.getSourcecapabilityconfiguration = function () {
+proto.solarmodule.SolarCapabilityConfiguration.prototype.getSourcecapabilityconfiguration = function() {
   return /** @type{?proto.commonmodule.SourceCapabilityConfiguration} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.SourceCapabilityConfiguration, 1));
 };
@@ -900,7 +900,7 @@ proto.solarmodule.SolarCapabilityConfiguration.prototype.getSourcecapabilityconf
  * @param {?proto.commonmodule.SourceCapabilityConfiguration|undefined} value
  * @return {!proto.solarmodule.SolarCapabilityConfiguration} returns this
 */
-proto.solarmodule.SolarCapabilityConfiguration.prototype.setSourcecapabilityconfiguration = function (value) {
+proto.solarmodule.SolarCapabilityConfiguration.prototype.setSourcecapabilityconfiguration = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -909,7 +909,7 @@ proto.solarmodule.SolarCapabilityConfiguration.prototype.setSourcecapabilityconf
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCapabilityConfiguration} returns this
  */
-proto.solarmodule.SolarCapabilityConfiguration.prototype.clearSourcecapabilityconfiguration = function () {
+proto.solarmodule.SolarCapabilityConfiguration.prototype.clearSourcecapabilityconfiguration = function() {
   return this.setSourcecapabilityconfiguration(undefined);
 };
 
@@ -918,7 +918,7 @@ proto.solarmodule.SolarCapabilityConfiguration.prototype.clearSourcecapabilityco
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCapabilityConfiguration.prototype.hasSourcecapabilityconfiguration = function () {
+proto.solarmodule.SolarCapabilityConfiguration.prototype.hasSourcecapabilityconfiguration = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -927,43 +927,43 @@ proto.solarmodule.SolarCapabilityConfiguration.prototype.hasSourcecapabilityconf
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarCapabilityOverride.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarCapabilityOverride.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarCapabilityOverride.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarCapabilityOverride.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarCapabilityOverride} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarCapabilityOverride.toObject = function(includeInstance, msg) {
+  var f, obj = {
+identifiedobject: (f = msg.getIdentifiedobject()) && commonmodule_commonmodule_pb.IdentifiedObject.toObject(includeInstance, f),
+solarcapabilityconfiguration: (f = msg.getSolarcapabilityconfiguration()) && proto.solarmodule.SolarCapabilityConfiguration.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarCapabilityOverride} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarCapabilityOverride.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      identifiedobject: (f = msg.getIdentifiedobject()) && commonmodule_commonmodule_pb.IdentifiedObject.toObject(includeInstance, f),
-      solarcapabilityconfiguration: (f = msg.getSolarcapabilityconfiguration()) && proto.solarmodule.SolarCapabilityConfiguration.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -972,7 +972,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarCapabilityOverride}
  */
-proto.solarmodule.SolarCapabilityOverride.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarCapabilityOverride.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarCapabilityOverride;
   return proto.solarmodule.SolarCapabilityOverride.deserializeBinaryFromReader(msg, reader);
@@ -986,26 +986,26 @@ proto.solarmodule.SolarCapabilityOverride.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarCapabilityOverride}
  */
-proto.solarmodule.SolarCapabilityOverride.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarCapabilityOverride.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.IdentifiedObject;
-        reader.readMessage(value, commonmodule_commonmodule_pb.IdentifiedObject.deserializeBinaryFromReader);
-        msg.setIdentifiedobject(value);
-        break;
-      case 2:
-        var value = new proto.solarmodule.SolarCapabilityConfiguration;
-        reader.readMessage(value, proto.solarmodule.SolarCapabilityConfiguration.deserializeBinaryFromReader);
-        msg.setSolarcapabilityconfiguration(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.IdentifiedObject;
+      reader.readMessage(value,commonmodule_commonmodule_pb.IdentifiedObject.deserializeBinaryFromReader);
+      msg.setIdentifiedobject(value);
+      break;
+    case 2:
+      var value = new proto.solarmodule.SolarCapabilityConfiguration;
+      reader.readMessage(value,proto.solarmodule.SolarCapabilityConfiguration.deserializeBinaryFromReader);
+      msg.setSolarcapabilityconfiguration(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1016,7 +1016,7 @@ proto.solarmodule.SolarCapabilityOverride.deserializeBinaryFromReader = function
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarCapabilityOverride.prototype.serializeBinary = function () {
+proto.solarmodule.SolarCapabilityOverride.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarCapabilityOverride.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1030,7 +1030,7 @@ proto.solarmodule.SolarCapabilityOverride.prototype.serializeBinary = function (
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarCapabilityOverride.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarCapabilityOverride.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getIdentifiedobject();
   if (f != null) {
@@ -1055,7 +1055,7 @@ proto.solarmodule.SolarCapabilityOverride.serializeBinaryToWriter = function (me
  * optional commonmodule.IdentifiedObject identifiedObject = 1;
  * @return {?proto.commonmodule.IdentifiedObject}
  */
-proto.solarmodule.SolarCapabilityOverride.prototype.getIdentifiedobject = function () {
+proto.solarmodule.SolarCapabilityOverride.prototype.getIdentifiedobject = function() {
   return /** @type{?proto.commonmodule.IdentifiedObject} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.IdentifiedObject, 1));
 };
@@ -1065,7 +1065,7 @@ proto.solarmodule.SolarCapabilityOverride.prototype.getIdentifiedobject = functi
  * @param {?proto.commonmodule.IdentifiedObject|undefined} value
  * @return {!proto.solarmodule.SolarCapabilityOverride} returns this
 */
-proto.solarmodule.SolarCapabilityOverride.prototype.setIdentifiedobject = function (value) {
+proto.solarmodule.SolarCapabilityOverride.prototype.setIdentifiedobject = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1074,7 +1074,7 @@ proto.solarmodule.SolarCapabilityOverride.prototype.setIdentifiedobject = functi
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCapabilityOverride} returns this
  */
-proto.solarmodule.SolarCapabilityOverride.prototype.clearIdentifiedobject = function () {
+proto.solarmodule.SolarCapabilityOverride.prototype.clearIdentifiedobject = function() {
   return this.setIdentifiedobject(undefined);
 };
 
@@ -1083,7 +1083,7 @@ proto.solarmodule.SolarCapabilityOverride.prototype.clearIdentifiedobject = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCapabilityOverride.prototype.hasIdentifiedobject = function () {
+proto.solarmodule.SolarCapabilityOverride.prototype.hasIdentifiedobject = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1092,7 +1092,7 @@ proto.solarmodule.SolarCapabilityOverride.prototype.hasIdentifiedobject = functi
  * optional SolarCapabilityConfiguration solarCapabilityConfiguration = 2;
  * @return {?proto.solarmodule.SolarCapabilityConfiguration}
  */
-proto.solarmodule.SolarCapabilityOverride.prototype.getSolarcapabilityconfiguration = function () {
+proto.solarmodule.SolarCapabilityOverride.prototype.getSolarcapabilityconfiguration = function() {
   return /** @type{?proto.solarmodule.SolarCapabilityConfiguration} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarCapabilityConfiguration, 2));
 };
@@ -1102,7 +1102,7 @@ proto.solarmodule.SolarCapabilityOverride.prototype.getSolarcapabilityconfigurat
  * @param {?proto.solarmodule.SolarCapabilityConfiguration|undefined} value
  * @return {!proto.solarmodule.SolarCapabilityOverride} returns this
 */
-proto.solarmodule.SolarCapabilityOverride.prototype.setSolarcapabilityconfiguration = function (value) {
+proto.solarmodule.SolarCapabilityOverride.prototype.setSolarcapabilityconfiguration = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1111,7 +1111,7 @@ proto.solarmodule.SolarCapabilityOverride.prototype.setSolarcapabilityconfigurat
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCapabilityOverride} returns this
  */
-proto.solarmodule.SolarCapabilityOverride.prototype.clearSolarcapabilityconfiguration = function () {
+proto.solarmodule.SolarCapabilityOverride.prototype.clearSolarcapabilityconfiguration = function() {
   return this.setSolarcapabilityconfiguration(undefined);
 };
 
@@ -1120,7 +1120,7 @@ proto.solarmodule.SolarCapabilityOverride.prototype.clearSolarcapabilityconfigur
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCapabilityOverride.prototype.hasSolarcapabilityconfiguration = function () {
+proto.solarmodule.SolarCapabilityOverride.prototype.hasSolarcapabilityconfiguration = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1129,44 +1129,44 @@ proto.solarmodule.SolarCapabilityOverride.prototype.hasSolarcapabilityconfigurat
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarCapabilityOverrideProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarCapabilityOverrideProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarCapabilityOverrideProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarCapabilityOverrideProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarCapabilityOverrideProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+capabilitymessageinfo: (f = msg.getCapabilitymessageinfo()) && commonmodule_commonmodule_pb.CapabilityMessageInfo.toObject(includeInstance, f),
+solarcapabilityoverride: (f = msg.getSolarcapabilityoverride()) && proto.solarmodule.SolarCapabilityOverride.toObject(includeInstance, f),
+solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarCapabilityOverrideProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarCapabilityOverrideProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      capabilitymessageinfo: (f = msg.getCapabilitymessageinfo()) && commonmodule_commonmodule_pb.CapabilityMessageInfo.toObject(includeInstance, f),
-      solarcapabilityoverride: (f = msg.getSolarcapabilityoverride()) && proto.solarmodule.SolarCapabilityOverride.toObject(includeInstance, f),
-      solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1175,7 +1175,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarCapabilityOverrideProfile}
  */
-proto.solarmodule.SolarCapabilityOverrideProfile.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarCapabilityOverrideProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarCapabilityOverrideProfile;
   return proto.solarmodule.SolarCapabilityOverrideProfile.deserializeBinaryFromReader(msg, reader);
@@ -1189,31 +1189,31 @@ proto.solarmodule.SolarCapabilityOverrideProfile.deserializeBinary = function (b
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarCapabilityOverrideProfile}
  */
-proto.solarmodule.SolarCapabilityOverrideProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarCapabilityOverrideProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.CapabilityMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.CapabilityMessageInfo.deserializeBinaryFromReader);
-        msg.setCapabilitymessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.solarmodule.SolarCapabilityOverride;
-        reader.readMessage(value, proto.solarmodule.SolarCapabilityOverride.deserializeBinaryFromReader);
-        msg.setSolarcapabilityoverride(value);
-        break;
-      case 3:
-        var value = new proto.solarmodule.SolarInverter;
-        reader.readMessage(value, proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
-        msg.setSolarinverter(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.CapabilityMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.CapabilityMessageInfo.deserializeBinaryFromReader);
+      msg.setCapabilitymessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.solarmodule.SolarCapabilityOverride;
+      reader.readMessage(value,proto.solarmodule.SolarCapabilityOverride.deserializeBinaryFromReader);
+      msg.setSolarcapabilityoverride(value);
+      break;
+    case 3:
+      var value = new proto.solarmodule.SolarInverter;
+      reader.readMessage(value,proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
+      msg.setSolarinverter(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1224,7 +1224,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.deserializeBinaryFromReader = f
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarCapabilityOverrideProfile.prototype.serializeBinary = function () {
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarCapabilityOverrideProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1238,7 +1238,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.prototype.serializeBinary = fun
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarCapabilityOverrideProfile.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarCapabilityOverrideProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getCapabilitymessageinfo();
   if (f != null) {
@@ -1271,7 +1271,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.serializeBinaryToWriter = funct
  * optional commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1;
  * @return {?proto.commonmodule.CapabilityMessageInfo}
  */
-proto.solarmodule.SolarCapabilityOverrideProfile.prototype.getCapabilitymessageinfo = function () {
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.getCapabilitymessageinfo = function() {
   return /** @type{?proto.commonmodule.CapabilityMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CapabilityMessageInfo, 1));
 };
@@ -1281,7 +1281,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.prototype.getCapabilitymessagei
  * @param {?proto.commonmodule.CapabilityMessageInfo|undefined} value
  * @return {!proto.solarmodule.SolarCapabilityOverrideProfile} returns this
 */
-proto.solarmodule.SolarCapabilityOverrideProfile.prototype.setCapabilitymessageinfo = function (value) {
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.setCapabilitymessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1290,7 +1290,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.prototype.setCapabilitymessagei
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCapabilityOverrideProfile} returns this
  */
-proto.solarmodule.SolarCapabilityOverrideProfile.prototype.clearCapabilitymessageinfo = function () {
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.clearCapabilitymessageinfo = function() {
   return this.setCapabilitymessageinfo(undefined);
 };
 
@@ -1299,7 +1299,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.prototype.clearCapabilitymessag
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCapabilityOverrideProfile.prototype.hasCapabilitymessageinfo = function () {
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.hasCapabilitymessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1308,7 +1308,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.prototype.hasCapabilitymessagei
  * optional SolarCapabilityOverride solarCapabilityOverride = 2;
  * @return {?proto.solarmodule.SolarCapabilityOverride}
  */
-proto.solarmodule.SolarCapabilityOverrideProfile.prototype.getSolarcapabilityoverride = function () {
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.getSolarcapabilityoverride = function() {
   return /** @type{?proto.solarmodule.SolarCapabilityOverride} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarCapabilityOverride, 2));
 };
@@ -1318,7 +1318,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.prototype.getSolarcapabilityove
  * @param {?proto.solarmodule.SolarCapabilityOverride|undefined} value
  * @return {!proto.solarmodule.SolarCapabilityOverrideProfile} returns this
 */
-proto.solarmodule.SolarCapabilityOverrideProfile.prototype.setSolarcapabilityoverride = function (value) {
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.setSolarcapabilityoverride = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1327,7 +1327,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.prototype.setSolarcapabilityove
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCapabilityOverrideProfile} returns this
  */
-proto.solarmodule.SolarCapabilityOverrideProfile.prototype.clearSolarcapabilityoverride = function () {
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.clearSolarcapabilityoverride = function() {
   return this.setSolarcapabilityoverride(undefined);
 };
 
@@ -1336,7 +1336,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.prototype.clearSolarcapabilityo
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCapabilityOverrideProfile.prototype.hasSolarcapabilityoverride = function () {
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.hasSolarcapabilityoverride = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1345,7 +1345,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.prototype.hasSolarcapabilityove
  * optional SolarInverter solarInverter = 3;
  * @return {?proto.solarmodule.SolarInverter}
  */
-proto.solarmodule.SolarCapabilityOverrideProfile.prototype.getSolarinverter = function () {
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.getSolarinverter = function() {
   return /** @type{?proto.solarmodule.SolarInverter} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarInverter, 3));
 };
@@ -1355,7 +1355,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.prototype.getSolarinverter = fu
  * @param {?proto.solarmodule.SolarInverter|undefined} value
  * @return {!proto.solarmodule.SolarCapabilityOverrideProfile} returns this
 */
-proto.solarmodule.SolarCapabilityOverrideProfile.prototype.setSolarinverter = function (value) {
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.setSolarinverter = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1364,7 +1364,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.prototype.setSolarinverter = fu
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCapabilityOverrideProfile} returns this
  */
-proto.solarmodule.SolarCapabilityOverrideProfile.prototype.clearSolarinverter = function () {
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.clearSolarinverter = function() {
   return this.setSolarinverter(undefined);
 };
 
@@ -1373,7 +1373,7 @@ proto.solarmodule.SolarCapabilityOverrideProfile.prototype.clearSolarinverter = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCapabilityOverrideProfile.prototype.hasSolarinverter = function () {
+proto.solarmodule.SolarCapabilityOverrideProfile.prototype.hasSolarinverter = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1382,42 +1382,42 @@ proto.solarmodule.SolarCapabilityOverrideProfile.prototype.hasSolarinverter = fu
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarCapabilityRatings.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarCapabilityRatings.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarCapabilityRatings.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarCapabilityRatings.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarCapabilityRatings} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarCapabilityRatings.toObject = function(includeInstance, msg) {
+  var f, obj = {
+sourcecapabilityratings: (f = msg.getSourcecapabilityratings()) && commonmodule_commonmodule_pb.SourceCapabilityRatings.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarCapabilityRatings} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarCapabilityRatings.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      sourcecapabilityratings: (f = msg.getSourcecapabilityratings()) && commonmodule_commonmodule_pb.SourceCapabilityRatings.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1426,7 +1426,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarCapabilityRatings}
  */
-proto.solarmodule.SolarCapabilityRatings.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarCapabilityRatings.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarCapabilityRatings;
   return proto.solarmodule.SolarCapabilityRatings.deserializeBinaryFromReader(msg, reader);
@@ -1440,21 +1440,21 @@ proto.solarmodule.SolarCapabilityRatings.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarCapabilityRatings}
  */
-proto.solarmodule.SolarCapabilityRatings.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarCapabilityRatings.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.SourceCapabilityRatings;
-        reader.readMessage(value, commonmodule_commonmodule_pb.SourceCapabilityRatings.deserializeBinaryFromReader);
-        msg.setSourcecapabilityratings(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.SourceCapabilityRatings;
+      reader.readMessage(value,commonmodule_commonmodule_pb.SourceCapabilityRatings.deserializeBinaryFromReader);
+      msg.setSourcecapabilityratings(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1465,7 +1465,7 @@ proto.solarmodule.SolarCapabilityRatings.deserializeBinaryFromReader = function 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarCapabilityRatings.prototype.serializeBinary = function () {
+proto.solarmodule.SolarCapabilityRatings.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarCapabilityRatings.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1479,7 +1479,7 @@ proto.solarmodule.SolarCapabilityRatings.prototype.serializeBinary = function ()
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarCapabilityRatings.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarCapabilityRatings.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getSourcecapabilityratings();
   if (f != null) {
@@ -1496,7 +1496,7 @@ proto.solarmodule.SolarCapabilityRatings.serializeBinaryToWriter = function (mes
  * optional commonmodule.SourceCapabilityRatings sourceCapabilityRatings = 1;
  * @return {?proto.commonmodule.SourceCapabilityRatings}
  */
-proto.solarmodule.SolarCapabilityRatings.prototype.getSourcecapabilityratings = function () {
+proto.solarmodule.SolarCapabilityRatings.prototype.getSourcecapabilityratings = function() {
   return /** @type{?proto.commonmodule.SourceCapabilityRatings} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.SourceCapabilityRatings, 1));
 };
@@ -1506,7 +1506,7 @@ proto.solarmodule.SolarCapabilityRatings.prototype.getSourcecapabilityratings = 
  * @param {?proto.commonmodule.SourceCapabilityRatings|undefined} value
  * @return {!proto.solarmodule.SolarCapabilityRatings} returns this
 */
-proto.solarmodule.SolarCapabilityRatings.prototype.setSourcecapabilityratings = function (value) {
+proto.solarmodule.SolarCapabilityRatings.prototype.setSourcecapabilityratings = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1515,7 +1515,7 @@ proto.solarmodule.SolarCapabilityRatings.prototype.setSourcecapabilityratings = 
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCapabilityRatings} returns this
  */
-proto.solarmodule.SolarCapabilityRatings.prototype.clearSourcecapabilityratings = function () {
+proto.solarmodule.SolarCapabilityRatings.prototype.clearSourcecapabilityratings = function() {
   return this.setSourcecapabilityratings(undefined);
 };
 
@@ -1524,7 +1524,7 @@ proto.solarmodule.SolarCapabilityRatings.prototype.clearSourcecapabilityratings 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCapabilityRatings.prototype.hasSourcecapabilityratings = function () {
+proto.solarmodule.SolarCapabilityRatings.prototype.hasSourcecapabilityratings = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1533,44 +1533,44 @@ proto.solarmodule.SolarCapabilityRatings.prototype.hasSourcecapabilityratings = 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarCapability.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarCapability.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarCapability.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarCapability.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarCapability} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarCapability.toObject = function(includeInstance, msg) {
+  var f, obj = {
+nameplatevalue: (f = msg.getNameplatevalue()) && commonmodule_commonmodule_pb.NameplateValue.toObject(includeInstance, f),
+solarcapabilityconfiguration: (f = msg.getSolarcapabilityconfiguration()) && proto.solarmodule.SolarCapabilityConfiguration.toObject(includeInstance, f),
+solarcapabilityratings: (f = msg.getSolarcapabilityratings()) && proto.solarmodule.SolarCapabilityRatings.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarCapability} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarCapability.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      nameplatevalue: (f = msg.getNameplatevalue()) && commonmodule_commonmodule_pb.NameplateValue.toObject(includeInstance, f),
-      solarcapabilityconfiguration: (f = msg.getSolarcapabilityconfiguration()) && proto.solarmodule.SolarCapabilityConfiguration.toObject(includeInstance, f),
-      solarcapabilityratings: (f = msg.getSolarcapabilityratings()) && proto.solarmodule.SolarCapabilityRatings.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1579,7 +1579,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarCapability}
  */
-proto.solarmodule.SolarCapability.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarCapability.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarCapability;
   return proto.solarmodule.SolarCapability.deserializeBinaryFromReader(msg, reader);
@@ -1593,31 +1593,31 @@ proto.solarmodule.SolarCapability.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarCapability}
  */
-proto.solarmodule.SolarCapability.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarCapability.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.NameplateValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.NameplateValue.deserializeBinaryFromReader);
-        msg.setNameplatevalue(value);
-        break;
-      case 2:
-        var value = new proto.solarmodule.SolarCapabilityConfiguration;
-        reader.readMessage(value, proto.solarmodule.SolarCapabilityConfiguration.deserializeBinaryFromReader);
-        msg.setSolarcapabilityconfiguration(value);
-        break;
-      case 3:
-        var value = new proto.solarmodule.SolarCapabilityRatings;
-        reader.readMessage(value, proto.solarmodule.SolarCapabilityRatings.deserializeBinaryFromReader);
-        msg.setSolarcapabilityratings(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.NameplateValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.NameplateValue.deserializeBinaryFromReader);
+      msg.setNameplatevalue(value);
+      break;
+    case 2:
+      var value = new proto.solarmodule.SolarCapabilityConfiguration;
+      reader.readMessage(value,proto.solarmodule.SolarCapabilityConfiguration.deserializeBinaryFromReader);
+      msg.setSolarcapabilityconfiguration(value);
+      break;
+    case 3:
+      var value = new proto.solarmodule.SolarCapabilityRatings;
+      reader.readMessage(value,proto.solarmodule.SolarCapabilityRatings.deserializeBinaryFromReader);
+      msg.setSolarcapabilityratings(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1628,7 +1628,7 @@ proto.solarmodule.SolarCapability.deserializeBinaryFromReader = function (msg, r
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarCapability.prototype.serializeBinary = function () {
+proto.solarmodule.SolarCapability.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarCapability.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1642,7 +1642,7 @@ proto.solarmodule.SolarCapability.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarCapability.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarCapability.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getNameplatevalue();
   if (f != null) {
@@ -1675,7 +1675,7 @@ proto.solarmodule.SolarCapability.serializeBinaryToWriter = function (message, w
  * optional commonmodule.NameplateValue nameplateValue = 1;
  * @return {?proto.commonmodule.NameplateValue}
  */
-proto.solarmodule.SolarCapability.prototype.getNameplatevalue = function () {
+proto.solarmodule.SolarCapability.prototype.getNameplatevalue = function() {
   return /** @type{?proto.commonmodule.NameplateValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.NameplateValue, 1));
 };
@@ -1685,7 +1685,7 @@ proto.solarmodule.SolarCapability.prototype.getNameplatevalue = function () {
  * @param {?proto.commonmodule.NameplateValue|undefined} value
  * @return {!proto.solarmodule.SolarCapability} returns this
 */
-proto.solarmodule.SolarCapability.prototype.setNameplatevalue = function (value) {
+proto.solarmodule.SolarCapability.prototype.setNameplatevalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1694,7 +1694,7 @@ proto.solarmodule.SolarCapability.prototype.setNameplatevalue = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCapability} returns this
  */
-proto.solarmodule.SolarCapability.prototype.clearNameplatevalue = function () {
+proto.solarmodule.SolarCapability.prototype.clearNameplatevalue = function() {
   return this.setNameplatevalue(undefined);
 };
 
@@ -1703,7 +1703,7 @@ proto.solarmodule.SolarCapability.prototype.clearNameplatevalue = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCapability.prototype.hasNameplatevalue = function () {
+proto.solarmodule.SolarCapability.prototype.hasNameplatevalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1712,7 +1712,7 @@ proto.solarmodule.SolarCapability.prototype.hasNameplatevalue = function () {
  * optional SolarCapabilityConfiguration solarCapabilityConfiguration = 2;
  * @return {?proto.solarmodule.SolarCapabilityConfiguration}
  */
-proto.solarmodule.SolarCapability.prototype.getSolarcapabilityconfiguration = function () {
+proto.solarmodule.SolarCapability.prototype.getSolarcapabilityconfiguration = function() {
   return /** @type{?proto.solarmodule.SolarCapabilityConfiguration} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarCapabilityConfiguration, 2));
 };
@@ -1722,7 +1722,7 @@ proto.solarmodule.SolarCapability.prototype.getSolarcapabilityconfiguration = fu
  * @param {?proto.solarmodule.SolarCapabilityConfiguration|undefined} value
  * @return {!proto.solarmodule.SolarCapability} returns this
 */
-proto.solarmodule.SolarCapability.prototype.setSolarcapabilityconfiguration = function (value) {
+proto.solarmodule.SolarCapability.prototype.setSolarcapabilityconfiguration = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1731,7 +1731,7 @@ proto.solarmodule.SolarCapability.prototype.setSolarcapabilityconfiguration = fu
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCapability} returns this
  */
-proto.solarmodule.SolarCapability.prototype.clearSolarcapabilityconfiguration = function () {
+proto.solarmodule.SolarCapability.prototype.clearSolarcapabilityconfiguration = function() {
   return this.setSolarcapabilityconfiguration(undefined);
 };
 
@@ -1740,7 +1740,7 @@ proto.solarmodule.SolarCapability.prototype.clearSolarcapabilityconfiguration = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCapability.prototype.hasSolarcapabilityconfiguration = function () {
+proto.solarmodule.SolarCapability.prototype.hasSolarcapabilityconfiguration = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1749,7 +1749,7 @@ proto.solarmodule.SolarCapability.prototype.hasSolarcapabilityconfiguration = fu
  * optional SolarCapabilityRatings solarCapabilityRatings = 3;
  * @return {?proto.solarmodule.SolarCapabilityRatings}
  */
-proto.solarmodule.SolarCapability.prototype.getSolarcapabilityratings = function () {
+proto.solarmodule.SolarCapability.prototype.getSolarcapabilityratings = function() {
   return /** @type{?proto.solarmodule.SolarCapabilityRatings} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarCapabilityRatings, 3));
 };
@@ -1759,7 +1759,7 @@ proto.solarmodule.SolarCapability.prototype.getSolarcapabilityratings = function
  * @param {?proto.solarmodule.SolarCapabilityRatings|undefined} value
  * @return {!proto.solarmodule.SolarCapability} returns this
 */
-proto.solarmodule.SolarCapability.prototype.setSolarcapabilityratings = function (value) {
+proto.solarmodule.SolarCapability.prototype.setSolarcapabilityratings = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1768,7 +1768,7 @@ proto.solarmodule.SolarCapability.prototype.setSolarcapabilityratings = function
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCapability} returns this
  */
-proto.solarmodule.SolarCapability.prototype.clearSolarcapabilityratings = function () {
+proto.solarmodule.SolarCapability.prototype.clearSolarcapabilityratings = function() {
   return this.setSolarcapabilityratings(undefined);
 };
 
@@ -1777,7 +1777,7 @@ proto.solarmodule.SolarCapability.prototype.clearSolarcapabilityratings = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCapability.prototype.hasSolarcapabilityratings = function () {
+proto.solarmodule.SolarCapability.prototype.hasSolarcapabilityratings = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1786,44 +1786,44 @@ proto.solarmodule.SolarCapability.prototype.hasSolarcapabilityratings = function
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarCapabilityProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarCapabilityProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarCapabilityProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarCapabilityProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarCapabilityProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarCapabilityProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+capabilitymessageinfo: (f = msg.getCapabilitymessageinfo()) && commonmodule_commonmodule_pb.CapabilityMessageInfo.toObject(includeInstance, f),
+solarcapability: (f = msg.getSolarcapability()) && proto.solarmodule.SolarCapability.toObject(includeInstance, f),
+solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarCapabilityProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarCapabilityProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      capabilitymessageinfo: (f = msg.getCapabilitymessageinfo()) && commonmodule_commonmodule_pb.CapabilityMessageInfo.toObject(includeInstance, f),
-      solarcapability: (f = msg.getSolarcapability()) && proto.solarmodule.SolarCapability.toObject(includeInstance, f),
-      solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1832,7 +1832,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarCapabilityProfile}
  */
-proto.solarmodule.SolarCapabilityProfile.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarCapabilityProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarCapabilityProfile;
   return proto.solarmodule.SolarCapabilityProfile.deserializeBinaryFromReader(msg, reader);
@@ -1846,31 +1846,31 @@ proto.solarmodule.SolarCapabilityProfile.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarCapabilityProfile}
  */
-proto.solarmodule.SolarCapabilityProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarCapabilityProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.CapabilityMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.CapabilityMessageInfo.deserializeBinaryFromReader);
-        msg.setCapabilitymessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.solarmodule.SolarCapability;
-        reader.readMessage(value, proto.solarmodule.SolarCapability.deserializeBinaryFromReader);
-        msg.setSolarcapability(value);
-        break;
-      case 3:
-        var value = new proto.solarmodule.SolarInverter;
-        reader.readMessage(value, proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
-        msg.setSolarinverter(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.CapabilityMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.CapabilityMessageInfo.deserializeBinaryFromReader);
+      msg.setCapabilitymessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.solarmodule.SolarCapability;
+      reader.readMessage(value,proto.solarmodule.SolarCapability.deserializeBinaryFromReader);
+      msg.setSolarcapability(value);
+      break;
+    case 3:
+      var value = new proto.solarmodule.SolarInverter;
+      reader.readMessage(value,proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
+      msg.setSolarinverter(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1881,7 +1881,7 @@ proto.solarmodule.SolarCapabilityProfile.deserializeBinaryFromReader = function 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarCapabilityProfile.prototype.serializeBinary = function () {
+proto.solarmodule.SolarCapabilityProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarCapabilityProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1895,7 +1895,7 @@ proto.solarmodule.SolarCapabilityProfile.prototype.serializeBinary = function ()
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarCapabilityProfile.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarCapabilityProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getCapabilitymessageinfo();
   if (f != null) {
@@ -1928,7 +1928,7 @@ proto.solarmodule.SolarCapabilityProfile.serializeBinaryToWriter = function (mes
  * optional commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1;
  * @return {?proto.commonmodule.CapabilityMessageInfo}
  */
-proto.solarmodule.SolarCapabilityProfile.prototype.getCapabilitymessageinfo = function () {
+proto.solarmodule.SolarCapabilityProfile.prototype.getCapabilitymessageinfo = function() {
   return /** @type{?proto.commonmodule.CapabilityMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CapabilityMessageInfo, 1));
 };
@@ -1938,7 +1938,7 @@ proto.solarmodule.SolarCapabilityProfile.prototype.getCapabilitymessageinfo = fu
  * @param {?proto.commonmodule.CapabilityMessageInfo|undefined} value
  * @return {!proto.solarmodule.SolarCapabilityProfile} returns this
 */
-proto.solarmodule.SolarCapabilityProfile.prototype.setCapabilitymessageinfo = function (value) {
+proto.solarmodule.SolarCapabilityProfile.prototype.setCapabilitymessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1947,7 +1947,7 @@ proto.solarmodule.SolarCapabilityProfile.prototype.setCapabilitymessageinfo = fu
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCapabilityProfile} returns this
  */
-proto.solarmodule.SolarCapabilityProfile.prototype.clearCapabilitymessageinfo = function () {
+proto.solarmodule.SolarCapabilityProfile.prototype.clearCapabilitymessageinfo = function() {
   return this.setCapabilitymessageinfo(undefined);
 };
 
@@ -1956,7 +1956,7 @@ proto.solarmodule.SolarCapabilityProfile.prototype.clearCapabilitymessageinfo = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCapabilityProfile.prototype.hasCapabilitymessageinfo = function () {
+proto.solarmodule.SolarCapabilityProfile.prototype.hasCapabilitymessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1965,7 +1965,7 @@ proto.solarmodule.SolarCapabilityProfile.prototype.hasCapabilitymessageinfo = fu
  * optional SolarCapability solarCapability = 2;
  * @return {?proto.solarmodule.SolarCapability}
  */
-proto.solarmodule.SolarCapabilityProfile.prototype.getSolarcapability = function () {
+proto.solarmodule.SolarCapabilityProfile.prototype.getSolarcapability = function() {
   return /** @type{?proto.solarmodule.SolarCapability} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarCapability, 2));
 };
@@ -1975,7 +1975,7 @@ proto.solarmodule.SolarCapabilityProfile.prototype.getSolarcapability = function
  * @param {?proto.solarmodule.SolarCapability|undefined} value
  * @return {!proto.solarmodule.SolarCapabilityProfile} returns this
 */
-proto.solarmodule.SolarCapabilityProfile.prototype.setSolarcapability = function (value) {
+proto.solarmodule.SolarCapabilityProfile.prototype.setSolarcapability = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1984,7 +1984,7 @@ proto.solarmodule.SolarCapabilityProfile.prototype.setSolarcapability = function
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCapabilityProfile} returns this
  */
-proto.solarmodule.SolarCapabilityProfile.prototype.clearSolarcapability = function () {
+proto.solarmodule.SolarCapabilityProfile.prototype.clearSolarcapability = function() {
   return this.setSolarcapability(undefined);
 };
 
@@ -1993,7 +1993,7 @@ proto.solarmodule.SolarCapabilityProfile.prototype.clearSolarcapability = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCapabilityProfile.prototype.hasSolarcapability = function () {
+proto.solarmodule.SolarCapabilityProfile.prototype.hasSolarcapability = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2002,7 +2002,7 @@ proto.solarmodule.SolarCapabilityProfile.prototype.hasSolarcapability = function
  * optional SolarInverter solarInverter = 3;
  * @return {?proto.solarmodule.SolarInverter}
  */
-proto.solarmodule.SolarCapabilityProfile.prototype.getSolarinverter = function () {
+proto.solarmodule.SolarCapabilityProfile.prototype.getSolarinverter = function() {
   return /** @type{?proto.solarmodule.SolarInverter} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarInverter, 3));
 };
@@ -2012,7 +2012,7 @@ proto.solarmodule.SolarCapabilityProfile.prototype.getSolarinverter = function (
  * @param {?proto.solarmodule.SolarInverter|undefined} value
  * @return {!proto.solarmodule.SolarCapabilityProfile} returns this
 */
-proto.solarmodule.SolarCapabilityProfile.prototype.setSolarinverter = function (value) {
+proto.solarmodule.SolarCapabilityProfile.prototype.setSolarinverter = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -2021,7 +2021,7 @@ proto.solarmodule.SolarCapabilityProfile.prototype.setSolarinverter = function (
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCapabilityProfile} returns this
  */
-proto.solarmodule.SolarCapabilityProfile.prototype.clearSolarinverter = function () {
+proto.solarmodule.SolarCapabilityProfile.prototype.clearSolarinverter = function() {
   return this.setSolarinverter(undefined);
 };
 
@@ -2030,7 +2030,7 @@ proto.solarmodule.SolarCapabilityProfile.prototype.clearSolarinverter = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCapabilityProfile.prototype.hasSolarinverter = function () {
+proto.solarmodule.SolarCapabilityProfile.prototype.hasSolarinverter = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -2039,57 +2039,57 @@ proto.solarmodule.SolarCapabilityProfile.prototype.hasSolarinverter = function (
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarPoint.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarPoint.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarPoint.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarPoint.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarPoint} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarPoint.toObject = function(includeInstance, msg) {
+  var f, obj = {
+mode: (f = msg.getMode()) && commonmodule_commonmodule_pb.ENG_GridConnectModeKind.toObject(includeInstance, f),
+ramprates: (f = msg.getRamprates()) && commonmodule_commonmodule_pb.RampRate.toObject(includeInstance, f),
+reset: (f = msg.getReset()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+state: (f = msg.getState()) && commonmodule_commonmodule_pb.Optional_StateKind.toObject(includeInstance, f),
+enterserviceoperation: (f = msg.getEnterserviceoperation()) && commonmodule_commonmodule_pb.EnterServiceAPC.toObject(includeInstance, f),
+hzwoperation: (f = msg.getHzwoperation()) && commonmodule_commonmodule_pb.HzWAPC.toObject(includeInstance, f),
+limitwoperation: (f = msg.getLimitwoperation()) && commonmodule_commonmodule_pb.LimitWAPC.toObject(includeInstance, f),
+pfoperation: (f = msg.getPfoperation()) && commonmodule_commonmodule_pb.PFSPC.toObject(includeInstance, f),
+tmhztripoperation: (f = msg.getTmhztripoperation()) && commonmodule_commonmodule_pb.TmHzCSG.toObject(includeInstance, f),
+tmvolttripoperation: (f = msg.getTmvolttripoperation()) && commonmodule_commonmodule_pb.TmVoltCSG.toObject(includeInstance, f),
+varoperation: (f = msg.getVaroperation()) && commonmodule_commonmodule_pb.VarSPC.toObject(includeInstance, f),
+voltvaroperation: (f = msg.getVoltvaroperation()) && commonmodule_commonmodule_pb.VoltVarCSG.toObject(includeInstance, f),
+voltwoperation: (f = msg.getVoltwoperation()) && commonmodule_commonmodule_pb.VoltWCSG.toObject(includeInstance, f),
+wvaroperation: (f = msg.getWvaroperation()) && commonmodule_commonmodule_pb.WVarCSG.toObject(includeInstance, f),
+blackstartenabled: (f = msg.getBlackstartenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+woperation: (f = msg.getWoperation()) && commonmodule_commonmodule_pb.WSPC.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarPoint} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarPoint.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      mode: (f = msg.getMode()) && commonmodule_commonmodule_pb.ENG_GridConnectModeKind.toObject(includeInstance, f),
-      ramprates: (f = msg.getRamprates()) && commonmodule_commonmodule_pb.RampRate.toObject(includeInstance, f),
-      reset: (f = msg.getReset()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-      state: (f = msg.getState()) && commonmodule_commonmodule_pb.Optional_StateKind.toObject(includeInstance, f),
-      enterserviceoperation: (f = msg.getEnterserviceoperation()) && commonmodule_commonmodule_pb.EnterServiceAPC.toObject(includeInstance, f),
-      hzwoperation: (f = msg.getHzwoperation()) && commonmodule_commonmodule_pb.HzWAPC.toObject(includeInstance, f),
-      limitwoperation: (f = msg.getLimitwoperation()) && commonmodule_commonmodule_pb.LimitWAPC.toObject(includeInstance, f),
-      pfoperation: (f = msg.getPfoperation()) && commonmodule_commonmodule_pb.PFSPC.toObject(includeInstance, f),
-      tmhztripoperation: (f = msg.getTmhztripoperation()) && commonmodule_commonmodule_pb.TmHzCSG.toObject(includeInstance, f),
-      tmvolttripoperation: (f = msg.getTmvolttripoperation()) && commonmodule_commonmodule_pb.TmVoltCSG.toObject(includeInstance, f),
-      varoperation: (f = msg.getVaroperation()) && commonmodule_commonmodule_pb.VarSPC.toObject(includeInstance, f),
-      voltvaroperation: (f = msg.getVoltvaroperation()) && commonmodule_commonmodule_pb.VoltVarCSG.toObject(includeInstance, f),
-      voltwoperation: (f = msg.getVoltwoperation()) && commonmodule_commonmodule_pb.VoltWCSG.toObject(includeInstance, f),
-      wvaroperation: (f = msg.getWvaroperation()) && commonmodule_commonmodule_pb.WVarCSG.toObject(includeInstance, f),
-      blackstartenabled: (f = msg.getBlackstartenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-      woperation: (f = msg.getWoperation()) && commonmodule_commonmodule_pb.WSPC.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -2098,7 +2098,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarPoint}
  */
-proto.solarmodule.SolarPoint.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarPoint.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarPoint;
   return proto.solarmodule.SolarPoint.deserializeBinaryFromReader(msg, reader);
@@ -2112,96 +2112,96 @@ proto.solarmodule.SolarPoint.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarPoint}
  */
-proto.solarmodule.SolarPoint.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarPoint.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ENG_GridConnectModeKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ENG_GridConnectModeKind.deserializeBinaryFromReader);
-        msg.setMode(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.RampRate;
-        reader.readMessage(value, commonmodule_commonmodule_pb.RampRate.deserializeBinaryFromReader);
-        msg.setRamprates(value);
-        break;
-      case 8:
-        var value = new commonmodule_commonmodule_pb.ControlSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-        msg.setReset(value);
-        break;
-      case 9:
-        var value = new commonmodule_commonmodule_pb.Optional_StateKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_StateKind.deserializeBinaryFromReader);
-        msg.setState(value);
-        break;
-      case 12:
-        var value = new commonmodule_commonmodule_pb.EnterServiceAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EnterServiceAPC.deserializeBinaryFromReader);
-        msg.setEnterserviceoperation(value);
-        break;
-      case 13:
-        var value = new commonmodule_commonmodule_pb.HzWAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.HzWAPC.deserializeBinaryFromReader);
-        msg.setHzwoperation(value);
-        break;
-      case 14:
-        var value = new commonmodule_commonmodule_pb.LimitWAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.LimitWAPC.deserializeBinaryFromReader);
-        msg.setLimitwoperation(value);
-        break;
-      case 15:
-        var value = new commonmodule_commonmodule_pb.PFSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PFSPC.deserializeBinaryFromReader);
-        msg.setPfoperation(value);
-        break;
-      case 16:
-        var value = new commonmodule_commonmodule_pb.TmHzCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.TmHzCSG.deserializeBinaryFromReader);
-        msg.setTmhztripoperation(value);
-        break;
-      case 17:
-        var value = new commonmodule_commonmodule_pb.TmVoltCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.TmVoltCSG.deserializeBinaryFromReader);
-        msg.setTmvolttripoperation(value);
-        break;
-      case 18:
-        var value = new commonmodule_commonmodule_pb.VarSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.VarSPC.deserializeBinaryFromReader);
-        msg.setVaroperation(value);
-        break;
-      case 19:
-        var value = new commonmodule_commonmodule_pb.VoltVarCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.VoltVarCSG.deserializeBinaryFromReader);
-        msg.setVoltvaroperation(value);
-        break;
-      case 20:
-        var value = new commonmodule_commonmodule_pb.VoltWCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.VoltWCSG.deserializeBinaryFromReader);
-        msg.setVoltwoperation(value);
-        break;
-      case 21:
-        var value = new commonmodule_commonmodule_pb.WVarCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.WVarCSG.deserializeBinaryFromReader);
-        msg.setWvaroperation(value);
-        break;
-      case 22:
-        var value = new commonmodule_commonmodule_pb.ControlSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-        msg.setBlackstartenabled(value);
-        break;
-      case 24:
-        var value = new commonmodule_commonmodule_pb.WSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.WSPC.deserializeBinaryFromReader);
-        msg.setWoperation(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ENG_GridConnectModeKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ENG_GridConnectModeKind.deserializeBinaryFromReader);
+      msg.setMode(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.RampRate;
+      reader.readMessage(value,commonmodule_commonmodule_pb.RampRate.deserializeBinaryFromReader);
+      msg.setRamprates(value);
+      break;
+    case 8:
+      var value = new commonmodule_commonmodule_pb.ControlSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+      msg.setReset(value);
+      break;
+    case 9:
+      var value = new commonmodule_commonmodule_pb.Optional_StateKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_StateKind.deserializeBinaryFromReader);
+      msg.setState(value);
+      break;
+    case 12:
+      var value = new commonmodule_commonmodule_pb.EnterServiceAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EnterServiceAPC.deserializeBinaryFromReader);
+      msg.setEnterserviceoperation(value);
+      break;
+    case 13:
+      var value = new commonmodule_commonmodule_pb.HzWAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.HzWAPC.deserializeBinaryFromReader);
+      msg.setHzwoperation(value);
+      break;
+    case 14:
+      var value = new commonmodule_commonmodule_pb.LimitWAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.LimitWAPC.deserializeBinaryFromReader);
+      msg.setLimitwoperation(value);
+      break;
+    case 15:
+      var value = new commonmodule_commonmodule_pb.PFSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PFSPC.deserializeBinaryFromReader);
+      msg.setPfoperation(value);
+      break;
+    case 16:
+      var value = new commonmodule_commonmodule_pb.TmHzCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.TmHzCSG.deserializeBinaryFromReader);
+      msg.setTmhztripoperation(value);
+      break;
+    case 17:
+      var value = new commonmodule_commonmodule_pb.TmVoltCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.TmVoltCSG.deserializeBinaryFromReader);
+      msg.setTmvolttripoperation(value);
+      break;
+    case 18:
+      var value = new commonmodule_commonmodule_pb.VarSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.VarSPC.deserializeBinaryFromReader);
+      msg.setVaroperation(value);
+      break;
+    case 19:
+      var value = new commonmodule_commonmodule_pb.VoltVarCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.VoltVarCSG.deserializeBinaryFromReader);
+      msg.setVoltvaroperation(value);
+      break;
+    case 20:
+      var value = new commonmodule_commonmodule_pb.VoltWCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.VoltWCSG.deserializeBinaryFromReader);
+      msg.setVoltwoperation(value);
+      break;
+    case 21:
+      var value = new commonmodule_commonmodule_pb.WVarCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.WVarCSG.deserializeBinaryFromReader);
+      msg.setWvaroperation(value);
+      break;
+    case 22:
+      var value = new commonmodule_commonmodule_pb.ControlSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+      msg.setBlackstartenabled(value);
+      break;
+    case 24:
+      var value = new commonmodule_commonmodule_pb.WSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.WSPC.deserializeBinaryFromReader);
+      msg.setWoperation(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -2212,7 +2212,7 @@ proto.solarmodule.SolarPoint.deserializeBinaryFromReader = function (msg, reader
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarPoint.prototype.serializeBinary = function () {
+proto.solarmodule.SolarPoint.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarPoint.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2226,7 +2226,7 @@ proto.solarmodule.SolarPoint.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarPoint.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarPoint.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getMode();
   if (f != null) {
@@ -2363,7 +2363,7 @@ proto.solarmodule.SolarPoint.serializeBinaryToWriter = function (message, writer
  * optional commonmodule.ENG_GridConnectModeKind mode = 2;
  * @return {?proto.commonmodule.ENG_GridConnectModeKind}
  */
-proto.solarmodule.SolarPoint.prototype.getMode = function () {
+proto.solarmodule.SolarPoint.prototype.getMode = function() {
   return /** @type{?proto.commonmodule.ENG_GridConnectModeKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ENG_GridConnectModeKind, 2));
 };
@@ -2373,7 +2373,7 @@ proto.solarmodule.SolarPoint.prototype.getMode = function () {
  * @param {?proto.commonmodule.ENG_GridConnectModeKind|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setMode = function (value) {
+proto.solarmodule.SolarPoint.prototype.setMode = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2382,7 +2382,7 @@ proto.solarmodule.SolarPoint.prototype.setMode = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearMode = function () {
+proto.solarmodule.SolarPoint.prototype.clearMode = function() {
   return this.setMode(undefined);
 };
 
@@ -2391,7 +2391,7 @@ proto.solarmodule.SolarPoint.prototype.clearMode = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasMode = function () {
+proto.solarmodule.SolarPoint.prototype.hasMode = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2400,7 +2400,7 @@ proto.solarmodule.SolarPoint.prototype.hasMode = function () {
  * optional commonmodule.RampRate rampRates = 5;
  * @return {?proto.commonmodule.RampRate}
  */
-proto.solarmodule.SolarPoint.prototype.getRamprates = function () {
+proto.solarmodule.SolarPoint.prototype.getRamprates = function() {
   return /** @type{?proto.commonmodule.RampRate} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.RampRate, 5));
 };
@@ -2410,7 +2410,7 @@ proto.solarmodule.SolarPoint.prototype.getRamprates = function () {
  * @param {?proto.commonmodule.RampRate|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setRamprates = function (value) {
+proto.solarmodule.SolarPoint.prototype.setRamprates = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -2419,7 +2419,7 @@ proto.solarmodule.SolarPoint.prototype.setRamprates = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearRamprates = function () {
+proto.solarmodule.SolarPoint.prototype.clearRamprates = function() {
   return this.setRamprates(undefined);
 };
 
@@ -2428,7 +2428,7 @@ proto.solarmodule.SolarPoint.prototype.clearRamprates = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasRamprates = function () {
+proto.solarmodule.SolarPoint.prototype.hasRamprates = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -2437,7 +2437,7 @@ proto.solarmodule.SolarPoint.prototype.hasRamprates = function () {
  * optional commonmodule.ControlSPC reset = 8;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.solarmodule.SolarPoint.prototype.getReset = function () {
+proto.solarmodule.SolarPoint.prototype.getReset = function() {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 8));
 };
@@ -2447,7 +2447,7 @@ proto.solarmodule.SolarPoint.prototype.getReset = function () {
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setReset = function (value) {
+proto.solarmodule.SolarPoint.prototype.setReset = function(value) {
   return jspb.Message.setWrapperField(this, 8, value);
 };
 
@@ -2456,7 +2456,7 @@ proto.solarmodule.SolarPoint.prototype.setReset = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearReset = function () {
+proto.solarmodule.SolarPoint.prototype.clearReset = function() {
   return this.setReset(undefined);
 };
 
@@ -2465,7 +2465,7 @@ proto.solarmodule.SolarPoint.prototype.clearReset = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasReset = function () {
+proto.solarmodule.SolarPoint.prototype.hasReset = function() {
   return jspb.Message.getField(this, 8) != null;
 };
 
@@ -2474,7 +2474,7 @@ proto.solarmodule.SolarPoint.prototype.hasReset = function () {
  * optional commonmodule.Optional_StateKind state = 9;
  * @return {?proto.commonmodule.Optional_StateKind}
  */
-proto.solarmodule.SolarPoint.prototype.getState = function () {
+proto.solarmodule.SolarPoint.prototype.getState = function() {
   return /** @type{?proto.commonmodule.Optional_StateKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_StateKind, 9));
 };
@@ -2484,7 +2484,7 @@ proto.solarmodule.SolarPoint.prototype.getState = function () {
  * @param {?proto.commonmodule.Optional_StateKind|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setState = function (value) {
+proto.solarmodule.SolarPoint.prototype.setState = function(value) {
   return jspb.Message.setWrapperField(this, 9, value);
 };
 
@@ -2493,7 +2493,7 @@ proto.solarmodule.SolarPoint.prototype.setState = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearState = function () {
+proto.solarmodule.SolarPoint.prototype.clearState = function() {
   return this.setState(undefined);
 };
 
@@ -2502,7 +2502,7 @@ proto.solarmodule.SolarPoint.prototype.clearState = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasState = function () {
+proto.solarmodule.SolarPoint.prototype.hasState = function() {
   return jspb.Message.getField(this, 9) != null;
 };
 
@@ -2511,7 +2511,7 @@ proto.solarmodule.SolarPoint.prototype.hasState = function () {
  * optional commonmodule.EnterServiceAPC enterServiceOperation = 12;
  * @return {?proto.commonmodule.EnterServiceAPC}
  */
-proto.solarmodule.SolarPoint.prototype.getEnterserviceoperation = function () {
+proto.solarmodule.SolarPoint.prototype.getEnterserviceoperation = function() {
   return /** @type{?proto.commonmodule.EnterServiceAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EnterServiceAPC, 12));
 };
@@ -2521,7 +2521,7 @@ proto.solarmodule.SolarPoint.prototype.getEnterserviceoperation = function () {
  * @param {?proto.commonmodule.EnterServiceAPC|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setEnterserviceoperation = function (value) {
+proto.solarmodule.SolarPoint.prototype.setEnterserviceoperation = function(value) {
   return jspb.Message.setWrapperField(this, 12, value);
 };
 
@@ -2530,7 +2530,7 @@ proto.solarmodule.SolarPoint.prototype.setEnterserviceoperation = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearEnterserviceoperation = function () {
+proto.solarmodule.SolarPoint.prototype.clearEnterserviceoperation = function() {
   return this.setEnterserviceoperation(undefined);
 };
 
@@ -2539,7 +2539,7 @@ proto.solarmodule.SolarPoint.prototype.clearEnterserviceoperation = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasEnterserviceoperation = function () {
+proto.solarmodule.SolarPoint.prototype.hasEnterserviceoperation = function() {
   return jspb.Message.getField(this, 12) != null;
 };
 
@@ -2548,7 +2548,7 @@ proto.solarmodule.SolarPoint.prototype.hasEnterserviceoperation = function () {
  * optional commonmodule.HzWAPC hzWOperation = 13;
  * @return {?proto.commonmodule.HzWAPC}
  */
-proto.solarmodule.SolarPoint.prototype.getHzwoperation = function () {
+proto.solarmodule.SolarPoint.prototype.getHzwoperation = function() {
   return /** @type{?proto.commonmodule.HzWAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.HzWAPC, 13));
 };
@@ -2558,7 +2558,7 @@ proto.solarmodule.SolarPoint.prototype.getHzwoperation = function () {
  * @param {?proto.commonmodule.HzWAPC|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setHzwoperation = function (value) {
+proto.solarmodule.SolarPoint.prototype.setHzwoperation = function(value) {
   return jspb.Message.setWrapperField(this, 13, value);
 };
 
@@ -2567,7 +2567,7 @@ proto.solarmodule.SolarPoint.prototype.setHzwoperation = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearHzwoperation = function () {
+proto.solarmodule.SolarPoint.prototype.clearHzwoperation = function() {
   return this.setHzwoperation(undefined);
 };
 
@@ -2576,7 +2576,7 @@ proto.solarmodule.SolarPoint.prototype.clearHzwoperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasHzwoperation = function () {
+proto.solarmodule.SolarPoint.prototype.hasHzwoperation = function() {
   return jspb.Message.getField(this, 13) != null;
 };
 
@@ -2585,7 +2585,7 @@ proto.solarmodule.SolarPoint.prototype.hasHzwoperation = function () {
  * optional commonmodule.LimitWAPC limitWOperation = 14;
  * @return {?proto.commonmodule.LimitWAPC}
  */
-proto.solarmodule.SolarPoint.prototype.getLimitwoperation = function () {
+proto.solarmodule.SolarPoint.prototype.getLimitwoperation = function() {
   return /** @type{?proto.commonmodule.LimitWAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LimitWAPC, 14));
 };
@@ -2595,7 +2595,7 @@ proto.solarmodule.SolarPoint.prototype.getLimitwoperation = function () {
  * @param {?proto.commonmodule.LimitWAPC|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setLimitwoperation = function (value) {
+proto.solarmodule.SolarPoint.prototype.setLimitwoperation = function(value) {
   return jspb.Message.setWrapperField(this, 14, value);
 };
 
@@ -2604,7 +2604,7 @@ proto.solarmodule.SolarPoint.prototype.setLimitwoperation = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearLimitwoperation = function () {
+proto.solarmodule.SolarPoint.prototype.clearLimitwoperation = function() {
   return this.setLimitwoperation(undefined);
 };
 
@@ -2613,7 +2613,7 @@ proto.solarmodule.SolarPoint.prototype.clearLimitwoperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasLimitwoperation = function () {
+proto.solarmodule.SolarPoint.prototype.hasLimitwoperation = function() {
   return jspb.Message.getField(this, 14) != null;
 };
 
@@ -2622,7 +2622,7 @@ proto.solarmodule.SolarPoint.prototype.hasLimitwoperation = function () {
  * optional commonmodule.PFSPC pFOperation = 15;
  * @return {?proto.commonmodule.PFSPC}
  */
-proto.solarmodule.SolarPoint.prototype.getPfoperation = function () {
+proto.solarmodule.SolarPoint.prototype.getPfoperation = function() {
   return /** @type{?proto.commonmodule.PFSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PFSPC, 15));
 };
@@ -2632,7 +2632,7 @@ proto.solarmodule.SolarPoint.prototype.getPfoperation = function () {
  * @param {?proto.commonmodule.PFSPC|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setPfoperation = function (value) {
+proto.solarmodule.SolarPoint.prototype.setPfoperation = function(value) {
   return jspb.Message.setWrapperField(this, 15, value);
 };
 
@@ -2641,7 +2641,7 @@ proto.solarmodule.SolarPoint.prototype.setPfoperation = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearPfoperation = function () {
+proto.solarmodule.SolarPoint.prototype.clearPfoperation = function() {
   return this.setPfoperation(undefined);
 };
 
@@ -2650,7 +2650,7 @@ proto.solarmodule.SolarPoint.prototype.clearPfoperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasPfoperation = function () {
+proto.solarmodule.SolarPoint.prototype.hasPfoperation = function() {
   return jspb.Message.getField(this, 15) != null;
 };
 
@@ -2659,7 +2659,7 @@ proto.solarmodule.SolarPoint.prototype.hasPfoperation = function () {
  * optional commonmodule.TmHzCSG tmHzTripOperation = 16;
  * @return {?proto.commonmodule.TmHzCSG}
  */
-proto.solarmodule.SolarPoint.prototype.getTmhztripoperation = function () {
+proto.solarmodule.SolarPoint.prototype.getTmhztripoperation = function() {
   return /** @type{?proto.commonmodule.TmHzCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.TmHzCSG, 16));
 };
@@ -2669,7 +2669,7 @@ proto.solarmodule.SolarPoint.prototype.getTmhztripoperation = function () {
  * @param {?proto.commonmodule.TmHzCSG|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setTmhztripoperation = function (value) {
+proto.solarmodule.SolarPoint.prototype.setTmhztripoperation = function(value) {
   return jspb.Message.setWrapperField(this, 16, value);
 };
 
@@ -2678,7 +2678,7 @@ proto.solarmodule.SolarPoint.prototype.setTmhztripoperation = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearTmhztripoperation = function () {
+proto.solarmodule.SolarPoint.prototype.clearTmhztripoperation = function() {
   return this.setTmhztripoperation(undefined);
 };
 
@@ -2687,7 +2687,7 @@ proto.solarmodule.SolarPoint.prototype.clearTmhztripoperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasTmhztripoperation = function () {
+proto.solarmodule.SolarPoint.prototype.hasTmhztripoperation = function() {
   return jspb.Message.getField(this, 16) != null;
 };
 
@@ -2696,7 +2696,7 @@ proto.solarmodule.SolarPoint.prototype.hasTmhztripoperation = function () {
  * optional commonmodule.TmVoltCSG tmVoltTripOperation = 17;
  * @return {?proto.commonmodule.TmVoltCSG}
  */
-proto.solarmodule.SolarPoint.prototype.getTmvolttripoperation = function () {
+proto.solarmodule.SolarPoint.prototype.getTmvolttripoperation = function() {
   return /** @type{?proto.commonmodule.TmVoltCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.TmVoltCSG, 17));
 };
@@ -2706,7 +2706,7 @@ proto.solarmodule.SolarPoint.prototype.getTmvolttripoperation = function () {
  * @param {?proto.commonmodule.TmVoltCSG|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setTmvolttripoperation = function (value) {
+proto.solarmodule.SolarPoint.prototype.setTmvolttripoperation = function(value) {
   return jspb.Message.setWrapperField(this, 17, value);
 };
 
@@ -2715,7 +2715,7 @@ proto.solarmodule.SolarPoint.prototype.setTmvolttripoperation = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearTmvolttripoperation = function () {
+proto.solarmodule.SolarPoint.prototype.clearTmvolttripoperation = function() {
   return this.setTmvolttripoperation(undefined);
 };
 
@@ -2724,7 +2724,7 @@ proto.solarmodule.SolarPoint.prototype.clearTmvolttripoperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasTmvolttripoperation = function () {
+proto.solarmodule.SolarPoint.prototype.hasTmvolttripoperation = function() {
   return jspb.Message.getField(this, 17) != null;
 };
 
@@ -2733,7 +2733,7 @@ proto.solarmodule.SolarPoint.prototype.hasTmvolttripoperation = function () {
  * optional commonmodule.VarSPC vArOperation = 18;
  * @return {?proto.commonmodule.VarSPC}
  */
-proto.solarmodule.SolarPoint.prototype.getVaroperation = function () {
+proto.solarmodule.SolarPoint.prototype.getVaroperation = function() {
   return /** @type{?proto.commonmodule.VarSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.VarSPC, 18));
 };
@@ -2743,7 +2743,7 @@ proto.solarmodule.SolarPoint.prototype.getVaroperation = function () {
  * @param {?proto.commonmodule.VarSPC|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setVaroperation = function (value) {
+proto.solarmodule.SolarPoint.prototype.setVaroperation = function(value) {
   return jspb.Message.setWrapperField(this, 18, value);
 };
 
@@ -2752,7 +2752,7 @@ proto.solarmodule.SolarPoint.prototype.setVaroperation = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearVaroperation = function () {
+proto.solarmodule.SolarPoint.prototype.clearVaroperation = function() {
   return this.setVaroperation(undefined);
 };
 
@@ -2761,7 +2761,7 @@ proto.solarmodule.SolarPoint.prototype.clearVaroperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasVaroperation = function () {
+proto.solarmodule.SolarPoint.prototype.hasVaroperation = function() {
   return jspb.Message.getField(this, 18) != null;
 };
 
@@ -2770,7 +2770,7 @@ proto.solarmodule.SolarPoint.prototype.hasVaroperation = function () {
  * optional commonmodule.VoltVarCSG voltVarOperation = 19;
  * @return {?proto.commonmodule.VoltVarCSG}
  */
-proto.solarmodule.SolarPoint.prototype.getVoltvaroperation = function () {
+proto.solarmodule.SolarPoint.prototype.getVoltvaroperation = function() {
   return /** @type{?proto.commonmodule.VoltVarCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.VoltVarCSG, 19));
 };
@@ -2780,7 +2780,7 @@ proto.solarmodule.SolarPoint.prototype.getVoltvaroperation = function () {
  * @param {?proto.commonmodule.VoltVarCSG|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setVoltvaroperation = function (value) {
+proto.solarmodule.SolarPoint.prototype.setVoltvaroperation = function(value) {
   return jspb.Message.setWrapperField(this, 19, value);
 };
 
@@ -2789,7 +2789,7 @@ proto.solarmodule.SolarPoint.prototype.setVoltvaroperation = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearVoltvaroperation = function () {
+proto.solarmodule.SolarPoint.prototype.clearVoltvaroperation = function() {
   return this.setVoltvaroperation(undefined);
 };
 
@@ -2798,7 +2798,7 @@ proto.solarmodule.SolarPoint.prototype.clearVoltvaroperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasVoltvaroperation = function () {
+proto.solarmodule.SolarPoint.prototype.hasVoltvaroperation = function() {
   return jspb.Message.getField(this, 19) != null;
 };
 
@@ -2807,7 +2807,7 @@ proto.solarmodule.SolarPoint.prototype.hasVoltvaroperation = function () {
  * optional commonmodule.VoltWCSG voltWOperation = 20;
  * @return {?proto.commonmodule.VoltWCSG}
  */
-proto.solarmodule.SolarPoint.prototype.getVoltwoperation = function () {
+proto.solarmodule.SolarPoint.prototype.getVoltwoperation = function() {
   return /** @type{?proto.commonmodule.VoltWCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.VoltWCSG, 20));
 };
@@ -2817,7 +2817,7 @@ proto.solarmodule.SolarPoint.prototype.getVoltwoperation = function () {
  * @param {?proto.commonmodule.VoltWCSG|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setVoltwoperation = function (value) {
+proto.solarmodule.SolarPoint.prototype.setVoltwoperation = function(value) {
   return jspb.Message.setWrapperField(this, 20, value);
 };
 
@@ -2826,7 +2826,7 @@ proto.solarmodule.SolarPoint.prototype.setVoltwoperation = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearVoltwoperation = function () {
+proto.solarmodule.SolarPoint.prototype.clearVoltwoperation = function() {
   return this.setVoltwoperation(undefined);
 };
 
@@ -2835,7 +2835,7 @@ proto.solarmodule.SolarPoint.prototype.clearVoltwoperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasVoltwoperation = function () {
+proto.solarmodule.SolarPoint.prototype.hasVoltwoperation = function() {
   return jspb.Message.getField(this, 20) != null;
 };
 
@@ -2844,7 +2844,7 @@ proto.solarmodule.SolarPoint.prototype.hasVoltwoperation = function () {
  * optional commonmodule.WVarCSG wVarOperation = 21;
  * @return {?proto.commonmodule.WVarCSG}
  */
-proto.solarmodule.SolarPoint.prototype.getWvaroperation = function () {
+proto.solarmodule.SolarPoint.prototype.getWvaroperation = function() {
   return /** @type{?proto.commonmodule.WVarCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.WVarCSG, 21));
 };
@@ -2854,7 +2854,7 @@ proto.solarmodule.SolarPoint.prototype.getWvaroperation = function () {
  * @param {?proto.commonmodule.WVarCSG|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setWvaroperation = function (value) {
+proto.solarmodule.SolarPoint.prototype.setWvaroperation = function(value) {
   return jspb.Message.setWrapperField(this, 21, value);
 };
 
@@ -2863,7 +2863,7 @@ proto.solarmodule.SolarPoint.prototype.setWvaroperation = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearWvaroperation = function () {
+proto.solarmodule.SolarPoint.prototype.clearWvaroperation = function() {
   return this.setWvaroperation(undefined);
 };
 
@@ -2872,7 +2872,7 @@ proto.solarmodule.SolarPoint.prototype.clearWvaroperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasWvaroperation = function () {
+proto.solarmodule.SolarPoint.prototype.hasWvaroperation = function() {
   return jspb.Message.getField(this, 21) != null;
 };
 
@@ -2881,7 +2881,7 @@ proto.solarmodule.SolarPoint.prototype.hasWvaroperation = function () {
  * optional commonmodule.ControlSPC blackStartEnabled = 22;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.solarmodule.SolarPoint.prototype.getBlackstartenabled = function () {
+proto.solarmodule.SolarPoint.prototype.getBlackstartenabled = function() {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 22));
 };
@@ -2891,7 +2891,7 @@ proto.solarmodule.SolarPoint.prototype.getBlackstartenabled = function () {
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setBlackstartenabled = function (value) {
+proto.solarmodule.SolarPoint.prototype.setBlackstartenabled = function(value) {
   return jspb.Message.setWrapperField(this, 22, value);
 };
 
@@ -2900,7 +2900,7 @@ proto.solarmodule.SolarPoint.prototype.setBlackstartenabled = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearBlackstartenabled = function () {
+proto.solarmodule.SolarPoint.prototype.clearBlackstartenabled = function() {
   return this.setBlackstartenabled(undefined);
 };
 
@@ -2909,7 +2909,7 @@ proto.solarmodule.SolarPoint.prototype.clearBlackstartenabled = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasBlackstartenabled = function () {
+proto.solarmodule.SolarPoint.prototype.hasBlackstartenabled = function() {
   return jspb.Message.getField(this, 22) != null;
 };
 
@@ -2918,7 +2918,7 @@ proto.solarmodule.SolarPoint.prototype.hasBlackstartenabled = function () {
  * optional commonmodule.WSPC wOperation = 24;
  * @return {?proto.commonmodule.WSPC}
  */
-proto.solarmodule.SolarPoint.prototype.getWoperation = function () {
+proto.solarmodule.SolarPoint.prototype.getWoperation = function() {
   return /** @type{?proto.commonmodule.WSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.WSPC, 24));
 };
@@ -2928,7 +2928,7 @@ proto.solarmodule.SolarPoint.prototype.getWoperation = function () {
  * @param {?proto.commonmodule.WSPC|undefined} value
  * @return {!proto.solarmodule.SolarPoint} returns this
 */
-proto.solarmodule.SolarPoint.prototype.setWoperation = function (value) {
+proto.solarmodule.SolarPoint.prototype.setWoperation = function(value) {
   return jspb.Message.setWrapperField(this, 24, value);
 };
 
@@ -2937,7 +2937,7 @@ proto.solarmodule.SolarPoint.prototype.setWoperation = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPoint} returns this
  */
-proto.solarmodule.SolarPoint.prototype.clearWoperation = function () {
+proto.solarmodule.SolarPoint.prototype.clearWoperation = function() {
   return this.setWoperation(undefined);
 };
 
@@ -2946,7 +2946,7 @@ proto.solarmodule.SolarPoint.prototype.clearWoperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPoint.prototype.hasWoperation = function () {
+proto.solarmodule.SolarPoint.prototype.hasWoperation = function() {
   return jspb.Message.getField(this, 24) != null;
 };
 
@@ -2955,43 +2955,43 @@ proto.solarmodule.SolarPoint.prototype.hasWoperation = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarCurvePoint.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarCurvePoint.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarCurvePoint.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarCurvePoint.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarCurvePoint} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarCurvePoint.toObject = function(includeInstance, msg) {
+  var f, obj = {
+control: (f = msg.getControl()) && proto.solarmodule.SolarPoint.toObject(includeInstance, f),
+starttime: (f = msg.getStarttime()) && commonmodule_commonmodule_pb.ControlTimestamp.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarCurvePoint} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarCurvePoint.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      control: (f = msg.getControl()) && proto.solarmodule.SolarPoint.toObject(includeInstance, f),
-      starttime: (f = msg.getStarttime()) && commonmodule_commonmodule_pb.ControlTimestamp.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3000,7 +3000,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarCurvePoint}
  */
-proto.solarmodule.SolarCurvePoint.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarCurvePoint.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarCurvePoint;
   return proto.solarmodule.SolarCurvePoint.deserializeBinaryFromReader(msg, reader);
@@ -3014,26 +3014,26 @@ proto.solarmodule.SolarCurvePoint.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarCurvePoint}
  */
-proto.solarmodule.SolarCurvePoint.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarCurvePoint.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.solarmodule.SolarPoint;
-        reader.readMessage(value, proto.solarmodule.SolarPoint.deserializeBinaryFromReader);
-        msg.setControl(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ControlTimestamp;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlTimestamp.deserializeBinaryFromReader);
-        msg.setStarttime(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.solarmodule.SolarPoint;
+      reader.readMessage(value,proto.solarmodule.SolarPoint.deserializeBinaryFromReader);
+      msg.setControl(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ControlTimestamp;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlTimestamp.deserializeBinaryFromReader);
+      msg.setStarttime(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -3044,7 +3044,7 @@ proto.solarmodule.SolarCurvePoint.deserializeBinaryFromReader = function (msg, r
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarCurvePoint.prototype.serializeBinary = function () {
+proto.solarmodule.SolarCurvePoint.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarCurvePoint.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3058,7 +3058,7 @@ proto.solarmodule.SolarCurvePoint.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarCurvePoint.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarCurvePoint.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControl();
   if (f != null) {
@@ -3083,7 +3083,7 @@ proto.solarmodule.SolarCurvePoint.serializeBinaryToWriter = function (message, w
  * optional SolarPoint control = 1;
  * @return {?proto.solarmodule.SolarPoint}
  */
-proto.solarmodule.SolarCurvePoint.prototype.getControl = function () {
+proto.solarmodule.SolarCurvePoint.prototype.getControl = function() {
   return /** @type{?proto.solarmodule.SolarPoint} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarPoint, 1));
 };
@@ -3093,7 +3093,7 @@ proto.solarmodule.SolarCurvePoint.prototype.getControl = function () {
  * @param {?proto.solarmodule.SolarPoint|undefined} value
  * @return {!proto.solarmodule.SolarCurvePoint} returns this
 */
-proto.solarmodule.SolarCurvePoint.prototype.setControl = function (value) {
+proto.solarmodule.SolarCurvePoint.prototype.setControl = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3102,7 +3102,7 @@ proto.solarmodule.SolarCurvePoint.prototype.setControl = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCurvePoint} returns this
  */
-proto.solarmodule.SolarCurvePoint.prototype.clearControl = function () {
+proto.solarmodule.SolarCurvePoint.prototype.clearControl = function() {
   return this.setControl(undefined);
 };
 
@@ -3111,7 +3111,7 @@ proto.solarmodule.SolarCurvePoint.prototype.clearControl = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCurvePoint.prototype.hasControl = function () {
+proto.solarmodule.SolarCurvePoint.prototype.hasControl = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3120,7 +3120,7 @@ proto.solarmodule.SolarCurvePoint.prototype.hasControl = function () {
  * optional commonmodule.ControlTimestamp startTime = 2;
  * @return {?proto.commonmodule.ControlTimestamp}
  */
-proto.solarmodule.SolarCurvePoint.prototype.getStarttime = function () {
+proto.solarmodule.SolarCurvePoint.prototype.getStarttime = function() {
   return /** @type{?proto.commonmodule.ControlTimestamp} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlTimestamp, 2));
 };
@@ -3130,7 +3130,7 @@ proto.solarmodule.SolarCurvePoint.prototype.getStarttime = function () {
  * @param {?proto.commonmodule.ControlTimestamp|undefined} value
  * @return {!proto.solarmodule.SolarCurvePoint} returns this
 */
-proto.solarmodule.SolarCurvePoint.prototype.setStarttime = function (value) {
+proto.solarmodule.SolarCurvePoint.prototype.setStarttime = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3139,7 +3139,7 @@ proto.solarmodule.SolarCurvePoint.prototype.setStarttime = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarCurvePoint} returns this
  */
-proto.solarmodule.SolarCurvePoint.prototype.clearStarttime = function () {
+proto.solarmodule.SolarCurvePoint.prototype.clearStarttime = function() {
   return this.setStarttime(undefined);
 };
 
@@ -3148,7 +3148,7 @@ proto.solarmodule.SolarCurvePoint.prototype.clearStarttime = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarCurvePoint.prototype.hasStarttime = function () {
+proto.solarmodule.SolarCurvePoint.prototype.hasStarttime = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3164,43 +3164,43 @@ proto.solarmodule.SolarCSG.repeatedFields_ = [1];
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarCSG.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarCSG.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarCSG.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarCSG.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarCSG} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarCSG.toObject = function(includeInstance, msg) {
+  var f, obj = {
+crvptsList: jspb.Message.toObjectList(msg.getCrvptsList(),
+    proto.solarmodule.SolarCurvePoint.toObject, includeInstance)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarCSG} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarCSG.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      crvptsList: jspb.Message.toObjectList(msg.getCrvptsList(),
-        proto.solarmodule.SolarCurvePoint.toObject, includeInstance)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3209,7 +3209,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarCSG}
  */
-proto.solarmodule.SolarCSG.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarCSG.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarCSG;
   return proto.solarmodule.SolarCSG.deserializeBinaryFromReader(msg, reader);
@@ -3223,21 +3223,21 @@ proto.solarmodule.SolarCSG.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarCSG}
  */
-proto.solarmodule.SolarCSG.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarCSG.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.solarmodule.SolarCurvePoint;
-        reader.readMessage(value, proto.solarmodule.SolarCurvePoint.deserializeBinaryFromReader);
-        msg.addCrvpts(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.solarmodule.SolarCurvePoint;
+      reader.readMessage(value,proto.solarmodule.SolarCurvePoint.deserializeBinaryFromReader);
+      msg.addCrvpts(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -3248,7 +3248,7 @@ proto.solarmodule.SolarCSG.deserializeBinaryFromReader = function (msg, reader) 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarCSG.prototype.serializeBinary = function () {
+proto.solarmodule.SolarCSG.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarCSG.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3262,7 +3262,7 @@ proto.solarmodule.SolarCSG.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarCSG.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarCSG.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getCrvptsList();
   if (f.length > 0) {
@@ -3279,7 +3279,7 @@ proto.solarmodule.SolarCSG.serializeBinaryToWriter = function (message, writer) 
  * repeated SolarCurvePoint crvPts = 1;
  * @return {!Array<!proto.solarmodule.SolarCurvePoint>}
  */
-proto.solarmodule.SolarCSG.prototype.getCrvptsList = function () {
+proto.solarmodule.SolarCSG.prototype.getCrvptsList = function() {
   return /** @type{!Array<!proto.solarmodule.SolarCurvePoint>} */ (
     jspb.Message.getRepeatedWrapperField(this, proto.solarmodule.SolarCurvePoint, 1));
 };
@@ -3289,7 +3289,7 @@ proto.solarmodule.SolarCSG.prototype.getCrvptsList = function () {
  * @param {!Array<!proto.solarmodule.SolarCurvePoint>} value
  * @return {!proto.solarmodule.SolarCSG} returns this
 */
-proto.solarmodule.SolarCSG.prototype.setCrvptsList = function (value) {
+proto.solarmodule.SolarCSG.prototype.setCrvptsList = function(value) {
   return jspb.Message.setRepeatedWrapperField(this, 1, value);
 };
 
@@ -3299,7 +3299,7 @@ proto.solarmodule.SolarCSG.prototype.setCrvptsList = function (value) {
  * @param {number=} opt_index
  * @return {!proto.solarmodule.SolarCurvePoint}
  */
-proto.solarmodule.SolarCSG.prototype.addCrvpts = function (opt_value, opt_index) {
+proto.solarmodule.SolarCSG.prototype.addCrvpts = function(opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 1, opt_value, proto.solarmodule.SolarCurvePoint, opt_index);
 };
 
@@ -3308,7 +3308,7 @@ proto.solarmodule.SolarCSG.prototype.addCrvpts = function (opt_value, opt_index)
  * Clears the list making it empty but non-null.
  * @return {!proto.solarmodule.SolarCSG} returns this
  */
-proto.solarmodule.SolarCSG.prototype.clearCrvptsList = function () {
+proto.solarmodule.SolarCSG.prototype.clearCrvptsList = function() {
   return this.setCrvptsList([]);
 };
 
@@ -3317,42 +3317,42 @@ proto.solarmodule.SolarCSG.prototype.clearCrvptsList = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarControlScheduleFSCH.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarControlScheduleFSCH.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarControlScheduleFSCH.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarControlScheduleFSCH.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarControlScheduleFSCH} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarControlScheduleFSCH.toObject = function(includeInstance, msg) {
+  var f, obj = {
+valdcsg: (f = msg.getValdcsg()) && proto.solarmodule.SolarCSG.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarControlScheduleFSCH} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarControlScheduleFSCH.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      valdcsg: (f = msg.getValdcsg()) && proto.solarmodule.SolarCSG.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3361,7 +3361,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarControlScheduleFSCH}
  */
-proto.solarmodule.SolarControlScheduleFSCH.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarControlScheduleFSCH.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarControlScheduleFSCH;
   return proto.solarmodule.SolarControlScheduleFSCH.deserializeBinaryFromReader(msg, reader);
@@ -3375,21 +3375,21 @@ proto.solarmodule.SolarControlScheduleFSCH.deserializeBinary = function (bytes) 
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarControlScheduleFSCH}
  */
-proto.solarmodule.SolarControlScheduleFSCH.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarControlScheduleFSCH.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.solarmodule.SolarCSG;
-        reader.readMessage(value, proto.solarmodule.SolarCSG.deserializeBinaryFromReader);
-        msg.setValdcsg(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.solarmodule.SolarCSG;
+      reader.readMessage(value,proto.solarmodule.SolarCSG.deserializeBinaryFromReader);
+      msg.setValdcsg(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -3400,7 +3400,7 @@ proto.solarmodule.SolarControlScheduleFSCH.deserializeBinaryFromReader = functio
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarControlScheduleFSCH.prototype.serializeBinary = function () {
+proto.solarmodule.SolarControlScheduleFSCH.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarControlScheduleFSCH.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3414,7 +3414,7 @@ proto.solarmodule.SolarControlScheduleFSCH.prototype.serializeBinary = function 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarControlScheduleFSCH.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarControlScheduleFSCH.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getValdcsg();
   if (f != null) {
@@ -3431,7 +3431,7 @@ proto.solarmodule.SolarControlScheduleFSCH.serializeBinaryToWriter = function (m
  * optional SolarCSG ValDCSG = 1;
  * @return {?proto.solarmodule.SolarCSG}
  */
-proto.solarmodule.SolarControlScheduleFSCH.prototype.getValdcsg = function () {
+proto.solarmodule.SolarControlScheduleFSCH.prototype.getValdcsg = function() {
   return /** @type{?proto.solarmodule.SolarCSG} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarCSG, 1));
 };
@@ -3441,7 +3441,7 @@ proto.solarmodule.SolarControlScheduleFSCH.prototype.getValdcsg = function () {
  * @param {?proto.solarmodule.SolarCSG|undefined} value
  * @return {!proto.solarmodule.SolarControlScheduleFSCH} returns this
 */
-proto.solarmodule.SolarControlScheduleFSCH.prototype.setValdcsg = function (value) {
+proto.solarmodule.SolarControlScheduleFSCH.prototype.setValdcsg = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3450,7 +3450,7 @@ proto.solarmodule.SolarControlScheduleFSCH.prototype.setValdcsg = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarControlScheduleFSCH} returns this
  */
-proto.solarmodule.SolarControlScheduleFSCH.prototype.clearValdcsg = function () {
+proto.solarmodule.SolarControlScheduleFSCH.prototype.clearValdcsg = function() {
   return this.setValdcsg(undefined);
 };
 
@@ -3459,7 +3459,7 @@ proto.solarmodule.SolarControlScheduleFSCH.prototype.clearValdcsg = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarControlScheduleFSCH.prototype.hasValdcsg = function () {
+proto.solarmodule.SolarControlScheduleFSCH.prototype.hasValdcsg = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3468,43 +3468,43 @@ proto.solarmodule.SolarControlScheduleFSCH.prototype.hasValdcsg = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarControlFSCC.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarControlFSCC.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarControlFSCC.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarControlFSCC.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarControlFSCC} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarControlFSCC.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlfscc: (f = msg.getControlfscc()) && commonmodule_commonmodule_pb.ControlFSCC.toObject(includeInstance, f),
+solarcontrolschedulefsch: (f = msg.getSolarcontrolschedulefsch()) && proto.solarmodule.SolarControlScheduleFSCH.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarControlFSCC} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarControlFSCC.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlfscc: (f = msg.getControlfscc()) && commonmodule_commonmodule_pb.ControlFSCC.toObject(includeInstance, f),
-      solarcontrolschedulefsch: (f = msg.getSolarcontrolschedulefsch()) && proto.solarmodule.SolarControlScheduleFSCH.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3513,7 +3513,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarControlFSCC}
  */
-proto.solarmodule.SolarControlFSCC.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarControlFSCC.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarControlFSCC;
   return proto.solarmodule.SolarControlFSCC.deserializeBinaryFromReader(msg, reader);
@@ -3527,26 +3527,26 @@ proto.solarmodule.SolarControlFSCC.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarControlFSCC}
  */
-proto.solarmodule.SolarControlFSCC.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarControlFSCC.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlFSCC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlFSCC.deserializeBinaryFromReader);
-        msg.setControlfscc(value);
-        break;
-      case 2:
-        var value = new proto.solarmodule.SolarControlScheduleFSCH;
-        reader.readMessage(value, proto.solarmodule.SolarControlScheduleFSCH.deserializeBinaryFromReader);
-        msg.setSolarcontrolschedulefsch(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlFSCC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlFSCC.deserializeBinaryFromReader);
+      msg.setControlfscc(value);
+      break;
+    case 2:
+      var value = new proto.solarmodule.SolarControlScheduleFSCH;
+      reader.readMessage(value,proto.solarmodule.SolarControlScheduleFSCH.deserializeBinaryFromReader);
+      msg.setSolarcontrolschedulefsch(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -3557,7 +3557,7 @@ proto.solarmodule.SolarControlFSCC.deserializeBinaryFromReader = function (msg, 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarControlFSCC.prototype.serializeBinary = function () {
+proto.solarmodule.SolarControlFSCC.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarControlFSCC.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3571,7 +3571,7 @@ proto.solarmodule.SolarControlFSCC.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarControlFSCC.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarControlFSCC.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlfscc();
   if (f != null) {
@@ -3596,7 +3596,7 @@ proto.solarmodule.SolarControlFSCC.serializeBinaryToWriter = function (message, 
  * optional commonmodule.ControlFSCC controlFSCC = 1;
  * @return {?proto.commonmodule.ControlFSCC}
  */
-proto.solarmodule.SolarControlFSCC.prototype.getControlfscc = function () {
+proto.solarmodule.SolarControlFSCC.prototype.getControlfscc = function() {
   return /** @type{?proto.commonmodule.ControlFSCC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlFSCC, 1));
 };
@@ -3606,7 +3606,7 @@ proto.solarmodule.SolarControlFSCC.prototype.getControlfscc = function () {
  * @param {?proto.commonmodule.ControlFSCC|undefined} value
  * @return {!proto.solarmodule.SolarControlFSCC} returns this
 */
-proto.solarmodule.SolarControlFSCC.prototype.setControlfscc = function (value) {
+proto.solarmodule.SolarControlFSCC.prototype.setControlfscc = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3615,7 +3615,7 @@ proto.solarmodule.SolarControlFSCC.prototype.setControlfscc = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarControlFSCC} returns this
  */
-proto.solarmodule.SolarControlFSCC.prototype.clearControlfscc = function () {
+proto.solarmodule.SolarControlFSCC.prototype.clearControlfscc = function() {
   return this.setControlfscc(undefined);
 };
 
@@ -3624,7 +3624,7 @@ proto.solarmodule.SolarControlFSCC.prototype.clearControlfscc = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarControlFSCC.prototype.hasControlfscc = function () {
+proto.solarmodule.SolarControlFSCC.prototype.hasControlfscc = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3633,7 +3633,7 @@ proto.solarmodule.SolarControlFSCC.prototype.hasControlfscc = function () {
  * optional SolarControlScheduleFSCH SolarControlScheduleFSCH = 2;
  * @return {?proto.solarmodule.SolarControlScheduleFSCH}
  */
-proto.solarmodule.SolarControlFSCC.prototype.getSolarcontrolschedulefsch = function () {
+proto.solarmodule.SolarControlFSCC.prototype.getSolarcontrolschedulefsch = function() {
   return /** @type{?proto.solarmodule.SolarControlScheduleFSCH} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarControlScheduleFSCH, 2));
 };
@@ -3643,7 +3643,7 @@ proto.solarmodule.SolarControlFSCC.prototype.getSolarcontrolschedulefsch = funct
  * @param {?proto.solarmodule.SolarControlScheduleFSCH|undefined} value
  * @return {!proto.solarmodule.SolarControlFSCC} returns this
 */
-proto.solarmodule.SolarControlFSCC.prototype.setSolarcontrolschedulefsch = function (value) {
+proto.solarmodule.SolarControlFSCC.prototype.setSolarcontrolschedulefsch = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3652,7 +3652,7 @@ proto.solarmodule.SolarControlFSCC.prototype.setSolarcontrolschedulefsch = funct
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarControlFSCC} returns this
  */
-proto.solarmodule.SolarControlFSCC.prototype.clearSolarcontrolschedulefsch = function () {
+proto.solarmodule.SolarControlFSCC.prototype.clearSolarcontrolschedulefsch = function() {
   return this.setSolarcontrolschedulefsch(undefined);
 };
 
@@ -3661,7 +3661,7 @@ proto.solarmodule.SolarControlFSCC.prototype.clearSolarcontrolschedulefsch = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarControlFSCC.prototype.hasSolarcontrolschedulefsch = function () {
+proto.solarmodule.SolarControlFSCC.prototype.hasSolarcontrolschedulefsch = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3670,44 +3670,44 @@ proto.solarmodule.SolarControlFSCC.prototype.hasSolarcontrolschedulefsch = funct
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarControl.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarControl.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarControl.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarControl.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarControl} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarControl.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
+check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
+solarcontrolfscc: (f = msg.getSolarcontrolfscc()) && proto.solarmodule.SolarControlFSCC.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarControl} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarControl.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
-      check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
-      solarcontrolfscc: (f = msg.getSolarcontrolfscc()) && proto.solarmodule.SolarControlFSCC.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3716,7 +3716,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarControl}
  */
-proto.solarmodule.SolarControl.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarControl.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarControl;
   return proto.solarmodule.SolarControl.deserializeBinaryFromReader(msg, reader);
@@ -3730,31 +3730,31 @@ proto.solarmodule.SolarControl.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarControl}
  */
-proto.solarmodule.SolarControl.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarControl.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
-        msg.setControlvalue(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.CheckConditions;
-        reader.readMessage(value, commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
-        msg.setCheck(value);
-        break;
-      case 3:
-        var value = new proto.solarmodule.SolarControlFSCC;
-        reader.readMessage(value, proto.solarmodule.SolarControlFSCC.deserializeBinaryFromReader);
-        msg.setSolarcontrolfscc(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
+      msg.setControlvalue(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.CheckConditions;
+      reader.readMessage(value,commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
+      msg.setCheck(value);
+      break;
+    case 3:
+      var value = new proto.solarmodule.SolarControlFSCC;
+      reader.readMessage(value,proto.solarmodule.SolarControlFSCC.deserializeBinaryFromReader);
+      msg.setSolarcontrolfscc(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -3765,7 +3765,7 @@ proto.solarmodule.SolarControl.deserializeBinaryFromReader = function (msg, read
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarControl.prototype.serializeBinary = function () {
+proto.solarmodule.SolarControl.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3779,7 +3779,7 @@ proto.solarmodule.SolarControl.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarControl.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarControl.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlvalue();
   if (f != null) {
@@ -3812,7 +3812,7 @@ proto.solarmodule.SolarControl.serializeBinaryToWriter = function (message, writ
  * optional commonmodule.ControlValue controlValue = 1;
  * @return {?proto.commonmodule.ControlValue}
  */
-proto.solarmodule.SolarControl.prototype.getControlvalue = function () {
+proto.solarmodule.SolarControl.prototype.getControlvalue = function() {
   return /** @type{?proto.commonmodule.ControlValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlValue, 1));
 };
@@ -3822,7 +3822,7 @@ proto.solarmodule.SolarControl.prototype.getControlvalue = function () {
  * @param {?proto.commonmodule.ControlValue|undefined} value
  * @return {!proto.solarmodule.SolarControl} returns this
 */
-proto.solarmodule.SolarControl.prototype.setControlvalue = function (value) {
+proto.solarmodule.SolarControl.prototype.setControlvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3831,7 +3831,7 @@ proto.solarmodule.SolarControl.prototype.setControlvalue = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarControl} returns this
  */
-proto.solarmodule.SolarControl.prototype.clearControlvalue = function () {
+proto.solarmodule.SolarControl.prototype.clearControlvalue = function() {
   return this.setControlvalue(undefined);
 };
 
@@ -3840,7 +3840,7 @@ proto.solarmodule.SolarControl.prototype.clearControlvalue = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarControl.prototype.hasControlvalue = function () {
+proto.solarmodule.SolarControl.prototype.hasControlvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3849,7 +3849,7 @@ proto.solarmodule.SolarControl.prototype.hasControlvalue = function () {
  * optional commonmodule.CheckConditions check = 2;
  * @return {?proto.commonmodule.CheckConditions}
  */
-proto.solarmodule.SolarControl.prototype.getCheck = function () {
+proto.solarmodule.SolarControl.prototype.getCheck = function() {
   return /** @type{?proto.commonmodule.CheckConditions} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CheckConditions, 2));
 };
@@ -3859,7 +3859,7 @@ proto.solarmodule.SolarControl.prototype.getCheck = function () {
  * @param {?proto.commonmodule.CheckConditions|undefined} value
  * @return {!proto.solarmodule.SolarControl} returns this
 */
-proto.solarmodule.SolarControl.prototype.setCheck = function (value) {
+proto.solarmodule.SolarControl.prototype.setCheck = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3868,7 +3868,7 @@ proto.solarmodule.SolarControl.prototype.setCheck = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarControl} returns this
  */
-proto.solarmodule.SolarControl.prototype.clearCheck = function () {
+proto.solarmodule.SolarControl.prototype.clearCheck = function() {
   return this.setCheck(undefined);
 };
 
@@ -3877,7 +3877,7 @@ proto.solarmodule.SolarControl.prototype.clearCheck = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarControl.prototype.hasCheck = function () {
+proto.solarmodule.SolarControl.prototype.hasCheck = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3886,7 +3886,7 @@ proto.solarmodule.SolarControl.prototype.hasCheck = function () {
  * optional SolarControlFSCC solarControlFSCC = 3;
  * @return {?proto.solarmodule.SolarControlFSCC}
  */
-proto.solarmodule.SolarControl.prototype.getSolarcontrolfscc = function () {
+proto.solarmodule.SolarControl.prototype.getSolarcontrolfscc = function() {
   return /** @type{?proto.solarmodule.SolarControlFSCC} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarControlFSCC, 3));
 };
@@ -3896,7 +3896,7 @@ proto.solarmodule.SolarControl.prototype.getSolarcontrolfscc = function () {
  * @param {?proto.solarmodule.SolarControlFSCC|undefined} value
  * @return {!proto.solarmodule.SolarControl} returns this
 */
-proto.solarmodule.SolarControl.prototype.setSolarcontrolfscc = function (value) {
+proto.solarmodule.SolarControl.prototype.setSolarcontrolfscc = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -3905,7 +3905,7 @@ proto.solarmodule.SolarControl.prototype.setSolarcontrolfscc = function (value) 
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarControl} returns this
  */
-proto.solarmodule.SolarControl.prototype.clearSolarcontrolfscc = function () {
+proto.solarmodule.SolarControl.prototype.clearSolarcontrolfscc = function() {
   return this.setSolarcontrolfscc(undefined);
 };
 
@@ -3914,7 +3914,7 @@ proto.solarmodule.SolarControl.prototype.clearSolarcontrolfscc = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarControl.prototype.hasSolarcontrolfscc = function () {
+proto.solarmodule.SolarControl.prototype.hasSolarcontrolfscc = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -3923,44 +3923,44 @@ proto.solarmodule.SolarControl.prototype.hasSolarcontrolfscc = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarControlProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarControlProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarControlProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarControlProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarControlProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarControlProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+solarcontrol: (f = msg.getSolarcontrol()) && proto.solarmodule.SolarControl.toObject(includeInstance, f),
+solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarControlProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarControlProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-      solarcontrol: (f = msg.getSolarcontrol()) && proto.solarmodule.SolarControl.toObject(includeInstance, f),
-      solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3969,7 +3969,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarControlProfile}
  */
-proto.solarmodule.SolarControlProfile.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarControlProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarControlProfile;
   return proto.solarmodule.SolarControlProfile.deserializeBinaryFromReader(msg, reader);
@@ -3983,31 +3983,31 @@ proto.solarmodule.SolarControlProfile.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarControlProfile}
  */
-proto.solarmodule.SolarControlProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarControlProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-        msg.setControlmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.solarmodule.SolarControl;
-        reader.readMessage(value, proto.solarmodule.SolarControl.deserializeBinaryFromReader);
-        msg.setSolarcontrol(value);
-        break;
-      case 3:
-        var value = new proto.solarmodule.SolarInverter;
-        reader.readMessage(value, proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
-        msg.setSolarinverter(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+      msg.setControlmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.solarmodule.SolarControl;
+      reader.readMessage(value,proto.solarmodule.SolarControl.deserializeBinaryFromReader);
+      msg.setSolarcontrol(value);
+      break;
+    case 3:
+      var value = new proto.solarmodule.SolarInverter;
+      reader.readMessage(value,proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
+      msg.setSolarinverter(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -4018,7 +4018,7 @@ proto.solarmodule.SolarControlProfile.deserializeBinaryFromReader = function (ms
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarControlProfile.prototype.serializeBinary = function () {
+proto.solarmodule.SolarControlProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarControlProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4032,7 +4032,7 @@ proto.solarmodule.SolarControlProfile.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarControlProfile.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarControlProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -4065,7 +4065,7 @@ proto.solarmodule.SolarControlProfile.serializeBinaryToWriter = function (messag
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.solarmodule.SolarControlProfile.prototype.getControlmessageinfo = function () {
+proto.solarmodule.SolarControlProfile.prototype.getControlmessageinfo = function() {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -4075,7 +4075,7 @@ proto.solarmodule.SolarControlProfile.prototype.getControlmessageinfo = function
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.solarmodule.SolarControlProfile} returns this
 */
-proto.solarmodule.SolarControlProfile.prototype.setControlmessageinfo = function (value) {
+proto.solarmodule.SolarControlProfile.prototype.setControlmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4084,7 +4084,7 @@ proto.solarmodule.SolarControlProfile.prototype.setControlmessageinfo = function
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarControlProfile} returns this
  */
-proto.solarmodule.SolarControlProfile.prototype.clearControlmessageinfo = function () {
+proto.solarmodule.SolarControlProfile.prototype.clearControlmessageinfo = function() {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -4093,7 +4093,7 @@ proto.solarmodule.SolarControlProfile.prototype.clearControlmessageinfo = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarControlProfile.prototype.hasControlmessageinfo = function () {
+proto.solarmodule.SolarControlProfile.prototype.hasControlmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -4102,7 +4102,7 @@ proto.solarmodule.SolarControlProfile.prototype.hasControlmessageinfo = function
  * optional SolarControl solarControl = 2;
  * @return {?proto.solarmodule.SolarControl}
  */
-proto.solarmodule.SolarControlProfile.prototype.getSolarcontrol = function () {
+proto.solarmodule.SolarControlProfile.prototype.getSolarcontrol = function() {
   return /** @type{?proto.solarmodule.SolarControl} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarControl, 2));
 };
@@ -4112,7 +4112,7 @@ proto.solarmodule.SolarControlProfile.prototype.getSolarcontrol = function () {
  * @param {?proto.solarmodule.SolarControl|undefined} value
  * @return {!proto.solarmodule.SolarControlProfile} returns this
 */
-proto.solarmodule.SolarControlProfile.prototype.setSolarcontrol = function (value) {
+proto.solarmodule.SolarControlProfile.prototype.setSolarcontrol = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -4121,7 +4121,7 @@ proto.solarmodule.SolarControlProfile.prototype.setSolarcontrol = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarControlProfile} returns this
  */
-proto.solarmodule.SolarControlProfile.prototype.clearSolarcontrol = function () {
+proto.solarmodule.SolarControlProfile.prototype.clearSolarcontrol = function() {
   return this.setSolarcontrol(undefined);
 };
 
@@ -4130,7 +4130,7 @@ proto.solarmodule.SolarControlProfile.prototype.clearSolarcontrol = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarControlProfile.prototype.hasSolarcontrol = function () {
+proto.solarmodule.SolarControlProfile.prototype.hasSolarcontrol = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -4139,7 +4139,7 @@ proto.solarmodule.SolarControlProfile.prototype.hasSolarcontrol = function () {
  * optional SolarInverter solarInverter = 3;
  * @return {?proto.solarmodule.SolarInverter}
  */
-proto.solarmodule.SolarControlProfile.prototype.getSolarinverter = function () {
+proto.solarmodule.SolarControlProfile.prototype.getSolarinverter = function() {
   return /** @type{?proto.solarmodule.SolarInverter} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarInverter, 3));
 };
@@ -4149,7 +4149,7 @@ proto.solarmodule.SolarControlProfile.prototype.getSolarinverter = function () {
  * @param {?proto.solarmodule.SolarInverter|undefined} value
  * @return {!proto.solarmodule.SolarControlProfile} returns this
 */
-proto.solarmodule.SolarControlProfile.prototype.setSolarinverter = function (value) {
+proto.solarmodule.SolarControlProfile.prototype.setSolarinverter = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -4158,7 +4158,7 @@ proto.solarmodule.SolarControlProfile.prototype.setSolarinverter = function (val
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarControlProfile} returns this
  */
-proto.solarmodule.SolarControlProfile.prototype.clearSolarinverter = function () {
+proto.solarmodule.SolarControlProfile.prototype.clearSolarinverter = function() {
   return this.setSolarinverter(undefined);
 };
 
@@ -4167,7 +4167,7 @@ proto.solarmodule.SolarControlProfile.prototype.clearSolarinverter = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarControlProfile.prototype.hasSolarinverter = function () {
+proto.solarmodule.SolarControlProfile.prototype.hasSolarinverter = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -4176,43 +4176,43 @@ proto.solarmodule.SolarControlProfile.prototype.hasSolarinverter = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarDiscreteControlPV.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarDiscreteControlPV.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarDiscreteControlPV.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarDiscreteControlPV.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarDiscreteControlPV} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarDiscreteControlPV.toObject = function(includeInstance, msg) {
+  var f, obj = {
+logicalnodeforcontrol: (f = msg.getLogicalnodeforcontrol()) && commonmodule_commonmodule_pb.LogicalNodeForControl.toObject(includeInstance, f),
+control: (f = msg.getControl()) && proto.solarmodule.SolarPoint.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarDiscreteControlPV} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarDiscreteControlPV.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      logicalnodeforcontrol: (f = msg.getLogicalnodeforcontrol()) && commonmodule_commonmodule_pb.LogicalNodeForControl.toObject(includeInstance, f),
-      control: (f = msg.getControl()) && proto.solarmodule.SolarPoint.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -4221,7 +4221,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarDiscreteControlPV}
  */
-proto.solarmodule.SolarDiscreteControlPV.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarDiscreteControlPV.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarDiscreteControlPV;
   return proto.solarmodule.SolarDiscreteControlPV.deserializeBinaryFromReader(msg, reader);
@@ -4235,26 +4235,26 @@ proto.solarmodule.SolarDiscreteControlPV.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarDiscreteControlPV}
  */
-proto.solarmodule.SolarDiscreteControlPV.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarDiscreteControlPV.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.LogicalNodeForControl;
-        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNodeForControl.deserializeBinaryFromReader);
-        msg.setLogicalnodeforcontrol(value);
-        break;
-      case 2:
-        var value = new proto.solarmodule.SolarPoint;
-        reader.readMessage(value, proto.solarmodule.SolarPoint.deserializeBinaryFromReader);
-        msg.setControl(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.LogicalNodeForControl;
+      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNodeForControl.deserializeBinaryFromReader);
+      msg.setLogicalnodeforcontrol(value);
+      break;
+    case 2:
+      var value = new proto.solarmodule.SolarPoint;
+      reader.readMessage(value,proto.solarmodule.SolarPoint.deserializeBinaryFromReader);
+      msg.setControl(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -4265,7 +4265,7 @@ proto.solarmodule.SolarDiscreteControlPV.deserializeBinaryFromReader = function 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarDiscreteControlPV.prototype.serializeBinary = function () {
+proto.solarmodule.SolarDiscreteControlPV.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarDiscreteControlPV.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4279,7 +4279,7 @@ proto.solarmodule.SolarDiscreteControlPV.prototype.serializeBinary = function ()
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarDiscreteControlPV.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarDiscreteControlPV.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getLogicalnodeforcontrol();
   if (f != null) {
@@ -4304,7 +4304,7 @@ proto.solarmodule.SolarDiscreteControlPV.serializeBinaryToWriter = function (mes
  * optional commonmodule.LogicalNodeForControl logicalNodeForControl = 1;
  * @return {?proto.commonmodule.LogicalNodeForControl}
  */
-proto.solarmodule.SolarDiscreteControlPV.prototype.getLogicalnodeforcontrol = function () {
+proto.solarmodule.SolarDiscreteControlPV.prototype.getLogicalnodeforcontrol = function() {
   return /** @type{?proto.commonmodule.LogicalNodeForControl} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNodeForControl, 1));
 };
@@ -4314,7 +4314,7 @@ proto.solarmodule.SolarDiscreteControlPV.prototype.getLogicalnodeforcontrol = fu
  * @param {?proto.commonmodule.LogicalNodeForControl|undefined} value
  * @return {!proto.solarmodule.SolarDiscreteControlPV} returns this
 */
-proto.solarmodule.SolarDiscreteControlPV.prototype.setLogicalnodeforcontrol = function (value) {
+proto.solarmodule.SolarDiscreteControlPV.prototype.setLogicalnodeforcontrol = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4323,7 +4323,7 @@ proto.solarmodule.SolarDiscreteControlPV.prototype.setLogicalnodeforcontrol = fu
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarDiscreteControlPV} returns this
  */
-proto.solarmodule.SolarDiscreteControlPV.prototype.clearLogicalnodeforcontrol = function () {
+proto.solarmodule.SolarDiscreteControlPV.prototype.clearLogicalnodeforcontrol = function() {
   return this.setLogicalnodeforcontrol(undefined);
 };
 
@@ -4332,7 +4332,7 @@ proto.solarmodule.SolarDiscreteControlPV.prototype.clearLogicalnodeforcontrol = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarDiscreteControlPV.prototype.hasLogicalnodeforcontrol = function () {
+proto.solarmodule.SolarDiscreteControlPV.prototype.hasLogicalnodeforcontrol = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -4341,7 +4341,7 @@ proto.solarmodule.SolarDiscreteControlPV.prototype.hasLogicalnodeforcontrol = fu
  * optional SolarPoint control = 2;
  * @return {?proto.solarmodule.SolarPoint}
  */
-proto.solarmodule.SolarDiscreteControlPV.prototype.getControl = function () {
+proto.solarmodule.SolarDiscreteControlPV.prototype.getControl = function() {
   return /** @type{?proto.solarmodule.SolarPoint} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarPoint, 2));
 };
@@ -4351,7 +4351,7 @@ proto.solarmodule.SolarDiscreteControlPV.prototype.getControl = function () {
  * @param {?proto.solarmodule.SolarPoint|undefined} value
  * @return {!proto.solarmodule.SolarDiscreteControlPV} returns this
 */
-proto.solarmodule.SolarDiscreteControlPV.prototype.setControl = function (value) {
+proto.solarmodule.SolarDiscreteControlPV.prototype.setControl = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -4360,7 +4360,7 @@ proto.solarmodule.SolarDiscreteControlPV.prototype.setControl = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarDiscreteControlPV} returns this
  */
-proto.solarmodule.SolarDiscreteControlPV.prototype.clearControl = function () {
+proto.solarmodule.SolarDiscreteControlPV.prototype.clearControl = function() {
   return this.setControl(undefined);
 };
 
@@ -4369,7 +4369,7 @@ proto.solarmodule.SolarDiscreteControlPV.prototype.clearControl = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarDiscreteControlPV.prototype.hasControl = function () {
+proto.solarmodule.SolarDiscreteControlPV.prototype.hasControl = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -4378,44 +4378,44 @@ proto.solarmodule.SolarDiscreteControlPV.prototype.hasControl = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarDiscreteControl.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarDiscreteControl.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarDiscreteControl.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarDiscreteControl.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarDiscreteControl} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarDiscreteControl.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
+check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
+solardiscretecontrolpv: (f = msg.getSolardiscretecontrolpv()) && proto.solarmodule.SolarDiscreteControlPV.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarDiscreteControl} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarDiscreteControl.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
-      check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
-      solardiscretecontrolpv: (f = msg.getSolardiscretecontrolpv()) && proto.solarmodule.SolarDiscreteControlPV.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -4424,7 +4424,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarDiscreteControl}
  */
-proto.solarmodule.SolarDiscreteControl.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarDiscreteControl.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarDiscreteControl;
   return proto.solarmodule.SolarDiscreteControl.deserializeBinaryFromReader(msg, reader);
@@ -4438,31 +4438,31 @@ proto.solarmodule.SolarDiscreteControl.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarDiscreteControl}
  */
-proto.solarmodule.SolarDiscreteControl.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarDiscreteControl.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
-        msg.setControlvalue(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.CheckConditions;
-        reader.readMessage(value, commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
-        msg.setCheck(value);
-        break;
-      case 3:
-        var value = new proto.solarmodule.SolarDiscreteControlPV;
-        reader.readMessage(value, proto.solarmodule.SolarDiscreteControlPV.deserializeBinaryFromReader);
-        msg.setSolardiscretecontrolpv(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
+      msg.setControlvalue(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.CheckConditions;
+      reader.readMessage(value,commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
+      msg.setCheck(value);
+      break;
+    case 3:
+      var value = new proto.solarmodule.SolarDiscreteControlPV;
+      reader.readMessage(value,proto.solarmodule.SolarDiscreteControlPV.deserializeBinaryFromReader);
+      msg.setSolardiscretecontrolpv(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -4473,7 +4473,7 @@ proto.solarmodule.SolarDiscreteControl.deserializeBinaryFromReader = function (m
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarDiscreteControl.prototype.serializeBinary = function () {
+proto.solarmodule.SolarDiscreteControl.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarDiscreteControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4487,7 +4487,7 @@ proto.solarmodule.SolarDiscreteControl.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarDiscreteControl.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarDiscreteControl.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlvalue();
   if (f != null) {
@@ -4520,7 +4520,7 @@ proto.solarmodule.SolarDiscreteControl.serializeBinaryToWriter = function (messa
  * optional commonmodule.ControlValue controlValue = 1;
  * @return {?proto.commonmodule.ControlValue}
  */
-proto.solarmodule.SolarDiscreteControl.prototype.getControlvalue = function () {
+proto.solarmodule.SolarDiscreteControl.prototype.getControlvalue = function() {
   return /** @type{?proto.commonmodule.ControlValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlValue, 1));
 };
@@ -4530,7 +4530,7 @@ proto.solarmodule.SolarDiscreteControl.prototype.getControlvalue = function () {
  * @param {?proto.commonmodule.ControlValue|undefined} value
  * @return {!proto.solarmodule.SolarDiscreteControl} returns this
 */
-proto.solarmodule.SolarDiscreteControl.prototype.setControlvalue = function (value) {
+proto.solarmodule.SolarDiscreteControl.prototype.setControlvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4539,7 +4539,7 @@ proto.solarmodule.SolarDiscreteControl.prototype.setControlvalue = function (val
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarDiscreteControl} returns this
  */
-proto.solarmodule.SolarDiscreteControl.prototype.clearControlvalue = function () {
+proto.solarmodule.SolarDiscreteControl.prototype.clearControlvalue = function() {
   return this.setControlvalue(undefined);
 };
 
@@ -4548,7 +4548,7 @@ proto.solarmodule.SolarDiscreteControl.prototype.clearControlvalue = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarDiscreteControl.prototype.hasControlvalue = function () {
+proto.solarmodule.SolarDiscreteControl.prototype.hasControlvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -4557,7 +4557,7 @@ proto.solarmodule.SolarDiscreteControl.prototype.hasControlvalue = function () {
  * optional commonmodule.CheckConditions check = 2;
  * @return {?proto.commonmodule.CheckConditions}
  */
-proto.solarmodule.SolarDiscreteControl.prototype.getCheck = function () {
+proto.solarmodule.SolarDiscreteControl.prototype.getCheck = function() {
   return /** @type{?proto.commonmodule.CheckConditions} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CheckConditions, 2));
 };
@@ -4567,7 +4567,7 @@ proto.solarmodule.SolarDiscreteControl.prototype.getCheck = function () {
  * @param {?proto.commonmodule.CheckConditions|undefined} value
  * @return {!proto.solarmodule.SolarDiscreteControl} returns this
 */
-proto.solarmodule.SolarDiscreteControl.prototype.setCheck = function (value) {
+proto.solarmodule.SolarDiscreteControl.prototype.setCheck = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -4576,7 +4576,7 @@ proto.solarmodule.SolarDiscreteControl.prototype.setCheck = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarDiscreteControl} returns this
  */
-proto.solarmodule.SolarDiscreteControl.prototype.clearCheck = function () {
+proto.solarmodule.SolarDiscreteControl.prototype.clearCheck = function() {
   return this.setCheck(undefined);
 };
 
@@ -4585,7 +4585,7 @@ proto.solarmodule.SolarDiscreteControl.prototype.clearCheck = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarDiscreteControl.prototype.hasCheck = function () {
+proto.solarmodule.SolarDiscreteControl.prototype.hasCheck = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -4594,7 +4594,7 @@ proto.solarmodule.SolarDiscreteControl.prototype.hasCheck = function () {
  * optional SolarDiscreteControlPV solarDiscreteControlPV = 3;
  * @return {?proto.solarmodule.SolarDiscreteControlPV}
  */
-proto.solarmodule.SolarDiscreteControl.prototype.getSolardiscretecontrolpv = function () {
+proto.solarmodule.SolarDiscreteControl.prototype.getSolardiscretecontrolpv = function() {
   return /** @type{?proto.solarmodule.SolarDiscreteControlPV} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarDiscreteControlPV, 3));
 };
@@ -4604,7 +4604,7 @@ proto.solarmodule.SolarDiscreteControl.prototype.getSolardiscretecontrolpv = fun
  * @param {?proto.solarmodule.SolarDiscreteControlPV|undefined} value
  * @return {!proto.solarmodule.SolarDiscreteControl} returns this
 */
-proto.solarmodule.SolarDiscreteControl.prototype.setSolardiscretecontrolpv = function (value) {
+proto.solarmodule.SolarDiscreteControl.prototype.setSolardiscretecontrolpv = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -4613,7 +4613,7 @@ proto.solarmodule.SolarDiscreteControl.prototype.setSolardiscretecontrolpv = fun
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarDiscreteControl} returns this
  */
-proto.solarmodule.SolarDiscreteControl.prototype.clearSolardiscretecontrolpv = function () {
+proto.solarmodule.SolarDiscreteControl.prototype.clearSolardiscretecontrolpv = function() {
   return this.setSolardiscretecontrolpv(undefined);
 };
 
@@ -4622,7 +4622,7 @@ proto.solarmodule.SolarDiscreteControl.prototype.clearSolardiscretecontrolpv = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarDiscreteControl.prototype.hasSolardiscretecontrolpv = function () {
+proto.solarmodule.SolarDiscreteControl.prototype.hasSolardiscretecontrolpv = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -4631,44 +4631,44 @@ proto.solarmodule.SolarDiscreteControl.prototype.hasSolardiscretecontrolpv = fun
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarDiscreteControlProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarDiscreteControlProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarDiscreteControlProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarDiscreteControlProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarDiscreteControlProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarDiscreteControlProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+solardiscretecontrol: (f = msg.getSolardiscretecontrol()) && proto.solarmodule.SolarDiscreteControl.toObject(includeInstance, f),
+solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarDiscreteControlProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarDiscreteControlProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-      solardiscretecontrol: (f = msg.getSolardiscretecontrol()) && proto.solarmodule.SolarDiscreteControl.toObject(includeInstance, f),
-      solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -4677,7 +4677,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarDiscreteControlProfile}
  */
-proto.solarmodule.SolarDiscreteControlProfile.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarDiscreteControlProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarDiscreteControlProfile;
   return proto.solarmodule.SolarDiscreteControlProfile.deserializeBinaryFromReader(msg, reader);
@@ -4691,31 +4691,31 @@ proto.solarmodule.SolarDiscreteControlProfile.deserializeBinary = function (byte
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarDiscreteControlProfile}
  */
-proto.solarmodule.SolarDiscreteControlProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarDiscreteControlProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-        msg.setControlmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.solarmodule.SolarDiscreteControl;
-        reader.readMessage(value, proto.solarmodule.SolarDiscreteControl.deserializeBinaryFromReader);
-        msg.setSolardiscretecontrol(value);
-        break;
-      case 3:
-        var value = new proto.solarmodule.SolarInverter;
-        reader.readMessage(value, proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
-        msg.setSolarinverter(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+      msg.setControlmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.solarmodule.SolarDiscreteControl;
+      reader.readMessage(value,proto.solarmodule.SolarDiscreteControl.deserializeBinaryFromReader);
+      msg.setSolardiscretecontrol(value);
+      break;
+    case 3:
+      var value = new proto.solarmodule.SolarInverter;
+      reader.readMessage(value,proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
+      msg.setSolarinverter(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -4726,7 +4726,7 @@ proto.solarmodule.SolarDiscreteControlProfile.deserializeBinaryFromReader = func
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarDiscreteControlProfile.prototype.serializeBinary = function () {
+proto.solarmodule.SolarDiscreteControlProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarDiscreteControlProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4740,7 +4740,7 @@ proto.solarmodule.SolarDiscreteControlProfile.prototype.serializeBinary = functi
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarDiscreteControlProfile.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarDiscreteControlProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -4773,7 +4773,7 @@ proto.solarmodule.SolarDiscreteControlProfile.serializeBinaryToWriter = function
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.solarmodule.SolarDiscreteControlProfile.prototype.getControlmessageinfo = function () {
+proto.solarmodule.SolarDiscreteControlProfile.prototype.getControlmessageinfo = function() {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -4783,7 +4783,7 @@ proto.solarmodule.SolarDiscreteControlProfile.prototype.getControlmessageinfo = 
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.solarmodule.SolarDiscreteControlProfile} returns this
 */
-proto.solarmodule.SolarDiscreteControlProfile.prototype.setControlmessageinfo = function (value) {
+proto.solarmodule.SolarDiscreteControlProfile.prototype.setControlmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4792,7 +4792,7 @@ proto.solarmodule.SolarDiscreteControlProfile.prototype.setControlmessageinfo = 
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarDiscreteControlProfile} returns this
  */
-proto.solarmodule.SolarDiscreteControlProfile.prototype.clearControlmessageinfo = function () {
+proto.solarmodule.SolarDiscreteControlProfile.prototype.clearControlmessageinfo = function() {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -4801,7 +4801,7 @@ proto.solarmodule.SolarDiscreteControlProfile.prototype.clearControlmessageinfo 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarDiscreteControlProfile.prototype.hasControlmessageinfo = function () {
+proto.solarmodule.SolarDiscreteControlProfile.prototype.hasControlmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -4810,7 +4810,7 @@ proto.solarmodule.SolarDiscreteControlProfile.prototype.hasControlmessageinfo = 
  * optional SolarDiscreteControl solarDiscreteControl = 2;
  * @return {?proto.solarmodule.SolarDiscreteControl}
  */
-proto.solarmodule.SolarDiscreteControlProfile.prototype.getSolardiscretecontrol = function () {
+proto.solarmodule.SolarDiscreteControlProfile.prototype.getSolardiscretecontrol = function() {
   return /** @type{?proto.solarmodule.SolarDiscreteControl} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarDiscreteControl, 2));
 };
@@ -4820,7 +4820,7 @@ proto.solarmodule.SolarDiscreteControlProfile.prototype.getSolardiscretecontrol 
  * @param {?proto.solarmodule.SolarDiscreteControl|undefined} value
  * @return {!proto.solarmodule.SolarDiscreteControlProfile} returns this
 */
-proto.solarmodule.SolarDiscreteControlProfile.prototype.setSolardiscretecontrol = function (value) {
+proto.solarmodule.SolarDiscreteControlProfile.prototype.setSolardiscretecontrol = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -4829,7 +4829,7 @@ proto.solarmodule.SolarDiscreteControlProfile.prototype.setSolardiscretecontrol 
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarDiscreteControlProfile} returns this
  */
-proto.solarmodule.SolarDiscreteControlProfile.prototype.clearSolardiscretecontrol = function () {
+proto.solarmodule.SolarDiscreteControlProfile.prototype.clearSolardiscretecontrol = function() {
   return this.setSolardiscretecontrol(undefined);
 };
 
@@ -4838,7 +4838,7 @@ proto.solarmodule.SolarDiscreteControlProfile.prototype.clearSolardiscretecontro
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarDiscreteControlProfile.prototype.hasSolardiscretecontrol = function () {
+proto.solarmodule.SolarDiscreteControlProfile.prototype.hasSolardiscretecontrol = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -4847,7 +4847,7 @@ proto.solarmodule.SolarDiscreteControlProfile.prototype.hasSolardiscretecontrol 
  * optional SolarInverter solarInverter = 3;
  * @return {?proto.solarmodule.SolarInverter}
  */
-proto.solarmodule.SolarDiscreteControlProfile.prototype.getSolarinverter = function () {
+proto.solarmodule.SolarDiscreteControlProfile.prototype.getSolarinverter = function() {
   return /** @type{?proto.solarmodule.SolarInverter} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarInverter, 3));
 };
@@ -4857,7 +4857,7 @@ proto.solarmodule.SolarDiscreteControlProfile.prototype.getSolarinverter = funct
  * @param {?proto.solarmodule.SolarInverter|undefined} value
  * @return {!proto.solarmodule.SolarDiscreteControlProfile} returns this
 */
-proto.solarmodule.SolarDiscreteControlProfile.prototype.setSolarinverter = function (value) {
+proto.solarmodule.SolarDiscreteControlProfile.prototype.setSolarinverter = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -4866,7 +4866,7 @@ proto.solarmodule.SolarDiscreteControlProfile.prototype.setSolarinverter = funct
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarDiscreteControlProfile} returns this
  */
-proto.solarmodule.SolarDiscreteControlProfile.prototype.clearSolarinverter = function () {
+proto.solarmodule.SolarDiscreteControlProfile.prototype.clearSolarinverter = function() {
   return this.setSolarinverter(undefined);
 };
 
@@ -4875,7 +4875,7 @@ proto.solarmodule.SolarDiscreteControlProfile.prototype.clearSolarinverter = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarDiscreteControlProfile.prototype.hasSolarinverter = function () {
+proto.solarmodule.SolarDiscreteControlProfile.prototype.hasSolarinverter = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -4884,62 +4884,62 @@ proto.solarmodule.SolarDiscreteControlProfile.prototype.hasSolarinverter = funct
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarPointStatus.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarPointStatus.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarPointStatus.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarPointStatus.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarPointStatus} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarPointStatus.toObject = function(includeInstance, msg) {
+  var f, obj = {
+frequencysetpointenabled: (f = msg.getFrequencysetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+mode: (f = msg.getMode()) && commonmodule_commonmodule_pb.ENG_GridConnectModeKind.toObject(includeInstance, f),
+pcthzdroop: (f = msg.getPcthzdroop()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
+pctvdroop: (f = msg.getPctvdroop()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
+ramprates: (f = msg.getRamprates()) && commonmodule_commonmodule_pb.RampRate.toObject(includeInstance, f),
+reactivepwrsetpointenabled: (f = msg.getReactivepwrsetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+realpwrsetpointenabled: (f = msg.getRealpwrsetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+state: (f = msg.getState()) && commonmodule_commonmodule_pb.Optional_StateKind.toObject(includeInstance, f),
+voltagesetpointenabled: (f = msg.getVoltagesetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+blackstartenabled: (f = msg.getBlackstartenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+enterserviceoperation: (f = msg.getEnterserviceoperation()) && commonmodule_commonmodule_pb.EnterServiceAPC.toObject(includeInstance, f),
+hzwoperation: (f = msg.getHzwoperation()) && commonmodule_commonmodule_pb.HzWPoint.toObject(includeInstance, f),
+limitwoperation: (f = msg.getLimitwoperation()) && commonmodule_commonmodule_pb.LimitWAPC.toObject(includeInstance, f),
+pfoperation: (f = msg.getPfoperation()) && commonmodule_commonmodule_pb.PFSPC.toObject(includeInstance, f),
+syncbacktogrid: (f = msg.getSyncbacktogrid()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+tmhztripoperation: (f = msg.getTmhztripoperation()) && commonmodule_commonmodule_pb.TmHzCSG.toObject(includeInstance, f),
+tmvolttripoperation: (f = msg.getTmvolttripoperation()) && commonmodule_commonmodule_pb.TmVoltCSG.toObject(includeInstance, f),
+varoperation: (f = msg.getVaroperation()) && commonmodule_commonmodule_pb.VarSPC.toObject(includeInstance, f),
+voltvaroperation: (f = msg.getVoltvaroperation()) && commonmodule_commonmodule_pb.VoltVarCSG.toObject(includeInstance, f),
+voltwoperation: (f = msg.getVoltwoperation()) && commonmodule_commonmodule_pb.VoltWCSG.toObject(includeInstance, f),
+wvaroperation: (f = msg.getWvaroperation()) && commonmodule_commonmodule_pb.WVarCSG.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarPointStatus} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarPointStatus.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      frequencysetpointenabled: (f = msg.getFrequencysetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      mode: (f = msg.getMode()) && commonmodule_commonmodule_pb.ENG_GridConnectModeKind.toObject(includeInstance, f),
-      pcthzdroop: (f = msg.getPcthzdroop()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
-      pctvdroop: (f = msg.getPctvdroop()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
-      ramprates: (f = msg.getRamprates()) && commonmodule_commonmodule_pb.RampRate.toObject(includeInstance, f),
-      reactivepwrsetpointenabled: (f = msg.getReactivepwrsetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      realpwrsetpointenabled: (f = msg.getRealpwrsetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      state: (f = msg.getState()) && commonmodule_commonmodule_pb.Optional_StateKind.toObject(includeInstance, f),
-      voltagesetpointenabled: (f = msg.getVoltagesetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      blackstartenabled: (f = msg.getBlackstartenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-      enterserviceoperation: (f = msg.getEnterserviceoperation()) && commonmodule_commonmodule_pb.EnterServiceAPC.toObject(includeInstance, f),
-      hzwoperation: (f = msg.getHzwoperation()) && commonmodule_commonmodule_pb.HzWPoint.toObject(includeInstance, f),
-      limitwoperation: (f = msg.getLimitwoperation()) && commonmodule_commonmodule_pb.LimitWAPC.toObject(includeInstance, f),
-      pfoperation: (f = msg.getPfoperation()) && commonmodule_commonmodule_pb.PFSPC.toObject(includeInstance, f),
-      syncbacktogrid: (f = msg.getSyncbacktogrid()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-      tmhztripoperation: (f = msg.getTmhztripoperation()) && commonmodule_commonmodule_pb.TmHzCSG.toObject(includeInstance, f),
-      tmvolttripoperation: (f = msg.getTmvolttripoperation()) && commonmodule_commonmodule_pb.TmVoltCSG.toObject(includeInstance, f),
-      varoperation: (f = msg.getVaroperation()) && commonmodule_commonmodule_pb.VarSPC.toObject(includeInstance, f),
-      voltvaroperation: (f = msg.getVoltvaroperation()) && commonmodule_commonmodule_pb.VoltVarCSG.toObject(includeInstance, f),
-      voltwoperation: (f = msg.getVoltwoperation()) && commonmodule_commonmodule_pb.VoltWCSG.toObject(includeInstance, f),
-      wvaroperation: (f = msg.getWvaroperation()) && commonmodule_commonmodule_pb.WVarCSG.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -4948,7 +4948,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarPointStatus}
  */
-proto.solarmodule.SolarPointStatus.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarPointStatus.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarPointStatus;
   return proto.solarmodule.SolarPointStatus.deserializeBinaryFromReader(msg, reader);
@@ -4962,121 +4962,121 @@ proto.solarmodule.SolarPointStatus.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarPointStatus}
  */
-proto.solarmodule.SolarPointStatus.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarPointStatus.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setFrequencysetpointenabled(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ENG_GridConnectModeKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ENG_GridConnectModeKind.deserializeBinaryFromReader);
-        msg.setMode(value);
-        break;
-      case 3:
-        var value = new google_protobuf_wrappers_pb.FloatValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
-        msg.setPcthzdroop(value);
-        break;
-      case 4:
-        var value = new google_protobuf_wrappers_pb.FloatValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
-        msg.setPctvdroop(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.RampRate;
-        reader.readMessage(value, commonmodule_commonmodule_pb.RampRate.deserializeBinaryFromReader);
-        msg.setRamprates(value);
-        break;
-      case 6:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setReactivepwrsetpointenabled(value);
-        break;
-      case 7:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setRealpwrsetpointenabled(value);
-        break;
-      case 8:
-        var value = new commonmodule_commonmodule_pb.Optional_StateKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_StateKind.deserializeBinaryFromReader);
-        msg.setState(value);
-        break;
-      case 9:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setVoltagesetpointenabled(value);
-        break;
-      case 10:
-        var value = new commonmodule_commonmodule_pb.ControlSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-        msg.setBlackstartenabled(value);
-        break;
-      case 11:
-        var value = new commonmodule_commonmodule_pb.EnterServiceAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EnterServiceAPC.deserializeBinaryFromReader);
-        msg.setEnterserviceoperation(value);
-        break;
-      case 12:
-        var value = new commonmodule_commonmodule_pb.HzWPoint;
-        reader.readMessage(value, commonmodule_commonmodule_pb.HzWPoint.deserializeBinaryFromReader);
-        msg.setHzwoperation(value);
-        break;
-      case 13:
-        var value = new commonmodule_commonmodule_pb.LimitWAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.LimitWAPC.deserializeBinaryFromReader);
-        msg.setLimitwoperation(value);
-        break;
-      case 14:
-        var value = new commonmodule_commonmodule_pb.PFSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PFSPC.deserializeBinaryFromReader);
-        msg.setPfoperation(value);
-        break;
-      case 15:
-        var value = new commonmodule_commonmodule_pb.ControlSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-        msg.setSyncbacktogrid(value);
-        break;
-      case 16:
-        var value = new commonmodule_commonmodule_pb.TmHzCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.TmHzCSG.deserializeBinaryFromReader);
-        msg.setTmhztripoperation(value);
-        break;
-      case 17:
-        var value = new commonmodule_commonmodule_pb.TmVoltCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.TmVoltCSG.deserializeBinaryFromReader);
-        msg.setTmvolttripoperation(value);
-        break;
-      case 18:
-        var value = new commonmodule_commonmodule_pb.VarSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.VarSPC.deserializeBinaryFromReader);
-        msg.setVaroperation(value);
-        break;
-      case 19:
-        var value = new commonmodule_commonmodule_pb.VoltVarCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.VoltVarCSG.deserializeBinaryFromReader);
-        msg.setVoltvaroperation(value);
-        break;
-      case 20:
-        var value = new commonmodule_commonmodule_pb.VoltWCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.VoltWCSG.deserializeBinaryFromReader);
-        msg.setVoltwoperation(value);
-        break;
-      case 21:
-        var value = new commonmodule_commonmodule_pb.WVarCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.WVarCSG.deserializeBinaryFromReader);
-        msg.setWvaroperation(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setFrequencysetpointenabled(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ENG_GridConnectModeKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ENG_GridConnectModeKind.deserializeBinaryFromReader);
+      msg.setMode(value);
+      break;
+    case 3:
+      var value = new google_protobuf_wrappers_pb.FloatValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
+      msg.setPcthzdroop(value);
+      break;
+    case 4:
+      var value = new google_protobuf_wrappers_pb.FloatValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
+      msg.setPctvdroop(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.RampRate;
+      reader.readMessage(value,commonmodule_commonmodule_pb.RampRate.deserializeBinaryFromReader);
+      msg.setRamprates(value);
+      break;
+    case 6:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setReactivepwrsetpointenabled(value);
+      break;
+    case 7:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setRealpwrsetpointenabled(value);
+      break;
+    case 8:
+      var value = new commonmodule_commonmodule_pb.Optional_StateKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_StateKind.deserializeBinaryFromReader);
+      msg.setState(value);
+      break;
+    case 9:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setVoltagesetpointenabled(value);
+      break;
+    case 10:
+      var value = new commonmodule_commonmodule_pb.ControlSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+      msg.setBlackstartenabled(value);
+      break;
+    case 11:
+      var value = new commonmodule_commonmodule_pb.EnterServiceAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EnterServiceAPC.deserializeBinaryFromReader);
+      msg.setEnterserviceoperation(value);
+      break;
+    case 12:
+      var value = new commonmodule_commonmodule_pb.HzWPoint;
+      reader.readMessage(value,commonmodule_commonmodule_pb.HzWPoint.deserializeBinaryFromReader);
+      msg.setHzwoperation(value);
+      break;
+    case 13:
+      var value = new commonmodule_commonmodule_pb.LimitWAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.LimitWAPC.deserializeBinaryFromReader);
+      msg.setLimitwoperation(value);
+      break;
+    case 14:
+      var value = new commonmodule_commonmodule_pb.PFSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PFSPC.deserializeBinaryFromReader);
+      msg.setPfoperation(value);
+      break;
+    case 15:
+      var value = new commonmodule_commonmodule_pb.ControlSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+      msg.setSyncbacktogrid(value);
+      break;
+    case 16:
+      var value = new commonmodule_commonmodule_pb.TmHzCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.TmHzCSG.deserializeBinaryFromReader);
+      msg.setTmhztripoperation(value);
+      break;
+    case 17:
+      var value = new commonmodule_commonmodule_pb.TmVoltCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.TmVoltCSG.deserializeBinaryFromReader);
+      msg.setTmvolttripoperation(value);
+      break;
+    case 18:
+      var value = new commonmodule_commonmodule_pb.VarSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.VarSPC.deserializeBinaryFromReader);
+      msg.setVaroperation(value);
+      break;
+    case 19:
+      var value = new commonmodule_commonmodule_pb.VoltVarCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.VoltVarCSG.deserializeBinaryFromReader);
+      msg.setVoltvaroperation(value);
+      break;
+    case 20:
+      var value = new commonmodule_commonmodule_pb.VoltWCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.VoltWCSG.deserializeBinaryFromReader);
+      msg.setVoltwoperation(value);
+      break;
+    case 21:
+      var value = new commonmodule_commonmodule_pb.WVarCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.WVarCSG.deserializeBinaryFromReader);
+      msg.setWvaroperation(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -5087,7 +5087,7 @@ proto.solarmodule.SolarPointStatus.deserializeBinaryFromReader = function (msg, 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarPointStatus.prototype.serializeBinary = function () {
+proto.solarmodule.SolarPointStatus.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarPointStatus.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -5101,7 +5101,7 @@ proto.solarmodule.SolarPointStatus.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarPointStatus.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarPointStatus.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getFrequencysetpointenabled();
   if (f != null) {
@@ -5278,7 +5278,7 @@ proto.solarmodule.SolarPointStatus.serializeBinaryToWriter = function (message, 
  * optional commonmodule.StatusSPS frequencySetPointEnabled = 1;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.solarmodule.SolarPointStatus.prototype.getFrequencysetpointenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.getFrequencysetpointenabled = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 1));
 };
@@ -5288,7 +5288,7 @@ proto.solarmodule.SolarPointStatus.prototype.getFrequencysetpointenabled = funct
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setFrequencysetpointenabled = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setFrequencysetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -5297,7 +5297,7 @@ proto.solarmodule.SolarPointStatus.prototype.setFrequencysetpointenabled = funct
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearFrequencysetpointenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearFrequencysetpointenabled = function() {
   return this.setFrequencysetpointenabled(undefined);
 };
 
@@ -5306,7 +5306,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearFrequencysetpointenabled = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasFrequencysetpointenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasFrequencysetpointenabled = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -5315,7 +5315,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasFrequencysetpointenabled = funct
  * optional commonmodule.ENG_GridConnectModeKind mode = 2;
  * @return {?proto.commonmodule.ENG_GridConnectModeKind}
  */
-proto.solarmodule.SolarPointStatus.prototype.getMode = function () {
+proto.solarmodule.SolarPointStatus.prototype.getMode = function() {
   return /** @type{?proto.commonmodule.ENG_GridConnectModeKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ENG_GridConnectModeKind, 2));
 };
@@ -5325,7 +5325,7 @@ proto.solarmodule.SolarPointStatus.prototype.getMode = function () {
  * @param {?proto.commonmodule.ENG_GridConnectModeKind|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setMode = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setMode = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -5334,7 +5334,7 @@ proto.solarmodule.SolarPointStatus.prototype.setMode = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearMode = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearMode = function() {
   return this.setMode(undefined);
 };
 
@@ -5343,7 +5343,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearMode = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasMode = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasMode = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -5352,7 +5352,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasMode = function () {
  * optional google.protobuf.FloatValue pctHzDroop = 3;
  * @return {?proto.google.protobuf.FloatValue}
  */
-proto.solarmodule.SolarPointStatus.prototype.getPcthzdroop = function () {
+proto.solarmodule.SolarPointStatus.prototype.getPcthzdroop = function() {
   return /** @type{?proto.google.protobuf.FloatValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.FloatValue, 3));
 };
@@ -5362,7 +5362,7 @@ proto.solarmodule.SolarPointStatus.prototype.getPcthzdroop = function () {
  * @param {?proto.google.protobuf.FloatValue|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setPcthzdroop = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setPcthzdroop = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -5371,7 +5371,7 @@ proto.solarmodule.SolarPointStatus.prototype.setPcthzdroop = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearPcthzdroop = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearPcthzdroop = function() {
   return this.setPcthzdroop(undefined);
 };
 
@@ -5380,7 +5380,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearPcthzdroop = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasPcthzdroop = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasPcthzdroop = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -5389,7 +5389,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasPcthzdroop = function () {
  * optional google.protobuf.FloatValue pctVDroop = 4;
  * @return {?proto.google.protobuf.FloatValue}
  */
-proto.solarmodule.SolarPointStatus.prototype.getPctvdroop = function () {
+proto.solarmodule.SolarPointStatus.prototype.getPctvdroop = function() {
   return /** @type{?proto.google.protobuf.FloatValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.FloatValue, 4));
 };
@@ -5399,7 +5399,7 @@ proto.solarmodule.SolarPointStatus.prototype.getPctvdroop = function () {
  * @param {?proto.google.protobuf.FloatValue|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setPctvdroop = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setPctvdroop = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -5408,7 +5408,7 @@ proto.solarmodule.SolarPointStatus.prototype.setPctvdroop = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearPctvdroop = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearPctvdroop = function() {
   return this.setPctvdroop(undefined);
 };
 
@@ -5417,7 +5417,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearPctvdroop = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasPctvdroop = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasPctvdroop = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -5426,7 +5426,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasPctvdroop = function () {
  * optional commonmodule.RampRate rampRates = 5;
  * @return {?proto.commonmodule.RampRate}
  */
-proto.solarmodule.SolarPointStatus.prototype.getRamprates = function () {
+proto.solarmodule.SolarPointStatus.prototype.getRamprates = function() {
   return /** @type{?proto.commonmodule.RampRate} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.RampRate, 5));
 };
@@ -5436,7 +5436,7 @@ proto.solarmodule.SolarPointStatus.prototype.getRamprates = function () {
  * @param {?proto.commonmodule.RampRate|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setRamprates = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setRamprates = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -5445,7 +5445,7 @@ proto.solarmodule.SolarPointStatus.prototype.setRamprates = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearRamprates = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearRamprates = function() {
   return this.setRamprates(undefined);
 };
 
@@ -5454,7 +5454,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearRamprates = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasRamprates = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasRamprates = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -5463,7 +5463,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasRamprates = function () {
  * optional commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.solarmodule.SolarPointStatus.prototype.getReactivepwrsetpointenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.getReactivepwrsetpointenabled = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 6));
 };
@@ -5473,7 +5473,7 @@ proto.solarmodule.SolarPointStatus.prototype.getReactivepwrsetpointenabled = fun
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setReactivepwrsetpointenabled = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setReactivepwrsetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 6, value);
 };
 
@@ -5482,7 +5482,7 @@ proto.solarmodule.SolarPointStatus.prototype.setReactivepwrsetpointenabled = fun
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearReactivepwrsetpointenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearReactivepwrsetpointenabled = function() {
   return this.setReactivepwrsetpointenabled(undefined);
 };
 
@@ -5491,7 +5491,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearReactivepwrsetpointenabled = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasReactivepwrsetpointenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasReactivepwrsetpointenabled = function() {
   return jspb.Message.getField(this, 6) != null;
 };
 
@@ -5500,7 +5500,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasReactivepwrsetpointenabled = fun
  * optional commonmodule.StatusSPS realPwrSetPointEnabled = 7;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.solarmodule.SolarPointStatus.prototype.getRealpwrsetpointenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.getRealpwrsetpointenabled = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 7));
 };
@@ -5510,7 +5510,7 @@ proto.solarmodule.SolarPointStatus.prototype.getRealpwrsetpointenabled = functio
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setRealpwrsetpointenabled = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setRealpwrsetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 7, value);
 };
 
@@ -5519,7 +5519,7 @@ proto.solarmodule.SolarPointStatus.prototype.setRealpwrsetpointenabled = functio
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearRealpwrsetpointenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearRealpwrsetpointenabled = function() {
   return this.setRealpwrsetpointenabled(undefined);
 };
 
@@ -5528,7 +5528,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearRealpwrsetpointenabled = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasRealpwrsetpointenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasRealpwrsetpointenabled = function() {
   return jspb.Message.getField(this, 7) != null;
 };
 
@@ -5537,7 +5537,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasRealpwrsetpointenabled = functio
  * optional commonmodule.Optional_StateKind state = 8;
  * @return {?proto.commonmodule.Optional_StateKind}
  */
-proto.solarmodule.SolarPointStatus.prototype.getState = function () {
+proto.solarmodule.SolarPointStatus.prototype.getState = function() {
   return /** @type{?proto.commonmodule.Optional_StateKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_StateKind, 8));
 };
@@ -5547,7 +5547,7 @@ proto.solarmodule.SolarPointStatus.prototype.getState = function () {
  * @param {?proto.commonmodule.Optional_StateKind|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setState = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setState = function(value) {
   return jspb.Message.setWrapperField(this, 8, value);
 };
 
@@ -5556,7 +5556,7 @@ proto.solarmodule.SolarPointStatus.prototype.setState = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearState = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearState = function() {
   return this.setState(undefined);
 };
 
@@ -5565,7 +5565,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearState = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasState = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasState = function() {
   return jspb.Message.getField(this, 8) != null;
 };
 
@@ -5574,7 +5574,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasState = function () {
  * optional commonmodule.StatusSPS voltageSetPointEnabled = 9;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.solarmodule.SolarPointStatus.prototype.getVoltagesetpointenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.getVoltagesetpointenabled = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 9));
 };
@@ -5584,7 +5584,7 @@ proto.solarmodule.SolarPointStatus.prototype.getVoltagesetpointenabled = functio
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setVoltagesetpointenabled = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setVoltagesetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 9, value);
 };
 
@@ -5593,7 +5593,7 @@ proto.solarmodule.SolarPointStatus.prototype.setVoltagesetpointenabled = functio
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearVoltagesetpointenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearVoltagesetpointenabled = function() {
   return this.setVoltagesetpointenabled(undefined);
 };
 
@@ -5602,7 +5602,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearVoltagesetpointenabled = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasVoltagesetpointenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasVoltagesetpointenabled = function() {
   return jspb.Message.getField(this, 9) != null;
 };
 
@@ -5611,7 +5611,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasVoltagesetpointenabled = functio
  * optional commonmodule.ControlSPC blackStartEnabled = 10;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.solarmodule.SolarPointStatus.prototype.getBlackstartenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.getBlackstartenabled = function() {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 10));
 };
@@ -5621,7 +5621,7 @@ proto.solarmodule.SolarPointStatus.prototype.getBlackstartenabled = function () 
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setBlackstartenabled = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setBlackstartenabled = function(value) {
   return jspb.Message.setWrapperField(this, 10, value);
 };
 
@@ -5630,7 +5630,7 @@ proto.solarmodule.SolarPointStatus.prototype.setBlackstartenabled = function (va
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearBlackstartenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearBlackstartenabled = function() {
   return this.setBlackstartenabled(undefined);
 };
 
@@ -5639,7 +5639,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearBlackstartenabled = function (
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasBlackstartenabled = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasBlackstartenabled = function() {
   return jspb.Message.getField(this, 10) != null;
 };
 
@@ -5648,7 +5648,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasBlackstartenabled = function () 
  * optional commonmodule.EnterServiceAPC enterServiceOperation = 11;
  * @return {?proto.commonmodule.EnterServiceAPC}
  */
-proto.solarmodule.SolarPointStatus.prototype.getEnterserviceoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.getEnterserviceoperation = function() {
   return /** @type{?proto.commonmodule.EnterServiceAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EnterServiceAPC, 11));
 };
@@ -5658,7 +5658,7 @@ proto.solarmodule.SolarPointStatus.prototype.getEnterserviceoperation = function
  * @param {?proto.commonmodule.EnterServiceAPC|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setEnterserviceoperation = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setEnterserviceoperation = function(value) {
   return jspb.Message.setWrapperField(this, 11, value);
 };
 
@@ -5667,7 +5667,7 @@ proto.solarmodule.SolarPointStatus.prototype.setEnterserviceoperation = function
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearEnterserviceoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearEnterserviceoperation = function() {
   return this.setEnterserviceoperation(undefined);
 };
 
@@ -5676,7 +5676,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearEnterserviceoperation = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasEnterserviceoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasEnterserviceoperation = function() {
   return jspb.Message.getField(this, 11) != null;
 };
 
@@ -5685,7 +5685,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasEnterserviceoperation = function
  * optional commonmodule.HzWPoint hzWOperation = 12;
  * @return {?proto.commonmodule.HzWPoint}
  */
-proto.solarmodule.SolarPointStatus.prototype.getHzwoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.getHzwoperation = function() {
   return /** @type{?proto.commonmodule.HzWPoint} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.HzWPoint, 12));
 };
@@ -5695,7 +5695,7 @@ proto.solarmodule.SolarPointStatus.prototype.getHzwoperation = function () {
  * @param {?proto.commonmodule.HzWPoint|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setHzwoperation = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setHzwoperation = function(value) {
   return jspb.Message.setWrapperField(this, 12, value);
 };
 
@@ -5704,7 +5704,7 @@ proto.solarmodule.SolarPointStatus.prototype.setHzwoperation = function (value) 
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearHzwoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearHzwoperation = function() {
   return this.setHzwoperation(undefined);
 };
 
@@ -5713,7 +5713,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearHzwoperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasHzwoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasHzwoperation = function() {
   return jspb.Message.getField(this, 12) != null;
 };
 
@@ -5722,7 +5722,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasHzwoperation = function () {
  * optional commonmodule.LimitWAPC limitWOperation = 13;
  * @return {?proto.commonmodule.LimitWAPC}
  */
-proto.solarmodule.SolarPointStatus.prototype.getLimitwoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.getLimitwoperation = function() {
   return /** @type{?proto.commonmodule.LimitWAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LimitWAPC, 13));
 };
@@ -5732,7 +5732,7 @@ proto.solarmodule.SolarPointStatus.prototype.getLimitwoperation = function () {
  * @param {?proto.commonmodule.LimitWAPC|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setLimitwoperation = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setLimitwoperation = function(value) {
   return jspb.Message.setWrapperField(this, 13, value);
 };
 
@@ -5741,7 +5741,7 @@ proto.solarmodule.SolarPointStatus.prototype.setLimitwoperation = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearLimitwoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearLimitwoperation = function() {
   return this.setLimitwoperation(undefined);
 };
 
@@ -5750,7 +5750,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearLimitwoperation = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasLimitwoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasLimitwoperation = function() {
   return jspb.Message.getField(this, 13) != null;
 };
 
@@ -5759,7 +5759,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasLimitwoperation = function () {
  * optional commonmodule.PFSPC pFOperation = 14;
  * @return {?proto.commonmodule.PFSPC}
  */
-proto.solarmodule.SolarPointStatus.prototype.getPfoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.getPfoperation = function() {
   return /** @type{?proto.commonmodule.PFSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PFSPC, 14));
 };
@@ -5769,7 +5769,7 @@ proto.solarmodule.SolarPointStatus.prototype.getPfoperation = function () {
  * @param {?proto.commonmodule.PFSPC|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setPfoperation = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setPfoperation = function(value) {
   return jspb.Message.setWrapperField(this, 14, value);
 };
 
@@ -5778,7 +5778,7 @@ proto.solarmodule.SolarPointStatus.prototype.setPfoperation = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearPfoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearPfoperation = function() {
   return this.setPfoperation(undefined);
 };
 
@@ -5787,7 +5787,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearPfoperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasPfoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasPfoperation = function() {
   return jspb.Message.getField(this, 14) != null;
 };
 
@@ -5796,7 +5796,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasPfoperation = function () {
  * optional commonmodule.ControlSPC syncBackToGrid = 15;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.solarmodule.SolarPointStatus.prototype.getSyncbacktogrid = function () {
+proto.solarmodule.SolarPointStatus.prototype.getSyncbacktogrid = function() {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 15));
 };
@@ -5806,7 +5806,7 @@ proto.solarmodule.SolarPointStatus.prototype.getSyncbacktogrid = function () {
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setSyncbacktogrid = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setSyncbacktogrid = function(value) {
   return jspb.Message.setWrapperField(this, 15, value);
 };
 
@@ -5815,7 +5815,7 @@ proto.solarmodule.SolarPointStatus.prototype.setSyncbacktogrid = function (value
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearSyncbacktogrid = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearSyncbacktogrid = function() {
   return this.setSyncbacktogrid(undefined);
 };
 
@@ -5824,7 +5824,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearSyncbacktogrid = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasSyncbacktogrid = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasSyncbacktogrid = function() {
   return jspb.Message.getField(this, 15) != null;
 };
 
@@ -5833,7 +5833,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasSyncbacktogrid = function () {
  * optional commonmodule.TmHzCSG tmHzTripOperation = 16;
  * @return {?proto.commonmodule.TmHzCSG}
  */
-proto.solarmodule.SolarPointStatus.prototype.getTmhztripoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.getTmhztripoperation = function() {
   return /** @type{?proto.commonmodule.TmHzCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.TmHzCSG, 16));
 };
@@ -5843,7 +5843,7 @@ proto.solarmodule.SolarPointStatus.prototype.getTmhztripoperation = function () 
  * @param {?proto.commonmodule.TmHzCSG|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setTmhztripoperation = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setTmhztripoperation = function(value) {
   return jspb.Message.setWrapperField(this, 16, value);
 };
 
@@ -5852,7 +5852,7 @@ proto.solarmodule.SolarPointStatus.prototype.setTmhztripoperation = function (va
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearTmhztripoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearTmhztripoperation = function() {
   return this.setTmhztripoperation(undefined);
 };
 
@@ -5861,7 +5861,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearTmhztripoperation = function (
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasTmhztripoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasTmhztripoperation = function() {
   return jspb.Message.getField(this, 16) != null;
 };
 
@@ -5870,7 +5870,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasTmhztripoperation = function () 
  * optional commonmodule.TmVoltCSG tmVoltTripOperation = 17;
  * @return {?proto.commonmodule.TmVoltCSG}
  */
-proto.solarmodule.SolarPointStatus.prototype.getTmvolttripoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.getTmvolttripoperation = function() {
   return /** @type{?proto.commonmodule.TmVoltCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.TmVoltCSG, 17));
 };
@@ -5880,7 +5880,7 @@ proto.solarmodule.SolarPointStatus.prototype.getTmvolttripoperation = function (
  * @param {?proto.commonmodule.TmVoltCSG|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setTmvolttripoperation = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setTmvolttripoperation = function(value) {
   return jspb.Message.setWrapperField(this, 17, value);
 };
 
@@ -5889,7 +5889,7 @@ proto.solarmodule.SolarPointStatus.prototype.setTmvolttripoperation = function (
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearTmvolttripoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearTmvolttripoperation = function() {
   return this.setTmvolttripoperation(undefined);
 };
 
@@ -5898,7 +5898,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearTmvolttripoperation = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasTmvolttripoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasTmvolttripoperation = function() {
   return jspb.Message.getField(this, 17) != null;
 };
 
@@ -5907,7 +5907,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasTmvolttripoperation = function (
  * optional commonmodule.VarSPC vArOperation = 18;
  * @return {?proto.commonmodule.VarSPC}
  */
-proto.solarmodule.SolarPointStatus.prototype.getVaroperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.getVaroperation = function() {
   return /** @type{?proto.commonmodule.VarSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.VarSPC, 18));
 };
@@ -5917,7 +5917,7 @@ proto.solarmodule.SolarPointStatus.prototype.getVaroperation = function () {
  * @param {?proto.commonmodule.VarSPC|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setVaroperation = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setVaroperation = function(value) {
   return jspb.Message.setWrapperField(this, 18, value);
 };
 
@@ -5926,7 +5926,7 @@ proto.solarmodule.SolarPointStatus.prototype.setVaroperation = function (value) 
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearVaroperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearVaroperation = function() {
   return this.setVaroperation(undefined);
 };
 
@@ -5935,7 +5935,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearVaroperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasVaroperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasVaroperation = function() {
   return jspb.Message.getField(this, 18) != null;
 };
 
@@ -5944,7 +5944,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasVaroperation = function () {
  * optional commonmodule.VoltVarCSG voltVarOperation = 19;
  * @return {?proto.commonmodule.VoltVarCSG}
  */
-proto.solarmodule.SolarPointStatus.prototype.getVoltvaroperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.getVoltvaroperation = function() {
   return /** @type{?proto.commonmodule.VoltVarCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.VoltVarCSG, 19));
 };
@@ -5954,7 +5954,7 @@ proto.solarmodule.SolarPointStatus.prototype.getVoltvaroperation = function () {
  * @param {?proto.commonmodule.VoltVarCSG|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setVoltvaroperation = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setVoltvaroperation = function(value) {
   return jspb.Message.setWrapperField(this, 19, value);
 };
 
@@ -5963,7 +5963,7 @@ proto.solarmodule.SolarPointStatus.prototype.setVoltvaroperation = function (val
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearVoltvaroperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearVoltvaroperation = function() {
   return this.setVoltvaroperation(undefined);
 };
 
@@ -5972,7 +5972,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearVoltvaroperation = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasVoltvaroperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasVoltvaroperation = function() {
   return jspb.Message.getField(this, 19) != null;
 };
 
@@ -5981,7 +5981,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasVoltvaroperation = function () {
  * optional commonmodule.VoltWCSG voltWOperation = 20;
  * @return {?proto.commonmodule.VoltWCSG}
  */
-proto.solarmodule.SolarPointStatus.prototype.getVoltwoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.getVoltwoperation = function() {
   return /** @type{?proto.commonmodule.VoltWCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.VoltWCSG, 20));
 };
@@ -5991,7 +5991,7 @@ proto.solarmodule.SolarPointStatus.prototype.getVoltwoperation = function () {
  * @param {?proto.commonmodule.VoltWCSG|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setVoltwoperation = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setVoltwoperation = function(value) {
   return jspb.Message.setWrapperField(this, 20, value);
 };
 
@@ -6000,7 +6000,7 @@ proto.solarmodule.SolarPointStatus.prototype.setVoltwoperation = function (value
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearVoltwoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearVoltwoperation = function() {
   return this.setVoltwoperation(undefined);
 };
 
@@ -6009,7 +6009,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearVoltwoperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasVoltwoperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasVoltwoperation = function() {
   return jspb.Message.getField(this, 20) != null;
 };
 
@@ -6018,7 +6018,7 @@ proto.solarmodule.SolarPointStatus.prototype.hasVoltwoperation = function () {
  * optional commonmodule.WVarCSG wVarOperation = 21;
  * @return {?proto.commonmodule.WVarCSG}
  */
-proto.solarmodule.SolarPointStatus.prototype.getWvaroperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.getWvaroperation = function() {
   return /** @type{?proto.commonmodule.WVarCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.WVarCSG, 21));
 };
@@ -6028,7 +6028,7 @@ proto.solarmodule.SolarPointStatus.prototype.getWvaroperation = function () {
  * @param {?proto.commonmodule.WVarCSG|undefined} value
  * @return {!proto.solarmodule.SolarPointStatus} returns this
 */
-proto.solarmodule.SolarPointStatus.prototype.setWvaroperation = function (value) {
+proto.solarmodule.SolarPointStatus.prototype.setWvaroperation = function(value) {
   return jspb.Message.setWrapperField(this, 21, value);
 };
 
@@ -6037,7 +6037,7 @@ proto.solarmodule.SolarPointStatus.prototype.setWvaroperation = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarPointStatus} returns this
  */
-proto.solarmodule.SolarPointStatus.prototype.clearWvaroperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.clearWvaroperation = function() {
   return this.setWvaroperation(undefined);
 };
 
@@ -6046,7 +6046,7 @@ proto.solarmodule.SolarPointStatus.prototype.clearWvaroperation = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarPointStatus.prototype.hasWvaroperation = function () {
+proto.solarmodule.SolarPointStatus.prototype.hasWvaroperation = function() {
   return jspb.Message.getField(this, 21) != null;
 };
 
@@ -6055,51 +6055,51 @@ proto.solarmodule.SolarPointStatus.prototype.hasWvaroperation = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarEventAndStatusZGEN.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarEventAndStatusZGEN.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarEventAndStatusZGEN.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarEventAndStatusZGEN} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarEventAndStatusZGEN.toObject = function(includeInstance, msg) {
+  var f, obj = {
+logicalnodeforeventandstatus: (f = msg.getLogicalnodeforeventandstatus()) && commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.toObject(includeInstance, f),
+auxpwrst: (f = msg.getAuxpwrst()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+dynamictest: (f = msg.getDynamictest()) && commonmodule_commonmodule_pb.ENS_DynamicTestKind.toObject(includeInstance, f),
+emgstop: (f = msg.getEmgstop()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+pointstatus: (f = msg.getPointstatus()) && proto.solarmodule.SolarPointStatus.toObject(includeInstance, f),
+alrm: (f = msg.getAlrm()) && commonmodule_commonmodule_pb.Optional_AlrmKind.toObject(includeInstance, f),
+gnsynst: (f = msg.getGnsynst()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+gridconnectionstate: (f = msg.getGridconnectionstate()) && commonmodule_commonmodule_pb.Optional_GridConnectionStateKind.toObject(includeInstance, f),
+manalrminfo: (f = msg.getManalrminfo()) && google_protobuf_wrappers_pb.StringValue.toObject(includeInstance, f),
+operatingstate: (f = msg.getOperatingstate()) && commonmodule_commonmodule_pb.Optional_OperatingStateKind.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarEventAndStatusZGEN} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarEventAndStatusZGEN.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      logicalnodeforeventandstatus: (f = msg.getLogicalnodeforeventandstatus()) && commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.toObject(includeInstance, f),
-      auxpwrst: (f = msg.getAuxpwrst()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      dynamictest: (f = msg.getDynamictest()) && commonmodule_commonmodule_pb.ENS_DynamicTestKind.toObject(includeInstance, f),
-      emgstop: (f = msg.getEmgstop()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      pointstatus: (f = msg.getPointstatus()) && proto.solarmodule.SolarPointStatus.toObject(includeInstance, f),
-      alrm: (f = msg.getAlrm()) && commonmodule_commonmodule_pb.Optional_AlrmKind.toObject(includeInstance, f),
-      gnsynst: (f = msg.getGnsynst()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      gridconnectionstate: (f = msg.getGridconnectionstate()) && commonmodule_commonmodule_pb.Optional_GridConnectionStateKind.toObject(includeInstance, f),
-      manalrminfo: (f = msg.getManalrminfo()) && google_protobuf_wrappers_pb.StringValue.toObject(includeInstance, f),
-      operatingstate: (f = msg.getOperatingstate()) && commonmodule_commonmodule_pb.Optional_OperatingStateKind.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -6108,7 +6108,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarEventAndStatusZGEN.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarEventAndStatusZGEN;
   return proto.solarmodule.SolarEventAndStatusZGEN.deserializeBinaryFromReader(msg, reader);
@@ -6122,66 +6122,66 @@ proto.solarmodule.SolarEventAndStatusZGEN.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarEventAndStatusZGEN.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus;
-        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.deserializeBinaryFromReader);
-        msg.setLogicalnodeforeventandstatus(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setAuxpwrst(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.ENS_DynamicTestKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ENS_DynamicTestKind.deserializeBinaryFromReader);
-        msg.setDynamictest(value);
-        break;
-      case 4:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setEmgstop(value);
-        break;
-      case 5:
-        var value = new proto.solarmodule.SolarPointStatus;
-        reader.readMessage(value, proto.solarmodule.SolarPointStatus.deserializeBinaryFromReader);
-        msg.setPointstatus(value);
-        break;
-      case 6:
-        var value = new commonmodule_commonmodule_pb.Optional_AlrmKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_AlrmKind.deserializeBinaryFromReader);
-        msg.setAlrm(value);
-        break;
-      case 7:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setGnsynst(value);
-        break;
-      case 8:
-        var value = new commonmodule_commonmodule_pb.Optional_GridConnectionStateKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_GridConnectionStateKind.deserializeBinaryFromReader);
-        msg.setGridconnectionstate(value);
-        break;
-      case 9:
-        var value = new google_protobuf_wrappers_pb.StringValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.StringValue.deserializeBinaryFromReader);
-        msg.setManalrminfo(value);
-        break;
-      case 10:
-        var value = new commonmodule_commonmodule_pb.Optional_OperatingStateKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_OperatingStateKind.deserializeBinaryFromReader);
-        msg.setOperatingstate(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus;
+      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.deserializeBinaryFromReader);
+      msg.setLogicalnodeforeventandstatus(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setAuxpwrst(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.ENS_DynamicTestKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ENS_DynamicTestKind.deserializeBinaryFromReader);
+      msg.setDynamictest(value);
+      break;
+    case 4:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setEmgstop(value);
+      break;
+    case 5:
+      var value = new proto.solarmodule.SolarPointStatus;
+      reader.readMessage(value,proto.solarmodule.SolarPointStatus.deserializeBinaryFromReader);
+      msg.setPointstatus(value);
+      break;
+    case 6:
+      var value = new commonmodule_commonmodule_pb.Optional_AlrmKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_AlrmKind.deserializeBinaryFromReader);
+      msg.setAlrm(value);
+      break;
+    case 7:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setGnsynst(value);
+      break;
+    case 8:
+      var value = new commonmodule_commonmodule_pb.Optional_GridConnectionStateKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_GridConnectionStateKind.deserializeBinaryFromReader);
+      msg.setGridconnectionstate(value);
+      break;
+    case 9:
+      var value = new google_protobuf_wrappers_pb.StringValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.StringValue.deserializeBinaryFromReader);
+      msg.setManalrminfo(value);
+      break;
+    case 10:
+      var value = new commonmodule_commonmodule_pb.Optional_OperatingStateKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_OperatingStateKind.deserializeBinaryFromReader);
+      msg.setOperatingstate(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -6192,7 +6192,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.deserializeBinaryFromReader = function
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.serializeBinary = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarEventAndStatusZGEN.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -6206,7 +6206,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.serializeBinary = function (
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarEventAndStatusZGEN.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarEventAndStatusZGEN.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getLogicalnodeforeventandstatus();
   if (f != null) {
@@ -6295,7 +6295,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.serializeBinaryToWriter = function (me
  * optional commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1;
  * @return {?proto.commonmodule.LogicalNodeForEventAndStatus}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.getLogicalnodeforeventandstatus = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.getLogicalnodeforeventandstatus = function() {
   return /** @type{?proto.commonmodule.LogicalNodeForEventAndStatus} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus, 1));
 };
@@ -6305,7 +6305,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.getLogicalnodeforeventandsta
  * @param {?proto.commonmodule.LogicalNodeForEventAndStatus|undefined} value
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
 */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.setLogicalnodeforeventandstatus = function (value) {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.setLogicalnodeforeventandstatus = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -6314,7 +6314,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.setLogicalnodeforeventandsta
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearLogicalnodeforeventandstatus = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearLogicalnodeforeventandstatus = function() {
   return this.setLogicalnodeforeventandstatus(undefined);
 };
 
@@ -6323,7 +6323,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearLogicalnodeforeventands
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasLogicalnodeforeventandstatus = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasLogicalnodeforeventandstatus = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -6332,7 +6332,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasLogicalnodeforeventandsta
  * optional commonmodule.StatusSPS AuxPwrSt = 2;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.getAuxpwrst = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.getAuxpwrst = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 2));
 };
@@ -6342,7 +6342,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.getAuxpwrst = function () {
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
 */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.setAuxpwrst = function (value) {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.setAuxpwrst = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -6351,7 +6351,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.setAuxpwrst = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearAuxpwrst = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearAuxpwrst = function() {
   return this.setAuxpwrst(undefined);
 };
 
@@ -6360,7 +6360,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearAuxpwrst = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasAuxpwrst = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasAuxpwrst = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -6369,7 +6369,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasAuxpwrst = function () {
  * optional commonmodule.ENS_DynamicTestKind DynamicTest = 3;
  * @return {?proto.commonmodule.ENS_DynamicTestKind}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.getDynamictest = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.getDynamictest = function() {
   return /** @type{?proto.commonmodule.ENS_DynamicTestKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ENS_DynamicTestKind, 3));
 };
@@ -6379,7 +6379,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.getDynamictest = function ()
  * @param {?proto.commonmodule.ENS_DynamicTestKind|undefined} value
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
 */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.setDynamictest = function (value) {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.setDynamictest = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -6388,7 +6388,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.setDynamictest = function (v
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearDynamictest = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearDynamictest = function() {
   return this.setDynamictest(undefined);
 };
 
@@ -6397,7 +6397,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearDynamictest = function 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasDynamictest = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasDynamictest = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -6406,7 +6406,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasDynamictest = function ()
  * optional commonmodule.StatusSPS EmgStop = 4;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.getEmgstop = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.getEmgstop = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 4));
 };
@@ -6416,7 +6416,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.getEmgstop = function () {
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
 */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.setEmgstop = function (value) {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.setEmgstop = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -6425,7 +6425,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.setEmgstop = function (value
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearEmgstop = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearEmgstop = function() {
   return this.setEmgstop(undefined);
 };
 
@@ -6434,7 +6434,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearEmgstop = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasEmgstop = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasEmgstop = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -6443,7 +6443,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasEmgstop = function () {
  * optional SolarPointStatus PointStatus = 5;
  * @return {?proto.solarmodule.SolarPointStatus}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.getPointstatus = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.getPointstatus = function() {
   return /** @type{?proto.solarmodule.SolarPointStatus} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarPointStatus, 5));
 };
@@ -6453,7 +6453,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.getPointstatus = function ()
  * @param {?proto.solarmodule.SolarPointStatus|undefined} value
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
 */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.setPointstatus = function (value) {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.setPointstatus = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -6462,7 +6462,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.setPointstatus = function (v
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearPointstatus = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearPointstatus = function() {
   return this.setPointstatus(undefined);
 };
 
@@ -6471,7 +6471,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearPointstatus = function 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasPointstatus = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasPointstatus = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -6480,7 +6480,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasPointstatus = function ()
  * optional commonmodule.Optional_AlrmKind Alrm = 6;
  * @return {?proto.commonmodule.Optional_AlrmKind}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.getAlrm = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.getAlrm = function() {
   return /** @type{?proto.commonmodule.Optional_AlrmKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_AlrmKind, 6));
 };
@@ -6490,7 +6490,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.getAlrm = function () {
  * @param {?proto.commonmodule.Optional_AlrmKind|undefined} value
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
 */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.setAlrm = function (value) {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.setAlrm = function(value) {
   return jspb.Message.setWrapperField(this, 6, value);
 };
 
@@ -6499,7 +6499,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.setAlrm = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearAlrm = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearAlrm = function() {
   return this.setAlrm(undefined);
 };
 
@@ -6508,7 +6508,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearAlrm = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasAlrm = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasAlrm = function() {
   return jspb.Message.getField(this, 6) != null;
 };
 
@@ -6517,7 +6517,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasAlrm = function () {
  * optional commonmodule.StatusSPS GnSynSt = 7;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.getGnsynst = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.getGnsynst = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 7));
 };
@@ -6527,7 +6527,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.getGnsynst = function () {
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
 */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.setGnsynst = function (value) {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.setGnsynst = function(value) {
   return jspb.Message.setWrapperField(this, 7, value);
 };
 
@@ -6536,7 +6536,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.setGnsynst = function (value
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearGnsynst = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearGnsynst = function() {
   return this.setGnsynst(undefined);
 };
 
@@ -6545,7 +6545,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearGnsynst = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasGnsynst = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasGnsynst = function() {
   return jspb.Message.getField(this, 7) != null;
 };
 
@@ -6554,7 +6554,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasGnsynst = function () {
  * optional commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;
  * @return {?proto.commonmodule.Optional_GridConnectionStateKind}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.getGridconnectionstate = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.getGridconnectionstate = function() {
   return /** @type{?proto.commonmodule.Optional_GridConnectionStateKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_GridConnectionStateKind, 8));
 };
@@ -6564,7 +6564,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.getGridconnectionstate = fun
  * @param {?proto.commonmodule.Optional_GridConnectionStateKind|undefined} value
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
 */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.setGridconnectionstate = function (value) {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.setGridconnectionstate = function(value) {
   return jspb.Message.setWrapperField(this, 8, value);
 };
 
@@ -6573,7 +6573,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.setGridconnectionstate = fun
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearGridconnectionstate = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearGridconnectionstate = function() {
   return this.setGridconnectionstate(undefined);
 };
 
@@ -6582,7 +6582,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearGridconnectionstate = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasGridconnectionstate = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasGridconnectionstate = function() {
   return jspb.Message.getField(this, 8) != null;
 };
 
@@ -6591,7 +6591,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasGridconnectionstate = fun
  * optional google.protobuf.StringValue ManAlrmInfo = 9;
  * @return {?proto.google.protobuf.StringValue}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.getManalrminfo = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.getManalrminfo = function() {
   return /** @type{?proto.google.protobuf.StringValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.StringValue, 9));
 };
@@ -6601,7 +6601,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.getManalrminfo = function ()
  * @param {?proto.google.protobuf.StringValue|undefined} value
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
 */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.setManalrminfo = function (value) {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.setManalrminfo = function(value) {
   return jspb.Message.setWrapperField(this, 9, value);
 };
 
@@ -6610,7 +6610,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.setManalrminfo = function (v
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearManalrminfo = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearManalrminfo = function() {
   return this.setManalrminfo(undefined);
 };
 
@@ -6619,7 +6619,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearManalrminfo = function 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasManalrminfo = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasManalrminfo = function() {
   return jspb.Message.getField(this, 9) != null;
 };
 
@@ -6628,7 +6628,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasManalrminfo = function ()
  * optional commonmodule.Optional_OperatingStateKind OperatingState = 10;
  * @return {?proto.commonmodule.Optional_OperatingStateKind}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.getOperatingstate = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.getOperatingstate = function() {
   return /** @type{?proto.commonmodule.Optional_OperatingStateKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_OperatingStateKind, 10));
 };
@@ -6638,7 +6638,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.getOperatingstate = function
  * @param {?proto.commonmodule.Optional_OperatingStateKind|undefined} value
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
 */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.setOperatingstate = function (value) {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.setOperatingstate = function(value) {
   return jspb.Message.setWrapperField(this, 10, value);
 };
 
@@ -6647,7 +6647,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.setOperatingstate = function
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventAndStatusZGEN} returns this
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearOperatingstate = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearOperatingstate = function() {
   return this.setOperatingstate(undefined);
 };
 
@@ -6656,7 +6656,7 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.clearOperatingstate = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasOperatingstate = function () {
+proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasOperatingstate = function() {
   return jspb.Message.getField(this, 10) != null;
 };
 
@@ -6665,43 +6665,43 @@ proto.solarmodule.SolarEventAndStatusZGEN.prototype.hasOperatingstate = function
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarEventZGEN.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarEventZGEN.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarEventZGEN.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarEventZGEN.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarEventZGEN} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarEventZGEN.toObject = function(includeInstance, msg) {
+  var f, obj = {
+solareventandstatuszgen: (f = msg.getSolareventandstatuszgen()) && proto.solarmodule.SolarEventAndStatusZGEN.toObject(includeInstance, f),
+grimod: (f = msg.getGrimod()) && commonmodule_commonmodule_pb.ENG_GridConnectModeKind.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarEventZGEN} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarEventZGEN.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      solareventandstatuszgen: (f = msg.getSolareventandstatuszgen()) && proto.solarmodule.SolarEventAndStatusZGEN.toObject(includeInstance, f),
-      grimod: (f = msg.getGrimod()) && commonmodule_commonmodule_pb.ENG_GridConnectModeKind.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -6710,7 +6710,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarEventZGEN}
  */
-proto.solarmodule.SolarEventZGEN.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarEventZGEN.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarEventZGEN;
   return proto.solarmodule.SolarEventZGEN.deserializeBinaryFromReader(msg, reader);
@@ -6724,26 +6724,26 @@ proto.solarmodule.SolarEventZGEN.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarEventZGEN}
  */
-proto.solarmodule.SolarEventZGEN.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarEventZGEN.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.solarmodule.SolarEventAndStatusZGEN;
-        reader.readMessage(value, proto.solarmodule.SolarEventAndStatusZGEN.deserializeBinaryFromReader);
-        msg.setSolareventandstatuszgen(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ENG_GridConnectModeKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ENG_GridConnectModeKind.deserializeBinaryFromReader);
-        msg.setGrimod(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.solarmodule.SolarEventAndStatusZGEN;
+      reader.readMessage(value,proto.solarmodule.SolarEventAndStatusZGEN.deserializeBinaryFromReader);
+      msg.setSolareventandstatuszgen(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ENG_GridConnectModeKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ENG_GridConnectModeKind.deserializeBinaryFromReader);
+      msg.setGrimod(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -6754,7 +6754,7 @@ proto.solarmodule.SolarEventZGEN.deserializeBinaryFromReader = function (msg, re
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarEventZGEN.prototype.serializeBinary = function () {
+proto.solarmodule.SolarEventZGEN.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarEventZGEN.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -6768,7 +6768,7 @@ proto.solarmodule.SolarEventZGEN.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarEventZGEN.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarEventZGEN.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getSolareventandstatuszgen();
   if (f != null) {
@@ -6793,7 +6793,7 @@ proto.solarmodule.SolarEventZGEN.serializeBinaryToWriter = function (message, wr
  * optional SolarEventAndStatusZGEN solarEventAndStatusZGEN = 1;
  * @return {?proto.solarmodule.SolarEventAndStatusZGEN}
  */
-proto.solarmodule.SolarEventZGEN.prototype.getSolareventandstatuszgen = function () {
+proto.solarmodule.SolarEventZGEN.prototype.getSolareventandstatuszgen = function() {
   return /** @type{?proto.solarmodule.SolarEventAndStatusZGEN} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarEventAndStatusZGEN, 1));
 };
@@ -6803,7 +6803,7 @@ proto.solarmodule.SolarEventZGEN.prototype.getSolareventandstatuszgen = function
  * @param {?proto.solarmodule.SolarEventAndStatusZGEN|undefined} value
  * @return {!proto.solarmodule.SolarEventZGEN} returns this
 */
-proto.solarmodule.SolarEventZGEN.prototype.setSolareventandstatuszgen = function (value) {
+proto.solarmodule.SolarEventZGEN.prototype.setSolareventandstatuszgen = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -6812,7 +6812,7 @@ proto.solarmodule.SolarEventZGEN.prototype.setSolareventandstatuszgen = function
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventZGEN} returns this
  */
-proto.solarmodule.SolarEventZGEN.prototype.clearSolareventandstatuszgen = function () {
+proto.solarmodule.SolarEventZGEN.prototype.clearSolareventandstatuszgen = function() {
   return this.setSolareventandstatuszgen(undefined);
 };
 
@@ -6821,7 +6821,7 @@ proto.solarmodule.SolarEventZGEN.prototype.clearSolareventandstatuszgen = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventZGEN.prototype.hasSolareventandstatuszgen = function () {
+proto.solarmodule.SolarEventZGEN.prototype.hasSolareventandstatuszgen = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -6830,7 +6830,7 @@ proto.solarmodule.SolarEventZGEN.prototype.hasSolareventandstatuszgen = function
  * optional commonmodule.ENG_GridConnectModeKind GriMod = 2;
  * @return {?proto.commonmodule.ENG_GridConnectModeKind}
  */
-proto.solarmodule.SolarEventZGEN.prototype.getGrimod = function () {
+proto.solarmodule.SolarEventZGEN.prototype.getGrimod = function() {
   return /** @type{?proto.commonmodule.ENG_GridConnectModeKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ENG_GridConnectModeKind, 2));
 };
@@ -6840,7 +6840,7 @@ proto.solarmodule.SolarEventZGEN.prototype.getGrimod = function () {
  * @param {?proto.commonmodule.ENG_GridConnectModeKind|undefined} value
  * @return {!proto.solarmodule.SolarEventZGEN} returns this
 */
-proto.solarmodule.SolarEventZGEN.prototype.setGrimod = function (value) {
+proto.solarmodule.SolarEventZGEN.prototype.setGrimod = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -6849,7 +6849,7 @@ proto.solarmodule.SolarEventZGEN.prototype.setGrimod = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventZGEN} returns this
  */
-proto.solarmodule.SolarEventZGEN.prototype.clearGrimod = function () {
+proto.solarmodule.SolarEventZGEN.prototype.clearGrimod = function() {
   return this.setGrimod(undefined);
 };
 
@@ -6858,7 +6858,7 @@ proto.solarmodule.SolarEventZGEN.prototype.clearGrimod = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventZGEN.prototype.hasGrimod = function () {
+proto.solarmodule.SolarEventZGEN.prototype.hasGrimod = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -6867,43 +6867,43 @@ proto.solarmodule.SolarEventZGEN.prototype.hasGrimod = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarEvent.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarEvent.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarEvent.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarEvent.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarEvent} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarEvent.toObject = function(includeInstance, msg) {
+  var f, obj = {
+eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
+solareventzgen: (f = msg.getSolareventzgen()) && proto.solarmodule.SolarEventZGEN.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarEvent} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarEvent.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
-      solareventzgen: (f = msg.getSolareventzgen()) && proto.solarmodule.SolarEventZGEN.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -6912,7 +6912,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarEvent}
  */
-proto.solarmodule.SolarEvent.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarEvent.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarEvent;
   return proto.solarmodule.SolarEvent.deserializeBinaryFromReader(msg, reader);
@@ -6926,26 +6926,26 @@ proto.solarmodule.SolarEvent.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarEvent}
  */
-proto.solarmodule.SolarEvent.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarEvent.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.EventValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
-        msg.setEventvalue(value);
-        break;
-      case 2:
-        var value = new proto.solarmodule.SolarEventZGEN;
-        reader.readMessage(value, proto.solarmodule.SolarEventZGEN.deserializeBinaryFromReader);
-        msg.setSolareventzgen(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.EventValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
+      msg.setEventvalue(value);
+      break;
+    case 2:
+      var value = new proto.solarmodule.SolarEventZGEN;
+      reader.readMessage(value,proto.solarmodule.SolarEventZGEN.deserializeBinaryFromReader);
+      msg.setSolareventzgen(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -6956,7 +6956,7 @@ proto.solarmodule.SolarEvent.deserializeBinaryFromReader = function (msg, reader
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarEvent.prototype.serializeBinary = function () {
+proto.solarmodule.SolarEvent.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarEvent.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -6970,7 +6970,7 @@ proto.solarmodule.SolarEvent.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarEvent.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarEvent.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getEventvalue();
   if (f != null) {
@@ -6995,7 +6995,7 @@ proto.solarmodule.SolarEvent.serializeBinaryToWriter = function (message, writer
  * optional commonmodule.EventValue eventValue = 1;
  * @return {?proto.commonmodule.EventValue}
  */
-proto.solarmodule.SolarEvent.prototype.getEventvalue = function () {
+proto.solarmodule.SolarEvent.prototype.getEventvalue = function() {
   return /** @type{?proto.commonmodule.EventValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventValue, 1));
 };
@@ -7005,7 +7005,7 @@ proto.solarmodule.SolarEvent.prototype.getEventvalue = function () {
  * @param {?proto.commonmodule.EventValue|undefined} value
  * @return {!proto.solarmodule.SolarEvent} returns this
 */
-proto.solarmodule.SolarEvent.prototype.setEventvalue = function (value) {
+proto.solarmodule.SolarEvent.prototype.setEventvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -7014,7 +7014,7 @@ proto.solarmodule.SolarEvent.prototype.setEventvalue = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEvent} returns this
  */
-proto.solarmodule.SolarEvent.prototype.clearEventvalue = function () {
+proto.solarmodule.SolarEvent.prototype.clearEventvalue = function() {
   return this.setEventvalue(undefined);
 };
 
@@ -7023,7 +7023,7 @@ proto.solarmodule.SolarEvent.prototype.clearEventvalue = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEvent.prototype.hasEventvalue = function () {
+proto.solarmodule.SolarEvent.prototype.hasEventvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -7032,7 +7032,7 @@ proto.solarmodule.SolarEvent.prototype.hasEventvalue = function () {
  * optional SolarEventZGEN solarEventZGEN = 2;
  * @return {?proto.solarmodule.SolarEventZGEN}
  */
-proto.solarmodule.SolarEvent.prototype.getSolareventzgen = function () {
+proto.solarmodule.SolarEvent.prototype.getSolareventzgen = function() {
   return /** @type{?proto.solarmodule.SolarEventZGEN} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarEventZGEN, 2));
 };
@@ -7042,7 +7042,7 @@ proto.solarmodule.SolarEvent.prototype.getSolareventzgen = function () {
  * @param {?proto.solarmodule.SolarEventZGEN|undefined} value
  * @return {!proto.solarmodule.SolarEvent} returns this
 */
-proto.solarmodule.SolarEvent.prototype.setSolareventzgen = function (value) {
+proto.solarmodule.SolarEvent.prototype.setSolareventzgen = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -7051,7 +7051,7 @@ proto.solarmodule.SolarEvent.prototype.setSolareventzgen = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEvent} returns this
  */
-proto.solarmodule.SolarEvent.prototype.clearSolareventzgen = function () {
+proto.solarmodule.SolarEvent.prototype.clearSolareventzgen = function() {
   return this.setSolareventzgen(undefined);
 };
 
@@ -7060,7 +7060,7 @@ proto.solarmodule.SolarEvent.prototype.clearSolareventzgen = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEvent.prototype.hasSolareventzgen = function () {
+proto.solarmodule.SolarEvent.prototype.hasSolareventzgen = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -7069,44 +7069,44 @@ proto.solarmodule.SolarEvent.prototype.hasSolareventzgen = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarEventProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarEventProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarEventProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarEventProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarEventProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarEventProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
+solarevent: (f = msg.getSolarevent()) && proto.solarmodule.SolarEvent.toObject(includeInstance, f),
+solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarEventProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarEventProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
-      solarevent: (f = msg.getSolarevent()) && proto.solarmodule.SolarEvent.toObject(includeInstance, f),
-      solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -7115,7 +7115,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarEventProfile}
  */
-proto.solarmodule.SolarEventProfile.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarEventProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarEventProfile;
   return proto.solarmodule.SolarEventProfile.deserializeBinaryFromReader(msg, reader);
@@ -7129,31 +7129,31 @@ proto.solarmodule.SolarEventProfile.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarEventProfile}
  */
-proto.solarmodule.SolarEventProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarEventProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.EventMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
-        msg.setEventmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.solarmodule.SolarEvent;
-        reader.readMessage(value, proto.solarmodule.SolarEvent.deserializeBinaryFromReader);
-        msg.setSolarevent(value);
-        break;
-      case 3:
-        var value = new proto.solarmodule.SolarInverter;
-        reader.readMessage(value, proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
-        msg.setSolarinverter(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.EventMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
+      msg.setEventmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.solarmodule.SolarEvent;
+      reader.readMessage(value,proto.solarmodule.SolarEvent.deserializeBinaryFromReader);
+      msg.setSolarevent(value);
+      break;
+    case 3:
+      var value = new proto.solarmodule.SolarInverter;
+      reader.readMessage(value,proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
+      msg.setSolarinverter(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -7164,7 +7164,7 @@ proto.solarmodule.SolarEventProfile.deserializeBinaryFromReader = function (msg,
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarEventProfile.prototype.serializeBinary = function () {
+proto.solarmodule.SolarEventProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarEventProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -7178,7 +7178,7 @@ proto.solarmodule.SolarEventProfile.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarEventProfile.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarEventProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getEventmessageinfo();
   if (f != null) {
@@ -7211,7 +7211,7 @@ proto.solarmodule.SolarEventProfile.serializeBinaryToWriter = function (message,
  * optional commonmodule.EventMessageInfo eventMessageInfo = 1;
  * @return {?proto.commonmodule.EventMessageInfo}
  */
-proto.solarmodule.SolarEventProfile.prototype.getEventmessageinfo = function () {
+proto.solarmodule.SolarEventProfile.prototype.getEventmessageinfo = function() {
   return /** @type{?proto.commonmodule.EventMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventMessageInfo, 1));
 };
@@ -7221,7 +7221,7 @@ proto.solarmodule.SolarEventProfile.prototype.getEventmessageinfo = function () 
  * @param {?proto.commonmodule.EventMessageInfo|undefined} value
  * @return {!proto.solarmodule.SolarEventProfile} returns this
 */
-proto.solarmodule.SolarEventProfile.prototype.setEventmessageinfo = function (value) {
+proto.solarmodule.SolarEventProfile.prototype.setEventmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -7230,7 +7230,7 @@ proto.solarmodule.SolarEventProfile.prototype.setEventmessageinfo = function (va
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventProfile} returns this
  */
-proto.solarmodule.SolarEventProfile.prototype.clearEventmessageinfo = function () {
+proto.solarmodule.SolarEventProfile.prototype.clearEventmessageinfo = function() {
   return this.setEventmessageinfo(undefined);
 };
 
@@ -7239,7 +7239,7 @@ proto.solarmodule.SolarEventProfile.prototype.clearEventmessageinfo = function (
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventProfile.prototype.hasEventmessageinfo = function () {
+proto.solarmodule.SolarEventProfile.prototype.hasEventmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -7248,7 +7248,7 @@ proto.solarmodule.SolarEventProfile.prototype.hasEventmessageinfo = function () 
  * optional SolarEvent solarEvent = 2;
  * @return {?proto.solarmodule.SolarEvent}
  */
-proto.solarmodule.SolarEventProfile.prototype.getSolarevent = function () {
+proto.solarmodule.SolarEventProfile.prototype.getSolarevent = function() {
   return /** @type{?proto.solarmodule.SolarEvent} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarEvent, 2));
 };
@@ -7258,7 +7258,7 @@ proto.solarmodule.SolarEventProfile.prototype.getSolarevent = function () {
  * @param {?proto.solarmodule.SolarEvent|undefined} value
  * @return {!proto.solarmodule.SolarEventProfile} returns this
 */
-proto.solarmodule.SolarEventProfile.prototype.setSolarevent = function (value) {
+proto.solarmodule.SolarEventProfile.prototype.setSolarevent = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -7267,7 +7267,7 @@ proto.solarmodule.SolarEventProfile.prototype.setSolarevent = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventProfile} returns this
  */
-proto.solarmodule.SolarEventProfile.prototype.clearSolarevent = function () {
+proto.solarmodule.SolarEventProfile.prototype.clearSolarevent = function() {
   return this.setSolarevent(undefined);
 };
 
@@ -7276,7 +7276,7 @@ proto.solarmodule.SolarEventProfile.prototype.clearSolarevent = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventProfile.prototype.hasSolarevent = function () {
+proto.solarmodule.SolarEventProfile.prototype.hasSolarevent = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -7285,7 +7285,7 @@ proto.solarmodule.SolarEventProfile.prototype.hasSolarevent = function () {
  * optional SolarInverter solarInverter = 3;
  * @return {?proto.solarmodule.SolarInverter}
  */
-proto.solarmodule.SolarEventProfile.prototype.getSolarinverter = function () {
+proto.solarmodule.SolarEventProfile.prototype.getSolarinverter = function() {
   return /** @type{?proto.solarmodule.SolarInverter} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarInverter, 3));
 };
@@ -7295,7 +7295,7 @@ proto.solarmodule.SolarEventProfile.prototype.getSolarinverter = function () {
  * @param {?proto.solarmodule.SolarInverter|undefined} value
  * @return {!proto.solarmodule.SolarEventProfile} returns this
 */
-proto.solarmodule.SolarEventProfile.prototype.setSolarinverter = function (value) {
+proto.solarmodule.SolarEventProfile.prototype.setSolarinverter = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -7304,7 +7304,7 @@ proto.solarmodule.SolarEventProfile.prototype.setSolarinverter = function (value
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarEventProfile} returns this
  */
-proto.solarmodule.SolarEventProfile.prototype.clearSolarinverter = function () {
+proto.solarmodule.SolarEventProfile.prototype.clearSolarinverter = function() {
   return this.setSolarinverter(undefined);
 };
 
@@ -7313,7 +7313,7 @@ proto.solarmodule.SolarEventProfile.prototype.clearSolarinverter = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarEventProfile.prototype.hasSolarinverter = function () {
+proto.solarmodule.SolarEventProfile.prototype.hasSolarinverter = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -7322,45 +7322,46 @@ proto.solarmodule.SolarEventProfile.prototype.hasSolarinverter = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarReading.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarReading.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarReading.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarReading.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarReading} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarReading.toObject = function(includeInstance, msg) {
+  var f, obj = {
+conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
+phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
+readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
+readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
+readingmmdc: (f = msg.getReadingmmdc()) && commonmodule_commonmodule_pb.ReadingMMDC.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarReading} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarReading.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
-      phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
-      readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
-      readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -7369,7 +7370,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarReading}
  */
-proto.solarmodule.SolarReading.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarReading.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarReading;
   return proto.solarmodule.SolarReading.deserializeBinaryFromReader(msg, reader);
@@ -7383,36 +7384,41 @@ proto.solarmodule.SolarReading.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarReading}
  */
-proto.solarmodule.SolarReading.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarReading.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
-        msg.setConductingequipmentterminalreading(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.PhaseMMTN;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
-        msg.setPhasemmtn(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.ReadingMMTR;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
-        msg.setReadingmmtr(value);
-        break;
-      case 4:
-        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-        msg.setReadingmmxu(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
+      msg.setConductingequipmentterminalreading(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.PhaseMMTN;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
+      msg.setPhasemmtn(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.ReadingMMTR;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
+      msg.setReadingmmtr(value);
+      break;
+    case 4:
+      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+      msg.setReadingmmxu(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.ReadingMMDC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMDC.deserializeBinaryFromReader);
+      msg.setReadingmmdc(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -7423,7 +7429,7 @@ proto.solarmodule.SolarReading.deserializeBinaryFromReader = function (msg, read
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarReading.prototype.serializeBinary = function () {
+proto.solarmodule.SolarReading.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarReading.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -7437,7 +7443,7 @@ proto.solarmodule.SolarReading.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarReading.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarReading.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getConductingequipmentterminalreading();
   if (f != null) {
@@ -7471,6 +7477,14 @@ proto.solarmodule.SolarReading.serializeBinaryToWriter = function (message, writ
       commonmodule_commonmodule_pb.ReadingMMXU.serializeBinaryToWriter
     );
   }
+  f = message.getReadingmmdc();
+  if (f != null) {
+    writer.writeMessage(
+      5,
+      f,
+      commonmodule_commonmodule_pb.ReadingMMDC.serializeBinaryToWriter
+    );
+  }
 };
 
 
@@ -7478,7 +7492,7 @@ proto.solarmodule.SolarReading.serializeBinaryToWriter = function (message, writ
  * optional commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1;
  * @return {?proto.commonmodule.ConductingEquipmentTerminalReading}
  */
-proto.solarmodule.SolarReading.prototype.getConductingequipmentterminalreading = function () {
+proto.solarmodule.SolarReading.prototype.getConductingequipmentterminalreading = function() {
   return /** @type{?proto.commonmodule.ConductingEquipmentTerminalReading} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading, 1));
 };
@@ -7488,7 +7502,7 @@ proto.solarmodule.SolarReading.prototype.getConductingequipmentterminalreading =
  * @param {?proto.commonmodule.ConductingEquipmentTerminalReading|undefined} value
  * @return {!proto.solarmodule.SolarReading} returns this
 */
-proto.solarmodule.SolarReading.prototype.setConductingequipmentterminalreading = function (value) {
+proto.solarmodule.SolarReading.prototype.setConductingequipmentterminalreading = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -7497,7 +7511,7 @@ proto.solarmodule.SolarReading.prototype.setConductingequipmentterminalreading =
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarReading} returns this
  */
-proto.solarmodule.SolarReading.prototype.clearConductingequipmentterminalreading = function () {
+proto.solarmodule.SolarReading.prototype.clearConductingequipmentterminalreading = function() {
   return this.setConductingequipmentterminalreading(undefined);
 };
 
@@ -7506,7 +7520,7 @@ proto.solarmodule.SolarReading.prototype.clearConductingequipmentterminalreading
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarReading.prototype.hasConductingequipmentterminalreading = function () {
+proto.solarmodule.SolarReading.prototype.hasConductingequipmentterminalreading = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -7515,7 +7529,7 @@ proto.solarmodule.SolarReading.prototype.hasConductingequipmentterminalreading =
  * optional commonmodule.PhaseMMTN phaseMMTN = 2;
  * @return {?proto.commonmodule.PhaseMMTN}
  */
-proto.solarmodule.SolarReading.prototype.getPhasemmtn = function () {
+proto.solarmodule.SolarReading.prototype.getPhasemmtn = function() {
   return /** @type{?proto.commonmodule.PhaseMMTN} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseMMTN, 2));
 };
@@ -7525,7 +7539,7 @@ proto.solarmodule.SolarReading.prototype.getPhasemmtn = function () {
  * @param {?proto.commonmodule.PhaseMMTN|undefined} value
  * @return {!proto.solarmodule.SolarReading} returns this
 */
-proto.solarmodule.SolarReading.prototype.setPhasemmtn = function (value) {
+proto.solarmodule.SolarReading.prototype.setPhasemmtn = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -7534,7 +7548,7 @@ proto.solarmodule.SolarReading.prototype.setPhasemmtn = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarReading} returns this
  */
-proto.solarmodule.SolarReading.prototype.clearPhasemmtn = function () {
+proto.solarmodule.SolarReading.prototype.clearPhasemmtn = function() {
   return this.setPhasemmtn(undefined);
 };
 
@@ -7543,7 +7557,7 @@ proto.solarmodule.SolarReading.prototype.clearPhasemmtn = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarReading.prototype.hasPhasemmtn = function () {
+proto.solarmodule.SolarReading.prototype.hasPhasemmtn = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -7552,7 +7566,7 @@ proto.solarmodule.SolarReading.prototype.hasPhasemmtn = function () {
  * optional commonmodule.ReadingMMTR readingMMTR = 3;
  * @return {?proto.commonmodule.ReadingMMTR}
  */
-proto.solarmodule.SolarReading.prototype.getReadingmmtr = function () {
+proto.solarmodule.SolarReading.prototype.getReadingmmtr = function() {
   return /** @type{?proto.commonmodule.ReadingMMTR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMTR, 3));
 };
@@ -7562,7 +7576,7 @@ proto.solarmodule.SolarReading.prototype.getReadingmmtr = function () {
  * @param {?proto.commonmodule.ReadingMMTR|undefined} value
  * @return {!proto.solarmodule.SolarReading} returns this
 */
-proto.solarmodule.SolarReading.prototype.setReadingmmtr = function (value) {
+proto.solarmodule.SolarReading.prototype.setReadingmmtr = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -7571,7 +7585,7 @@ proto.solarmodule.SolarReading.prototype.setReadingmmtr = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarReading} returns this
  */
-proto.solarmodule.SolarReading.prototype.clearReadingmmtr = function () {
+proto.solarmodule.SolarReading.prototype.clearReadingmmtr = function() {
   return this.setReadingmmtr(undefined);
 };
 
@@ -7580,7 +7594,7 @@ proto.solarmodule.SolarReading.prototype.clearReadingmmtr = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarReading.prototype.hasReadingmmtr = function () {
+proto.solarmodule.SolarReading.prototype.hasReadingmmtr = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -7589,7 +7603,7 @@ proto.solarmodule.SolarReading.prototype.hasReadingmmtr = function () {
  * optional commonmodule.ReadingMMXU readingMMXU = 4;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.solarmodule.SolarReading.prototype.getReadingmmxu = function () {
+proto.solarmodule.SolarReading.prototype.getReadingmmxu = function() {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 4));
 };
@@ -7599,7 +7613,7 @@ proto.solarmodule.SolarReading.prototype.getReadingmmxu = function () {
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.solarmodule.SolarReading} returns this
 */
-proto.solarmodule.SolarReading.prototype.setReadingmmxu = function (value) {
+proto.solarmodule.SolarReading.prototype.setReadingmmxu = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -7608,7 +7622,7 @@ proto.solarmodule.SolarReading.prototype.setReadingmmxu = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarReading} returns this
  */
-proto.solarmodule.SolarReading.prototype.clearReadingmmxu = function () {
+proto.solarmodule.SolarReading.prototype.clearReadingmmxu = function() {
   return this.setReadingmmxu(undefined);
 };
 
@@ -7617,8 +7631,45 @@ proto.solarmodule.SolarReading.prototype.clearReadingmmxu = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarReading.prototype.hasReadingmmxu = function () {
+proto.solarmodule.SolarReading.prototype.hasReadingmmxu = function() {
   return jspb.Message.getField(this, 4) != null;
+};
+
+
+/**
+ * optional commonmodule.ReadingMMDC readingMMDC = 5;
+ * @return {?proto.commonmodule.ReadingMMDC}
+ */
+proto.solarmodule.SolarReading.prototype.getReadingmmdc = function() {
+  return /** @type{?proto.commonmodule.ReadingMMDC} */ (
+    jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMDC, 5));
+};
+
+
+/**
+ * @param {?proto.commonmodule.ReadingMMDC|undefined} value
+ * @return {!proto.solarmodule.SolarReading} returns this
+*/
+proto.solarmodule.SolarReading.prototype.setReadingmmdc = function(value) {
+  return jspb.Message.setWrapperField(this, 5, value);
+};
+
+
+/**
+ * Clears the message field making it undefined.
+ * @return {!proto.solarmodule.SolarReading} returns this
+ */
+proto.solarmodule.SolarReading.prototype.clearReadingmmdc = function() {
+  return this.setReadingmmdc(undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.solarmodule.SolarReading.prototype.hasReadingmmdc = function() {
+  return jspb.Message.getField(this, 5) != null;
 };
 
 
@@ -7626,44 +7677,44 @@ proto.solarmodule.SolarReading.prototype.hasReadingmmxu = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarReadingProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarReadingProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarReadingProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarReadingProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarReadingProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarReadingProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
+solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f),
+solarreading: (f = msg.getSolarreading()) && proto.solarmodule.SolarReading.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarReadingProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarReadingProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
-      solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f),
-      solarreading: (f = msg.getSolarreading()) && proto.solarmodule.SolarReading.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -7672,7 +7723,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarReadingProfile}
  */
-proto.solarmodule.SolarReadingProfile.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarReadingProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarReadingProfile;
   return proto.solarmodule.SolarReadingProfile.deserializeBinaryFromReader(msg, reader);
@@ -7686,31 +7737,31 @@ proto.solarmodule.SolarReadingProfile.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarReadingProfile}
  */
-proto.solarmodule.SolarReadingProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarReadingProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
-        msg.setReadingmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.solarmodule.SolarInverter;
-        reader.readMessage(value, proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
-        msg.setSolarinverter(value);
-        break;
-      case 3:
-        var value = new proto.solarmodule.SolarReading;
-        reader.readMessage(value, proto.solarmodule.SolarReading.deserializeBinaryFromReader);
-        msg.setSolarreading(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
+      msg.setReadingmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.solarmodule.SolarInverter;
+      reader.readMessage(value,proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
+      msg.setSolarinverter(value);
+      break;
+    case 3:
+      var value = new proto.solarmodule.SolarReading;
+      reader.readMessage(value,proto.solarmodule.SolarReading.deserializeBinaryFromReader);
+      msg.setSolarreading(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -7721,7 +7772,7 @@ proto.solarmodule.SolarReadingProfile.deserializeBinaryFromReader = function (ms
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarReadingProfile.prototype.serializeBinary = function () {
+proto.solarmodule.SolarReadingProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarReadingProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -7735,7 +7786,7 @@ proto.solarmodule.SolarReadingProfile.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarReadingProfile.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarReadingProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getReadingmessageinfo();
   if (f != null) {
@@ -7768,7 +7819,7 @@ proto.solarmodule.SolarReadingProfile.serializeBinaryToWriter = function (messag
  * optional commonmodule.ReadingMessageInfo readingMessageInfo = 1;
  * @return {?proto.commonmodule.ReadingMessageInfo}
  */
-proto.solarmodule.SolarReadingProfile.prototype.getReadingmessageinfo = function () {
+proto.solarmodule.SolarReadingProfile.prototype.getReadingmessageinfo = function() {
   return /** @type{?proto.commonmodule.ReadingMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMessageInfo, 1));
 };
@@ -7778,7 +7829,7 @@ proto.solarmodule.SolarReadingProfile.prototype.getReadingmessageinfo = function
  * @param {?proto.commonmodule.ReadingMessageInfo|undefined} value
  * @return {!proto.solarmodule.SolarReadingProfile} returns this
 */
-proto.solarmodule.SolarReadingProfile.prototype.setReadingmessageinfo = function (value) {
+proto.solarmodule.SolarReadingProfile.prototype.setReadingmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -7787,7 +7838,7 @@ proto.solarmodule.SolarReadingProfile.prototype.setReadingmessageinfo = function
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarReadingProfile} returns this
  */
-proto.solarmodule.SolarReadingProfile.prototype.clearReadingmessageinfo = function () {
+proto.solarmodule.SolarReadingProfile.prototype.clearReadingmessageinfo = function() {
   return this.setReadingmessageinfo(undefined);
 };
 
@@ -7796,7 +7847,7 @@ proto.solarmodule.SolarReadingProfile.prototype.clearReadingmessageinfo = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarReadingProfile.prototype.hasReadingmessageinfo = function () {
+proto.solarmodule.SolarReadingProfile.prototype.hasReadingmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -7805,7 +7856,7 @@ proto.solarmodule.SolarReadingProfile.prototype.hasReadingmessageinfo = function
  * optional SolarInverter solarInverter = 2;
  * @return {?proto.solarmodule.SolarInverter}
  */
-proto.solarmodule.SolarReadingProfile.prototype.getSolarinverter = function () {
+proto.solarmodule.SolarReadingProfile.prototype.getSolarinverter = function() {
   return /** @type{?proto.solarmodule.SolarInverter} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarInverter, 2));
 };
@@ -7815,7 +7866,7 @@ proto.solarmodule.SolarReadingProfile.prototype.getSolarinverter = function () {
  * @param {?proto.solarmodule.SolarInverter|undefined} value
  * @return {!proto.solarmodule.SolarReadingProfile} returns this
 */
-proto.solarmodule.SolarReadingProfile.prototype.setSolarinverter = function (value) {
+proto.solarmodule.SolarReadingProfile.prototype.setSolarinverter = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -7824,7 +7875,7 @@ proto.solarmodule.SolarReadingProfile.prototype.setSolarinverter = function (val
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarReadingProfile} returns this
  */
-proto.solarmodule.SolarReadingProfile.prototype.clearSolarinverter = function () {
+proto.solarmodule.SolarReadingProfile.prototype.clearSolarinverter = function() {
   return this.setSolarinverter(undefined);
 };
 
@@ -7833,7 +7884,7 @@ proto.solarmodule.SolarReadingProfile.prototype.clearSolarinverter = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarReadingProfile.prototype.hasSolarinverter = function () {
+proto.solarmodule.SolarReadingProfile.prototype.hasSolarinverter = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -7842,7 +7893,7 @@ proto.solarmodule.SolarReadingProfile.prototype.hasSolarinverter = function () {
  * optional SolarReading solarReading = 3;
  * @return {?proto.solarmodule.SolarReading}
  */
-proto.solarmodule.SolarReadingProfile.prototype.getSolarreading = function () {
+proto.solarmodule.SolarReadingProfile.prototype.getSolarreading = function() {
   return /** @type{?proto.solarmodule.SolarReading} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarReading, 3));
 };
@@ -7852,7 +7903,7 @@ proto.solarmodule.SolarReadingProfile.prototype.getSolarreading = function () {
  * @param {?proto.solarmodule.SolarReading|undefined} value
  * @return {!proto.solarmodule.SolarReadingProfile} returns this
 */
-proto.solarmodule.SolarReadingProfile.prototype.setSolarreading = function (value) {
+proto.solarmodule.SolarReadingProfile.prototype.setSolarreading = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -7861,7 +7912,7 @@ proto.solarmodule.SolarReadingProfile.prototype.setSolarreading = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarReadingProfile} returns this
  */
-proto.solarmodule.SolarReadingProfile.prototype.clearSolarreading = function () {
+proto.solarmodule.SolarReadingProfile.prototype.clearSolarreading = function() {
   return this.setSolarreading(undefined);
 };
 
@@ -7870,7 +7921,7 @@ proto.solarmodule.SolarReadingProfile.prototype.clearSolarreading = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarReadingProfile.prototype.hasSolarreading = function () {
+proto.solarmodule.SolarReadingProfile.prototype.hasSolarreading = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -7879,43 +7930,43 @@ proto.solarmodule.SolarReadingProfile.prototype.hasSolarreading = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarStatusZGEN.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarStatusZGEN.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarStatusZGEN.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarStatusZGEN.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarStatusZGEN} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarStatusZGEN.toObject = function(includeInstance, msg) {
+  var f, obj = {
+solareventandstatuszgen: (f = msg.getSolareventandstatuszgen()) && proto.solarmodule.SolarEventAndStatusZGEN.toObject(includeInstance, f),
+grimod: (f = msg.getGrimod()) && commonmodule_commonmodule_pb.ENG_GridConnectModeKind.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarStatusZGEN} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarStatusZGEN.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      solareventandstatuszgen: (f = msg.getSolareventandstatuszgen()) && proto.solarmodule.SolarEventAndStatusZGEN.toObject(includeInstance, f),
-      grimod: (f = msg.getGrimod()) && commonmodule_commonmodule_pb.ENG_GridConnectModeKind.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -7924,7 +7975,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarStatusZGEN}
  */
-proto.solarmodule.SolarStatusZGEN.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarStatusZGEN.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarStatusZGEN;
   return proto.solarmodule.SolarStatusZGEN.deserializeBinaryFromReader(msg, reader);
@@ -7938,26 +7989,26 @@ proto.solarmodule.SolarStatusZGEN.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarStatusZGEN}
  */
-proto.solarmodule.SolarStatusZGEN.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarStatusZGEN.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.solarmodule.SolarEventAndStatusZGEN;
-        reader.readMessage(value, proto.solarmodule.SolarEventAndStatusZGEN.deserializeBinaryFromReader);
-        msg.setSolareventandstatuszgen(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ENG_GridConnectModeKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ENG_GridConnectModeKind.deserializeBinaryFromReader);
-        msg.setGrimod(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.solarmodule.SolarEventAndStatusZGEN;
+      reader.readMessage(value,proto.solarmodule.SolarEventAndStatusZGEN.deserializeBinaryFromReader);
+      msg.setSolareventandstatuszgen(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ENG_GridConnectModeKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ENG_GridConnectModeKind.deserializeBinaryFromReader);
+      msg.setGrimod(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -7968,7 +8019,7 @@ proto.solarmodule.SolarStatusZGEN.deserializeBinaryFromReader = function (msg, r
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarStatusZGEN.prototype.serializeBinary = function () {
+proto.solarmodule.SolarStatusZGEN.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarStatusZGEN.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -7982,7 +8033,7 @@ proto.solarmodule.SolarStatusZGEN.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarStatusZGEN.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarStatusZGEN.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getSolareventandstatuszgen();
   if (f != null) {
@@ -8007,7 +8058,7 @@ proto.solarmodule.SolarStatusZGEN.serializeBinaryToWriter = function (message, w
  * optional SolarEventAndStatusZGEN solarEventAndStatusZGEN = 1;
  * @return {?proto.solarmodule.SolarEventAndStatusZGEN}
  */
-proto.solarmodule.SolarStatusZGEN.prototype.getSolareventandstatuszgen = function () {
+proto.solarmodule.SolarStatusZGEN.prototype.getSolareventandstatuszgen = function() {
   return /** @type{?proto.solarmodule.SolarEventAndStatusZGEN} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarEventAndStatusZGEN, 1));
 };
@@ -8017,7 +8068,7 @@ proto.solarmodule.SolarStatusZGEN.prototype.getSolareventandstatuszgen = functio
  * @param {?proto.solarmodule.SolarEventAndStatusZGEN|undefined} value
  * @return {!proto.solarmodule.SolarStatusZGEN} returns this
 */
-proto.solarmodule.SolarStatusZGEN.prototype.setSolareventandstatuszgen = function (value) {
+proto.solarmodule.SolarStatusZGEN.prototype.setSolareventandstatuszgen = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -8026,7 +8077,7 @@ proto.solarmodule.SolarStatusZGEN.prototype.setSolareventandstatuszgen = functio
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarStatusZGEN} returns this
  */
-proto.solarmodule.SolarStatusZGEN.prototype.clearSolareventandstatuszgen = function () {
+proto.solarmodule.SolarStatusZGEN.prototype.clearSolareventandstatuszgen = function() {
   return this.setSolareventandstatuszgen(undefined);
 };
 
@@ -8035,7 +8086,7 @@ proto.solarmodule.SolarStatusZGEN.prototype.clearSolareventandstatuszgen = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarStatusZGEN.prototype.hasSolareventandstatuszgen = function () {
+proto.solarmodule.SolarStatusZGEN.prototype.hasSolareventandstatuszgen = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -8044,7 +8095,7 @@ proto.solarmodule.SolarStatusZGEN.prototype.hasSolareventandstatuszgen = functio
  * optional commonmodule.ENG_GridConnectModeKind GriMod = 2;
  * @return {?proto.commonmodule.ENG_GridConnectModeKind}
  */
-proto.solarmodule.SolarStatusZGEN.prototype.getGrimod = function () {
+proto.solarmodule.SolarStatusZGEN.prototype.getGrimod = function() {
   return /** @type{?proto.commonmodule.ENG_GridConnectModeKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ENG_GridConnectModeKind, 2));
 };
@@ -8054,7 +8105,7 @@ proto.solarmodule.SolarStatusZGEN.prototype.getGrimod = function () {
  * @param {?proto.commonmodule.ENG_GridConnectModeKind|undefined} value
  * @return {!proto.solarmodule.SolarStatusZGEN} returns this
 */
-proto.solarmodule.SolarStatusZGEN.prototype.setGrimod = function (value) {
+proto.solarmodule.SolarStatusZGEN.prototype.setGrimod = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -8063,7 +8114,7 @@ proto.solarmodule.SolarStatusZGEN.prototype.setGrimod = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarStatusZGEN} returns this
  */
-proto.solarmodule.SolarStatusZGEN.prototype.clearGrimod = function () {
+proto.solarmodule.SolarStatusZGEN.prototype.clearGrimod = function() {
   return this.setGrimod(undefined);
 };
 
@@ -8072,7 +8123,7 @@ proto.solarmodule.SolarStatusZGEN.prototype.clearGrimod = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarStatusZGEN.prototype.hasGrimod = function () {
+proto.solarmodule.SolarStatusZGEN.prototype.hasGrimod = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -8081,43 +8132,43 @@ proto.solarmodule.SolarStatusZGEN.prototype.hasGrimod = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarStatus.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarStatus.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarStatus.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarStatus.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarStatus} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarStatus.toObject = function(includeInstance, msg) {
+  var f, obj = {
+statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
+solarstatuszgen: (f = msg.getSolarstatuszgen()) && proto.solarmodule.SolarStatusZGEN.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarStatus} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarStatus.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
-      solarstatuszgen: (f = msg.getSolarstatuszgen()) && proto.solarmodule.SolarStatusZGEN.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -8126,7 +8177,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarStatus}
  */
-proto.solarmodule.SolarStatus.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarStatus.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarStatus;
   return proto.solarmodule.SolarStatus.deserializeBinaryFromReader(msg, reader);
@@ -8140,26 +8191,26 @@ proto.solarmodule.SolarStatus.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarStatus}
  */
-proto.solarmodule.SolarStatus.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarStatus.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.StatusValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
-        msg.setStatusvalue(value);
-        break;
-      case 2:
-        var value = new proto.solarmodule.SolarStatusZGEN;
-        reader.readMessage(value, proto.solarmodule.SolarStatusZGEN.deserializeBinaryFromReader);
-        msg.setSolarstatuszgen(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.StatusValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
+      msg.setStatusvalue(value);
+      break;
+    case 2:
+      var value = new proto.solarmodule.SolarStatusZGEN;
+      reader.readMessage(value,proto.solarmodule.SolarStatusZGEN.deserializeBinaryFromReader);
+      msg.setSolarstatuszgen(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -8170,7 +8221,7 @@ proto.solarmodule.SolarStatus.deserializeBinaryFromReader = function (msg, reade
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarStatus.prototype.serializeBinary = function () {
+proto.solarmodule.SolarStatus.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarStatus.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -8184,7 +8235,7 @@ proto.solarmodule.SolarStatus.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarStatus.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarStatus.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getStatusvalue();
   if (f != null) {
@@ -8209,7 +8260,7 @@ proto.solarmodule.SolarStatus.serializeBinaryToWriter = function (message, write
  * optional commonmodule.StatusValue statusValue = 1;
  * @return {?proto.commonmodule.StatusValue}
  */
-proto.solarmodule.SolarStatus.prototype.getStatusvalue = function () {
+proto.solarmodule.SolarStatus.prototype.getStatusvalue = function() {
   return /** @type{?proto.commonmodule.StatusValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusValue, 1));
 };
@@ -8219,7 +8270,7 @@ proto.solarmodule.SolarStatus.prototype.getStatusvalue = function () {
  * @param {?proto.commonmodule.StatusValue|undefined} value
  * @return {!proto.solarmodule.SolarStatus} returns this
 */
-proto.solarmodule.SolarStatus.prototype.setStatusvalue = function (value) {
+proto.solarmodule.SolarStatus.prototype.setStatusvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -8228,7 +8279,7 @@ proto.solarmodule.SolarStatus.prototype.setStatusvalue = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarStatus} returns this
  */
-proto.solarmodule.SolarStatus.prototype.clearStatusvalue = function () {
+proto.solarmodule.SolarStatus.prototype.clearStatusvalue = function() {
   return this.setStatusvalue(undefined);
 };
 
@@ -8237,7 +8288,7 @@ proto.solarmodule.SolarStatus.prototype.clearStatusvalue = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarStatus.prototype.hasStatusvalue = function () {
+proto.solarmodule.SolarStatus.prototype.hasStatusvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -8246,7 +8297,7 @@ proto.solarmodule.SolarStatus.prototype.hasStatusvalue = function () {
  * optional SolarStatusZGEN solarStatusZGEN = 2;
  * @return {?proto.solarmodule.SolarStatusZGEN}
  */
-proto.solarmodule.SolarStatus.prototype.getSolarstatuszgen = function () {
+proto.solarmodule.SolarStatus.prototype.getSolarstatuszgen = function() {
   return /** @type{?proto.solarmodule.SolarStatusZGEN} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarStatusZGEN, 2));
 };
@@ -8256,7 +8307,7 @@ proto.solarmodule.SolarStatus.prototype.getSolarstatuszgen = function () {
  * @param {?proto.solarmodule.SolarStatusZGEN|undefined} value
  * @return {!proto.solarmodule.SolarStatus} returns this
 */
-proto.solarmodule.SolarStatus.prototype.setSolarstatuszgen = function (value) {
+proto.solarmodule.SolarStatus.prototype.setSolarstatuszgen = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -8265,7 +8316,7 @@ proto.solarmodule.SolarStatus.prototype.setSolarstatuszgen = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarStatus} returns this
  */
-proto.solarmodule.SolarStatus.prototype.clearSolarstatuszgen = function () {
+proto.solarmodule.SolarStatus.prototype.clearSolarstatuszgen = function() {
   return this.setSolarstatuszgen(undefined);
 };
 
@@ -8274,7 +8325,7 @@ proto.solarmodule.SolarStatus.prototype.clearSolarstatuszgen = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarStatus.prototype.hasSolarstatuszgen = function () {
+proto.solarmodule.SolarStatus.prototype.hasSolarstatuszgen = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -8283,44 +8334,44 @@ proto.solarmodule.SolarStatus.prototype.hasSolarstatuszgen = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.solarmodule.SolarStatusProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.solarmodule.SolarStatusProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.solarmodule.SolarStatusProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.solarmodule.SolarStatusProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.solarmodule.SolarStatusProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.solarmodule.SolarStatusProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
+solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f),
+solarstatus: (f = msg.getSolarstatus()) && proto.solarmodule.SolarStatus.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.solarmodule.SolarStatusProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.solarmodule.SolarStatusProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
-      solarinverter: (f = msg.getSolarinverter()) && proto.solarmodule.SolarInverter.toObject(includeInstance, f),
-      solarstatus: (f = msg.getSolarstatus()) && proto.solarmodule.SolarStatus.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -8329,7 +8380,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.solarmodule.SolarStatusProfile}
  */
-proto.solarmodule.SolarStatusProfile.deserializeBinary = function (bytes) {
+proto.solarmodule.SolarStatusProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.solarmodule.SolarStatusProfile;
   return proto.solarmodule.SolarStatusProfile.deserializeBinaryFromReader(msg, reader);
@@ -8343,31 +8394,31 @@ proto.solarmodule.SolarStatusProfile.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.solarmodule.SolarStatusProfile}
  */
-proto.solarmodule.SolarStatusProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.solarmodule.SolarStatusProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
-        msg.setStatusmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.solarmodule.SolarInverter;
-        reader.readMessage(value, proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
-        msg.setSolarinverter(value);
-        break;
-      case 3:
-        var value = new proto.solarmodule.SolarStatus;
-        reader.readMessage(value, proto.solarmodule.SolarStatus.deserializeBinaryFromReader);
-        msg.setSolarstatus(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
+      msg.setStatusmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.solarmodule.SolarInverter;
+      reader.readMessage(value,proto.solarmodule.SolarInverter.deserializeBinaryFromReader);
+      msg.setSolarinverter(value);
+      break;
+    case 3:
+      var value = new proto.solarmodule.SolarStatus;
+      reader.readMessage(value,proto.solarmodule.SolarStatus.deserializeBinaryFromReader);
+      msg.setSolarstatus(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -8378,7 +8429,7 @@ proto.solarmodule.SolarStatusProfile.deserializeBinaryFromReader = function (msg
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.solarmodule.SolarStatusProfile.prototype.serializeBinary = function () {
+proto.solarmodule.SolarStatusProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.solarmodule.SolarStatusProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -8392,7 +8443,7 @@ proto.solarmodule.SolarStatusProfile.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.solarmodule.SolarStatusProfile.serializeBinaryToWriter = function (message, writer) {
+proto.solarmodule.SolarStatusProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getStatusmessageinfo();
   if (f != null) {
@@ -8425,7 +8476,7 @@ proto.solarmodule.SolarStatusProfile.serializeBinaryToWriter = function (message
  * optional commonmodule.StatusMessageInfo statusMessageInfo = 1;
  * @return {?proto.commonmodule.StatusMessageInfo}
  */
-proto.solarmodule.SolarStatusProfile.prototype.getStatusmessageinfo = function () {
+proto.solarmodule.SolarStatusProfile.prototype.getStatusmessageinfo = function() {
   return /** @type{?proto.commonmodule.StatusMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusMessageInfo, 1));
 };
@@ -8435,7 +8486,7 @@ proto.solarmodule.SolarStatusProfile.prototype.getStatusmessageinfo = function (
  * @param {?proto.commonmodule.StatusMessageInfo|undefined} value
  * @return {!proto.solarmodule.SolarStatusProfile} returns this
 */
-proto.solarmodule.SolarStatusProfile.prototype.setStatusmessageinfo = function (value) {
+proto.solarmodule.SolarStatusProfile.prototype.setStatusmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -8444,7 +8495,7 @@ proto.solarmodule.SolarStatusProfile.prototype.setStatusmessageinfo = function (
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarStatusProfile} returns this
  */
-proto.solarmodule.SolarStatusProfile.prototype.clearStatusmessageinfo = function () {
+proto.solarmodule.SolarStatusProfile.prototype.clearStatusmessageinfo = function() {
   return this.setStatusmessageinfo(undefined);
 };
 
@@ -8453,7 +8504,7 @@ proto.solarmodule.SolarStatusProfile.prototype.clearStatusmessageinfo = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarStatusProfile.prototype.hasStatusmessageinfo = function () {
+proto.solarmodule.SolarStatusProfile.prototype.hasStatusmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -8462,7 +8513,7 @@ proto.solarmodule.SolarStatusProfile.prototype.hasStatusmessageinfo = function (
  * optional SolarInverter solarInverter = 2;
  * @return {?proto.solarmodule.SolarInverter}
  */
-proto.solarmodule.SolarStatusProfile.prototype.getSolarinverter = function () {
+proto.solarmodule.SolarStatusProfile.prototype.getSolarinverter = function() {
   return /** @type{?proto.solarmodule.SolarInverter} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarInverter, 2));
 };
@@ -8472,7 +8523,7 @@ proto.solarmodule.SolarStatusProfile.prototype.getSolarinverter = function () {
  * @param {?proto.solarmodule.SolarInverter|undefined} value
  * @return {!proto.solarmodule.SolarStatusProfile} returns this
 */
-proto.solarmodule.SolarStatusProfile.prototype.setSolarinverter = function (value) {
+proto.solarmodule.SolarStatusProfile.prototype.setSolarinverter = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -8481,7 +8532,7 @@ proto.solarmodule.SolarStatusProfile.prototype.setSolarinverter = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarStatusProfile} returns this
  */
-proto.solarmodule.SolarStatusProfile.prototype.clearSolarinverter = function () {
+proto.solarmodule.SolarStatusProfile.prototype.clearSolarinverter = function() {
   return this.setSolarinverter(undefined);
 };
 
@@ -8490,7 +8541,7 @@ proto.solarmodule.SolarStatusProfile.prototype.clearSolarinverter = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarStatusProfile.prototype.hasSolarinverter = function () {
+proto.solarmodule.SolarStatusProfile.prototype.hasSolarinverter = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -8499,7 +8550,7 @@ proto.solarmodule.SolarStatusProfile.prototype.hasSolarinverter = function () {
  * optional SolarStatus solarStatus = 3;
  * @return {?proto.solarmodule.SolarStatus}
  */
-proto.solarmodule.SolarStatusProfile.prototype.getSolarstatus = function () {
+proto.solarmodule.SolarStatusProfile.prototype.getSolarstatus = function() {
   return /** @type{?proto.solarmodule.SolarStatus} */ (
     jspb.Message.getWrapperField(this, proto.solarmodule.SolarStatus, 3));
 };
@@ -8509,7 +8560,7 @@ proto.solarmodule.SolarStatusProfile.prototype.getSolarstatus = function () {
  * @param {?proto.solarmodule.SolarStatus|undefined} value
  * @return {!proto.solarmodule.SolarStatusProfile} returns this
 */
-proto.solarmodule.SolarStatusProfile.prototype.setSolarstatus = function (value) {
+proto.solarmodule.SolarStatusProfile.prototype.setSolarstatus = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -8518,7 +8569,7 @@ proto.solarmodule.SolarStatusProfile.prototype.setSolarstatus = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.solarmodule.SolarStatusProfile} returns this
  */
-proto.solarmodule.SolarStatusProfile.prototype.clearSolarstatus = function () {
+proto.solarmodule.SolarStatusProfile.prototype.clearSolarstatus = function() {
   return this.setSolarstatus(undefined);
 };
 
@@ -8527,7 +8578,7 @@ proto.solarmodule.SolarStatusProfile.prototype.clearSolarstatus = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.solarmodule.SolarStatusProfile.prototype.hasSolarstatus = function () {
+proto.solarmodule.SolarStatusProfile.prototype.hasSolarstatus = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 

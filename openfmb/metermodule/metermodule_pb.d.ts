@@ -1,7 +1,7 @@
 import * as jspb from 'google-protobuf'
 
-import * as uml_pb from '../uml_pb';
-import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb';
+import * as uml_pb from '../uml_pb'; // proto import: "uml.proto"
+import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb'; // proto import: "commonmodule/commonmodule.proto"
 
 
 export class MeterReading extends jspb.Message {
@@ -25,6 +25,11 @@ export class MeterReading extends jspb.Message {
   hasReadingmmxu(): boolean;
   clearReadingmmxu(): MeterReading;
 
+  getReadingmmdc(): commonmodule_commonmodule_pb.ReadingMMDC | undefined;
+  setReadingmmdc(value?: commonmodule_commonmodule_pb.ReadingMMDC): MeterReading;
+  hasReadingmmdc(): boolean;
+  clearReadingmmdc(): MeterReading;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): MeterReading.AsObject;
   static toObject(includeInstance: boolean, msg: MeterReading): MeterReading.AsObject;
@@ -39,6 +44,7 @@ export namespace MeterReading {
     phasemmtn?: commonmodule_commonmodule_pb.PhaseMMTN.AsObject,
     readingmmtr?: commonmodule_commonmodule_pb.ReadingMMTR.AsObject,
     readingmmxu?: commonmodule_commonmodule_pb.ReadingMMXU.AsObject,
+    readingmmdc?: commonmodule_commonmodule_pb.ReadingMMDC.AsObject,
   }
 }
 

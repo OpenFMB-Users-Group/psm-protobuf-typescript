@@ -1,7 +1,7 @@
 import * as jspb from 'google-protobuf'
 
-import * as uml_pb from '../uml_pb';
-import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb';
+import * as uml_pb from '../uml_pb'; // proto import: "uml.proto"
+import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb'; // proto import: "commonmodule/commonmodule.proto"
 
 
 export class BooleanControlGGIO extends jspb.Message {
@@ -235,6 +235,11 @@ export class ResourceReading extends jspb.Message {
   hasReadingmmxu(): boolean;
   clearReadingmmxu(): ResourceReading;
 
+  getReadingmmdc(): commonmodule_commonmodule_pb.ReadingMMDC | undefined;
+  setReadingmmdc(value?: commonmodule_commonmodule_pb.ReadingMMDC): ResourceReading;
+  hasReadingmmdc(): boolean;
+  clearReadingmmdc(): ResourceReading;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): ResourceReading.AsObject;
   static toObject(includeInstance: boolean, msg: ResourceReading): ResourceReading.AsObject;
@@ -249,6 +254,7 @@ export namespace ResourceReading {
     phasemmtn?: commonmodule_commonmodule_pb.PhaseMMTN.AsObject,
     readingmmtr?: commonmodule_commonmodule_pb.ReadingMMTR.AsObject,
     readingmmxu?: commonmodule_commonmodule_pb.ReadingMMXU.AsObject,
+    readingmmdc?: commonmodule_commonmodule_pb.ReadingMMDC.AsObject,
   }
 }
 

@@ -1,7 +1,7 @@
 import * as jspb from 'google-protobuf'
 
-import * as uml_pb from '../uml_pb';
-import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb';
+import * as uml_pb from '../uml_pb'; // proto import: "uml.proto"
+import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb'; // proto import: "commonmodule/commonmodule.proto"
 
 
 export class BreakerDiscreteControlXCBR extends jspb.Message {
@@ -192,6 +192,11 @@ export class BreakerReading extends jspb.Message {
   hasReadingmmxu(): boolean;
   clearReadingmmxu(): BreakerReading;
 
+  getReadingmmdc(): commonmodule_commonmodule_pb.ReadingMMDC | undefined;
+  setReadingmmdc(value?: commonmodule_commonmodule_pb.ReadingMMDC): BreakerReading;
+  hasReadingmmdc(): boolean;
+  clearReadingmmdc(): BreakerReading;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): BreakerReading.AsObject;
   static toObject(includeInstance: boolean, msg: BreakerReading): BreakerReading.AsObject;
@@ -207,6 +212,7 @@ export namespace BreakerReading {
     phasemmtn?: commonmodule_commonmodule_pb.PhaseMMTN.AsObject,
     readingmmtr?: commonmodule_commonmodule_pb.ReadingMMTR.AsObject,
     readingmmxu?: commonmodule_commonmodule_pb.ReadingMMXU.AsObject,
+    readingmmdc?: commonmodule_commonmodule_pb.ReadingMMDC.AsObject,
   }
 }
 

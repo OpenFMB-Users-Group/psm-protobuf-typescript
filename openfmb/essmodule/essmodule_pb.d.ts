@@ -1,8 +1,8 @@
 import * as jspb from 'google-protobuf'
 
-import * as uml_pb from '../uml_pb';
-import * as google_protobuf_wrappers_pb from 'google-protobuf/google/protobuf/wrappers_pb';
-import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb';
+import * as uml_pb from '../uml_pb'; // proto import: "uml.proto"
+import * as google_protobuf_wrappers_pb from 'google-protobuf/google/protobuf/wrappers_pb'; // proto import: "google/protobuf/wrappers.proto"
+import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb'; // proto import: "commonmodule/commonmodule.proto"
 
 
 export class ESSCapabilityConfiguration extends jspb.Message {
@@ -221,361 +221,39 @@ export namespace ESSCapabilityProfile {
   }
 }
 
-export class FrequencyRegulation extends jspb.Message {
-  getFrequencydeadbandminus(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setFrequencydeadbandminus(value?: google_protobuf_wrappers_pb.FloatValue): FrequencyRegulation;
-  hasFrequencydeadbandminus(): boolean;
-  clearFrequencydeadbandminus(): FrequencyRegulation;
-
-  getFrequencydeadbandplus(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setFrequencydeadbandplus(value?: google_protobuf_wrappers_pb.FloatValue): FrequencyRegulation;
-  hasFrequencydeadbandplus(): boolean;
-  clearFrequencydeadbandplus(): FrequencyRegulation;
-
-  getFrequencyregulationctl(): google_protobuf_wrappers_pb.BoolValue | undefined;
-  setFrequencyregulationctl(value?: google_protobuf_wrappers_pb.BoolValue): FrequencyRegulation;
-  hasFrequencyregulationctl(): boolean;
-  clearFrequencyregulationctl(): FrequencyRegulation;
-
-  getFrequencysetpoint(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setFrequencysetpoint(value?: google_protobuf_wrappers_pb.FloatValue): FrequencyRegulation;
-  hasFrequencysetpoint(): boolean;
-  clearFrequencysetpoint(): FrequencyRegulation;
-
-  getGridfrequencystablebandminus(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setGridfrequencystablebandminus(value?: google_protobuf_wrappers_pb.FloatValue): FrequencyRegulation;
-  hasGridfrequencystablebandminus(): boolean;
-  clearGridfrequencystablebandminus(): FrequencyRegulation;
-
-  getGridfrequencystablebandplus(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setGridfrequencystablebandplus(value?: google_protobuf_wrappers_pb.FloatValue): FrequencyRegulation;
-  hasGridfrequencystablebandplus(): boolean;
-  clearGridfrequencystablebandplus(): FrequencyRegulation;
-
-  getOverfrequencydroop(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setOverfrequencydroop(value?: google_protobuf_wrappers_pb.FloatValue): FrequencyRegulation;
-  hasOverfrequencydroop(): boolean;
-  clearOverfrequencydroop(): FrequencyRegulation;
-
-  getUnderfrequencydroop(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setUnderfrequencydroop(value?: google_protobuf_wrappers_pb.FloatValue): FrequencyRegulation;
-  hasUnderfrequencydroop(): boolean;
-  clearUnderfrequencydroop(): FrequencyRegulation;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): FrequencyRegulation.AsObject;
-  static toObject(includeInstance: boolean, msg: FrequencyRegulation): FrequencyRegulation.AsObject;
-  static serializeBinaryToWriter(message: FrequencyRegulation, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): FrequencyRegulation;
-  static deserializeBinaryFromReader(message: FrequencyRegulation, reader: jspb.BinaryReader): FrequencyRegulation;
-}
-
-export namespace FrequencyRegulation {
-  export type AsObject = {
-    frequencydeadbandminus?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    frequencydeadbandplus?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    frequencyregulationctl?: google_protobuf_wrappers_pb.BoolValue.AsObject,
-    frequencysetpoint?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    gridfrequencystablebandminus?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    gridfrequencystablebandplus?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    overfrequencydroop?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    underfrequencydroop?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-  }
-}
-
-export class PeakShaving extends jspb.Message {
-  getBaseshavinglimit(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setBaseshavinglimit(value?: google_protobuf_wrappers_pb.FloatValue): PeakShaving;
-  hasBaseshavinglimit(): boolean;
-  clearBaseshavinglimit(): PeakShaving;
-
-  getPeakshavingctl(): google_protobuf_wrappers_pb.BoolValue | undefined;
-  setPeakshavingctl(value?: google_protobuf_wrappers_pb.BoolValue): PeakShaving;
-  hasPeakshavingctl(): boolean;
-  clearPeakshavingctl(): PeakShaving;
-
-  getPeakshavinglimit(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setPeakshavinglimit(value?: google_protobuf_wrappers_pb.FloatValue): PeakShaving;
-  hasPeakshavinglimit(): boolean;
-  clearPeakshavinglimit(): PeakShaving;
-
-  getSocmanagementallowedhighlimit(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setSocmanagementallowedhighlimit(value?: google_protobuf_wrappers_pb.FloatValue): PeakShaving;
-  hasSocmanagementallowedhighlimit(): boolean;
-  clearSocmanagementallowedhighlimit(): PeakShaving;
-
-  getSocmanagementallowedlowlimit(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setSocmanagementallowedlowlimit(value?: google_protobuf_wrappers_pb.FloatValue): PeakShaving;
-  hasSocmanagementallowedlowlimit(): boolean;
-  clearSocmanagementallowedlowlimit(): PeakShaving;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): PeakShaving.AsObject;
-  static toObject(includeInstance: boolean, msg: PeakShaving): PeakShaving.AsObject;
-  static serializeBinaryToWriter(message: PeakShaving, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): PeakShaving;
-  static deserializeBinaryFromReader(message: PeakShaving, reader: jspb.BinaryReader): PeakShaving;
-}
-
-export namespace PeakShaving {
-  export type AsObject = {
-    baseshavinglimit?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    peakshavingctl?: google_protobuf_wrappers_pb.BoolValue.AsObject,
-    peakshavinglimit?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    socmanagementallowedhighlimit?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    socmanagementallowedlowlimit?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-  }
-}
-
-export class SocLimit extends jspb.Message {
-  getSochighlimit(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setSochighlimit(value?: google_protobuf_wrappers_pb.FloatValue): SocLimit;
-  hasSochighlimit(): boolean;
-  clearSochighlimit(): SocLimit;
-
-  getSochighlimithysteresis(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setSochighlimithysteresis(value?: google_protobuf_wrappers_pb.FloatValue): SocLimit;
-  hasSochighlimithysteresis(): boolean;
-  clearSochighlimithysteresis(): SocLimit;
-
-  getSoclimitctl(): google_protobuf_wrappers_pb.BoolValue | undefined;
-  setSoclimitctl(value?: google_protobuf_wrappers_pb.BoolValue): SocLimit;
-  hasSoclimitctl(): boolean;
-  clearSoclimitctl(): SocLimit;
-
-  getSoclowlimit(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setSoclowlimit(value?: google_protobuf_wrappers_pb.FloatValue): SocLimit;
-  hasSoclowlimit(): boolean;
-  clearSoclowlimit(): SocLimit;
-
-  getSoclowlimithysteresis(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setSoclowlimithysteresis(value?: google_protobuf_wrappers_pb.FloatValue): SocLimit;
-  hasSoclowlimithysteresis(): boolean;
-  clearSoclowlimithysteresis(): SocLimit;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): SocLimit.AsObject;
-  static toObject(includeInstance: boolean, msg: SocLimit): SocLimit.AsObject;
-  static serializeBinaryToWriter(message: SocLimit, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): SocLimit;
-  static deserializeBinaryFromReader(message: SocLimit, reader: jspb.BinaryReader): SocLimit;
-}
-
-export namespace SocLimit {
-  export type AsObject = {
-    sochighlimit?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    sochighlimithysteresis?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    soclimitctl?: google_protobuf_wrappers_pb.BoolValue.AsObject,
-    soclowlimit?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    soclowlimithysteresis?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-  }
-}
-
-export class SOCManagement extends jspb.Message {
-  getSocdeadbandminus(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setSocdeadbandminus(value?: google_protobuf_wrappers_pb.FloatValue): SOCManagement;
-  hasSocdeadbandminus(): boolean;
-  clearSocdeadbandminus(): SOCManagement;
-
-  getSocdeadbandplus(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setSocdeadbandplus(value?: google_protobuf_wrappers_pb.FloatValue): SOCManagement;
-  hasSocdeadbandplus(): boolean;
-  clearSocdeadbandplus(): SOCManagement;
-
-  getSocmanagementctl(): google_protobuf_wrappers_pb.BoolValue | undefined;
-  setSocmanagementctl(value?: google_protobuf_wrappers_pb.BoolValue): SOCManagement;
-  hasSocmanagementctl(): boolean;
-  clearSocmanagementctl(): SOCManagement;
-
-  getSocpowersetpoint(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setSocpowersetpoint(value?: google_protobuf_wrappers_pb.FloatValue): SOCManagement;
-  hasSocpowersetpoint(): boolean;
-  clearSocpowersetpoint(): SOCManagement;
-
-  getSocsetpoint(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setSocsetpoint(value?: google_protobuf_wrappers_pb.FloatValue): SOCManagement;
-  hasSocsetpoint(): boolean;
-  clearSocsetpoint(): SOCManagement;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): SOCManagement.AsObject;
-  static toObject(includeInstance: boolean, msg: SOCManagement): SOCManagement.AsObject;
-  static serializeBinaryToWriter(message: SOCManagement, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): SOCManagement;
-  static deserializeBinaryFromReader(message: SOCManagement, reader: jspb.BinaryReader): SOCManagement;
-}
-
-export namespace SOCManagement {
-  export type AsObject = {
-    socdeadbandminus?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    socdeadbandplus?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    socmanagementctl?: google_protobuf_wrappers_pb.BoolValue.AsObject,
-    socpowersetpoint?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    socsetpoint?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-  }
-}
-
-export class VoltageRegulation extends jspb.Message {
-  getOvervoltagedroop(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setOvervoltagedroop(value?: google_protobuf_wrappers_pb.FloatValue): VoltageRegulation;
-  hasOvervoltagedroop(): boolean;
-  clearOvervoltagedroop(): VoltageRegulation;
-
-  getUndervoltagedroop(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setUndervoltagedroop(value?: google_protobuf_wrappers_pb.FloatValue): VoltageRegulation;
-  hasUndervoltagedroop(): boolean;
-  clearUndervoltagedroop(): VoltageRegulation;
-
-  getVoltagedeadbandminus(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setVoltagedeadbandminus(value?: google_protobuf_wrappers_pb.FloatValue): VoltageRegulation;
-  hasVoltagedeadbandminus(): boolean;
-  clearVoltagedeadbandminus(): VoltageRegulation;
-
-  getVoltagedeadbandplus(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setVoltagedeadbandplus(value?: google_protobuf_wrappers_pb.FloatValue): VoltageRegulation;
-  hasVoltagedeadbandplus(): boolean;
-  clearVoltagedeadbandplus(): VoltageRegulation;
-
-  getVoltagesetpoint(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setVoltagesetpoint(value?: google_protobuf_wrappers_pb.FloatValue): VoltageRegulation;
-  hasVoltagesetpoint(): boolean;
-  clearVoltagesetpoint(): VoltageRegulation;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): VoltageRegulation.AsObject;
-  static toObject(includeInstance: boolean, msg: VoltageRegulation): VoltageRegulation.AsObject;
-  static serializeBinaryToWriter(message: VoltageRegulation, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): VoltageRegulation;
-  static deserializeBinaryFromReader(message: VoltageRegulation, reader: jspb.BinaryReader): VoltageRegulation;
-}
-
-export namespace VoltageRegulation {
-  export type AsObject = {
-    overvoltagedroop?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    undervoltagedroop?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    voltagedeadbandminus?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    voltagedeadbandplus?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    voltagesetpoint?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-  }
-}
-
-export class VoltageDroop extends jspb.Message {
-  getVoltagedroopctl(): google_protobuf_wrappers_pb.BoolValue | undefined;
-  setVoltagedroopctl(value?: google_protobuf_wrappers_pb.BoolValue): VoltageDroop;
-  hasVoltagedroopctl(): boolean;
-  clearVoltagedroopctl(): VoltageDroop;
-
-  getVoltageregulation(): VoltageRegulation | undefined;
-  setVoltageregulation(value?: VoltageRegulation): VoltageDroop;
-  hasVoltageregulation(): boolean;
-  clearVoltageregulation(): VoltageDroop;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): VoltageDroop.AsObject;
-  static toObject(includeInstance: boolean, msg: VoltageDroop): VoltageDroop.AsObject;
-  static serializeBinaryToWriter(message: VoltageDroop, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): VoltageDroop;
-  static deserializeBinaryFromReader(message: VoltageDroop, reader: jspb.BinaryReader): VoltageDroop;
-}
-
-export namespace VoltageDroop {
-  export type AsObject = {
-    voltagedroopctl?: google_protobuf_wrappers_pb.BoolValue.AsObject,
-    voltageregulation?: VoltageRegulation.AsObject,
-  }
-}
-
-export class VoltagePI extends jspb.Message {
-  getVoltagepictl(): google_protobuf_wrappers_pb.BoolValue | undefined;
-  setVoltagepictl(value?: google_protobuf_wrappers_pb.BoolValue): VoltagePI;
-  hasVoltagepictl(): boolean;
-  clearVoltagepictl(): VoltagePI;
-
-  getVoltageregulation(): VoltageRegulation | undefined;
-  setVoltageregulation(value?: VoltageRegulation): VoltagePI;
-  hasVoltageregulation(): boolean;
-  clearVoltageregulation(): VoltagePI;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): VoltagePI.AsObject;
-  static toObject(includeInstance: boolean, msg: VoltagePI): VoltagePI.AsObject;
-  static serializeBinaryToWriter(message: VoltagePI, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): VoltagePI;
-  static deserializeBinaryFromReader(message: VoltagePI, reader: jspb.BinaryReader): VoltagePI;
-}
-
-export namespace VoltagePI {
-  export type AsObject = {
-    voltagepictl?: google_protobuf_wrappers_pb.BoolValue.AsObject,
-    voltageregulation?: VoltageRegulation.AsObject,
-  }
-}
-
-export class CapacityFirming extends jspb.Message {
-  getCapacityfirmingctl(): google_protobuf_wrappers_pb.BoolValue | undefined;
-  setCapacityfirmingctl(value?: google_protobuf_wrappers_pb.BoolValue): CapacityFirming;
-  hasCapacityfirmingctl(): boolean;
-  clearCapacityfirmingctl(): CapacityFirming;
-
-  getLimitnegativeDpDt(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setLimitnegativeDpDt(value?: google_protobuf_wrappers_pb.FloatValue): CapacityFirming;
-  hasLimitnegativeDpDt(): boolean;
-  clearLimitnegativeDpDt(): CapacityFirming;
-
-  getLimitpositiveDpDt(): google_protobuf_wrappers_pb.FloatValue | undefined;
-  setLimitpositiveDpDt(value?: google_protobuf_wrappers_pb.FloatValue): CapacityFirming;
-  hasLimitpositiveDpDt(): boolean;
-  clearLimitpositiveDpDt(): CapacityFirming;
-
-  serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): CapacityFirming.AsObject;
-  static toObject(includeInstance: boolean, msg: CapacityFirming): CapacityFirming.AsObject;
-  static serializeBinaryToWriter(message: CapacityFirming, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): CapacityFirming;
-  static deserializeBinaryFromReader(message: CapacityFirming, reader: jspb.BinaryReader): CapacityFirming;
-}
-
-export namespace CapacityFirming {
-  export type AsObject = {
-    capacityfirmingctl?: google_protobuf_wrappers_pb.BoolValue.AsObject,
-    limitnegativeDpDt?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-    limitpositiveDpDt?: google_protobuf_wrappers_pb.FloatValue.AsObject,
-  }
-}
-
 export class ESSFunction extends jspb.Message {
-  getCapacityfirming(): CapacityFirming | undefined;
-  setCapacityfirming(value?: CapacityFirming): ESSFunction;
+  getCapacityfirming(): commonmodule_commonmodule_pb.CapacityFirming | undefined;
+  setCapacityfirming(value?: commonmodule_commonmodule_pb.CapacityFirming): ESSFunction;
   hasCapacityfirming(): boolean;
   clearCapacityfirming(): ESSFunction;
 
-  getFrequencyregulation(): FrequencyRegulation | undefined;
-  setFrequencyregulation(value?: FrequencyRegulation): ESSFunction;
+  getFrequencyregulation(): commonmodule_commonmodule_pb.FrequencyRegulation | undefined;
+  setFrequencyregulation(value?: commonmodule_commonmodule_pb.FrequencyRegulation): ESSFunction;
   hasFrequencyregulation(): boolean;
   clearFrequencyregulation(): ESSFunction;
 
-  getPeakshaving(): PeakShaving | undefined;
-  setPeakshaving(value?: PeakShaving): ESSFunction;
+  getPeakshaving(): commonmodule_commonmodule_pb.PeakShaving | undefined;
+  setPeakshaving(value?: commonmodule_commonmodule_pb.PeakShaving): ESSFunction;
   hasPeakshaving(): boolean;
   clearPeakshaving(): ESSFunction;
 
-  getSoclimit(): SocLimit | undefined;
-  setSoclimit(value?: SocLimit): ESSFunction;
+  getSoclimit(): commonmodule_commonmodule_pb.SocLimit | undefined;
+  setSoclimit(value?: commonmodule_commonmodule_pb.SocLimit): ESSFunction;
   hasSoclimit(): boolean;
   clearSoclimit(): ESSFunction;
 
-  getSocmanagement(): SOCManagement | undefined;
-  setSocmanagement(value?: SOCManagement): ESSFunction;
+  getSocmanagement(): commonmodule_commonmodule_pb.SOCManagement | undefined;
+  setSocmanagement(value?: commonmodule_commonmodule_pb.SOCManagement): ESSFunction;
   hasSocmanagement(): boolean;
   clearSocmanagement(): ESSFunction;
 
-  getVoltagedroop(): VoltageDroop | undefined;
-  setVoltagedroop(value?: VoltageDroop): ESSFunction;
+  getVoltagedroop(): commonmodule_commonmodule_pb.VoltageDroop | undefined;
+  setVoltagedroop(value?: commonmodule_commonmodule_pb.VoltageDroop): ESSFunction;
   hasVoltagedroop(): boolean;
   clearVoltagedroop(): ESSFunction;
 
-  getVoltagepi(): VoltagePI | undefined;
-  setVoltagepi(value?: VoltagePI): ESSFunction;
+  getVoltagepi(): commonmodule_commonmodule_pb.VoltagePI | undefined;
+  setVoltagepi(value?: commonmodule_commonmodule_pb.VoltagePI): ESSFunction;
   hasVoltagepi(): boolean;
   clearVoltagepi(): ESSFunction;
 
@@ -589,13 +267,13 @@ export class ESSFunction extends jspb.Message {
 
 export namespace ESSFunction {
   export type AsObject = {
-    capacityfirming?: CapacityFirming.AsObject,
-    frequencyregulation?: FrequencyRegulation.AsObject,
-    peakshaving?: PeakShaving.AsObject,
-    soclimit?: SocLimit.AsObject,
-    socmanagement?: SOCManagement.AsObject,
-    voltagedroop?: VoltageDroop.AsObject,
-    voltagepi?: VoltagePI.AsObject,
+    capacityfirming?: commonmodule_commonmodule_pb.CapacityFirming.AsObject,
+    frequencyregulation?: commonmodule_commonmodule_pb.FrequencyRegulation.AsObject,
+    peakshaving?: commonmodule_commonmodule_pb.PeakShaving.AsObject,
+    soclimit?: commonmodule_commonmodule_pb.SocLimit.AsObject,
+    socmanagement?: commonmodule_commonmodule_pb.SOCManagement.AsObject,
+    voltagedroop?: commonmodule_commonmodule_pb.VoltageDroop.AsObject,
+    voltagepi?: commonmodule_commonmodule_pb.VoltagePI.AsObject,
   }
 }
 
@@ -1207,6 +885,11 @@ export class ESSEventAndStatusZGEN extends jspb.Message {
   hasGnsynst(): boolean;
   clearGnsynst(): ESSEventAndStatusZGEN;
 
+  getAlrm(): commonmodule_commonmodule_pb.Optional_AlrmKind | undefined;
+  setAlrm(value?: commonmodule_commonmodule_pb.Optional_AlrmKind): ESSEventAndStatusZGEN;
+  hasAlrm(): boolean;
+  clearAlrm(): ESSEventAndStatusZGEN;
+
   getPointstatus(): ESSPointStatus | undefined;
   setPointstatus(value?: ESSPointStatus): ESSEventAndStatusZGEN;
   hasPointstatus(): boolean;
@@ -1227,6 +910,7 @@ export namespace ESSEventAndStatusZGEN {
     dynamictest?: commonmodule_commonmodule_pb.ENS_DynamicTestKind.AsObject,
     emgstop?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
     gnsynst?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
+    alrm?: commonmodule_commonmodule_pb.Optional_AlrmKind.AsObject,
     pointstatus?: ESSPointStatus.AsObject,
   }
 }
@@ -1336,6 +1020,11 @@ export class ESSReading extends jspb.Message {
   hasReadingmmxu(): boolean;
   clearReadingmmxu(): ESSReading;
 
+  getReadingmmdc(): commonmodule_commonmodule_pb.ReadingMMDC | undefined;
+  setReadingmmdc(value?: commonmodule_commonmodule_pb.ReadingMMDC): ESSReading;
+  hasReadingmmdc(): boolean;
+  clearReadingmmdc(): ESSReading;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): ESSReading.AsObject;
   static toObject(includeInstance: boolean, msg: ESSReading): ESSReading.AsObject;
@@ -1350,6 +1039,7 @@ export namespace ESSReading {
     phasemmtn?: commonmodule_commonmodule_pb.PhaseMMTN.AsObject,
     readingmmtr?: commonmodule_commonmodule_pb.ReadingMMTR.AsObject,
     readingmmxu?: commonmodule_commonmodule_pb.ReadingMMXU.AsObject,
+    readingmmdc?: commonmodule_commonmodule_pb.ReadingMMDC.AsObject,
   }
 }
 

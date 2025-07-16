@@ -1,7 +1,7 @@
 import * as jspb from 'google-protobuf'
 
-import * as uml_pb from '../uml_pb';
-import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb';
+import * as uml_pb from '../uml_pb'; // proto import: "uml.proto"
+import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb'; // proto import: "commonmodule/commonmodule.proto"
 
 
 export class DirectionalATCC extends jspb.Message {
@@ -482,6 +482,16 @@ export class RegulatorEventAndStatusATCC extends jspb.Message {
   hasVoltagesetpointenabled(): boolean;
   clearVoltagesetpointenabled(): RegulatorEventAndStatusATCC;
 
+  getDirmod(): commonmodule_commonmodule_pb.Optional_DirectionModeKind | undefined;
+  setDirmod(value?: commonmodule_commonmodule_pb.Optional_DirectionModeKind): RegulatorEventAndStatusATCC;
+  hasDirmod(): boolean;
+  clearDirmod(): RegulatorEventAndStatusATCC;
+
+  getVollmtmode(): commonmodule_commonmodule_pb.Optional_VoltLimitModeKind | undefined;
+  setVollmtmode(value?: commonmodule_commonmodule_pb.Optional_VoltLimitModeKind): RegulatorEventAndStatusATCC;
+  hasVollmtmode(): boolean;
+  clearVollmtmode(): RegulatorEventAndStatusATCC;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): RegulatorEventAndStatusATCC.AsObject;
   static toObject(includeInstance: boolean, msg: RegulatorEventAndStatusATCC): RegulatorEventAndStatusATCC.AsObject;
@@ -511,6 +521,8 @@ export namespace RegulatorEventAndStatusATCC {
     vollmtlo?: commonmodule_commonmodule_pb.PhaseSPS.AsObject,
     volspt?: commonmodule_commonmodule_pb.PhaseAPC.AsObject,
     voltagesetpointenabled?: commonmodule_commonmodule_pb.StatusSPS.AsObject,
+    dirmod?: commonmodule_commonmodule_pb.Optional_DirectionModeKind.AsObject,
+    vollmtmode?: commonmodule_commonmodule_pb.Optional_VoltLimitModeKind.AsObject,
   }
 }
 
@@ -630,6 +642,11 @@ export class RegulatorReading extends jspb.Message {
   hasSecondaryreadingmmxu(): boolean;
   clearSecondaryreadingmmxu(): RegulatorReading;
 
+  getReadingmmdc(): commonmodule_commonmodule_pb.ReadingMMDC | undefined;
+  setReadingmmdc(value?: commonmodule_commonmodule_pb.ReadingMMDC): RegulatorReading;
+  hasReadingmmdc(): boolean;
+  clearReadingmmdc(): RegulatorReading;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): RegulatorReading.AsObject;
   static toObject(includeInstance: boolean, msg: RegulatorReading): RegulatorReading.AsObject;
@@ -645,6 +662,7 @@ export namespace RegulatorReading {
     readingmmtr?: commonmodule_commonmodule_pb.ReadingMMTR.AsObject,
     readingmmxu?: commonmodule_commonmodule_pb.ReadingMMXU.AsObject,
     secondaryreadingmmxu?: commonmodule_commonmodule_pb.ReadingMMXU.AsObject,
+    readingmmdc?: commonmodule_commonmodule_pb.ReadingMMDC.AsObject,
   }
 }
 

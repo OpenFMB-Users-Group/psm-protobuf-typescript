@@ -14,12 +14,12 @@
 var jspb = require('google-protobuf');
 var goog = jspb;
 var global =
-  (typeof globalThis !== 'undefined' && globalThis) ||
-  (typeof window !== 'undefined' && window) ||
-  (typeof global !== 'undefined' && global) ||
-  (typeof self !== 'undefined' && self) ||
-  (function () { return this; }).call(null) ||
-  Function('return this')();
+    (typeof globalThis !== 'undefined' && globalThis) ||
+    (typeof window !== 'undefined' && window) ||
+    (typeof global !== 'undefined' && global) ||
+    (typeof self !== 'undefined' && self) ||
+    (function () { return this; }).call(null) ||
+    Function('return this')();
 
 var uml_pb = require('../uml_pb.js');
 goog.object.extend(proto, uml_pb);
@@ -41,7 +41,7 @@ goog.exportSymbol('proto.reservemodule.ReserveRequestProfile', null, global);
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reservemodule.ReserveMargin = function (opt_data) {
+proto.reservemodule.ReserveMargin = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reservemodule.ReserveMargin, jspb.Message);
@@ -62,7 +62,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reservemodule.ReserveAvailability = function (opt_data) {
+proto.reservemodule.ReserveAvailability = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reservemodule.ReserveAvailability, jspb.Message);
@@ -83,7 +83,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reservemodule.AllocatedMargin = function (opt_data) {
+proto.reservemodule.AllocatedMargin = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reservemodule.AllocatedMargin, jspb.Message);
@@ -104,7 +104,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reservemodule.ReserveAvailabilityProfile = function (opt_data) {
+proto.reservemodule.ReserveAvailabilityProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reservemodule.ReserveAvailabilityProfile, jspb.Message);
@@ -125,7 +125,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reservemodule.ReserveRequest = function (opt_data) {
+proto.reservemodule.ReserveRequest = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reservemodule.ReserveRequest, jspb.Message);
@@ -146,7 +146,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.reservemodule.ReserveRequestProfile = function (opt_data) {
+proto.reservemodule.ReserveRequestProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.reservemodule.ReserveRequestProfile, jspb.Message);
@@ -161,46 +161,46 @@ if (goog.DEBUG && !COMPILED) {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.reservemodule.ReserveMargin.prototype.toObject = function (opt_includeInstance) {
-    return proto.reservemodule.ReserveMargin.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.reservemodule.ReserveMargin.prototype.toObject = function(opt_includeInstance) {
+  return proto.reservemodule.ReserveMargin.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.reservemodule.ReserveMargin} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.reservemodule.ReserveMargin.toObject = function(includeInstance, msg) {
+  var f, obj = {
+logicalnode: (f = msg.getLogicalnode()) && commonmodule_commonmodule_pb.LogicalNode.toObject(includeInstance, f),
+a: (f = msg.getA()) && commonmodule_commonmodule_pb.PMG.toObject(includeInstance, f),
+va: (f = msg.getVa()) && commonmodule_commonmodule_pb.PMG.toObject(includeInstance, f),
+pb_var: (f = msg.getVar()) && commonmodule_commonmodule_pb.PMG.toObject(includeInstance, f),
+w: (f = msg.getW()) && commonmodule_commonmodule_pb.PMG.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.reservemodule.ReserveMargin} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.reservemodule.ReserveMargin.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      logicalnode: (f = msg.getLogicalnode()) && commonmodule_commonmodule_pb.LogicalNode.toObject(includeInstance, f),
-      a: (f = msg.getA()) && commonmodule_commonmodule_pb.PMG.toObject(includeInstance, f),
-      va: (f = msg.getVa()) && commonmodule_commonmodule_pb.PMG.toObject(includeInstance, f),
-      pb_var: (f = msg.getVar()) && commonmodule_commonmodule_pb.PMG.toObject(includeInstance, f),
-      w: (f = msg.getW()) && commonmodule_commonmodule_pb.PMG.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -209,7 +209,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reservemodule.ReserveMargin}
  */
-proto.reservemodule.ReserveMargin.deserializeBinary = function (bytes) {
+proto.reservemodule.ReserveMargin.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reservemodule.ReserveMargin;
   return proto.reservemodule.ReserveMargin.deserializeBinaryFromReader(msg, reader);
@@ -223,41 +223,41 @@ proto.reservemodule.ReserveMargin.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reservemodule.ReserveMargin}
  */
-proto.reservemodule.ReserveMargin.deserializeBinaryFromReader = function (msg, reader) {
+proto.reservemodule.ReserveMargin.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.LogicalNode;
-        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNode.deserializeBinaryFromReader);
-        msg.setLogicalnode(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.PMG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PMG.deserializeBinaryFromReader);
-        msg.setA(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.PMG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PMG.deserializeBinaryFromReader);
-        msg.setVa(value);
-        break;
-      case 4:
-        var value = new commonmodule_commonmodule_pb.PMG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PMG.deserializeBinaryFromReader);
-        msg.setVar(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.PMG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PMG.deserializeBinaryFromReader);
-        msg.setW(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.LogicalNode;
+      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNode.deserializeBinaryFromReader);
+      msg.setLogicalnode(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.PMG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PMG.deserializeBinaryFromReader);
+      msg.setA(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.PMG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PMG.deserializeBinaryFromReader);
+      msg.setVa(value);
+      break;
+    case 4:
+      var value = new commonmodule_commonmodule_pb.PMG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PMG.deserializeBinaryFromReader);
+      msg.setVar(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.PMG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PMG.deserializeBinaryFromReader);
+      msg.setW(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -268,7 +268,7 @@ proto.reservemodule.ReserveMargin.deserializeBinaryFromReader = function (msg, r
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reservemodule.ReserveMargin.prototype.serializeBinary = function () {
+proto.reservemodule.ReserveMargin.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.reservemodule.ReserveMargin.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -282,7 +282,7 @@ proto.reservemodule.ReserveMargin.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reservemodule.ReserveMargin.serializeBinaryToWriter = function (message, writer) {
+proto.reservemodule.ReserveMargin.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getLogicalnode();
   if (f != null) {
@@ -331,7 +331,7 @@ proto.reservemodule.ReserveMargin.serializeBinaryToWriter = function (message, w
  * optional commonmodule.LogicalNode logicalNode = 1;
  * @return {?proto.commonmodule.LogicalNode}
  */
-proto.reservemodule.ReserveMargin.prototype.getLogicalnode = function () {
+proto.reservemodule.ReserveMargin.prototype.getLogicalnode = function() {
   return /** @type{?proto.commonmodule.LogicalNode} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNode, 1));
 };
@@ -341,7 +341,7 @@ proto.reservemodule.ReserveMargin.prototype.getLogicalnode = function () {
  * @param {?proto.commonmodule.LogicalNode|undefined} value
  * @return {!proto.reservemodule.ReserveMargin} returns this
 */
-proto.reservemodule.ReserveMargin.prototype.setLogicalnode = function (value) {
+proto.reservemodule.ReserveMargin.prototype.setLogicalnode = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -350,7 +350,7 @@ proto.reservemodule.ReserveMargin.prototype.setLogicalnode = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveMargin} returns this
  */
-proto.reservemodule.ReserveMargin.prototype.clearLogicalnode = function () {
+proto.reservemodule.ReserveMargin.prototype.clearLogicalnode = function() {
   return this.setLogicalnode(undefined);
 };
 
@@ -359,7 +359,7 @@ proto.reservemodule.ReserveMargin.prototype.clearLogicalnode = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveMargin.prototype.hasLogicalnode = function () {
+proto.reservemodule.ReserveMargin.prototype.hasLogicalnode = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -368,7 +368,7 @@ proto.reservemodule.ReserveMargin.prototype.hasLogicalnode = function () {
  * optional commonmodule.PMG A = 2;
  * @return {?proto.commonmodule.PMG}
  */
-proto.reservemodule.ReserveMargin.prototype.getA = function () {
+proto.reservemodule.ReserveMargin.prototype.getA = function() {
   return /** @type{?proto.commonmodule.PMG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PMG, 2));
 };
@@ -378,7 +378,7 @@ proto.reservemodule.ReserveMargin.prototype.getA = function () {
  * @param {?proto.commonmodule.PMG|undefined} value
  * @return {!proto.reservemodule.ReserveMargin} returns this
 */
-proto.reservemodule.ReserveMargin.prototype.setA = function (value) {
+proto.reservemodule.ReserveMargin.prototype.setA = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -387,7 +387,7 @@ proto.reservemodule.ReserveMargin.prototype.setA = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveMargin} returns this
  */
-proto.reservemodule.ReserveMargin.prototype.clearA = function () {
+proto.reservemodule.ReserveMargin.prototype.clearA = function() {
   return this.setA(undefined);
 };
 
@@ -396,7 +396,7 @@ proto.reservemodule.ReserveMargin.prototype.clearA = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveMargin.prototype.hasA = function () {
+proto.reservemodule.ReserveMargin.prototype.hasA = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -405,7 +405,7 @@ proto.reservemodule.ReserveMargin.prototype.hasA = function () {
  * optional commonmodule.PMG VA = 3;
  * @return {?proto.commonmodule.PMG}
  */
-proto.reservemodule.ReserveMargin.prototype.getVa = function () {
+proto.reservemodule.ReserveMargin.prototype.getVa = function() {
   return /** @type{?proto.commonmodule.PMG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PMG, 3));
 };
@@ -415,7 +415,7 @@ proto.reservemodule.ReserveMargin.prototype.getVa = function () {
  * @param {?proto.commonmodule.PMG|undefined} value
  * @return {!proto.reservemodule.ReserveMargin} returns this
 */
-proto.reservemodule.ReserveMargin.prototype.setVa = function (value) {
+proto.reservemodule.ReserveMargin.prototype.setVa = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -424,7 +424,7 @@ proto.reservemodule.ReserveMargin.prototype.setVa = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveMargin} returns this
  */
-proto.reservemodule.ReserveMargin.prototype.clearVa = function () {
+proto.reservemodule.ReserveMargin.prototype.clearVa = function() {
   return this.setVa(undefined);
 };
 
@@ -433,7 +433,7 @@ proto.reservemodule.ReserveMargin.prototype.clearVa = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveMargin.prototype.hasVa = function () {
+proto.reservemodule.ReserveMargin.prototype.hasVa = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -442,7 +442,7 @@ proto.reservemodule.ReserveMargin.prototype.hasVa = function () {
  * optional commonmodule.PMG VAr = 4;
  * @return {?proto.commonmodule.PMG}
  */
-proto.reservemodule.ReserveMargin.prototype.getVar = function () {
+proto.reservemodule.ReserveMargin.prototype.getVar = function() {
   return /** @type{?proto.commonmodule.PMG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PMG, 4));
 };
@@ -452,7 +452,7 @@ proto.reservemodule.ReserveMargin.prototype.getVar = function () {
  * @param {?proto.commonmodule.PMG|undefined} value
  * @return {!proto.reservemodule.ReserveMargin} returns this
 */
-proto.reservemodule.ReserveMargin.prototype.setVar = function (value) {
+proto.reservemodule.ReserveMargin.prototype.setVar = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -461,7 +461,7 @@ proto.reservemodule.ReserveMargin.prototype.setVar = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveMargin} returns this
  */
-proto.reservemodule.ReserveMargin.prototype.clearVar = function () {
+proto.reservemodule.ReserveMargin.prototype.clearVar = function() {
   return this.setVar(undefined);
 };
 
@@ -470,7 +470,7 @@ proto.reservemodule.ReserveMargin.prototype.clearVar = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveMargin.prototype.hasVar = function () {
+proto.reservemodule.ReserveMargin.prototype.hasVar = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -479,7 +479,7 @@ proto.reservemodule.ReserveMargin.prototype.hasVar = function () {
  * optional commonmodule.PMG W = 5;
  * @return {?proto.commonmodule.PMG}
  */
-proto.reservemodule.ReserveMargin.prototype.getW = function () {
+proto.reservemodule.ReserveMargin.prototype.getW = function() {
   return /** @type{?proto.commonmodule.PMG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PMG, 5));
 };
@@ -489,7 +489,7 @@ proto.reservemodule.ReserveMargin.prototype.getW = function () {
  * @param {?proto.commonmodule.PMG|undefined} value
  * @return {!proto.reservemodule.ReserveMargin} returns this
 */
-proto.reservemodule.ReserveMargin.prototype.setW = function (value) {
+proto.reservemodule.ReserveMargin.prototype.setW = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -498,7 +498,7 @@ proto.reservemodule.ReserveMargin.prototype.setW = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveMargin} returns this
  */
-proto.reservemodule.ReserveMargin.prototype.clearW = function () {
+proto.reservemodule.ReserveMargin.prototype.clearW = function() {
   return this.setW(undefined);
 };
 
@@ -507,7 +507,7 @@ proto.reservemodule.ReserveMargin.prototype.clearW = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveMargin.prototype.hasW = function () {
+proto.reservemodule.ReserveMargin.prototype.hasW = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -516,44 +516,44 @@ proto.reservemodule.ReserveMargin.prototype.hasW = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.reservemodule.ReserveAvailability.prototype.toObject = function (opt_includeInstance) {
-    return proto.reservemodule.ReserveAvailability.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.reservemodule.ReserveAvailability.prototype.toObject = function(opt_includeInstance) {
+  return proto.reservemodule.ReserveAvailability.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.reservemodule.ReserveAvailability} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.reservemodule.ReserveAvailability.toObject = function(includeInstance, msg) {
+  var f, obj = {
+incrementalmargin: (f = msg.getIncrementalmargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f),
+margin: (f = msg.getMargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f),
+standbymargin: (f = msg.getStandbymargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.reservemodule.ReserveAvailability} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.reservemodule.ReserveAvailability.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      incrementalmargin: (f = msg.getIncrementalmargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f),
-      margin: (f = msg.getMargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f),
-      standbymargin: (f = msg.getStandbymargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -562,7 +562,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reservemodule.ReserveAvailability}
  */
-proto.reservemodule.ReserveAvailability.deserializeBinary = function (bytes) {
+proto.reservemodule.ReserveAvailability.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reservemodule.ReserveAvailability;
   return proto.reservemodule.ReserveAvailability.deserializeBinaryFromReader(msg, reader);
@@ -576,31 +576,31 @@ proto.reservemodule.ReserveAvailability.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reservemodule.ReserveAvailability}
  */
-proto.reservemodule.ReserveAvailability.deserializeBinaryFromReader = function (msg, reader) {
+proto.reservemodule.ReserveAvailability.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.reservemodule.ReserveMargin;
-        reader.readMessage(value, proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
-        msg.setIncrementalmargin(value);
-        break;
-      case 2:
-        var value = new proto.reservemodule.ReserveMargin;
-        reader.readMessage(value, proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
-        msg.setMargin(value);
-        break;
-      case 3:
-        var value = new proto.reservemodule.ReserveMargin;
-        reader.readMessage(value, proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
-        msg.setStandbymargin(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.reservemodule.ReserveMargin;
+      reader.readMessage(value,proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
+      msg.setIncrementalmargin(value);
+      break;
+    case 2:
+      var value = new proto.reservemodule.ReserveMargin;
+      reader.readMessage(value,proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
+      msg.setMargin(value);
+      break;
+    case 3:
+      var value = new proto.reservemodule.ReserveMargin;
+      reader.readMessage(value,proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
+      msg.setStandbymargin(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -611,7 +611,7 @@ proto.reservemodule.ReserveAvailability.deserializeBinaryFromReader = function (
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reservemodule.ReserveAvailability.prototype.serializeBinary = function () {
+proto.reservemodule.ReserveAvailability.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.reservemodule.ReserveAvailability.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -625,7 +625,7 @@ proto.reservemodule.ReserveAvailability.prototype.serializeBinary = function () 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reservemodule.ReserveAvailability.serializeBinaryToWriter = function (message, writer) {
+proto.reservemodule.ReserveAvailability.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getIncrementalmargin();
   if (f != null) {
@@ -658,7 +658,7 @@ proto.reservemodule.ReserveAvailability.serializeBinaryToWriter = function (mess
  * optional ReserveMargin incrementalMargin = 1;
  * @return {?proto.reservemodule.ReserveMargin}
  */
-proto.reservemodule.ReserveAvailability.prototype.getIncrementalmargin = function () {
+proto.reservemodule.ReserveAvailability.prototype.getIncrementalmargin = function() {
   return /** @type{?proto.reservemodule.ReserveMargin} */ (
     jspb.Message.getWrapperField(this, proto.reservemodule.ReserveMargin, 1));
 };
@@ -668,7 +668,7 @@ proto.reservemodule.ReserveAvailability.prototype.getIncrementalmargin = functio
  * @param {?proto.reservemodule.ReserveMargin|undefined} value
  * @return {!proto.reservemodule.ReserveAvailability} returns this
 */
-proto.reservemodule.ReserveAvailability.prototype.setIncrementalmargin = function (value) {
+proto.reservemodule.ReserveAvailability.prototype.setIncrementalmargin = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -677,7 +677,7 @@ proto.reservemodule.ReserveAvailability.prototype.setIncrementalmargin = functio
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveAvailability} returns this
  */
-proto.reservemodule.ReserveAvailability.prototype.clearIncrementalmargin = function () {
+proto.reservemodule.ReserveAvailability.prototype.clearIncrementalmargin = function() {
   return this.setIncrementalmargin(undefined);
 };
 
@@ -686,7 +686,7 @@ proto.reservemodule.ReserveAvailability.prototype.clearIncrementalmargin = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveAvailability.prototype.hasIncrementalmargin = function () {
+proto.reservemodule.ReserveAvailability.prototype.hasIncrementalmargin = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -695,7 +695,7 @@ proto.reservemodule.ReserveAvailability.prototype.hasIncrementalmargin = functio
  * optional ReserveMargin margin = 2;
  * @return {?proto.reservemodule.ReserveMargin}
  */
-proto.reservemodule.ReserveAvailability.prototype.getMargin = function () {
+proto.reservemodule.ReserveAvailability.prototype.getMargin = function() {
   return /** @type{?proto.reservemodule.ReserveMargin} */ (
     jspb.Message.getWrapperField(this, proto.reservemodule.ReserveMargin, 2));
 };
@@ -705,7 +705,7 @@ proto.reservemodule.ReserveAvailability.prototype.getMargin = function () {
  * @param {?proto.reservemodule.ReserveMargin|undefined} value
  * @return {!proto.reservemodule.ReserveAvailability} returns this
 */
-proto.reservemodule.ReserveAvailability.prototype.setMargin = function (value) {
+proto.reservemodule.ReserveAvailability.prototype.setMargin = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -714,7 +714,7 @@ proto.reservemodule.ReserveAvailability.prototype.setMargin = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveAvailability} returns this
  */
-proto.reservemodule.ReserveAvailability.prototype.clearMargin = function () {
+proto.reservemodule.ReserveAvailability.prototype.clearMargin = function() {
   return this.setMargin(undefined);
 };
 
@@ -723,7 +723,7 @@ proto.reservemodule.ReserveAvailability.prototype.clearMargin = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveAvailability.prototype.hasMargin = function () {
+proto.reservemodule.ReserveAvailability.prototype.hasMargin = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -732,7 +732,7 @@ proto.reservemodule.ReserveAvailability.prototype.hasMargin = function () {
  * optional ReserveMargin standbyMargin = 3;
  * @return {?proto.reservemodule.ReserveMargin}
  */
-proto.reservemodule.ReserveAvailability.prototype.getStandbymargin = function () {
+proto.reservemodule.ReserveAvailability.prototype.getStandbymargin = function() {
   return /** @type{?proto.reservemodule.ReserveMargin} */ (
     jspb.Message.getWrapperField(this, proto.reservemodule.ReserveMargin, 3));
 };
@@ -742,7 +742,7 @@ proto.reservemodule.ReserveAvailability.prototype.getStandbymargin = function ()
  * @param {?proto.reservemodule.ReserveMargin|undefined} value
  * @return {!proto.reservemodule.ReserveAvailability} returns this
 */
-proto.reservemodule.ReserveAvailability.prototype.setStandbymargin = function (value) {
+proto.reservemodule.ReserveAvailability.prototype.setStandbymargin = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -751,7 +751,7 @@ proto.reservemodule.ReserveAvailability.prototype.setStandbymargin = function (v
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveAvailability} returns this
  */
-proto.reservemodule.ReserveAvailability.prototype.clearStandbymargin = function () {
+proto.reservemodule.ReserveAvailability.prototype.clearStandbymargin = function() {
   return this.setStandbymargin(undefined);
 };
 
@@ -760,7 +760,7 @@ proto.reservemodule.ReserveAvailability.prototype.clearStandbymargin = function 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveAvailability.prototype.hasStandbymargin = function () {
+proto.reservemodule.ReserveAvailability.prototype.hasStandbymargin = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -769,44 +769,44 @@ proto.reservemodule.ReserveAvailability.prototype.hasStandbymargin = function ()
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.reservemodule.AllocatedMargin.prototype.toObject = function (opt_includeInstance) {
-    return proto.reservemodule.AllocatedMargin.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.reservemodule.AllocatedMargin.prototype.toObject = function(opt_includeInstance) {
+  return proto.reservemodule.AllocatedMargin.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.reservemodule.AllocatedMargin} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.reservemodule.AllocatedMargin.toObject = function(includeInstance, msg) {
+  var f, obj = {
+requestid: jspb.Message.getFieldWithDefault(msg, 1, ""),
+allocatedmargin: (f = msg.getAllocatedmargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f),
+allocatedstandbymargin: (f = msg.getAllocatedstandbymargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.reservemodule.AllocatedMargin} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.reservemodule.AllocatedMargin.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      requestid: jspb.Message.getFieldWithDefault(msg, 1, ""),
-      allocatedmargin: (f = msg.getAllocatedmargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f),
-      allocatedstandbymargin: (f = msg.getAllocatedstandbymargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -815,7 +815,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reservemodule.AllocatedMargin}
  */
-proto.reservemodule.AllocatedMargin.deserializeBinary = function (bytes) {
+proto.reservemodule.AllocatedMargin.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reservemodule.AllocatedMargin;
   return proto.reservemodule.AllocatedMargin.deserializeBinaryFromReader(msg, reader);
@@ -829,30 +829,30 @@ proto.reservemodule.AllocatedMargin.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reservemodule.AllocatedMargin}
  */
-proto.reservemodule.AllocatedMargin.deserializeBinaryFromReader = function (msg, reader) {
+proto.reservemodule.AllocatedMargin.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = /** @type {string} */ (reader.readString());
-        msg.setRequestid(value);
-        break;
-      case 2:
-        var value = new proto.reservemodule.ReserveMargin;
-        reader.readMessage(value, proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
-        msg.setAllocatedmargin(value);
-        break;
-      case 3:
-        var value = new proto.reservemodule.ReserveMargin;
-        reader.readMessage(value, proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
-        msg.setAllocatedstandbymargin(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = /** @type {string} */ (reader.readString());
+      msg.setRequestid(value);
+      break;
+    case 2:
+      var value = new proto.reservemodule.ReserveMargin;
+      reader.readMessage(value,proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
+      msg.setAllocatedmargin(value);
+      break;
+    case 3:
+      var value = new proto.reservemodule.ReserveMargin;
+      reader.readMessage(value,proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
+      msg.setAllocatedstandbymargin(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -863,7 +863,7 @@ proto.reservemodule.AllocatedMargin.deserializeBinaryFromReader = function (msg,
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reservemodule.AllocatedMargin.prototype.serializeBinary = function () {
+proto.reservemodule.AllocatedMargin.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.reservemodule.AllocatedMargin.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -877,7 +877,7 @@ proto.reservemodule.AllocatedMargin.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reservemodule.AllocatedMargin.serializeBinaryToWriter = function (message, writer) {
+proto.reservemodule.AllocatedMargin.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getRequestid();
   if (f.length > 0) {
@@ -909,7 +909,7 @@ proto.reservemodule.AllocatedMargin.serializeBinaryToWriter = function (message,
  * optional string requestID = 1;
  * @return {string}
  */
-proto.reservemodule.AllocatedMargin.prototype.getRequestid = function () {
+proto.reservemodule.AllocatedMargin.prototype.getRequestid = function() {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
 
@@ -918,7 +918,7 @@ proto.reservemodule.AllocatedMargin.prototype.getRequestid = function () {
  * @param {string} value
  * @return {!proto.reservemodule.AllocatedMargin} returns this
  */
-proto.reservemodule.AllocatedMargin.prototype.setRequestid = function (value) {
+proto.reservemodule.AllocatedMargin.prototype.setRequestid = function(value) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
 
@@ -927,7 +927,7 @@ proto.reservemodule.AllocatedMargin.prototype.setRequestid = function (value) {
  * optional ReserveMargin allocatedMargin = 2;
  * @return {?proto.reservemodule.ReserveMargin}
  */
-proto.reservemodule.AllocatedMargin.prototype.getAllocatedmargin = function () {
+proto.reservemodule.AllocatedMargin.prototype.getAllocatedmargin = function() {
   return /** @type{?proto.reservemodule.ReserveMargin} */ (
     jspb.Message.getWrapperField(this, proto.reservemodule.ReserveMargin, 2));
 };
@@ -937,7 +937,7 @@ proto.reservemodule.AllocatedMargin.prototype.getAllocatedmargin = function () {
  * @param {?proto.reservemodule.ReserveMargin|undefined} value
  * @return {!proto.reservemodule.AllocatedMargin} returns this
 */
-proto.reservemodule.AllocatedMargin.prototype.setAllocatedmargin = function (value) {
+proto.reservemodule.AllocatedMargin.prototype.setAllocatedmargin = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -946,7 +946,7 @@ proto.reservemodule.AllocatedMargin.prototype.setAllocatedmargin = function (val
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.AllocatedMargin} returns this
  */
-proto.reservemodule.AllocatedMargin.prototype.clearAllocatedmargin = function () {
+proto.reservemodule.AllocatedMargin.prototype.clearAllocatedmargin = function() {
   return this.setAllocatedmargin(undefined);
 };
 
@@ -955,7 +955,7 @@ proto.reservemodule.AllocatedMargin.prototype.clearAllocatedmargin = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.AllocatedMargin.prototype.hasAllocatedmargin = function () {
+proto.reservemodule.AllocatedMargin.prototype.hasAllocatedmargin = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -964,7 +964,7 @@ proto.reservemodule.AllocatedMargin.prototype.hasAllocatedmargin = function () {
  * optional ReserveMargin allocatedStandbyMargin = 3;
  * @return {?proto.reservemodule.ReserveMargin}
  */
-proto.reservemodule.AllocatedMargin.prototype.getAllocatedstandbymargin = function () {
+proto.reservemodule.AllocatedMargin.prototype.getAllocatedstandbymargin = function() {
   return /** @type{?proto.reservemodule.ReserveMargin} */ (
     jspb.Message.getWrapperField(this, proto.reservemodule.ReserveMargin, 3));
 };
@@ -974,7 +974,7 @@ proto.reservemodule.AllocatedMargin.prototype.getAllocatedstandbymargin = functi
  * @param {?proto.reservemodule.ReserveMargin|undefined} value
  * @return {!proto.reservemodule.AllocatedMargin} returns this
 */
-proto.reservemodule.AllocatedMargin.prototype.setAllocatedstandbymargin = function (value) {
+proto.reservemodule.AllocatedMargin.prototype.setAllocatedstandbymargin = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -983,7 +983,7 @@ proto.reservemodule.AllocatedMargin.prototype.setAllocatedstandbymargin = functi
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.AllocatedMargin} returns this
  */
-proto.reservemodule.AllocatedMargin.prototype.clearAllocatedstandbymargin = function () {
+proto.reservemodule.AllocatedMargin.prototype.clearAllocatedstandbymargin = function() {
   return this.setAllocatedstandbymargin(undefined);
 };
 
@@ -992,7 +992,7 @@ proto.reservemodule.AllocatedMargin.prototype.clearAllocatedstandbymargin = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.AllocatedMargin.prototype.hasAllocatedstandbymargin = function () {
+proto.reservemodule.AllocatedMargin.prototype.hasAllocatedstandbymargin = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1001,47 +1001,47 @@ proto.reservemodule.AllocatedMargin.prototype.hasAllocatedstandbymargin = functi
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.reservemodule.ReserveAvailabilityProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.reservemodule.ReserveAvailabilityProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.reservemodule.ReserveAvailabilityProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.reservemodule.ReserveAvailabilityProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.reservemodule.ReserveAvailabilityProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.reservemodule.ReserveAvailabilityProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+allocatedmargin: (f = msg.getAllocatedmargin()) && proto.reservemodule.AllocatedMargin.toObject(includeInstance, f),
+requestercircuitsegmentservice: (f = msg.getRequestercircuitsegmentservice()) && commonmodule_commonmodule_pb.ApplicationSystem.toObject(includeInstance, f),
+reserveavailability: (f = msg.getReserveavailability()) && proto.reservemodule.ReserveAvailability.toObject(includeInstance, f),
+respondercircuitsegmentservice: (f = msg.getRespondercircuitsegmentservice()) && commonmodule_commonmodule_pb.ApplicationSystem.toObject(includeInstance, f),
+tiepoint: (f = msg.getTiepoint()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.reservemodule.ReserveAvailabilityProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.reservemodule.ReserveAvailabilityProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-      allocatedmargin: (f = msg.getAllocatedmargin()) && proto.reservemodule.AllocatedMargin.toObject(includeInstance, f),
-      requestercircuitsegmentservice: (f = msg.getRequestercircuitsegmentservice()) && commonmodule_commonmodule_pb.ApplicationSystem.toObject(includeInstance, f),
-      reserveavailability: (f = msg.getReserveavailability()) && proto.reservemodule.ReserveAvailability.toObject(includeInstance, f),
-      respondercircuitsegmentservice: (f = msg.getRespondercircuitsegmentservice()) && commonmodule_commonmodule_pb.ApplicationSystem.toObject(includeInstance, f),
-      tiepoint: (f = msg.getTiepoint()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1050,7 +1050,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reservemodule.ReserveAvailabilityProfile}
  */
-proto.reservemodule.ReserveAvailabilityProfile.deserializeBinary = function (bytes) {
+proto.reservemodule.ReserveAvailabilityProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reservemodule.ReserveAvailabilityProfile;
   return proto.reservemodule.ReserveAvailabilityProfile.deserializeBinaryFromReader(msg, reader);
@@ -1064,46 +1064,46 @@ proto.reservemodule.ReserveAvailabilityProfile.deserializeBinary = function (byt
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reservemodule.ReserveAvailabilityProfile}
  */
-proto.reservemodule.ReserveAvailabilityProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.reservemodule.ReserveAvailabilityProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-        msg.setControlmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.reservemodule.AllocatedMargin;
-        reader.readMessage(value, proto.reservemodule.AllocatedMargin.deserializeBinaryFromReader);
-        msg.setAllocatedmargin(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.ApplicationSystem;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ApplicationSystem.deserializeBinaryFromReader);
-        msg.setRequestercircuitsegmentservice(value);
-        break;
-      case 4:
-        var value = new proto.reservemodule.ReserveAvailability;
-        reader.readMessage(value, proto.reservemodule.ReserveAvailability.deserializeBinaryFromReader);
-        msg.setReserveavailability(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.ApplicationSystem;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ApplicationSystem.deserializeBinaryFromReader);
-        msg.setRespondercircuitsegmentservice(value);
-        break;
-      case 6:
-        var value = new commonmodule_commonmodule_pb.ConductingEquipment;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
-        msg.setTiepoint(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+      msg.setControlmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.reservemodule.AllocatedMargin;
+      reader.readMessage(value,proto.reservemodule.AllocatedMargin.deserializeBinaryFromReader);
+      msg.setAllocatedmargin(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.ApplicationSystem;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ApplicationSystem.deserializeBinaryFromReader);
+      msg.setRequestercircuitsegmentservice(value);
+      break;
+    case 4:
+      var value = new proto.reservemodule.ReserveAvailability;
+      reader.readMessage(value,proto.reservemodule.ReserveAvailability.deserializeBinaryFromReader);
+      msg.setReserveavailability(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.ApplicationSystem;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ApplicationSystem.deserializeBinaryFromReader);
+      msg.setRespondercircuitsegmentservice(value);
+      break;
+    case 6:
+      var value = new commonmodule_commonmodule_pb.ConductingEquipment;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
+      msg.setTiepoint(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1114,7 +1114,7 @@ proto.reservemodule.ReserveAvailabilityProfile.deserializeBinaryFromReader = fun
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.serializeBinary = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.reservemodule.ReserveAvailabilityProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1128,7 +1128,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.serializeBinary = funct
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reservemodule.ReserveAvailabilityProfile.serializeBinaryToWriter = function (message, writer) {
+proto.reservemodule.ReserveAvailabilityProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -1185,7 +1185,7 @@ proto.reservemodule.ReserveAvailabilityProfile.serializeBinaryToWriter = functio
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.getControlmessageinfo = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.getControlmessageinfo = function() {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -1195,7 +1195,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.getControlmessageinfo =
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.reservemodule.ReserveAvailabilityProfile} returns this
 */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.setControlmessageinfo = function (value) {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.setControlmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1204,7 +1204,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.setControlmessageinfo =
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveAvailabilityProfile} returns this
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.clearControlmessageinfo = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.clearControlmessageinfo = function() {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -1213,7 +1213,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.clearControlmessageinfo
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.hasControlmessageinfo = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.hasControlmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1222,7 +1222,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.hasControlmessageinfo =
  * optional AllocatedMargin allocatedMargin = 2;
  * @return {?proto.reservemodule.AllocatedMargin}
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.getAllocatedmargin = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.getAllocatedmargin = function() {
   return /** @type{?proto.reservemodule.AllocatedMargin} */ (
     jspb.Message.getWrapperField(this, proto.reservemodule.AllocatedMargin, 2));
 };
@@ -1232,7 +1232,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.getAllocatedmargin = fu
  * @param {?proto.reservemodule.AllocatedMargin|undefined} value
  * @return {!proto.reservemodule.ReserveAvailabilityProfile} returns this
 */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.setAllocatedmargin = function (value) {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.setAllocatedmargin = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1241,7 +1241,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.setAllocatedmargin = fu
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveAvailabilityProfile} returns this
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.clearAllocatedmargin = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.clearAllocatedmargin = function() {
   return this.setAllocatedmargin(undefined);
 };
 
@@ -1250,7 +1250,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.clearAllocatedmargin = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.hasAllocatedmargin = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.hasAllocatedmargin = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1259,7 +1259,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.hasAllocatedmargin = fu
  * optional commonmodule.ApplicationSystem requesterCircuitSegmentService = 3;
  * @return {?proto.commonmodule.ApplicationSystem}
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.getRequestercircuitsegmentservice = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.getRequestercircuitsegmentservice = function() {
   return /** @type{?proto.commonmodule.ApplicationSystem} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ApplicationSystem, 3));
 };
@@ -1269,7 +1269,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.getRequestercircuitsegm
  * @param {?proto.commonmodule.ApplicationSystem|undefined} value
  * @return {!proto.reservemodule.ReserveAvailabilityProfile} returns this
 */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.setRequestercircuitsegmentservice = function (value) {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.setRequestercircuitsegmentservice = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1278,7 +1278,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.setRequestercircuitsegm
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveAvailabilityProfile} returns this
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.clearRequestercircuitsegmentservice = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.clearRequestercircuitsegmentservice = function() {
   return this.setRequestercircuitsegmentservice(undefined);
 };
 
@@ -1287,7 +1287,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.clearRequestercircuitse
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.hasRequestercircuitsegmentservice = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.hasRequestercircuitsegmentservice = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1296,7 +1296,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.hasRequestercircuitsegm
  * optional ReserveAvailability reserveAvailability = 4;
  * @return {?proto.reservemodule.ReserveAvailability}
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.getReserveavailability = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.getReserveavailability = function() {
   return /** @type{?proto.reservemodule.ReserveAvailability} */ (
     jspb.Message.getWrapperField(this, proto.reservemodule.ReserveAvailability, 4));
 };
@@ -1306,7 +1306,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.getReserveavailability 
  * @param {?proto.reservemodule.ReserveAvailability|undefined} value
  * @return {!proto.reservemodule.ReserveAvailabilityProfile} returns this
 */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.setReserveavailability = function (value) {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.setReserveavailability = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -1315,7 +1315,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.setReserveavailability 
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveAvailabilityProfile} returns this
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.clearReserveavailability = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.clearReserveavailability = function() {
   return this.setReserveavailability(undefined);
 };
 
@@ -1324,7 +1324,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.clearReserveavailabilit
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.hasReserveavailability = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.hasReserveavailability = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -1333,7 +1333,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.hasReserveavailability 
  * optional commonmodule.ApplicationSystem responderCircuitSegmentService = 5;
  * @return {?proto.commonmodule.ApplicationSystem}
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.getRespondercircuitsegmentservice = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.getRespondercircuitsegmentservice = function() {
   return /** @type{?proto.commonmodule.ApplicationSystem} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ApplicationSystem, 5));
 };
@@ -1343,7 +1343,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.getRespondercircuitsegm
  * @param {?proto.commonmodule.ApplicationSystem|undefined} value
  * @return {!proto.reservemodule.ReserveAvailabilityProfile} returns this
 */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.setRespondercircuitsegmentservice = function (value) {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.setRespondercircuitsegmentservice = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -1352,7 +1352,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.setRespondercircuitsegm
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveAvailabilityProfile} returns this
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.clearRespondercircuitsegmentservice = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.clearRespondercircuitsegmentservice = function() {
   return this.setRespondercircuitsegmentservice(undefined);
 };
 
@@ -1361,7 +1361,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.clearRespondercircuitse
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.hasRespondercircuitsegmentservice = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.hasRespondercircuitsegmentservice = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -1370,7 +1370,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.hasRespondercircuitsegm
  * optional commonmodule.ConductingEquipment tiePoint = 6;
  * @return {?proto.commonmodule.ConductingEquipment}
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.getTiepoint = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.getTiepoint = function() {
   return /** @type{?proto.commonmodule.ConductingEquipment} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipment, 6));
 };
@@ -1380,7 +1380,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.getTiepoint = function 
  * @param {?proto.commonmodule.ConductingEquipment|undefined} value
  * @return {!proto.reservemodule.ReserveAvailabilityProfile} returns this
 */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.setTiepoint = function (value) {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.setTiepoint = function(value) {
   return jspb.Message.setWrapperField(this, 6, value);
 };
 
@@ -1389,7 +1389,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.setTiepoint = function 
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveAvailabilityProfile} returns this
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.clearTiepoint = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.clearTiepoint = function() {
   return this.setTiepoint(undefined);
 };
 
@@ -1398,7 +1398,7 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.clearTiepoint = functio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveAvailabilityProfile.prototype.hasTiepoint = function () {
+proto.reservemodule.ReserveAvailabilityProfile.prototype.hasTiepoint = function() {
   return jspb.Message.getField(this, 6) != null;
 };
 
@@ -1407,44 +1407,44 @@ proto.reservemodule.ReserveAvailabilityProfile.prototype.hasTiepoint = function 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.reservemodule.ReserveRequest.prototype.toObject = function (opt_includeInstance) {
-    return proto.reservemodule.ReserveRequest.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.reservemodule.ReserveRequest.prototype.toObject = function(opt_includeInstance) {
+  return proto.reservemodule.ReserveRequest.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.reservemodule.ReserveRequest} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.reservemodule.ReserveRequest.toObject = function(includeInstance, msg) {
+  var f, obj = {
+requestid: jspb.Message.getFieldWithDefault(msg, 1, ""),
+margin: (f = msg.getMargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f),
+standbymargin: (f = msg.getStandbymargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.reservemodule.ReserveRequest} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.reservemodule.ReserveRequest.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      requestid: jspb.Message.getFieldWithDefault(msg, 1, ""),
-      margin: (f = msg.getMargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f),
-      standbymargin: (f = msg.getStandbymargin()) && proto.reservemodule.ReserveMargin.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1453,7 +1453,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reservemodule.ReserveRequest}
  */
-proto.reservemodule.ReserveRequest.deserializeBinary = function (bytes) {
+proto.reservemodule.ReserveRequest.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reservemodule.ReserveRequest;
   return proto.reservemodule.ReserveRequest.deserializeBinaryFromReader(msg, reader);
@@ -1467,30 +1467,30 @@ proto.reservemodule.ReserveRequest.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reservemodule.ReserveRequest}
  */
-proto.reservemodule.ReserveRequest.deserializeBinaryFromReader = function (msg, reader) {
+proto.reservemodule.ReserveRequest.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = /** @type {string} */ (reader.readString());
-        msg.setRequestid(value);
-        break;
-      case 2:
-        var value = new proto.reservemodule.ReserveMargin;
-        reader.readMessage(value, proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
-        msg.setMargin(value);
-        break;
-      case 3:
-        var value = new proto.reservemodule.ReserveMargin;
-        reader.readMessage(value, proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
-        msg.setStandbymargin(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = /** @type {string} */ (reader.readString());
+      msg.setRequestid(value);
+      break;
+    case 2:
+      var value = new proto.reservemodule.ReserveMargin;
+      reader.readMessage(value,proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
+      msg.setMargin(value);
+      break;
+    case 3:
+      var value = new proto.reservemodule.ReserveMargin;
+      reader.readMessage(value,proto.reservemodule.ReserveMargin.deserializeBinaryFromReader);
+      msg.setStandbymargin(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1501,7 +1501,7 @@ proto.reservemodule.ReserveRequest.deserializeBinaryFromReader = function (msg, 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reservemodule.ReserveRequest.prototype.serializeBinary = function () {
+proto.reservemodule.ReserveRequest.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.reservemodule.ReserveRequest.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1515,7 +1515,7 @@ proto.reservemodule.ReserveRequest.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reservemodule.ReserveRequest.serializeBinaryToWriter = function (message, writer) {
+proto.reservemodule.ReserveRequest.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getRequestid();
   if (f.length > 0) {
@@ -1547,7 +1547,7 @@ proto.reservemodule.ReserveRequest.serializeBinaryToWriter = function (message, 
  * optional string requestID = 1;
  * @return {string}
  */
-proto.reservemodule.ReserveRequest.prototype.getRequestid = function () {
+proto.reservemodule.ReserveRequest.prototype.getRequestid = function() {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
 
@@ -1556,7 +1556,7 @@ proto.reservemodule.ReserveRequest.prototype.getRequestid = function () {
  * @param {string} value
  * @return {!proto.reservemodule.ReserveRequest} returns this
  */
-proto.reservemodule.ReserveRequest.prototype.setRequestid = function (value) {
+proto.reservemodule.ReserveRequest.prototype.setRequestid = function(value) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
 
@@ -1565,7 +1565,7 @@ proto.reservemodule.ReserveRequest.prototype.setRequestid = function (value) {
  * optional ReserveMargin margin = 2;
  * @return {?proto.reservemodule.ReserveMargin}
  */
-proto.reservemodule.ReserveRequest.prototype.getMargin = function () {
+proto.reservemodule.ReserveRequest.prototype.getMargin = function() {
   return /** @type{?proto.reservemodule.ReserveMargin} */ (
     jspb.Message.getWrapperField(this, proto.reservemodule.ReserveMargin, 2));
 };
@@ -1575,7 +1575,7 @@ proto.reservemodule.ReserveRequest.prototype.getMargin = function () {
  * @param {?proto.reservemodule.ReserveMargin|undefined} value
  * @return {!proto.reservemodule.ReserveRequest} returns this
 */
-proto.reservemodule.ReserveRequest.prototype.setMargin = function (value) {
+proto.reservemodule.ReserveRequest.prototype.setMargin = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1584,7 +1584,7 @@ proto.reservemodule.ReserveRequest.prototype.setMargin = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveRequest} returns this
  */
-proto.reservemodule.ReserveRequest.prototype.clearMargin = function () {
+proto.reservemodule.ReserveRequest.prototype.clearMargin = function() {
   return this.setMargin(undefined);
 };
 
@@ -1593,7 +1593,7 @@ proto.reservemodule.ReserveRequest.prototype.clearMargin = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveRequest.prototype.hasMargin = function () {
+proto.reservemodule.ReserveRequest.prototype.hasMargin = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1602,7 +1602,7 @@ proto.reservemodule.ReserveRequest.prototype.hasMargin = function () {
  * optional ReserveMargin standbyMargin = 3;
  * @return {?proto.reservemodule.ReserveMargin}
  */
-proto.reservemodule.ReserveRequest.prototype.getStandbymargin = function () {
+proto.reservemodule.ReserveRequest.prototype.getStandbymargin = function() {
   return /** @type{?proto.reservemodule.ReserveMargin} */ (
     jspb.Message.getWrapperField(this, proto.reservemodule.ReserveMargin, 3));
 };
@@ -1612,7 +1612,7 @@ proto.reservemodule.ReserveRequest.prototype.getStandbymargin = function () {
  * @param {?proto.reservemodule.ReserveMargin|undefined} value
  * @return {!proto.reservemodule.ReserveRequest} returns this
 */
-proto.reservemodule.ReserveRequest.prototype.setStandbymargin = function (value) {
+proto.reservemodule.ReserveRequest.prototype.setStandbymargin = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1621,7 +1621,7 @@ proto.reservemodule.ReserveRequest.prototype.setStandbymargin = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveRequest} returns this
  */
-proto.reservemodule.ReserveRequest.prototype.clearStandbymargin = function () {
+proto.reservemodule.ReserveRequest.prototype.clearStandbymargin = function() {
   return this.setStandbymargin(undefined);
 };
 
@@ -1630,7 +1630,7 @@ proto.reservemodule.ReserveRequest.prototype.clearStandbymargin = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveRequest.prototype.hasStandbymargin = function () {
+proto.reservemodule.ReserveRequest.prototype.hasStandbymargin = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1639,46 +1639,46 @@ proto.reservemodule.ReserveRequest.prototype.hasStandbymargin = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.reservemodule.ReserveRequestProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.reservemodule.ReserveRequestProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.reservemodule.ReserveRequestProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.reservemodule.ReserveRequestProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.reservemodule.ReserveRequestProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.reservemodule.ReserveRequestProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+requestercircuitsegmentservice: (f = msg.getRequestercircuitsegmentservice()) && commonmodule_commonmodule_pb.ApplicationSystem.toObject(includeInstance, f),
+reserverequest: (f = msg.getReserverequest()) && proto.reservemodule.ReserveRequest.toObject(includeInstance, f),
+respondercircuitsegmentservice: (f = msg.getRespondercircuitsegmentservice()) && commonmodule_commonmodule_pb.ApplicationSystem.toObject(includeInstance, f),
+tiepoint: (f = msg.getTiepoint()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.reservemodule.ReserveRequestProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.reservemodule.ReserveRequestProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-      requestercircuitsegmentservice: (f = msg.getRequestercircuitsegmentservice()) && commonmodule_commonmodule_pb.ApplicationSystem.toObject(includeInstance, f),
-      reserverequest: (f = msg.getReserverequest()) && proto.reservemodule.ReserveRequest.toObject(includeInstance, f),
-      respondercircuitsegmentservice: (f = msg.getRespondercircuitsegmentservice()) && commonmodule_commonmodule_pb.ApplicationSystem.toObject(includeInstance, f),
-      tiepoint: (f = msg.getTiepoint()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1687,7 +1687,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.reservemodule.ReserveRequestProfile}
  */
-proto.reservemodule.ReserveRequestProfile.deserializeBinary = function (bytes) {
+proto.reservemodule.ReserveRequestProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.reservemodule.ReserveRequestProfile;
   return proto.reservemodule.ReserveRequestProfile.deserializeBinaryFromReader(msg, reader);
@@ -1701,41 +1701,41 @@ proto.reservemodule.ReserveRequestProfile.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.reservemodule.ReserveRequestProfile}
  */
-proto.reservemodule.ReserveRequestProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.reservemodule.ReserveRequestProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-        msg.setControlmessageinfo(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ApplicationSystem;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ApplicationSystem.deserializeBinaryFromReader);
-        msg.setRequestercircuitsegmentservice(value);
-        break;
-      case 3:
-        var value = new proto.reservemodule.ReserveRequest;
-        reader.readMessage(value, proto.reservemodule.ReserveRequest.deserializeBinaryFromReader);
-        msg.setReserverequest(value);
-        break;
-      case 4:
-        var value = new commonmodule_commonmodule_pb.ApplicationSystem;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ApplicationSystem.deserializeBinaryFromReader);
-        msg.setRespondercircuitsegmentservice(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.ConductingEquipment;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
-        msg.setTiepoint(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+      msg.setControlmessageinfo(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ApplicationSystem;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ApplicationSystem.deserializeBinaryFromReader);
+      msg.setRequestercircuitsegmentservice(value);
+      break;
+    case 3:
+      var value = new proto.reservemodule.ReserveRequest;
+      reader.readMessage(value,proto.reservemodule.ReserveRequest.deserializeBinaryFromReader);
+      msg.setReserverequest(value);
+      break;
+    case 4:
+      var value = new commonmodule_commonmodule_pb.ApplicationSystem;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ApplicationSystem.deserializeBinaryFromReader);
+      msg.setRespondercircuitsegmentservice(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.ConductingEquipment;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
+      msg.setTiepoint(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1746,7 +1746,7 @@ proto.reservemodule.ReserveRequestProfile.deserializeBinaryFromReader = function
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.reservemodule.ReserveRequestProfile.prototype.serializeBinary = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.reservemodule.ReserveRequestProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1760,7 +1760,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.serializeBinary = function (
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.reservemodule.ReserveRequestProfile.serializeBinaryToWriter = function (message, writer) {
+proto.reservemodule.ReserveRequestProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -1809,7 +1809,7 @@ proto.reservemodule.ReserveRequestProfile.serializeBinaryToWriter = function (me
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.reservemodule.ReserveRequestProfile.prototype.getControlmessageinfo = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.getControlmessageinfo = function() {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -1819,7 +1819,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.getControlmessageinfo = func
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.reservemodule.ReserveRequestProfile} returns this
 */
-proto.reservemodule.ReserveRequestProfile.prototype.setControlmessageinfo = function (value) {
+proto.reservemodule.ReserveRequestProfile.prototype.setControlmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1828,7 +1828,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.setControlmessageinfo = func
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveRequestProfile} returns this
  */
-proto.reservemodule.ReserveRequestProfile.prototype.clearControlmessageinfo = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.clearControlmessageinfo = function() {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -1837,7 +1837,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.clearControlmessageinfo = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveRequestProfile.prototype.hasControlmessageinfo = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.hasControlmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1846,7 +1846,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.hasControlmessageinfo = func
  * optional commonmodule.ApplicationSystem requesterCircuitSegmentService = 2;
  * @return {?proto.commonmodule.ApplicationSystem}
  */
-proto.reservemodule.ReserveRequestProfile.prototype.getRequestercircuitsegmentservice = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.getRequestercircuitsegmentservice = function() {
   return /** @type{?proto.commonmodule.ApplicationSystem} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ApplicationSystem, 2));
 };
@@ -1856,7 +1856,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.getRequestercircuitsegmentse
  * @param {?proto.commonmodule.ApplicationSystem|undefined} value
  * @return {!proto.reservemodule.ReserveRequestProfile} returns this
 */
-proto.reservemodule.ReserveRequestProfile.prototype.setRequestercircuitsegmentservice = function (value) {
+proto.reservemodule.ReserveRequestProfile.prototype.setRequestercircuitsegmentservice = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1865,7 +1865,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.setRequestercircuitsegmentse
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveRequestProfile} returns this
  */
-proto.reservemodule.ReserveRequestProfile.prototype.clearRequestercircuitsegmentservice = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.clearRequestercircuitsegmentservice = function() {
   return this.setRequestercircuitsegmentservice(undefined);
 };
 
@@ -1874,7 +1874,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.clearRequestercircuitsegment
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveRequestProfile.prototype.hasRequestercircuitsegmentservice = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.hasRequestercircuitsegmentservice = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1883,7 +1883,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.hasRequestercircuitsegmentse
  * optional ReserveRequest reserveRequest = 3;
  * @return {?proto.reservemodule.ReserveRequest}
  */
-proto.reservemodule.ReserveRequestProfile.prototype.getReserverequest = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.getReserverequest = function() {
   return /** @type{?proto.reservemodule.ReserveRequest} */ (
     jspb.Message.getWrapperField(this, proto.reservemodule.ReserveRequest, 3));
 };
@@ -1893,7 +1893,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.getReserverequest = function
  * @param {?proto.reservemodule.ReserveRequest|undefined} value
  * @return {!proto.reservemodule.ReserveRequestProfile} returns this
 */
-proto.reservemodule.ReserveRequestProfile.prototype.setReserverequest = function (value) {
+proto.reservemodule.ReserveRequestProfile.prototype.setReserverequest = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1902,7 +1902,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.setReserverequest = function
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveRequestProfile} returns this
  */
-proto.reservemodule.ReserveRequestProfile.prototype.clearReserverequest = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.clearReserverequest = function() {
   return this.setReserverequest(undefined);
 };
 
@@ -1911,7 +1911,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.clearReserverequest = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveRequestProfile.prototype.hasReserverequest = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.hasReserverequest = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1920,7 +1920,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.hasReserverequest = function
  * optional commonmodule.ApplicationSystem responderCircuitSegmentService = 4;
  * @return {?proto.commonmodule.ApplicationSystem}
  */
-proto.reservemodule.ReserveRequestProfile.prototype.getRespondercircuitsegmentservice = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.getRespondercircuitsegmentservice = function() {
   return /** @type{?proto.commonmodule.ApplicationSystem} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ApplicationSystem, 4));
 };
@@ -1930,7 +1930,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.getRespondercircuitsegmentse
  * @param {?proto.commonmodule.ApplicationSystem|undefined} value
  * @return {!proto.reservemodule.ReserveRequestProfile} returns this
 */
-proto.reservemodule.ReserveRequestProfile.prototype.setRespondercircuitsegmentservice = function (value) {
+proto.reservemodule.ReserveRequestProfile.prototype.setRespondercircuitsegmentservice = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -1939,7 +1939,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.setRespondercircuitsegmentse
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveRequestProfile} returns this
  */
-proto.reservemodule.ReserveRequestProfile.prototype.clearRespondercircuitsegmentservice = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.clearRespondercircuitsegmentservice = function() {
   return this.setRespondercircuitsegmentservice(undefined);
 };
 
@@ -1948,7 +1948,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.clearRespondercircuitsegment
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveRequestProfile.prototype.hasRespondercircuitsegmentservice = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.hasRespondercircuitsegmentservice = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -1957,7 +1957,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.hasRespondercircuitsegmentse
  * optional commonmodule.ConductingEquipment tiePoint = 5;
  * @return {?proto.commonmodule.ConductingEquipment}
  */
-proto.reservemodule.ReserveRequestProfile.prototype.getTiepoint = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.getTiepoint = function() {
   return /** @type{?proto.commonmodule.ConductingEquipment} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipment, 5));
 };
@@ -1967,7 +1967,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.getTiepoint = function () {
  * @param {?proto.commonmodule.ConductingEquipment|undefined} value
  * @return {!proto.reservemodule.ReserveRequestProfile} returns this
 */
-proto.reservemodule.ReserveRequestProfile.prototype.setTiepoint = function (value) {
+proto.reservemodule.ReserveRequestProfile.prototype.setTiepoint = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -1976,7 +1976,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.setTiepoint = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.reservemodule.ReserveRequestProfile} returns this
  */
-proto.reservemodule.ReserveRequestProfile.prototype.clearTiepoint = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.clearTiepoint = function() {
   return this.setTiepoint(undefined);
 };
 
@@ -1985,7 +1985,7 @@ proto.reservemodule.ReserveRequestProfile.prototype.clearTiepoint = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.reservemodule.ReserveRequestProfile.prototype.hasTiepoint = function () {
+proto.reservemodule.ReserveRequestProfile.prototype.hasTiepoint = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 

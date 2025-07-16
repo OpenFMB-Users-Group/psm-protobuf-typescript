@@ -38,10 +38,10 @@ goog.exportSymbol('proto.uml.optionUuid', null, global);
  */
 proto.uml.optionParentMessage = new jspb.ExtensionFieldInfo(
     50000,
-    { optionParentMessage: 0 },
+    {optionParentMessage: 0},
     null,
-     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */(
-        null),
+     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */ (
+         null),
     0);
 
 google_protobuf_descriptor_pb.FieldOptions.extensionsBinary[50000] = new jspb.ExtensionFieldBinaryInfo(
@@ -63,10 +63,10 @@ google_protobuf_descriptor_pb.FieldOptions.extensions[50000] = proto.uml.optionP
  */
 proto.uml.optionRequiredField = new jspb.ExtensionFieldInfo(
     50001,
-    { optionRequiredField: 0 },
+    {optionRequiredField: 0},
     null,
-     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */(
-        null),
+     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */ (
+         null),
     0);
 
 google_protobuf_descriptor_pb.FieldOptions.extensionsBinary[50001] = new jspb.ExtensionFieldBinaryInfo(
@@ -88,10 +88,10 @@ google_protobuf_descriptor_pb.FieldOptions.extensions[50001] = proto.uml.optionR
  */
 proto.uml.optionMultiplicityMin = new jspb.ExtensionFieldInfo(
     50002,
-    { optionMultiplicityMin: 0 },
+    {optionMultiplicityMin: 0},
     null,
-     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */(
-        null),
+     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */ (
+         null),
     0);
 
 google_protobuf_descriptor_pb.FieldOptions.extensionsBinary[50002] = new jspb.ExtensionFieldBinaryInfo(
@@ -113,10 +113,10 @@ google_protobuf_descriptor_pb.FieldOptions.extensions[50002] = proto.uml.optionM
  */
 proto.uml.optionMultiplicityMax = new jspb.ExtensionFieldInfo(
     50003,
-    { optionMultiplicityMax: 0 },
+    {optionMultiplicityMax: 0},
     null,
-     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */(
-        null),
+     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */ (
+         null),
     0);
 
 google_protobuf_descriptor_pb.FieldOptions.extensionsBinary[50003] = new jspb.ExtensionFieldBinaryInfo(
@@ -138,10 +138,10 @@ google_protobuf_descriptor_pb.FieldOptions.extensions[50003] = proto.uml.optionM
  */
 proto.uml.optionUuid = new jspb.ExtensionFieldInfo(
     50004,
-    { optionUuid: 0 },
+    {optionUuid: 0},
     null,
-     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */(
-        null),
+     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */ (
+         null),
     0);
 
 google_protobuf_descriptor_pb.FieldOptions.extensionsBinary[50004] = new jspb.ExtensionFieldBinaryInfo(
@@ -163,10 +163,10 @@ google_protobuf_descriptor_pb.FieldOptions.extensions[50004] = proto.uml.optionU
  */
 proto.uml.optionKey = new jspb.ExtensionFieldInfo(
     50005,
-    { optionKey: 0 },
+    {optionKey: 0},
     null,
-     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */(
-        null),
+     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */ (
+         null),
     0);
 
 google_protobuf_descriptor_pb.FieldOptions.extensionsBinary[50005] = new jspb.ExtensionFieldBinaryInfo(
@@ -188,10 +188,10 @@ google_protobuf_descriptor_pb.FieldOptions.extensions[50005] = proto.uml.optionK
  */
 proto.uml.optionOpenfmbProfile = new jspb.ExtensionFieldInfo(
     51000,
-    { optionOpenfmbProfile: 0 },
+    {optionOpenfmbProfile: 0},
     null,
-     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */(
-        null),
+     /** @type {?function((boolean|undefined),!jspb.Message=): !Object} */ (
+         null),
     0);
 
 google_protobuf_descriptor_pb.MessageOptions.extensionsBinary[51000] = new jspb.ExtensionFieldBinaryInfo(

@@ -1,8 +1,8 @@
 import * as jspb from 'google-protobuf'
 
-import * as uml_pb from '../uml_pb';
-import * as google_protobuf_wrappers_pb from 'google-protobuf/google/protobuf/wrappers_pb';
-import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb';
+import * as uml_pb from '../uml_pb'; // proto import: "uml.proto"
+import * as google_protobuf_wrappers_pb from 'google-protobuf/google/protobuf/wrappers_pb'; // proto import: "google/protobuf/wrappers.proto"
+import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb'; // proto import: "commonmodule/commonmodule.proto"
 
 
 export class Optional_CircuitSegmentServiceModeKind extends jspb.Message {
@@ -383,7 +383,7 @@ export namespace CircuitSegmentStatusProfile {
   }
 }
 
-export enum CircuitSegmentServiceModeKind {
+export enum CircuitSegmentServiceModeKind { 
   CIRCUITSEGMENTSERVICEMODEKIND_UNDEFINED = 0,
   CIRCUITSEGMENTSERVICEMODEKIND_NONE = 1,
   CIRCUITSEGMENTSERVICEMODEKIND_AUTO = 2,

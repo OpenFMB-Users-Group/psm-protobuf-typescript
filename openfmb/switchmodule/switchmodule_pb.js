@@ -14,12 +14,12 @@
 var jspb = require('google-protobuf');
 var goog = jspb;
 var global =
-  (typeof globalThis !== 'undefined' && globalThis) ||
-  (typeof window !== 'undefined' && window) ||
-  (typeof global !== 'undefined' && global) ||
-  (typeof self !== 'undefined' && self) ||
-  (function () { return this; }).call(null) ||
-  Function('return this')();
+    (typeof globalThis !== 'undefined' && globalThis) ||
+    (typeof window !== 'undefined' && window) ||
+    (typeof global !== 'undefined' && global) ||
+    (typeof self !== 'undefined' && self) ||
+    (function () { return this; }).call(null) ||
+    Function('return this')();
 
 var uml_pb = require('../uml_pb.js');
 goog.object.extend(proto, uml_pb);
@@ -47,7 +47,7 @@ goog.exportSymbol('proto.switchmodule.SwitchStatusXSWI', null, global);
  * @extends {jspb.Message}
  * @constructor
  */
-proto.switchmodule.SwitchDiscreteControlXSWI = function (opt_data) {
+proto.switchmodule.SwitchDiscreteControlXSWI = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.switchmodule.SwitchDiscreteControlXSWI, jspb.Message);
@@ -68,7 +68,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.switchmodule.SwitchDiscreteControl = function (opt_data) {
+proto.switchmodule.SwitchDiscreteControl = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.switchmodule.SwitchDiscreteControl, jspb.Message);
@@ -89,7 +89,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.switchmodule.ProtectedSwitch = function (opt_data) {
+proto.switchmodule.ProtectedSwitch = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.switchmodule.ProtectedSwitch, jspb.Message);
@@ -110,7 +110,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.switchmodule.SwitchDiscreteControlProfile = function (opt_data) {
+proto.switchmodule.SwitchDiscreteControlProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.switchmodule.SwitchDiscreteControlProfile, jspb.Message);
@@ -131,7 +131,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.switchmodule.SwitchEventXSWI = function (opt_data) {
+proto.switchmodule.SwitchEventXSWI = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.switchmodule.SwitchEventXSWI, jspb.Message);
@@ -152,7 +152,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.switchmodule.SwitchEvent = function (opt_data) {
+proto.switchmodule.SwitchEvent = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.switchmodule.SwitchEvent, jspb.Message);
@@ -173,7 +173,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.switchmodule.SwitchEventProfile = function (opt_data) {
+proto.switchmodule.SwitchEventProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.switchmodule.SwitchEventProfile, jspb.Message);
@@ -194,7 +194,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.switchmodule.SwitchReading = function (opt_data) {
+proto.switchmodule.SwitchReading = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.switchmodule.SwitchReading, jspb.Message);
@@ -215,7 +215,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.switchmodule.SwitchReadingProfile = function (opt_data) {
+proto.switchmodule.SwitchReadingProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, proto.switchmodule.SwitchReadingProfile.repeatedFields_, null);
 };
 goog.inherits(proto.switchmodule.SwitchReadingProfile, jspb.Message);
@@ -236,7 +236,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.switchmodule.SwitchStatusXSWI = function (opt_data) {
+proto.switchmodule.SwitchStatusXSWI = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.switchmodule.SwitchStatusXSWI, jspb.Message);
@@ -257,7 +257,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.switchmodule.SwitchStatus = function (opt_data) {
+proto.switchmodule.SwitchStatus = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.switchmodule.SwitchStatus, jspb.Message);
@@ -278,7 +278,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.switchmodule.SwitchStatusProfile = function (opt_data) {
+proto.switchmodule.SwitchStatusProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.switchmodule.SwitchStatusProfile, jspb.Message);
@@ -293,44 +293,44 @@ if (goog.DEBUG && !COMPILED) {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.switchmodule.SwitchDiscreteControlXSWI.prototype.toObject = function (opt_includeInstance) {
-    return proto.switchmodule.SwitchDiscreteControlXSWI.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.toObject = function(opt_includeInstance) {
+  return proto.switchmodule.SwitchDiscreteControlXSWI.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.switchmodule.SwitchDiscreteControlXSWI} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.switchmodule.SwitchDiscreteControlXSWI.toObject = function(includeInstance, msg) {
+  var f, obj = {
+logicalnodeforcontrol: (f = msg.getLogicalnodeforcontrol()) && commonmodule_commonmodule_pb.LogicalNodeForControl.toObject(includeInstance, f),
+pos: (f = msg.getPos()) && commonmodule_commonmodule_pb.PhaseDPC.toObject(includeInstance, f),
+resetprotectionpickup: (f = msg.getResetprotectionpickup()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.switchmodule.SwitchDiscreteControlXSWI} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.switchmodule.SwitchDiscreteControlXSWI.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      logicalnodeforcontrol: (f = msg.getLogicalnodeforcontrol()) && commonmodule_commonmodule_pb.LogicalNodeForControl.toObject(includeInstance, f),
-      pos: (f = msg.getPos()) && commonmodule_commonmodule_pb.PhaseDPC.toObject(includeInstance, f),
-      resetprotectionpickup: (f = msg.getResetprotectionpickup()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -339,7 +339,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.switchmodule.SwitchDiscreteControlXSWI}
  */
-proto.switchmodule.SwitchDiscreteControlXSWI.deserializeBinary = function (bytes) {
+proto.switchmodule.SwitchDiscreteControlXSWI.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.switchmodule.SwitchDiscreteControlXSWI;
   return proto.switchmodule.SwitchDiscreteControlXSWI.deserializeBinaryFromReader(msg, reader);
@@ -353,31 +353,31 @@ proto.switchmodule.SwitchDiscreteControlXSWI.deserializeBinary = function (bytes
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.switchmodule.SwitchDiscreteControlXSWI}
  */
-proto.switchmodule.SwitchDiscreteControlXSWI.deserializeBinaryFromReader = function (msg, reader) {
+proto.switchmodule.SwitchDiscreteControlXSWI.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.LogicalNodeForControl;
-        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNodeForControl.deserializeBinaryFromReader);
-        msg.setLogicalnodeforcontrol(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.PhaseDPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseDPC.deserializeBinaryFromReader);
-        msg.setPos(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.ControlSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-        msg.setResetprotectionpickup(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.LogicalNodeForControl;
+      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNodeForControl.deserializeBinaryFromReader);
+      msg.setLogicalnodeforcontrol(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.PhaseDPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseDPC.deserializeBinaryFromReader);
+      msg.setPos(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.ControlSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+      msg.setResetprotectionpickup(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -388,7 +388,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.deserializeBinaryFromReader = funct
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.switchmodule.SwitchDiscreteControlXSWI.prototype.serializeBinary = function () {
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.switchmodule.SwitchDiscreteControlXSWI.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -402,7 +402,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.prototype.serializeBinary = functio
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.switchmodule.SwitchDiscreteControlXSWI.serializeBinaryToWriter = function (message, writer) {
+proto.switchmodule.SwitchDiscreteControlXSWI.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getLogicalnodeforcontrol();
   if (f != null) {
@@ -435,7 +435,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.serializeBinaryToWriter = function 
  * optional commonmodule.LogicalNodeForControl logicalNodeForControl = 1;
  * @return {?proto.commonmodule.LogicalNodeForControl}
  */
-proto.switchmodule.SwitchDiscreteControlXSWI.prototype.getLogicalnodeforcontrol = function () {
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.getLogicalnodeforcontrol = function() {
   return /** @type{?proto.commonmodule.LogicalNodeForControl} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNodeForControl, 1));
 };
@@ -445,7 +445,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.prototype.getLogicalnodeforcontrol 
  * @param {?proto.commonmodule.LogicalNodeForControl|undefined} value
  * @return {!proto.switchmodule.SwitchDiscreteControlXSWI} returns this
 */
-proto.switchmodule.SwitchDiscreteControlXSWI.prototype.setLogicalnodeforcontrol = function (value) {
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.setLogicalnodeforcontrol = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -454,7 +454,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.prototype.setLogicalnodeforcontrol 
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchDiscreteControlXSWI} returns this
  */
-proto.switchmodule.SwitchDiscreteControlXSWI.prototype.clearLogicalnodeforcontrol = function () {
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.clearLogicalnodeforcontrol = function() {
   return this.setLogicalnodeforcontrol(undefined);
 };
 
@@ -463,7 +463,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.prototype.clearLogicalnodeforcontro
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchDiscreteControlXSWI.prototype.hasLogicalnodeforcontrol = function () {
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.hasLogicalnodeforcontrol = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -472,7 +472,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.prototype.hasLogicalnodeforcontrol 
  * optional commonmodule.PhaseDPC Pos = 2;
  * @return {?proto.commonmodule.PhaseDPC}
  */
-proto.switchmodule.SwitchDiscreteControlXSWI.prototype.getPos = function () {
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.getPos = function() {
   return /** @type{?proto.commonmodule.PhaseDPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseDPC, 2));
 };
@@ -482,7 +482,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.prototype.getPos = function () {
  * @param {?proto.commonmodule.PhaseDPC|undefined} value
  * @return {!proto.switchmodule.SwitchDiscreteControlXSWI} returns this
 */
-proto.switchmodule.SwitchDiscreteControlXSWI.prototype.setPos = function (value) {
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.setPos = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -491,7 +491,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.prototype.setPos = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchDiscreteControlXSWI} returns this
  */
-proto.switchmodule.SwitchDiscreteControlXSWI.prototype.clearPos = function () {
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.clearPos = function() {
   return this.setPos(undefined);
 };
 
@@ -500,7 +500,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.prototype.clearPos = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchDiscreteControlXSWI.prototype.hasPos = function () {
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.hasPos = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -509,7 +509,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.prototype.hasPos = function () {
  * optional commonmodule.ControlSPC ResetProtectionPickup = 3;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.switchmodule.SwitchDiscreteControlXSWI.prototype.getResetprotectionpickup = function () {
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.getResetprotectionpickup = function() {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 3));
 };
@@ -519,7 +519,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.prototype.getResetprotectionpickup 
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.switchmodule.SwitchDiscreteControlXSWI} returns this
 */
-proto.switchmodule.SwitchDiscreteControlXSWI.prototype.setResetprotectionpickup = function (value) {
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.setResetprotectionpickup = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -528,7 +528,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.prototype.setResetprotectionpickup 
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchDiscreteControlXSWI} returns this
  */
-proto.switchmodule.SwitchDiscreteControlXSWI.prototype.clearResetprotectionpickup = function () {
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.clearResetprotectionpickup = function() {
   return this.setResetprotectionpickup(undefined);
 };
 
@@ -537,7 +537,7 @@ proto.switchmodule.SwitchDiscreteControlXSWI.prototype.clearResetprotectionpicku
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchDiscreteControlXSWI.prototype.hasResetprotectionpickup = function () {
+proto.switchmodule.SwitchDiscreteControlXSWI.prototype.hasResetprotectionpickup = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -546,44 +546,44 @@ proto.switchmodule.SwitchDiscreteControlXSWI.prototype.hasResetprotectionpickup 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.switchmodule.SwitchDiscreteControl.prototype.toObject = function (opt_includeInstance) {
-    return proto.switchmodule.SwitchDiscreteControl.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.switchmodule.SwitchDiscreteControl.prototype.toObject = function(opt_includeInstance) {
+  return proto.switchmodule.SwitchDiscreteControl.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.switchmodule.SwitchDiscreteControl} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.switchmodule.SwitchDiscreteControl.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
+check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
+switchdiscretecontrolxswi: (f = msg.getSwitchdiscretecontrolxswi()) && proto.switchmodule.SwitchDiscreteControlXSWI.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.switchmodule.SwitchDiscreteControl} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.switchmodule.SwitchDiscreteControl.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
-      check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
-      switchdiscretecontrolxswi: (f = msg.getSwitchdiscretecontrolxswi()) && proto.switchmodule.SwitchDiscreteControlXSWI.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -592,7 +592,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.switchmodule.SwitchDiscreteControl}
  */
-proto.switchmodule.SwitchDiscreteControl.deserializeBinary = function (bytes) {
+proto.switchmodule.SwitchDiscreteControl.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.switchmodule.SwitchDiscreteControl;
   return proto.switchmodule.SwitchDiscreteControl.deserializeBinaryFromReader(msg, reader);
@@ -606,31 +606,31 @@ proto.switchmodule.SwitchDiscreteControl.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.switchmodule.SwitchDiscreteControl}
  */
-proto.switchmodule.SwitchDiscreteControl.deserializeBinaryFromReader = function (msg, reader) {
+proto.switchmodule.SwitchDiscreteControl.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
-        msg.setControlvalue(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.CheckConditions;
-        reader.readMessage(value, commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
-        msg.setCheck(value);
-        break;
-      case 3:
-        var value = new proto.switchmodule.SwitchDiscreteControlXSWI;
-        reader.readMessage(value, proto.switchmodule.SwitchDiscreteControlXSWI.deserializeBinaryFromReader);
-        msg.setSwitchdiscretecontrolxswi(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
+      msg.setControlvalue(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.CheckConditions;
+      reader.readMessage(value,commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
+      msg.setCheck(value);
+      break;
+    case 3:
+      var value = new proto.switchmodule.SwitchDiscreteControlXSWI;
+      reader.readMessage(value,proto.switchmodule.SwitchDiscreteControlXSWI.deserializeBinaryFromReader);
+      msg.setSwitchdiscretecontrolxswi(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -641,7 +641,7 @@ proto.switchmodule.SwitchDiscreteControl.deserializeBinaryFromReader = function 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.switchmodule.SwitchDiscreteControl.prototype.serializeBinary = function () {
+proto.switchmodule.SwitchDiscreteControl.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.switchmodule.SwitchDiscreteControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -655,7 +655,7 @@ proto.switchmodule.SwitchDiscreteControl.prototype.serializeBinary = function ()
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.switchmodule.SwitchDiscreteControl.serializeBinaryToWriter = function (message, writer) {
+proto.switchmodule.SwitchDiscreteControl.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlvalue();
   if (f != null) {
@@ -688,7 +688,7 @@ proto.switchmodule.SwitchDiscreteControl.serializeBinaryToWriter = function (mes
  * optional commonmodule.ControlValue controlValue = 1;
  * @return {?proto.commonmodule.ControlValue}
  */
-proto.switchmodule.SwitchDiscreteControl.prototype.getControlvalue = function () {
+proto.switchmodule.SwitchDiscreteControl.prototype.getControlvalue = function() {
   return /** @type{?proto.commonmodule.ControlValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlValue, 1));
 };
@@ -698,7 +698,7 @@ proto.switchmodule.SwitchDiscreteControl.prototype.getControlvalue = function ()
  * @param {?proto.commonmodule.ControlValue|undefined} value
  * @return {!proto.switchmodule.SwitchDiscreteControl} returns this
 */
-proto.switchmodule.SwitchDiscreteControl.prototype.setControlvalue = function (value) {
+proto.switchmodule.SwitchDiscreteControl.prototype.setControlvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -707,7 +707,7 @@ proto.switchmodule.SwitchDiscreteControl.prototype.setControlvalue = function (v
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchDiscreteControl} returns this
  */
-proto.switchmodule.SwitchDiscreteControl.prototype.clearControlvalue = function () {
+proto.switchmodule.SwitchDiscreteControl.prototype.clearControlvalue = function() {
   return this.setControlvalue(undefined);
 };
 
@@ -716,7 +716,7 @@ proto.switchmodule.SwitchDiscreteControl.prototype.clearControlvalue = function 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchDiscreteControl.prototype.hasControlvalue = function () {
+proto.switchmodule.SwitchDiscreteControl.prototype.hasControlvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -725,7 +725,7 @@ proto.switchmodule.SwitchDiscreteControl.prototype.hasControlvalue = function ()
  * optional commonmodule.CheckConditions check = 2;
  * @return {?proto.commonmodule.CheckConditions}
  */
-proto.switchmodule.SwitchDiscreteControl.prototype.getCheck = function () {
+proto.switchmodule.SwitchDiscreteControl.prototype.getCheck = function() {
   return /** @type{?proto.commonmodule.CheckConditions} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CheckConditions, 2));
 };
@@ -735,7 +735,7 @@ proto.switchmodule.SwitchDiscreteControl.prototype.getCheck = function () {
  * @param {?proto.commonmodule.CheckConditions|undefined} value
  * @return {!proto.switchmodule.SwitchDiscreteControl} returns this
 */
-proto.switchmodule.SwitchDiscreteControl.prototype.setCheck = function (value) {
+proto.switchmodule.SwitchDiscreteControl.prototype.setCheck = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -744,7 +744,7 @@ proto.switchmodule.SwitchDiscreteControl.prototype.setCheck = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchDiscreteControl} returns this
  */
-proto.switchmodule.SwitchDiscreteControl.prototype.clearCheck = function () {
+proto.switchmodule.SwitchDiscreteControl.prototype.clearCheck = function() {
   return this.setCheck(undefined);
 };
 
@@ -753,7 +753,7 @@ proto.switchmodule.SwitchDiscreteControl.prototype.clearCheck = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchDiscreteControl.prototype.hasCheck = function () {
+proto.switchmodule.SwitchDiscreteControl.prototype.hasCheck = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -762,7 +762,7 @@ proto.switchmodule.SwitchDiscreteControl.prototype.hasCheck = function () {
  * optional SwitchDiscreteControlXSWI switchDiscreteControlXSWI = 3;
  * @return {?proto.switchmodule.SwitchDiscreteControlXSWI}
  */
-proto.switchmodule.SwitchDiscreteControl.prototype.getSwitchdiscretecontrolxswi = function () {
+proto.switchmodule.SwitchDiscreteControl.prototype.getSwitchdiscretecontrolxswi = function() {
   return /** @type{?proto.switchmodule.SwitchDiscreteControlXSWI} */ (
     jspb.Message.getWrapperField(this, proto.switchmodule.SwitchDiscreteControlXSWI, 3));
 };
@@ -772,7 +772,7 @@ proto.switchmodule.SwitchDiscreteControl.prototype.getSwitchdiscretecontrolxswi 
  * @param {?proto.switchmodule.SwitchDiscreteControlXSWI|undefined} value
  * @return {!proto.switchmodule.SwitchDiscreteControl} returns this
 */
-proto.switchmodule.SwitchDiscreteControl.prototype.setSwitchdiscretecontrolxswi = function (value) {
+proto.switchmodule.SwitchDiscreteControl.prototype.setSwitchdiscretecontrolxswi = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -781,7 +781,7 @@ proto.switchmodule.SwitchDiscreteControl.prototype.setSwitchdiscretecontrolxswi 
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchDiscreteControl} returns this
  */
-proto.switchmodule.SwitchDiscreteControl.prototype.clearSwitchdiscretecontrolxswi = function () {
+proto.switchmodule.SwitchDiscreteControl.prototype.clearSwitchdiscretecontrolxswi = function() {
   return this.setSwitchdiscretecontrolxswi(undefined);
 };
 
@@ -790,7 +790,7 @@ proto.switchmodule.SwitchDiscreteControl.prototype.clearSwitchdiscretecontrolxsw
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchDiscreteControl.prototype.hasSwitchdiscretecontrolxswi = function () {
+proto.switchmodule.SwitchDiscreteControl.prototype.hasSwitchdiscretecontrolxswi = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -799,42 +799,42 @@ proto.switchmodule.SwitchDiscreteControl.prototype.hasSwitchdiscretecontrolxswi 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.switchmodule.ProtectedSwitch.prototype.toObject = function (opt_includeInstance) {
-    return proto.switchmodule.ProtectedSwitch.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.switchmodule.ProtectedSwitch.prototype.toObject = function(opt_includeInstance) {
+  return proto.switchmodule.ProtectedSwitch.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.switchmodule.ProtectedSwitch} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.switchmodule.ProtectedSwitch.toObject = function(includeInstance, msg) {
+  var f, obj = {
+conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.switchmodule.ProtectedSwitch} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.switchmodule.ProtectedSwitch.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -843,7 +843,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.switchmodule.ProtectedSwitch}
  */
-proto.switchmodule.ProtectedSwitch.deserializeBinary = function (bytes) {
+proto.switchmodule.ProtectedSwitch.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.switchmodule.ProtectedSwitch;
   return proto.switchmodule.ProtectedSwitch.deserializeBinaryFromReader(msg, reader);
@@ -857,21 +857,21 @@ proto.switchmodule.ProtectedSwitch.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.switchmodule.ProtectedSwitch}
  */
-proto.switchmodule.ProtectedSwitch.deserializeBinaryFromReader = function (msg, reader) {
+proto.switchmodule.ProtectedSwitch.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ConductingEquipment;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
-        msg.setConductingequipment(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ConductingEquipment;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
+      msg.setConductingequipment(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -882,7 +882,7 @@ proto.switchmodule.ProtectedSwitch.deserializeBinaryFromReader = function (msg, 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.switchmodule.ProtectedSwitch.prototype.serializeBinary = function () {
+proto.switchmodule.ProtectedSwitch.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.switchmodule.ProtectedSwitch.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -896,7 +896,7 @@ proto.switchmodule.ProtectedSwitch.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.switchmodule.ProtectedSwitch.serializeBinaryToWriter = function (message, writer) {
+proto.switchmodule.ProtectedSwitch.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getConductingequipment();
   if (f != null) {
@@ -913,7 +913,7 @@ proto.switchmodule.ProtectedSwitch.serializeBinaryToWriter = function (message, 
  * optional commonmodule.ConductingEquipment conductingEquipment = 1;
  * @return {?proto.commonmodule.ConductingEquipment}
  */
-proto.switchmodule.ProtectedSwitch.prototype.getConductingequipment = function () {
+proto.switchmodule.ProtectedSwitch.prototype.getConductingequipment = function() {
   return /** @type{?proto.commonmodule.ConductingEquipment} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipment, 1));
 };
@@ -923,7 +923,7 @@ proto.switchmodule.ProtectedSwitch.prototype.getConductingequipment = function (
  * @param {?proto.commonmodule.ConductingEquipment|undefined} value
  * @return {!proto.switchmodule.ProtectedSwitch} returns this
 */
-proto.switchmodule.ProtectedSwitch.prototype.setConductingequipment = function (value) {
+proto.switchmodule.ProtectedSwitch.prototype.setConductingequipment = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -932,7 +932,7 @@ proto.switchmodule.ProtectedSwitch.prototype.setConductingequipment = function (
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.ProtectedSwitch} returns this
  */
-proto.switchmodule.ProtectedSwitch.prototype.clearConductingequipment = function () {
+proto.switchmodule.ProtectedSwitch.prototype.clearConductingequipment = function() {
   return this.setConductingequipment(undefined);
 };
 
@@ -941,7 +941,7 @@ proto.switchmodule.ProtectedSwitch.prototype.clearConductingequipment = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.ProtectedSwitch.prototype.hasConductingequipment = function () {
+proto.switchmodule.ProtectedSwitch.prototype.hasConductingequipment = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -950,44 +950,44 @@ proto.switchmodule.ProtectedSwitch.prototype.hasConductingequipment = function (
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.switchmodule.SwitchDiscreteControlProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.switchmodule.SwitchDiscreteControlProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.switchmodule.SwitchDiscreteControlProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.switchmodule.SwitchDiscreteControlProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.switchmodule.SwitchDiscreteControlProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+protectedswitch: (f = msg.getProtectedswitch()) && proto.switchmodule.ProtectedSwitch.toObject(includeInstance, f),
+switchdiscretecontrol: (f = msg.getSwitchdiscretecontrol()) && proto.switchmodule.SwitchDiscreteControl.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.switchmodule.SwitchDiscreteControlProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.switchmodule.SwitchDiscreteControlProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-      protectedswitch: (f = msg.getProtectedswitch()) && proto.switchmodule.ProtectedSwitch.toObject(includeInstance, f),
-      switchdiscretecontrol: (f = msg.getSwitchdiscretecontrol()) && proto.switchmodule.SwitchDiscreteControl.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -996,7 +996,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.switchmodule.SwitchDiscreteControlProfile}
  */
-proto.switchmodule.SwitchDiscreteControlProfile.deserializeBinary = function (bytes) {
+proto.switchmodule.SwitchDiscreteControlProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.switchmodule.SwitchDiscreteControlProfile;
   return proto.switchmodule.SwitchDiscreteControlProfile.deserializeBinaryFromReader(msg, reader);
@@ -1010,31 +1010,31 @@ proto.switchmodule.SwitchDiscreteControlProfile.deserializeBinary = function (by
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.switchmodule.SwitchDiscreteControlProfile}
  */
-proto.switchmodule.SwitchDiscreteControlProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.switchmodule.SwitchDiscreteControlProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-        msg.setControlmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.switchmodule.ProtectedSwitch;
-        reader.readMessage(value, proto.switchmodule.ProtectedSwitch.deserializeBinaryFromReader);
-        msg.setProtectedswitch(value);
-        break;
-      case 3:
-        var value = new proto.switchmodule.SwitchDiscreteControl;
-        reader.readMessage(value, proto.switchmodule.SwitchDiscreteControl.deserializeBinaryFromReader);
-        msg.setSwitchdiscretecontrol(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+      msg.setControlmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.switchmodule.ProtectedSwitch;
+      reader.readMessage(value,proto.switchmodule.ProtectedSwitch.deserializeBinaryFromReader);
+      msg.setProtectedswitch(value);
+      break;
+    case 3:
+      var value = new proto.switchmodule.SwitchDiscreteControl;
+      reader.readMessage(value,proto.switchmodule.SwitchDiscreteControl.deserializeBinaryFromReader);
+      msg.setSwitchdiscretecontrol(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1045,7 +1045,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.deserializeBinaryFromReader = fu
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.switchmodule.SwitchDiscreteControlProfile.prototype.serializeBinary = function () {
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.switchmodule.SwitchDiscreteControlProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1059,7 +1059,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.prototype.serializeBinary = func
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.switchmodule.SwitchDiscreteControlProfile.serializeBinaryToWriter = function (message, writer) {
+proto.switchmodule.SwitchDiscreteControlProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -1092,7 +1092,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.serializeBinaryToWriter = functi
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.switchmodule.SwitchDiscreteControlProfile.prototype.getControlmessageinfo = function () {
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.getControlmessageinfo = function() {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -1102,7 +1102,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.prototype.getControlmessageinfo 
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.switchmodule.SwitchDiscreteControlProfile} returns this
 */
-proto.switchmodule.SwitchDiscreteControlProfile.prototype.setControlmessageinfo = function (value) {
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.setControlmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1111,7 +1111,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.prototype.setControlmessageinfo 
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchDiscreteControlProfile} returns this
  */
-proto.switchmodule.SwitchDiscreteControlProfile.prototype.clearControlmessageinfo = function () {
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.clearControlmessageinfo = function() {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -1120,7 +1120,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.prototype.clearControlmessageinf
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchDiscreteControlProfile.prototype.hasControlmessageinfo = function () {
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.hasControlmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1129,7 +1129,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.prototype.hasControlmessageinfo 
  * optional ProtectedSwitch protectedSwitch = 2;
  * @return {?proto.switchmodule.ProtectedSwitch}
  */
-proto.switchmodule.SwitchDiscreteControlProfile.prototype.getProtectedswitch = function () {
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.getProtectedswitch = function() {
   return /** @type{?proto.switchmodule.ProtectedSwitch} */ (
     jspb.Message.getWrapperField(this, proto.switchmodule.ProtectedSwitch, 2));
 };
@@ -1139,7 +1139,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.prototype.getProtectedswitch = f
  * @param {?proto.switchmodule.ProtectedSwitch|undefined} value
  * @return {!proto.switchmodule.SwitchDiscreteControlProfile} returns this
 */
-proto.switchmodule.SwitchDiscreteControlProfile.prototype.setProtectedswitch = function (value) {
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.setProtectedswitch = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1148,7 +1148,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.prototype.setProtectedswitch = f
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchDiscreteControlProfile} returns this
  */
-proto.switchmodule.SwitchDiscreteControlProfile.prototype.clearProtectedswitch = function () {
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.clearProtectedswitch = function() {
   return this.setProtectedswitch(undefined);
 };
 
@@ -1157,7 +1157,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.prototype.clearProtectedswitch =
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchDiscreteControlProfile.prototype.hasProtectedswitch = function () {
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.hasProtectedswitch = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1166,7 +1166,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.prototype.hasProtectedswitch = f
  * optional SwitchDiscreteControl switchDiscreteControl = 3;
  * @return {?proto.switchmodule.SwitchDiscreteControl}
  */
-proto.switchmodule.SwitchDiscreteControlProfile.prototype.getSwitchdiscretecontrol = function () {
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.getSwitchdiscretecontrol = function() {
   return /** @type{?proto.switchmodule.SwitchDiscreteControl} */ (
     jspb.Message.getWrapperField(this, proto.switchmodule.SwitchDiscreteControl, 3));
 };
@@ -1176,7 +1176,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.prototype.getSwitchdiscretecontr
  * @param {?proto.switchmodule.SwitchDiscreteControl|undefined} value
  * @return {!proto.switchmodule.SwitchDiscreteControlProfile} returns this
 */
-proto.switchmodule.SwitchDiscreteControlProfile.prototype.setSwitchdiscretecontrol = function (value) {
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.setSwitchdiscretecontrol = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1185,7 +1185,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.prototype.setSwitchdiscretecontr
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchDiscreteControlProfile} returns this
  */
-proto.switchmodule.SwitchDiscreteControlProfile.prototype.clearSwitchdiscretecontrol = function () {
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.clearSwitchdiscretecontrol = function() {
   return this.setSwitchdiscretecontrol(undefined);
 };
 
@@ -1194,7 +1194,7 @@ proto.switchmodule.SwitchDiscreteControlProfile.prototype.clearSwitchdiscretecon
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchDiscreteControlProfile.prototype.hasSwitchdiscretecontrol = function () {
+proto.switchmodule.SwitchDiscreteControlProfile.prototype.hasSwitchdiscretecontrol = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1203,44 +1203,44 @@ proto.switchmodule.SwitchDiscreteControlProfile.prototype.hasSwitchdiscretecontr
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.switchmodule.SwitchEventXSWI.prototype.toObject = function (opt_includeInstance) {
-    return proto.switchmodule.SwitchEventXSWI.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.switchmodule.SwitchEventXSWI.prototype.toObject = function(opt_includeInstance) {
+  return proto.switchmodule.SwitchEventXSWI.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.switchmodule.SwitchEventXSWI} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.switchmodule.SwitchEventXSWI.toObject = function(includeInstance, msg) {
+  var f, obj = {
+logicalnodeforeventandstatus: (f = msg.getLogicalnodeforeventandstatus()) && commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.toObject(includeInstance, f),
+dynamictest: (f = msg.getDynamictest()) && commonmodule_commonmodule_pb.ENS_DynamicTestKind.toObject(includeInstance, f),
+pos: (f = msg.getPos()) && commonmodule_commonmodule_pb.PhaseDPS.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.switchmodule.SwitchEventXSWI} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.switchmodule.SwitchEventXSWI.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      logicalnodeforeventandstatus: (f = msg.getLogicalnodeforeventandstatus()) && commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.toObject(includeInstance, f),
-      dynamictest: (f = msg.getDynamictest()) && commonmodule_commonmodule_pb.ENS_DynamicTestKind.toObject(includeInstance, f),
-      pos: (f = msg.getPos()) && commonmodule_commonmodule_pb.PhaseDPS.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1249,7 +1249,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.switchmodule.SwitchEventXSWI}
  */
-proto.switchmodule.SwitchEventXSWI.deserializeBinary = function (bytes) {
+proto.switchmodule.SwitchEventXSWI.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.switchmodule.SwitchEventXSWI;
   return proto.switchmodule.SwitchEventXSWI.deserializeBinaryFromReader(msg, reader);
@@ -1263,31 +1263,31 @@ proto.switchmodule.SwitchEventXSWI.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.switchmodule.SwitchEventXSWI}
  */
-proto.switchmodule.SwitchEventXSWI.deserializeBinaryFromReader = function (msg, reader) {
+proto.switchmodule.SwitchEventXSWI.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus;
-        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.deserializeBinaryFromReader);
-        msg.setLogicalnodeforeventandstatus(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ENS_DynamicTestKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ENS_DynamicTestKind.deserializeBinaryFromReader);
-        msg.setDynamictest(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.PhaseDPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseDPS.deserializeBinaryFromReader);
-        msg.setPos(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus;
+      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.deserializeBinaryFromReader);
+      msg.setLogicalnodeforeventandstatus(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ENS_DynamicTestKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ENS_DynamicTestKind.deserializeBinaryFromReader);
+      msg.setDynamictest(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.PhaseDPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseDPS.deserializeBinaryFromReader);
+      msg.setPos(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1298,7 +1298,7 @@ proto.switchmodule.SwitchEventXSWI.deserializeBinaryFromReader = function (msg, 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.switchmodule.SwitchEventXSWI.prototype.serializeBinary = function () {
+proto.switchmodule.SwitchEventXSWI.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.switchmodule.SwitchEventXSWI.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1312,7 +1312,7 @@ proto.switchmodule.SwitchEventXSWI.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.switchmodule.SwitchEventXSWI.serializeBinaryToWriter = function (message, writer) {
+proto.switchmodule.SwitchEventXSWI.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getLogicalnodeforeventandstatus();
   if (f != null) {
@@ -1345,7 +1345,7 @@ proto.switchmodule.SwitchEventXSWI.serializeBinaryToWriter = function (message, 
  * optional commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1;
  * @return {?proto.commonmodule.LogicalNodeForEventAndStatus}
  */
-proto.switchmodule.SwitchEventXSWI.prototype.getLogicalnodeforeventandstatus = function () {
+proto.switchmodule.SwitchEventXSWI.prototype.getLogicalnodeforeventandstatus = function() {
   return /** @type{?proto.commonmodule.LogicalNodeForEventAndStatus} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus, 1));
 };
@@ -1355,7 +1355,7 @@ proto.switchmodule.SwitchEventXSWI.prototype.getLogicalnodeforeventandstatus = f
  * @param {?proto.commonmodule.LogicalNodeForEventAndStatus|undefined} value
  * @return {!proto.switchmodule.SwitchEventXSWI} returns this
 */
-proto.switchmodule.SwitchEventXSWI.prototype.setLogicalnodeforeventandstatus = function (value) {
+proto.switchmodule.SwitchEventXSWI.prototype.setLogicalnodeforeventandstatus = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1364,7 +1364,7 @@ proto.switchmodule.SwitchEventXSWI.prototype.setLogicalnodeforeventandstatus = f
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchEventXSWI} returns this
  */
-proto.switchmodule.SwitchEventXSWI.prototype.clearLogicalnodeforeventandstatus = function () {
+proto.switchmodule.SwitchEventXSWI.prototype.clearLogicalnodeforeventandstatus = function() {
   return this.setLogicalnodeforeventandstatus(undefined);
 };
 
@@ -1373,7 +1373,7 @@ proto.switchmodule.SwitchEventXSWI.prototype.clearLogicalnodeforeventandstatus =
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchEventXSWI.prototype.hasLogicalnodeforeventandstatus = function () {
+proto.switchmodule.SwitchEventXSWI.prototype.hasLogicalnodeforeventandstatus = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1382,7 +1382,7 @@ proto.switchmodule.SwitchEventXSWI.prototype.hasLogicalnodeforeventandstatus = f
  * optional commonmodule.ENS_DynamicTestKind DynamicTest = 2;
  * @return {?proto.commonmodule.ENS_DynamicTestKind}
  */
-proto.switchmodule.SwitchEventXSWI.prototype.getDynamictest = function () {
+proto.switchmodule.SwitchEventXSWI.prototype.getDynamictest = function() {
   return /** @type{?proto.commonmodule.ENS_DynamicTestKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ENS_DynamicTestKind, 2));
 };
@@ -1392,7 +1392,7 @@ proto.switchmodule.SwitchEventXSWI.prototype.getDynamictest = function () {
  * @param {?proto.commonmodule.ENS_DynamicTestKind|undefined} value
  * @return {!proto.switchmodule.SwitchEventXSWI} returns this
 */
-proto.switchmodule.SwitchEventXSWI.prototype.setDynamictest = function (value) {
+proto.switchmodule.SwitchEventXSWI.prototype.setDynamictest = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1401,7 +1401,7 @@ proto.switchmodule.SwitchEventXSWI.prototype.setDynamictest = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchEventXSWI} returns this
  */
-proto.switchmodule.SwitchEventXSWI.prototype.clearDynamictest = function () {
+proto.switchmodule.SwitchEventXSWI.prototype.clearDynamictest = function() {
   return this.setDynamictest(undefined);
 };
 
@@ -1410,7 +1410,7 @@ proto.switchmodule.SwitchEventXSWI.prototype.clearDynamictest = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchEventXSWI.prototype.hasDynamictest = function () {
+proto.switchmodule.SwitchEventXSWI.prototype.hasDynamictest = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1419,7 +1419,7 @@ proto.switchmodule.SwitchEventXSWI.prototype.hasDynamictest = function () {
  * optional commonmodule.PhaseDPS Pos = 3;
  * @return {?proto.commonmodule.PhaseDPS}
  */
-proto.switchmodule.SwitchEventXSWI.prototype.getPos = function () {
+proto.switchmodule.SwitchEventXSWI.prototype.getPos = function() {
   return /** @type{?proto.commonmodule.PhaseDPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseDPS, 3));
 };
@@ -1429,7 +1429,7 @@ proto.switchmodule.SwitchEventXSWI.prototype.getPos = function () {
  * @param {?proto.commonmodule.PhaseDPS|undefined} value
  * @return {!proto.switchmodule.SwitchEventXSWI} returns this
 */
-proto.switchmodule.SwitchEventXSWI.prototype.setPos = function (value) {
+proto.switchmodule.SwitchEventXSWI.prototype.setPos = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1438,7 +1438,7 @@ proto.switchmodule.SwitchEventXSWI.prototype.setPos = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchEventXSWI} returns this
  */
-proto.switchmodule.SwitchEventXSWI.prototype.clearPos = function () {
+proto.switchmodule.SwitchEventXSWI.prototype.clearPos = function() {
   return this.setPos(undefined);
 };
 
@@ -1447,7 +1447,7 @@ proto.switchmodule.SwitchEventXSWI.prototype.clearPos = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchEventXSWI.prototype.hasPos = function () {
+proto.switchmodule.SwitchEventXSWI.prototype.hasPos = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1456,43 +1456,43 @@ proto.switchmodule.SwitchEventXSWI.prototype.hasPos = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.switchmodule.SwitchEvent.prototype.toObject = function (opt_includeInstance) {
-    return proto.switchmodule.SwitchEvent.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.switchmodule.SwitchEvent.prototype.toObject = function(opt_includeInstance) {
+  return proto.switchmodule.SwitchEvent.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.switchmodule.SwitchEvent} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.switchmodule.SwitchEvent.toObject = function(includeInstance, msg) {
+  var f, obj = {
+eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
+switcheventxswi: (f = msg.getSwitcheventxswi()) && proto.switchmodule.SwitchEventXSWI.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.switchmodule.SwitchEvent} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.switchmodule.SwitchEvent.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
-      switcheventxswi: (f = msg.getSwitcheventxswi()) && proto.switchmodule.SwitchEventXSWI.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1501,7 +1501,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.switchmodule.SwitchEvent}
  */
-proto.switchmodule.SwitchEvent.deserializeBinary = function (bytes) {
+proto.switchmodule.SwitchEvent.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.switchmodule.SwitchEvent;
   return proto.switchmodule.SwitchEvent.deserializeBinaryFromReader(msg, reader);
@@ -1515,26 +1515,26 @@ proto.switchmodule.SwitchEvent.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.switchmodule.SwitchEvent}
  */
-proto.switchmodule.SwitchEvent.deserializeBinaryFromReader = function (msg, reader) {
+proto.switchmodule.SwitchEvent.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.EventValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
-        msg.setEventvalue(value);
-        break;
-      case 2:
-        var value = new proto.switchmodule.SwitchEventXSWI;
-        reader.readMessage(value, proto.switchmodule.SwitchEventXSWI.deserializeBinaryFromReader);
-        msg.setSwitcheventxswi(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.EventValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
+      msg.setEventvalue(value);
+      break;
+    case 2:
+      var value = new proto.switchmodule.SwitchEventXSWI;
+      reader.readMessage(value,proto.switchmodule.SwitchEventXSWI.deserializeBinaryFromReader);
+      msg.setSwitcheventxswi(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1545,7 +1545,7 @@ proto.switchmodule.SwitchEvent.deserializeBinaryFromReader = function (msg, read
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.switchmodule.SwitchEvent.prototype.serializeBinary = function () {
+proto.switchmodule.SwitchEvent.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.switchmodule.SwitchEvent.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1559,7 +1559,7 @@ proto.switchmodule.SwitchEvent.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.switchmodule.SwitchEvent.serializeBinaryToWriter = function (message, writer) {
+proto.switchmodule.SwitchEvent.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getEventvalue();
   if (f != null) {
@@ -1584,7 +1584,7 @@ proto.switchmodule.SwitchEvent.serializeBinaryToWriter = function (message, writ
  * optional commonmodule.EventValue eventValue = 1;
  * @return {?proto.commonmodule.EventValue}
  */
-proto.switchmodule.SwitchEvent.prototype.getEventvalue = function () {
+proto.switchmodule.SwitchEvent.prototype.getEventvalue = function() {
   return /** @type{?proto.commonmodule.EventValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventValue, 1));
 };
@@ -1594,7 +1594,7 @@ proto.switchmodule.SwitchEvent.prototype.getEventvalue = function () {
  * @param {?proto.commonmodule.EventValue|undefined} value
  * @return {!proto.switchmodule.SwitchEvent} returns this
 */
-proto.switchmodule.SwitchEvent.prototype.setEventvalue = function (value) {
+proto.switchmodule.SwitchEvent.prototype.setEventvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1603,7 +1603,7 @@ proto.switchmodule.SwitchEvent.prototype.setEventvalue = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchEvent} returns this
  */
-proto.switchmodule.SwitchEvent.prototype.clearEventvalue = function () {
+proto.switchmodule.SwitchEvent.prototype.clearEventvalue = function() {
   return this.setEventvalue(undefined);
 };
 
@@ -1612,7 +1612,7 @@ proto.switchmodule.SwitchEvent.prototype.clearEventvalue = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchEvent.prototype.hasEventvalue = function () {
+proto.switchmodule.SwitchEvent.prototype.hasEventvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1621,7 +1621,7 @@ proto.switchmodule.SwitchEvent.prototype.hasEventvalue = function () {
  * optional SwitchEventXSWI switchEventXSWI = 2;
  * @return {?proto.switchmodule.SwitchEventXSWI}
  */
-proto.switchmodule.SwitchEvent.prototype.getSwitcheventxswi = function () {
+proto.switchmodule.SwitchEvent.prototype.getSwitcheventxswi = function() {
   return /** @type{?proto.switchmodule.SwitchEventXSWI} */ (
     jspb.Message.getWrapperField(this, proto.switchmodule.SwitchEventXSWI, 2));
 };
@@ -1631,7 +1631,7 @@ proto.switchmodule.SwitchEvent.prototype.getSwitcheventxswi = function () {
  * @param {?proto.switchmodule.SwitchEventXSWI|undefined} value
  * @return {!proto.switchmodule.SwitchEvent} returns this
 */
-proto.switchmodule.SwitchEvent.prototype.setSwitcheventxswi = function (value) {
+proto.switchmodule.SwitchEvent.prototype.setSwitcheventxswi = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1640,7 +1640,7 @@ proto.switchmodule.SwitchEvent.prototype.setSwitcheventxswi = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchEvent} returns this
  */
-proto.switchmodule.SwitchEvent.prototype.clearSwitcheventxswi = function () {
+proto.switchmodule.SwitchEvent.prototype.clearSwitcheventxswi = function() {
   return this.setSwitcheventxswi(undefined);
 };
 
@@ -1649,7 +1649,7 @@ proto.switchmodule.SwitchEvent.prototype.clearSwitcheventxswi = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchEvent.prototype.hasSwitcheventxswi = function () {
+proto.switchmodule.SwitchEvent.prototype.hasSwitcheventxswi = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1658,44 +1658,44 @@ proto.switchmodule.SwitchEvent.prototype.hasSwitcheventxswi = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.switchmodule.SwitchEventProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.switchmodule.SwitchEventProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.switchmodule.SwitchEventProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.switchmodule.SwitchEventProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.switchmodule.SwitchEventProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.switchmodule.SwitchEventProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
+protectedswitch: (f = msg.getProtectedswitch()) && proto.switchmodule.ProtectedSwitch.toObject(includeInstance, f),
+switchevent: (f = msg.getSwitchevent()) && proto.switchmodule.SwitchEvent.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.switchmodule.SwitchEventProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.switchmodule.SwitchEventProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
-      protectedswitch: (f = msg.getProtectedswitch()) && proto.switchmodule.ProtectedSwitch.toObject(includeInstance, f),
-      switchevent: (f = msg.getSwitchevent()) && proto.switchmodule.SwitchEvent.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1704,7 +1704,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.switchmodule.SwitchEventProfile}
  */
-proto.switchmodule.SwitchEventProfile.deserializeBinary = function (bytes) {
+proto.switchmodule.SwitchEventProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.switchmodule.SwitchEventProfile;
   return proto.switchmodule.SwitchEventProfile.deserializeBinaryFromReader(msg, reader);
@@ -1718,31 +1718,31 @@ proto.switchmodule.SwitchEventProfile.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.switchmodule.SwitchEventProfile}
  */
-proto.switchmodule.SwitchEventProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.switchmodule.SwitchEventProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.EventMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
-        msg.setEventmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.switchmodule.ProtectedSwitch;
-        reader.readMessage(value, proto.switchmodule.ProtectedSwitch.deserializeBinaryFromReader);
-        msg.setProtectedswitch(value);
-        break;
-      case 3:
-        var value = new proto.switchmodule.SwitchEvent;
-        reader.readMessage(value, proto.switchmodule.SwitchEvent.deserializeBinaryFromReader);
-        msg.setSwitchevent(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.EventMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
+      msg.setEventmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.switchmodule.ProtectedSwitch;
+      reader.readMessage(value,proto.switchmodule.ProtectedSwitch.deserializeBinaryFromReader);
+      msg.setProtectedswitch(value);
+      break;
+    case 3:
+      var value = new proto.switchmodule.SwitchEvent;
+      reader.readMessage(value,proto.switchmodule.SwitchEvent.deserializeBinaryFromReader);
+      msg.setSwitchevent(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1753,7 +1753,7 @@ proto.switchmodule.SwitchEventProfile.deserializeBinaryFromReader = function (ms
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.switchmodule.SwitchEventProfile.prototype.serializeBinary = function () {
+proto.switchmodule.SwitchEventProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.switchmodule.SwitchEventProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1767,7 +1767,7 @@ proto.switchmodule.SwitchEventProfile.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.switchmodule.SwitchEventProfile.serializeBinaryToWriter = function (message, writer) {
+proto.switchmodule.SwitchEventProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getEventmessageinfo();
   if (f != null) {
@@ -1800,7 +1800,7 @@ proto.switchmodule.SwitchEventProfile.serializeBinaryToWriter = function (messag
  * optional commonmodule.EventMessageInfo eventMessageInfo = 1;
  * @return {?proto.commonmodule.EventMessageInfo}
  */
-proto.switchmodule.SwitchEventProfile.prototype.getEventmessageinfo = function () {
+proto.switchmodule.SwitchEventProfile.prototype.getEventmessageinfo = function() {
   return /** @type{?proto.commonmodule.EventMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventMessageInfo, 1));
 };
@@ -1810,7 +1810,7 @@ proto.switchmodule.SwitchEventProfile.prototype.getEventmessageinfo = function (
  * @param {?proto.commonmodule.EventMessageInfo|undefined} value
  * @return {!proto.switchmodule.SwitchEventProfile} returns this
 */
-proto.switchmodule.SwitchEventProfile.prototype.setEventmessageinfo = function (value) {
+proto.switchmodule.SwitchEventProfile.prototype.setEventmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1819,7 +1819,7 @@ proto.switchmodule.SwitchEventProfile.prototype.setEventmessageinfo = function (
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchEventProfile} returns this
  */
-proto.switchmodule.SwitchEventProfile.prototype.clearEventmessageinfo = function () {
+proto.switchmodule.SwitchEventProfile.prototype.clearEventmessageinfo = function() {
   return this.setEventmessageinfo(undefined);
 };
 
@@ -1828,7 +1828,7 @@ proto.switchmodule.SwitchEventProfile.prototype.clearEventmessageinfo = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchEventProfile.prototype.hasEventmessageinfo = function () {
+proto.switchmodule.SwitchEventProfile.prototype.hasEventmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1837,7 +1837,7 @@ proto.switchmodule.SwitchEventProfile.prototype.hasEventmessageinfo = function (
  * optional ProtectedSwitch protectedSwitch = 2;
  * @return {?proto.switchmodule.ProtectedSwitch}
  */
-proto.switchmodule.SwitchEventProfile.prototype.getProtectedswitch = function () {
+proto.switchmodule.SwitchEventProfile.prototype.getProtectedswitch = function() {
   return /** @type{?proto.switchmodule.ProtectedSwitch} */ (
     jspb.Message.getWrapperField(this, proto.switchmodule.ProtectedSwitch, 2));
 };
@@ -1847,7 +1847,7 @@ proto.switchmodule.SwitchEventProfile.prototype.getProtectedswitch = function ()
  * @param {?proto.switchmodule.ProtectedSwitch|undefined} value
  * @return {!proto.switchmodule.SwitchEventProfile} returns this
 */
-proto.switchmodule.SwitchEventProfile.prototype.setProtectedswitch = function (value) {
+proto.switchmodule.SwitchEventProfile.prototype.setProtectedswitch = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1856,7 +1856,7 @@ proto.switchmodule.SwitchEventProfile.prototype.setProtectedswitch = function (v
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchEventProfile} returns this
  */
-proto.switchmodule.SwitchEventProfile.prototype.clearProtectedswitch = function () {
+proto.switchmodule.SwitchEventProfile.prototype.clearProtectedswitch = function() {
   return this.setProtectedswitch(undefined);
 };
 
@@ -1865,7 +1865,7 @@ proto.switchmodule.SwitchEventProfile.prototype.clearProtectedswitch = function 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchEventProfile.prototype.hasProtectedswitch = function () {
+proto.switchmodule.SwitchEventProfile.prototype.hasProtectedswitch = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1874,7 +1874,7 @@ proto.switchmodule.SwitchEventProfile.prototype.hasProtectedswitch = function ()
  * optional SwitchEvent switchEvent = 3;
  * @return {?proto.switchmodule.SwitchEvent}
  */
-proto.switchmodule.SwitchEventProfile.prototype.getSwitchevent = function () {
+proto.switchmodule.SwitchEventProfile.prototype.getSwitchevent = function() {
   return /** @type{?proto.switchmodule.SwitchEvent} */ (
     jspb.Message.getWrapperField(this, proto.switchmodule.SwitchEvent, 3));
 };
@@ -1884,7 +1884,7 @@ proto.switchmodule.SwitchEventProfile.prototype.getSwitchevent = function () {
  * @param {?proto.switchmodule.SwitchEvent|undefined} value
  * @return {!proto.switchmodule.SwitchEventProfile} returns this
 */
-proto.switchmodule.SwitchEventProfile.prototype.setSwitchevent = function (value) {
+proto.switchmodule.SwitchEventProfile.prototype.setSwitchevent = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1893,7 +1893,7 @@ proto.switchmodule.SwitchEventProfile.prototype.setSwitchevent = function (value
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchEventProfile} returns this
  */
-proto.switchmodule.SwitchEventProfile.prototype.clearSwitchevent = function () {
+proto.switchmodule.SwitchEventProfile.prototype.clearSwitchevent = function() {
   return this.setSwitchevent(undefined);
 };
 
@@ -1902,7 +1902,7 @@ proto.switchmodule.SwitchEventProfile.prototype.clearSwitchevent = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchEventProfile.prototype.hasSwitchevent = function () {
+proto.switchmodule.SwitchEventProfile.prototype.hasSwitchevent = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1911,46 +1911,47 @@ proto.switchmodule.SwitchEventProfile.prototype.hasSwitchevent = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.switchmodule.SwitchReading.prototype.toObject = function (opt_includeInstance) {
-    return proto.switchmodule.SwitchReading.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.switchmodule.SwitchReading.prototype.toObject = function(opt_includeInstance) {
+  return proto.switchmodule.SwitchReading.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.switchmodule.SwitchReading} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.switchmodule.SwitchReading.toObject = function(includeInstance, msg) {
+  var f, obj = {
+conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
+diffreadingmmxu: (f = msg.getDiffreadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
+phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
+readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
+readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
+readingmmdc: (f = msg.getReadingmmdc()) && commonmodule_commonmodule_pb.ReadingMMDC.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.switchmodule.SwitchReading} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.switchmodule.SwitchReading.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
-      diffreadingmmxu: (f = msg.getDiffreadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
-      phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
-      readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
-      readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1959,7 +1960,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.switchmodule.SwitchReading}
  */
-proto.switchmodule.SwitchReading.deserializeBinary = function (bytes) {
+proto.switchmodule.SwitchReading.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.switchmodule.SwitchReading;
   return proto.switchmodule.SwitchReading.deserializeBinaryFromReader(msg, reader);
@@ -1973,41 +1974,46 @@ proto.switchmodule.SwitchReading.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.switchmodule.SwitchReading}
  */
-proto.switchmodule.SwitchReading.deserializeBinaryFromReader = function (msg, reader) {
+proto.switchmodule.SwitchReading.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
-        msg.setConductingequipmentterminalreading(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-        msg.setDiffreadingmmxu(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.PhaseMMTN;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
-        msg.setPhasemmtn(value);
-        break;
-      case 4:
-        var value = new commonmodule_commonmodule_pb.ReadingMMTR;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
-        msg.setReadingmmtr(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-        msg.setReadingmmxu(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
+      msg.setConductingequipmentterminalreading(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+      msg.setDiffreadingmmxu(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.PhaseMMTN;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
+      msg.setPhasemmtn(value);
+      break;
+    case 4:
+      var value = new commonmodule_commonmodule_pb.ReadingMMTR;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
+      msg.setReadingmmtr(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+      msg.setReadingmmxu(value);
+      break;
+    case 6:
+      var value = new commonmodule_commonmodule_pb.ReadingMMDC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMDC.deserializeBinaryFromReader);
+      msg.setReadingmmdc(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -2018,7 +2024,7 @@ proto.switchmodule.SwitchReading.deserializeBinaryFromReader = function (msg, re
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.switchmodule.SwitchReading.prototype.serializeBinary = function () {
+proto.switchmodule.SwitchReading.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.switchmodule.SwitchReading.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2032,7 +2038,7 @@ proto.switchmodule.SwitchReading.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.switchmodule.SwitchReading.serializeBinaryToWriter = function (message, writer) {
+proto.switchmodule.SwitchReading.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getConductingequipmentterminalreading();
   if (f != null) {
@@ -2074,6 +2080,14 @@ proto.switchmodule.SwitchReading.serializeBinaryToWriter = function (message, wr
       commonmodule_commonmodule_pb.ReadingMMXU.serializeBinaryToWriter
     );
   }
+  f = message.getReadingmmdc();
+  if (f != null) {
+    writer.writeMessage(
+      6,
+      f,
+      commonmodule_commonmodule_pb.ReadingMMDC.serializeBinaryToWriter
+    );
+  }
 };
 
 
@@ -2081,7 +2095,7 @@ proto.switchmodule.SwitchReading.serializeBinaryToWriter = function (message, wr
  * optional commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1;
  * @return {?proto.commonmodule.ConductingEquipmentTerminalReading}
  */
-proto.switchmodule.SwitchReading.prototype.getConductingequipmentterminalreading = function () {
+proto.switchmodule.SwitchReading.prototype.getConductingequipmentterminalreading = function() {
   return /** @type{?proto.commonmodule.ConductingEquipmentTerminalReading} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading, 1));
 };
@@ -2091,7 +2105,7 @@ proto.switchmodule.SwitchReading.prototype.getConductingequipmentterminalreading
  * @param {?proto.commonmodule.ConductingEquipmentTerminalReading|undefined} value
  * @return {!proto.switchmodule.SwitchReading} returns this
 */
-proto.switchmodule.SwitchReading.prototype.setConductingequipmentterminalreading = function (value) {
+proto.switchmodule.SwitchReading.prototype.setConductingequipmentterminalreading = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2100,7 +2114,7 @@ proto.switchmodule.SwitchReading.prototype.setConductingequipmentterminalreading
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchReading} returns this
  */
-proto.switchmodule.SwitchReading.prototype.clearConductingequipmentterminalreading = function () {
+proto.switchmodule.SwitchReading.prototype.clearConductingequipmentterminalreading = function() {
   return this.setConductingequipmentterminalreading(undefined);
 };
 
@@ -2109,7 +2123,7 @@ proto.switchmodule.SwitchReading.prototype.clearConductingequipmentterminalreadi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchReading.prototype.hasConductingequipmentterminalreading = function () {
+proto.switchmodule.SwitchReading.prototype.hasConductingequipmentterminalreading = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2118,7 +2132,7 @@ proto.switchmodule.SwitchReading.prototype.hasConductingequipmentterminalreading
  * optional commonmodule.ReadingMMXU diffReadingMMXU = 2;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.switchmodule.SwitchReading.prototype.getDiffreadingmmxu = function () {
+proto.switchmodule.SwitchReading.prototype.getDiffreadingmmxu = function() {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 2));
 };
@@ -2128,7 +2142,7 @@ proto.switchmodule.SwitchReading.prototype.getDiffreadingmmxu = function () {
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.switchmodule.SwitchReading} returns this
 */
-proto.switchmodule.SwitchReading.prototype.setDiffreadingmmxu = function (value) {
+proto.switchmodule.SwitchReading.prototype.setDiffreadingmmxu = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2137,7 +2151,7 @@ proto.switchmodule.SwitchReading.prototype.setDiffreadingmmxu = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchReading} returns this
  */
-proto.switchmodule.SwitchReading.prototype.clearDiffreadingmmxu = function () {
+proto.switchmodule.SwitchReading.prototype.clearDiffreadingmmxu = function() {
   return this.setDiffreadingmmxu(undefined);
 };
 
@@ -2146,7 +2160,7 @@ proto.switchmodule.SwitchReading.prototype.clearDiffreadingmmxu = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchReading.prototype.hasDiffreadingmmxu = function () {
+proto.switchmodule.SwitchReading.prototype.hasDiffreadingmmxu = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2155,7 +2169,7 @@ proto.switchmodule.SwitchReading.prototype.hasDiffreadingmmxu = function () {
  * optional commonmodule.PhaseMMTN phaseMMTN = 3;
  * @return {?proto.commonmodule.PhaseMMTN}
  */
-proto.switchmodule.SwitchReading.prototype.getPhasemmtn = function () {
+proto.switchmodule.SwitchReading.prototype.getPhasemmtn = function() {
   return /** @type{?proto.commonmodule.PhaseMMTN} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseMMTN, 3));
 };
@@ -2165,7 +2179,7 @@ proto.switchmodule.SwitchReading.prototype.getPhasemmtn = function () {
  * @param {?proto.commonmodule.PhaseMMTN|undefined} value
  * @return {!proto.switchmodule.SwitchReading} returns this
 */
-proto.switchmodule.SwitchReading.prototype.setPhasemmtn = function (value) {
+proto.switchmodule.SwitchReading.prototype.setPhasemmtn = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -2174,7 +2188,7 @@ proto.switchmodule.SwitchReading.prototype.setPhasemmtn = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchReading} returns this
  */
-proto.switchmodule.SwitchReading.prototype.clearPhasemmtn = function () {
+proto.switchmodule.SwitchReading.prototype.clearPhasemmtn = function() {
   return this.setPhasemmtn(undefined);
 };
 
@@ -2183,7 +2197,7 @@ proto.switchmodule.SwitchReading.prototype.clearPhasemmtn = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchReading.prototype.hasPhasemmtn = function () {
+proto.switchmodule.SwitchReading.prototype.hasPhasemmtn = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -2192,7 +2206,7 @@ proto.switchmodule.SwitchReading.prototype.hasPhasemmtn = function () {
  * optional commonmodule.ReadingMMTR readingMMTR = 4;
  * @return {?proto.commonmodule.ReadingMMTR}
  */
-proto.switchmodule.SwitchReading.prototype.getReadingmmtr = function () {
+proto.switchmodule.SwitchReading.prototype.getReadingmmtr = function() {
   return /** @type{?proto.commonmodule.ReadingMMTR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMTR, 4));
 };
@@ -2202,7 +2216,7 @@ proto.switchmodule.SwitchReading.prototype.getReadingmmtr = function () {
  * @param {?proto.commonmodule.ReadingMMTR|undefined} value
  * @return {!proto.switchmodule.SwitchReading} returns this
 */
-proto.switchmodule.SwitchReading.prototype.setReadingmmtr = function (value) {
+proto.switchmodule.SwitchReading.prototype.setReadingmmtr = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -2211,7 +2225,7 @@ proto.switchmodule.SwitchReading.prototype.setReadingmmtr = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchReading} returns this
  */
-proto.switchmodule.SwitchReading.prototype.clearReadingmmtr = function () {
+proto.switchmodule.SwitchReading.prototype.clearReadingmmtr = function() {
   return this.setReadingmmtr(undefined);
 };
 
@@ -2220,7 +2234,7 @@ proto.switchmodule.SwitchReading.prototype.clearReadingmmtr = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchReading.prototype.hasReadingmmtr = function () {
+proto.switchmodule.SwitchReading.prototype.hasReadingmmtr = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -2229,7 +2243,7 @@ proto.switchmodule.SwitchReading.prototype.hasReadingmmtr = function () {
  * optional commonmodule.ReadingMMXU readingMMXU = 5;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.switchmodule.SwitchReading.prototype.getReadingmmxu = function () {
+proto.switchmodule.SwitchReading.prototype.getReadingmmxu = function() {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 5));
 };
@@ -2239,7 +2253,7 @@ proto.switchmodule.SwitchReading.prototype.getReadingmmxu = function () {
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.switchmodule.SwitchReading} returns this
 */
-proto.switchmodule.SwitchReading.prototype.setReadingmmxu = function (value) {
+proto.switchmodule.SwitchReading.prototype.setReadingmmxu = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -2248,7 +2262,7 @@ proto.switchmodule.SwitchReading.prototype.setReadingmmxu = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchReading} returns this
  */
-proto.switchmodule.SwitchReading.prototype.clearReadingmmxu = function () {
+proto.switchmodule.SwitchReading.prototype.clearReadingmmxu = function() {
   return this.setReadingmmxu(undefined);
 };
 
@@ -2257,8 +2271,45 @@ proto.switchmodule.SwitchReading.prototype.clearReadingmmxu = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchReading.prototype.hasReadingmmxu = function () {
+proto.switchmodule.SwitchReading.prototype.hasReadingmmxu = function() {
   return jspb.Message.getField(this, 5) != null;
+};
+
+
+/**
+ * optional commonmodule.ReadingMMDC readingMMDC = 6;
+ * @return {?proto.commonmodule.ReadingMMDC}
+ */
+proto.switchmodule.SwitchReading.prototype.getReadingmmdc = function() {
+  return /** @type{?proto.commonmodule.ReadingMMDC} */ (
+    jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMDC, 6));
+};
+
+
+/**
+ * @param {?proto.commonmodule.ReadingMMDC|undefined} value
+ * @return {!proto.switchmodule.SwitchReading} returns this
+*/
+proto.switchmodule.SwitchReading.prototype.setReadingmmdc = function(value) {
+  return jspb.Message.setWrapperField(this, 6, value);
+};
+
+
+/**
+ * Clears the message field making it undefined.
+ * @return {!proto.switchmodule.SwitchReading} returns this
+ */
+proto.switchmodule.SwitchReading.prototype.clearReadingmmdc = function() {
+  return this.setReadingmmdc(undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.switchmodule.SwitchReading.prototype.hasReadingmmdc = function() {
+  return jspb.Message.getField(this, 6) != null;
 };
 
 
@@ -2273,45 +2324,45 @@ proto.switchmodule.SwitchReadingProfile.repeatedFields_ = [3];
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.switchmodule.SwitchReadingProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.switchmodule.SwitchReadingProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.switchmodule.SwitchReadingProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.switchmodule.SwitchReadingProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.switchmodule.SwitchReadingProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.switchmodule.SwitchReadingProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
+protectedswitch: (f = msg.getProtectedswitch()) && proto.switchmodule.ProtectedSwitch.toObject(includeInstance, f),
+switchreadingList: jspb.Message.toObjectList(msg.getSwitchreadingList(),
+    proto.switchmodule.SwitchReading.toObject, includeInstance)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.switchmodule.SwitchReadingProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.switchmodule.SwitchReadingProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
-      protectedswitch: (f = msg.getProtectedswitch()) && proto.switchmodule.ProtectedSwitch.toObject(includeInstance, f),
-      switchreadingList: jspb.Message.toObjectList(msg.getSwitchreadingList(),
-        proto.switchmodule.SwitchReading.toObject, includeInstance)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -2320,7 +2371,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.switchmodule.SwitchReadingProfile}
  */
-proto.switchmodule.SwitchReadingProfile.deserializeBinary = function (bytes) {
+proto.switchmodule.SwitchReadingProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.switchmodule.SwitchReadingProfile;
   return proto.switchmodule.SwitchReadingProfile.deserializeBinaryFromReader(msg, reader);
@@ -2334,31 +2385,31 @@ proto.switchmodule.SwitchReadingProfile.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.switchmodule.SwitchReadingProfile}
  */
-proto.switchmodule.SwitchReadingProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.switchmodule.SwitchReadingProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
-        msg.setReadingmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.switchmodule.ProtectedSwitch;
-        reader.readMessage(value, proto.switchmodule.ProtectedSwitch.deserializeBinaryFromReader);
-        msg.setProtectedswitch(value);
-        break;
-      case 3:
-        var value = new proto.switchmodule.SwitchReading;
-        reader.readMessage(value, proto.switchmodule.SwitchReading.deserializeBinaryFromReader);
-        msg.addSwitchreading(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
+      msg.setReadingmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.switchmodule.ProtectedSwitch;
+      reader.readMessage(value,proto.switchmodule.ProtectedSwitch.deserializeBinaryFromReader);
+      msg.setProtectedswitch(value);
+      break;
+    case 3:
+      var value = new proto.switchmodule.SwitchReading;
+      reader.readMessage(value,proto.switchmodule.SwitchReading.deserializeBinaryFromReader);
+      msg.addSwitchreading(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -2369,7 +2420,7 @@ proto.switchmodule.SwitchReadingProfile.deserializeBinaryFromReader = function (
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.switchmodule.SwitchReadingProfile.prototype.serializeBinary = function () {
+proto.switchmodule.SwitchReadingProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.switchmodule.SwitchReadingProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2383,7 +2434,7 @@ proto.switchmodule.SwitchReadingProfile.prototype.serializeBinary = function () 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.switchmodule.SwitchReadingProfile.serializeBinaryToWriter = function (message, writer) {
+proto.switchmodule.SwitchReadingProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getReadingmessageinfo();
   if (f != null) {
@@ -2416,7 +2467,7 @@ proto.switchmodule.SwitchReadingProfile.serializeBinaryToWriter = function (mess
  * optional commonmodule.ReadingMessageInfo readingMessageInfo = 1;
  * @return {?proto.commonmodule.ReadingMessageInfo}
  */
-proto.switchmodule.SwitchReadingProfile.prototype.getReadingmessageinfo = function () {
+proto.switchmodule.SwitchReadingProfile.prototype.getReadingmessageinfo = function() {
   return /** @type{?proto.commonmodule.ReadingMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMessageInfo, 1));
 };
@@ -2426,7 +2477,7 @@ proto.switchmodule.SwitchReadingProfile.prototype.getReadingmessageinfo = functi
  * @param {?proto.commonmodule.ReadingMessageInfo|undefined} value
  * @return {!proto.switchmodule.SwitchReadingProfile} returns this
 */
-proto.switchmodule.SwitchReadingProfile.prototype.setReadingmessageinfo = function (value) {
+proto.switchmodule.SwitchReadingProfile.prototype.setReadingmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2435,7 +2486,7 @@ proto.switchmodule.SwitchReadingProfile.prototype.setReadingmessageinfo = functi
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchReadingProfile} returns this
  */
-proto.switchmodule.SwitchReadingProfile.prototype.clearReadingmessageinfo = function () {
+proto.switchmodule.SwitchReadingProfile.prototype.clearReadingmessageinfo = function() {
   return this.setReadingmessageinfo(undefined);
 };
 
@@ -2444,7 +2495,7 @@ proto.switchmodule.SwitchReadingProfile.prototype.clearReadingmessageinfo = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchReadingProfile.prototype.hasReadingmessageinfo = function () {
+proto.switchmodule.SwitchReadingProfile.prototype.hasReadingmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2453,7 +2504,7 @@ proto.switchmodule.SwitchReadingProfile.prototype.hasReadingmessageinfo = functi
  * optional ProtectedSwitch protectedSwitch = 2;
  * @return {?proto.switchmodule.ProtectedSwitch}
  */
-proto.switchmodule.SwitchReadingProfile.prototype.getProtectedswitch = function () {
+proto.switchmodule.SwitchReadingProfile.prototype.getProtectedswitch = function() {
   return /** @type{?proto.switchmodule.ProtectedSwitch} */ (
     jspb.Message.getWrapperField(this, proto.switchmodule.ProtectedSwitch, 2));
 };
@@ -2463,7 +2514,7 @@ proto.switchmodule.SwitchReadingProfile.prototype.getProtectedswitch = function 
  * @param {?proto.switchmodule.ProtectedSwitch|undefined} value
  * @return {!proto.switchmodule.SwitchReadingProfile} returns this
 */
-proto.switchmodule.SwitchReadingProfile.prototype.setProtectedswitch = function (value) {
+proto.switchmodule.SwitchReadingProfile.prototype.setProtectedswitch = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2472,7 +2523,7 @@ proto.switchmodule.SwitchReadingProfile.prototype.setProtectedswitch = function 
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchReadingProfile} returns this
  */
-proto.switchmodule.SwitchReadingProfile.prototype.clearProtectedswitch = function () {
+proto.switchmodule.SwitchReadingProfile.prototype.clearProtectedswitch = function() {
   return this.setProtectedswitch(undefined);
 };
 
@@ -2481,7 +2532,7 @@ proto.switchmodule.SwitchReadingProfile.prototype.clearProtectedswitch = functio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchReadingProfile.prototype.hasProtectedswitch = function () {
+proto.switchmodule.SwitchReadingProfile.prototype.hasProtectedswitch = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2490,7 +2541,7 @@ proto.switchmodule.SwitchReadingProfile.prototype.hasProtectedswitch = function 
  * repeated SwitchReading switchReading = 3;
  * @return {!Array<!proto.switchmodule.SwitchReading>}
  */
-proto.switchmodule.SwitchReadingProfile.prototype.getSwitchreadingList = function () {
+proto.switchmodule.SwitchReadingProfile.prototype.getSwitchreadingList = function() {
   return /** @type{!Array<!proto.switchmodule.SwitchReading>} */ (
     jspb.Message.getRepeatedWrapperField(this, proto.switchmodule.SwitchReading, 3));
 };
@@ -2500,7 +2551,7 @@ proto.switchmodule.SwitchReadingProfile.prototype.getSwitchreadingList = functio
  * @param {!Array<!proto.switchmodule.SwitchReading>} value
  * @return {!proto.switchmodule.SwitchReadingProfile} returns this
 */
-proto.switchmodule.SwitchReadingProfile.prototype.setSwitchreadingList = function (value) {
+proto.switchmodule.SwitchReadingProfile.prototype.setSwitchreadingList = function(value) {
   return jspb.Message.setRepeatedWrapperField(this, 3, value);
 };
 
@@ -2510,7 +2561,7 @@ proto.switchmodule.SwitchReadingProfile.prototype.setSwitchreadingList = functio
  * @param {number=} opt_index
  * @return {!proto.switchmodule.SwitchReading}
  */
-proto.switchmodule.SwitchReadingProfile.prototype.addSwitchreading = function (opt_value, opt_index) {
+proto.switchmodule.SwitchReadingProfile.prototype.addSwitchreading = function(opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 3, opt_value, proto.switchmodule.SwitchReading, opt_index);
 };
 
@@ -2519,7 +2570,7 @@ proto.switchmodule.SwitchReadingProfile.prototype.addSwitchreading = function (o
  * Clears the list making it empty but non-null.
  * @return {!proto.switchmodule.SwitchReadingProfile} returns this
  */
-proto.switchmodule.SwitchReadingProfile.prototype.clearSwitchreadingList = function () {
+proto.switchmodule.SwitchReadingProfile.prototype.clearSwitchreadingList = function() {
   return this.setSwitchreadingList([]);
 };
 
@@ -2528,45 +2579,45 @@ proto.switchmodule.SwitchReadingProfile.prototype.clearSwitchreadingList = funct
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.switchmodule.SwitchStatusXSWI.prototype.toObject = function (opt_includeInstance) {
-    return proto.switchmodule.SwitchStatusXSWI.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.switchmodule.SwitchStatusXSWI.prototype.toObject = function(opt_includeInstance) {
+  return proto.switchmodule.SwitchStatusXSWI.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.switchmodule.SwitchStatusXSWI} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.switchmodule.SwitchStatusXSWI.toObject = function(includeInstance, msg) {
+  var f, obj = {
+logicalnodeforeventandstatus: (f = msg.getLogicalnodeforeventandstatus()) && commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.toObject(includeInstance, f),
+dynamictest: (f = msg.getDynamictest()) && commonmodule_commonmodule_pb.ENS_DynamicTestKind.toObject(includeInstance, f),
+pos: (f = msg.getPos()) && commonmodule_commonmodule_pb.PhaseDPS.toObject(includeInstance, f),
+protectionpickup: (f = msg.getProtectionpickup()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.switchmodule.SwitchStatusXSWI} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.switchmodule.SwitchStatusXSWI.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      logicalnodeforeventandstatus: (f = msg.getLogicalnodeforeventandstatus()) && commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.toObject(includeInstance, f),
-      dynamictest: (f = msg.getDynamictest()) && commonmodule_commonmodule_pb.ENS_DynamicTestKind.toObject(includeInstance, f),
-      pos: (f = msg.getPos()) && commonmodule_commonmodule_pb.PhaseDPS.toObject(includeInstance, f),
-      protectionpickup: (f = msg.getProtectionpickup()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -2575,7 +2626,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.switchmodule.SwitchStatusXSWI}
  */
-proto.switchmodule.SwitchStatusXSWI.deserializeBinary = function (bytes) {
+proto.switchmodule.SwitchStatusXSWI.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.switchmodule.SwitchStatusXSWI;
   return proto.switchmodule.SwitchStatusXSWI.deserializeBinaryFromReader(msg, reader);
@@ -2589,36 +2640,36 @@ proto.switchmodule.SwitchStatusXSWI.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.switchmodule.SwitchStatusXSWI}
  */
-proto.switchmodule.SwitchStatusXSWI.deserializeBinaryFromReader = function (msg, reader) {
+proto.switchmodule.SwitchStatusXSWI.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus;
-        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.deserializeBinaryFromReader);
-        msg.setLogicalnodeforeventandstatus(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ENS_DynamicTestKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ENS_DynamicTestKind.deserializeBinaryFromReader);
-        msg.setDynamictest(value);
-        break;
-      case 4:
-        var value = new commonmodule_commonmodule_pb.PhaseDPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseDPS.deserializeBinaryFromReader);
-        msg.setPos(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.PhaseSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
-        msg.setProtectionpickup(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus;
+      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.deserializeBinaryFromReader);
+      msg.setLogicalnodeforeventandstatus(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ENS_DynamicTestKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ENS_DynamicTestKind.deserializeBinaryFromReader);
+      msg.setDynamictest(value);
+      break;
+    case 4:
+      var value = new commonmodule_commonmodule_pb.PhaseDPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseDPS.deserializeBinaryFromReader);
+      msg.setPos(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.PhaseSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
+      msg.setProtectionpickup(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -2629,7 +2680,7 @@ proto.switchmodule.SwitchStatusXSWI.deserializeBinaryFromReader = function (msg,
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.switchmodule.SwitchStatusXSWI.prototype.serializeBinary = function () {
+proto.switchmodule.SwitchStatusXSWI.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.switchmodule.SwitchStatusXSWI.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2643,7 +2694,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.switchmodule.SwitchStatusXSWI.serializeBinaryToWriter = function (message, writer) {
+proto.switchmodule.SwitchStatusXSWI.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getLogicalnodeforeventandstatus();
   if (f != null) {
@@ -2684,7 +2735,7 @@ proto.switchmodule.SwitchStatusXSWI.serializeBinaryToWriter = function (message,
  * optional commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1;
  * @return {?proto.commonmodule.LogicalNodeForEventAndStatus}
  */
-proto.switchmodule.SwitchStatusXSWI.prototype.getLogicalnodeforeventandstatus = function () {
+proto.switchmodule.SwitchStatusXSWI.prototype.getLogicalnodeforeventandstatus = function() {
   return /** @type{?proto.commonmodule.LogicalNodeForEventAndStatus} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus, 1));
 };
@@ -2694,7 +2745,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.getLogicalnodeforeventandstatus = 
  * @param {?proto.commonmodule.LogicalNodeForEventAndStatus|undefined} value
  * @return {!proto.switchmodule.SwitchStatusXSWI} returns this
 */
-proto.switchmodule.SwitchStatusXSWI.prototype.setLogicalnodeforeventandstatus = function (value) {
+proto.switchmodule.SwitchStatusXSWI.prototype.setLogicalnodeforeventandstatus = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2703,7 +2754,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.setLogicalnodeforeventandstatus = 
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchStatusXSWI} returns this
  */
-proto.switchmodule.SwitchStatusXSWI.prototype.clearLogicalnodeforeventandstatus = function () {
+proto.switchmodule.SwitchStatusXSWI.prototype.clearLogicalnodeforeventandstatus = function() {
   return this.setLogicalnodeforeventandstatus(undefined);
 };
 
@@ -2712,7 +2763,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.clearLogicalnodeforeventandstatus 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchStatusXSWI.prototype.hasLogicalnodeforeventandstatus = function () {
+proto.switchmodule.SwitchStatusXSWI.prototype.hasLogicalnodeforeventandstatus = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2721,7 +2772,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.hasLogicalnodeforeventandstatus = 
  * optional commonmodule.ENS_DynamicTestKind DynamicTest = 2;
  * @return {?proto.commonmodule.ENS_DynamicTestKind}
  */
-proto.switchmodule.SwitchStatusXSWI.prototype.getDynamictest = function () {
+proto.switchmodule.SwitchStatusXSWI.prototype.getDynamictest = function() {
   return /** @type{?proto.commonmodule.ENS_DynamicTestKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ENS_DynamicTestKind, 2));
 };
@@ -2731,7 +2782,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.getDynamictest = function () {
  * @param {?proto.commonmodule.ENS_DynamicTestKind|undefined} value
  * @return {!proto.switchmodule.SwitchStatusXSWI} returns this
 */
-proto.switchmodule.SwitchStatusXSWI.prototype.setDynamictest = function (value) {
+proto.switchmodule.SwitchStatusXSWI.prototype.setDynamictest = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2740,7 +2791,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.setDynamictest = function (value) 
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchStatusXSWI} returns this
  */
-proto.switchmodule.SwitchStatusXSWI.prototype.clearDynamictest = function () {
+proto.switchmodule.SwitchStatusXSWI.prototype.clearDynamictest = function() {
   return this.setDynamictest(undefined);
 };
 
@@ -2749,7 +2800,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.clearDynamictest = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchStatusXSWI.prototype.hasDynamictest = function () {
+proto.switchmodule.SwitchStatusXSWI.prototype.hasDynamictest = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2758,7 +2809,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.hasDynamictest = function () {
  * optional commonmodule.PhaseDPS Pos = 4;
  * @return {?proto.commonmodule.PhaseDPS}
  */
-proto.switchmodule.SwitchStatusXSWI.prototype.getPos = function () {
+proto.switchmodule.SwitchStatusXSWI.prototype.getPos = function() {
   return /** @type{?proto.commonmodule.PhaseDPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseDPS, 4));
 };
@@ -2768,7 +2819,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.getPos = function () {
  * @param {?proto.commonmodule.PhaseDPS|undefined} value
  * @return {!proto.switchmodule.SwitchStatusXSWI} returns this
 */
-proto.switchmodule.SwitchStatusXSWI.prototype.setPos = function (value) {
+proto.switchmodule.SwitchStatusXSWI.prototype.setPos = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -2777,7 +2828,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.setPos = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchStatusXSWI} returns this
  */
-proto.switchmodule.SwitchStatusXSWI.prototype.clearPos = function () {
+proto.switchmodule.SwitchStatusXSWI.prototype.clearPos = function() {
   return this.setPos(undefined);
 };
 
@@ -2786,7 +2837,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.clearPos = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchStatusXSWI.prototype.hasPos = function () {
+proto.switchmodule.SwitchStatusXSWI.prototype.hasPos = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -2795,7 +2846,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.hasPos = function () {
  * optional commonmodule.PhaseSPS ProtectionPickup = 5;
  * @return {?proto.commonmodule.PhaseSPS}
  */
-proto.switchmodule.SwitchStatusXSWI.prototype.getProtectionpickup = function () {
+proto.switchmodule.SwitchStatusXSWI.prototype.getProtectionpickup = function() {
   return /** @type{?proto.commonmodule.PhaseSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPS, 5));
 };
@@ -2805,7 +2856,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.getProtectionpickup = function () 
  * @param {?proto.commonmodule.PhaseSPS|undefined} value
  * @return {!proto.switchmodule.SwitchStatusXSWI} returns this
 */
-proto.switchmodule.SwitchStatusXSWI.prototype.setProtectionpickup = function (value) {
+proto.switchmodule.SwitchStatusXSWI.prototype.setProtectionpickup = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -2814,7 +2865,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.setProtectionpickup = function (va
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchStatusXSWI} returns this
  */
-proto.switchmodule.SwitchStatusXSWI.prototype.clearProtectionpickup = function () {
+proto.switchmodule.SwitchStatusXSWI.prototype.clearProtectionpickup = function() {
   return this.setProtectionpickup(undefined);
 };
 
@@ -2823,7 +2874,7 @@ proto.switchmodule.SwitchStatusXSWI.prototype.clearProtectionpickup = function (
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchStatusXSWI.prototype.hasProtectionpickup = function () {
+proto.switchmodule.SwitchStatusXSWI.prototype.hasProtectionpickup = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -2832,43 +2883,43 @@ proto.switchmodule.SwitchStatusXSWI.prototype.hasProtectionpickup = function () 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.switchmodule.SwitchStatus.prototype.toObject = function (opt_includeInstance) {
-    return proto.switchmodule.SwitchStatus.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.switchmodule.SwitchStatus.prototype.toObject = function(opt_includeInstance) {
+  return proto.switchmodule.SwitchStatus.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.switchmodule.SwitchStatus} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.switchmodule.SwitchStatus.toObject = function(includeInstance, msg) {
+  var f, obj = {
+statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
+switchstatusxswi: (f = msg.getSwitchstatusxswi()) && proto.switchmodule.SwitchStatusXSWI.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.switchmodule.SwitchStatus} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.switchmodule.SwitchStatus.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
-      switchstatusxswi: (f = msg.getSwitchstatusxswi()) && proto.switchmodule.SwitchStatusXSWI.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -2877,7 +2928,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.switchmodule.SwitchStatus}
  */
-proto.switchmodule.SwitchStatus.deserializeBinary = function (bytes) {
+proto.switchmodule.SwitchStatus.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.switchmodule.SwitchStatus;
   return proto.switchmodule.SwitchStatus.deserializeBinaryFromReader(msg, reader);
@@ -2891,26 +2942,26 @@ proto.switchmodule.SwitchStatus.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.switchmodule.SwitchStatus}
  */
-proto.switchmodule.SwitchStatus.deserializeBinaryFromReader = function (msg, reader) {
+proto.switchmodule.SwitchStatus.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.StatusValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
-        msg.setStatusvalue(value);
-        break;
-      case 2:
-        var value = new proto.switchmodule.SwitchStatusXSWI;
-        reader.readMessage(value, proto.switchmodule.SwitchStatusXSWI.deserializeBinaryFromReader);
-        msg.setSwitchstatusxswi(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.StatusValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
+      msg.setStatusvalue(value);
+      break;
+    case 2:
+      var value = new proto.switchmodule.SwitchStatusXSWI;
+      reader.readMessage(value,proto.switchmodule.SwitchStatusXSWI.deserializeBinaryFromReader);
+      msg.setSwitchstatusxswi(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -2921,7 +2972,7 @@ proto.switchmodule.SwitchStatus.deserializeBinaryFromReader = function (msg, rea
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.switchmodule.SwitchStatus.prototype.serializeBinary = function () {
+proto.switchmodule.SwitchStatus.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.switchmodule.SwitchStatus.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2935,7 +2986,7 @@ proto.switchmodule.SwitchStatus.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.switchmodule.SwitchStatus.serializeBinaryToWriter = function (message, writer) {
+proto.switchmodule.SwitchStatus.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getStatusvalue();
   if (f != null) {
@@ -2960,7 +3011,7 @@ proto.switchmodule.SwitchStatus.serializeBinaryToWriter = function (message, wri
  * optional commonmodule.StatusValue statusValue = 1;
  * @return {?proto.commonmodule.StatusValue}
  */
-proto.switchmodule.SwitchStatus.prototype.getStatusvalue = function () {
+proto.switchmodule.SwitchStatus.prototype.getStatusvalue = function() {
   return /** @type{?proto.commonmodule.StatusValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusValue, 1));
 };
@@ -2970,7 +3021,7 @@ proto.switchmodule.SwitchStatus.prototype.getStatusvalue = function () {
  * @param {?proto.commonmodule.StatusValue|undefined} value
  * @return {!proto.switchmodule.SwitchStatus} returns this
 */
-proto.switchmodule.SwitchStatus.prototype.setStatusvalue = function (value) {
+proto.switchmodule.SwitchStatus.prototype.setStatusvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2979,7 +3030,7 @@ proto.switchmodule.SwitchStatus.prototype.setStatusvalue = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchStatus} returns this
  */
-proto.switchmodule.SwitchStatus.prototype.clearStatusvalue = function () {
+proto.switchmodule.SwitchStatus.prototype.clearStatusvalue = function() {
   return this.setStatusvalue(undefined);
 };
 
@@ -2988,7 +3039,7 @@ proto.switchmodule.SwitchStatus.prototype.clearStatusvalue = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchStatus.prototype.hasStatusvalue = function () {
+proto.switchmodule.SwitchStatus.prototype.hasStatusvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2997,7 +3048,7 @@ proto.switchmodule.SwitchStatus.prototype.hasStatusvalue = function () {
  * optional SwitchStatusXSWI switchStatusXSWI = 2;
  * @return {?proto.switchmodule.SwitchStatusXSWI}
  */
-proto.switchmodule.SwitchStatus.prototype.getSwitchstatusxswi = function () {
+proto.switchmodule.SwitchStatus.prototype.getSwitchstatusxswi = function() {
   return /** @type{?proto.switchmodule.SwitchStatusXSWI} */ (
     jspb.Message.getWrapperField(this, proto.switchmodule.SwitchStatusXSWI, 2));
 };
@@ -3007,7 +3058,7 @@ proto.switchmodule.SwitchStatus.prototype.getSwitchstatusxswi = function () {
  * @param {?proto.switchmodule.SwitchStatusXSWI|undefined} value
  * @return {!proto.switchmodule.SwitchStatus} returns this
 */
-proto.switchmodule.SwitchStatus.prototype.setSwitchstatusxswi = function (value) {
+proto.switchmodule.SwitchStatus.prototype.setSwitchstatusxswi = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3016,7 +3067,7 @@ proto.switchmodule.SwitchStatus.prototype.setSwitchstatusxswi = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchStatus} returns this
  */
-proto.switchmodule.SwitchStatus.prototype.clearSwitchstatusxswi = function () {
+proto.switchmodule.SwitchStatus.prototype.clearSwitchstatusxswi = function() {
   return this.setSwitchstatusxswi(undefined);
 };
 
@@ -3025,7 +3076,7 @@ proto.switchmodule.SwitchStatus.prototype.clearSwitchstatusxswi = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchStatus.prototype.hasSwitchstatusxswi = function () {
+proto.switchmodule.SwitchStatus.prototype.hasSwitchstatusxswi = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3034,44 +3085,44 @@ proto.switchmodule.SwitchStatus.prototype.hasSwitchstatusxswi = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.switchmodule.SwitchStatusProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.switchmodule.SwitchStatusProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.switchmodule.SwitchStatusProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.switchmodule.SwitchStatusProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.switchmodule.SwitchStatusProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.switchmodule.SwitchStatusProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
+protectedswitch: (f = msg.getProtectedswitch()) && proto.switchmodule.ProtectedSwitch.toObject(includeInstance, f),
+switchstatus: (f = msg.getSwitchstatus()) && proto.switchmodule.SwitchStatus.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.switchmodule.SwitchStatusProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.switchmodule.SwitchStatusProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
-      protectedswitch: (f = msg.getProtectedswitch()) && proto.switchmodule.ProtectedSwitch.toObject(includeInstance, f),
-      switchstatus: (f = msg.getSwitchstatus()) && proto.switchmodule.SwitchStatus.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3080,7 +3131,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.switchmodule.SwitchStatusProfile}
  */
-proto.switchmodule.SwitchStatusProfile.deserializeBinary = function (bytes) {
+proto.switchmodule.SwitchStatusProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.switchmodule.SwitchStatusProfile;
   return proto.switchmodule.SwitchStatusProfile.deserializeBinaryFromReader(msg, reader);
@@ -3094,31 +3145,31 @@ proto.switchmodule.SwitchStatusProfile.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.switchmodule.SwitchStatusProfile}
  */
-proto.switchmodule.SwitchStatusProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.switchmodule.SwitchStatusProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
-        msg.setStatusmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.switchmodule.ProtectedSwitch;
-        reader.readMessage(value, proto.switchmodule.ProtectedSwitch.deserializeBinaryFromReader);
-        msg.setProtectedswitch(value);
-        break;
-      case 3:
-        var value = new proto.switchmodule.SwitchStatus;
-        reader.readMessage(value, proto.switchmodule.SwitchStatus.deserializeBinaryFromReader);
-        msg.setSwitchstatus(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
+      msg.setStatusmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.switchmodule.ProtectedSwitch;
+      reader.readMessage(value,proto.switchmodule.ProtectedSwitch.deserializeBinaryFromReader);
+      msg.setProtectedswitch(value);
+      break;
+    case 3:
+      var value = new proto.switchmodule.SwitchStatus;
+      reader.readMessage(value,proto.switchmodule.SwitchStatus.deserializeBinaryFromReader);
+      msg.setSwitchstatus(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -3129,7 +3180,7 @@ proto.switchmodule.SwitchStatusProfile.deserializeBinaryFromReader = function (m
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.switchmodule.SwitchStatusProfile.prototype.serializeBinary = function () {
+proto.switchmodule.SwitchStatusProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.switchmodule.SwitchStatusProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3143,7 +3194,7 @@ proto.switchmodule.SwitchStatusProfile.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.switchmodule.SwitchStatusProfile.serializeBinaryToWriter = function (message, writer) {
+proto.switchmodule.SwitchStatusProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getStatusmessageinfo();
   if (f != null) {
@@ -3176,7 +3227,7 @@ proto.switchmodule.SwitchStatusProfile.serializeBinaryToWriter = function (messa
  * optional commonmodule.StatusMessageInfo statusMessageInfo = 1;
  * @return {?proto.commonmodule.StatusMessageInfo}
  */
-proto.switchmodule.SwitchStatusProfile.prototype.getStatusmessageinfo = function () {
+proto.switchmodule.SwitchStatusProfile.prototype.getStatusmessageinfo = function() {
   return /** @type{?proto.commonmodule.StatusMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusMessageInfo, 1));
 };
@@ -3186,7 +3237,7 @@ proto.switchmodule.SwitchStatusProfile.prototype.getStatusmessageinfo = function
  * @param {?proto.commonmodule.StatusMessageInfo|undefined} value
  * @return {!proto.switchmodule.SwitchStatusProfile} returns this
 */
-proto.switchmodule.SwitchStatusProfile.prototype.setStatusmessageinfo = function (value) {
+proto.switchmodule.SwitchStatusProfile.prototype.setStatusmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3195,7 +3246,7 @@ proto.switchmodule.SwitchStatusProfile.prototype.setStatusmessageinfo = function
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchStatusProfile} returns this
  */
-proto.switchmodule.SwitchStatusProfile.prototype.clearStatusmessageinfo = function () {
+proto.switchmodule.SwitchStatusProfile.prototype.clearStatusmessageinfo = function() {
   return this.setStatusmessageinfo(undefined);
 };
 
@@ -3204,7 +3255,7 @@ proto.switchmodule.SwitchStatusProfile.prototype.clearStatusmessageinfo = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchStatusProfile.prototype.hasStatusmessageinfo = function () {
+proto.switchmodule.SwitchStatusProfile.prototype.hasStatusmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3213,7 +3264,7 @@ proto.switchmodule.SwitchStatusProfile.prototype.hasStatusmessageinfo = function
  * optional ProtectedSwitch protectedSwitch = 2;
  * @return {?proto.switchmodule.ProtectedSwitch}
  */
-proto.switchmodule.SwitchStatusProfile.prototype.getProtectedswitch = function () {
+proto.switchmodule.SwitchStatusProfile.prototype.getProtectedswitch = function() {
   return /** @type{?proto.switchmodule.ProtectedSwitch} */ (
     jspb.Message.getWrapperField(this, proto.switchmodule.ProtectedSwitch, 2));
 };
@@ -3223,7 +3274,7 @@ proto.switchmodule.SwitchStatusProfile.prototype.getProtectedswitch = function (
  * @param {?proto.switchmodule.ProtectedSwitch|undefined} value
  * @return {!proto.switchmodule.SwitchStatusProfile} returns this
 */
-proto.switchmodule.SwitchStatusProfile.prototype.setProtectedswitch = function (value) {
+proto.switchmodule.SwitchStatusProfile.prototype.setProtectedswitch = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3232,7 +3283,7 @@ proto.switchmodule.SwitchStatusProfile.prototype.setProtectedswitch = function (
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchStatusProfile} returns this
  */
-proto.switchmodule.SwitchStatusProfile.prototype.clearProtectedswitch = function () {
+proto.switchmodule.SwitchStatusProfile.prototype.clearProtectedswitch = function() {
   return this.setProtectedswitch(undefined);
 };
 
@@ -3241,7 +3292,7 @@ proto.switchmodule.SwitchStatusProfile.prototype.clearProtectedswitch = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchStatusProfile.prototype.hasProtectedswitch = function () {
+proto.switchmodule.SwitchStatusProfile.prototype.hasProtectedswitch = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3250,7 +3301,7 @@ proto.switchmodule.SwitchStatusProfile.prototype.hasProtectedswitch = function (
  * optional SwitchStatus switchStatus = 3;
  * @return {?proto.switchmodule.SwitchStatus}
  */
-proto.switchmodule.SwitchStatusProfile.prototype.getSwitchstatus = function () {
+proto.switchmodule.SwitchStatusProfile.prototype.getSwitchstatus = function() {
   return /** @type{?proto.switchmodule.SwitchStatus} */ (
     jspb.Message.getWrapperField(this, proto.switchmodule.SwitchStatus, 3));
 };
@@ -3260,7 +3311,7 @@ proto.switchmodule.SwitchStatusProfile.prototype.getSwitchstatus = function () {
  * @param {?proto.switchmodule.SwitchStatus|undefined} value
  * @return {!proto.switchmodule.SwitchStatusProfile} returns this
 */
-proto.switchmodule.SwitchStatusProfile.prototype.setSwitchstatus = function (value) {
+proto.switchmodule.SwitchStatusProfile.prototype.setSwitchstatus = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -3269,7 +3320,7 @@ proto.switchmodule.SwitchStatusProfile.prototype.setSwitchstatus = function (val
  * Clears the message field making it undefined.
  * @return {!proto.switchmodule.SwitchStatusProfile} returns this
  */
-proto.switchmodule.SwitchStatusProfile.prototype.clearSwitchstatus = function () {
+proto.switchmodule.SwitchStatusProfile.prototype.clearSwitchstatus = function() {
   return this.setSwitchstatus(undefined);
 };
 
@@ -3278,7 +3329,7 @@ proto.switchmodule.SwitchStatusProfile.prototype.clearSwitchstatus = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.switchmodule.SwitchStatusProfile.prototype.hasSwitchstatus = function () {
+proto.switchmodule.SwitchStatusProfile.prototype.hasSwitchstatus = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 

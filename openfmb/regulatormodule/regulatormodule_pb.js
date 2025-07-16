@@ -14,12 +14,12 @@
 var jspb = require('google-protobuf');
 var goog = jspb;
 var global =
-  (typeof globalThis !== 'undefined' && globalThis) ||
-  (typeof window !== 'undefined' && window) ||
-  (typeof global !== 'undefined' && global) ||
-  (typeof self !== 'undefined' && self) ||
-  (function () { return this; }).call(null) ||
-  Function('return this')();
+    (typeof globalThis !== 'undefined' && globalThis) ||
+    (typeof window !== 'undefined' && window) ||
+    (typeof global !== 'undefined' && global) ||
+    (typeof self !== 'undefined' && self) ||
+    (function () { return this; }).call(null) ||
+    Function('return this')();
 
 var uml_pb = require('../uml_pb.js');
 goog.object.extend(proto, uml_pb);
@@ -54,7 +54,7 @@ goog.exportSymbol('proto.regulatormodule.RegulatorSystem', null, global);
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.DirectionalATCC = function (opt_data) {
+proto.regulatormodule.DirectionalATCC = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.DirectionalATCC, jspb.Message);
@@ -75,7 +75,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorControlATCC = function (opt_data) {
+proto.regulatormodule.RegulatorControlATCC = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorControlATCC, jspb.Message);
@@ -96,7 +96,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorPoint = function (opt_data) {
+proto.regulatormodule.RegulatorPoint = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorPoint, jspb.Message);
@@ -117,7 +117,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorCSG = function (opt_data) {
+proto.regulatormodule.RegulatorCSG = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, proto.regulatormodule.RegulatorCSG.repeatedFields_, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorCSG, jspb.Message);
@@ -138,7 +138,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorControlScheduleFSCH = function (opt_data) {
+proto.regulatormodule.RegulatorControlScheduleFSCH = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorControlScheduleFSCH, jspb.Message);
@@ -159,7 +159,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorControlFSCC = function (opt_data) {
+proto.regulatormodule.RegulatorControlFSCC = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorControlFSCC, jspb.Message);
@@ -180,7 +180,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorControl = function (opt_data) {
+proto.regulatormodule.RegulatorControl = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorControl, jspb.Message);
@@ -201,7 +201,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorSystem = function (opt_data) {
+proto.regulatormodule.RegulatorSystem = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorSystem, jspb.Message);
@@ -222,7 +222,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorControlProfile = function (opt_data) {
+proto.regulatormodule.RegulatorControlProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorControlProfile, jspb.Message);
@@ -243,7 +243,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorDiscreteControl = function (opt_data) {
+proto.regulatormodule.RegulatorDiscreteControl = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorDiscreteControl, jspb.Message);
@@ -264,7 +264,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile = function (opt_data) {
+proto.regulatormodule.RegulatorDiscreteControlProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorDiscreteControlProfile, jspb.Message);
@@ -285,7 +285,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC = function (opt_data) {
+proto.regulatormodule.RegulatorEventAndStatusATCC = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorEventAndStatusATCC, jspb.Message);
@@ -306,7 +306,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR = function (opt_data) {
+proto.regulatormodule.RegulatorEventAndStatusANCR = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorEventAndStatusANCR, jspb.Message);
@@ -327,7 +327,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorEvent = function (opt_data) {
+proto.regulatormodule.RegulatorEvent = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorEvent, jspb.Message);
@@ -348,7 +348,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorEventProfile = function (opt_data) {
+proto.regulatormodule.RegulatorEventProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorEventProfile, jspb.Message);
@@ -369,7 +369,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorReading = function (opt_data) {
+proto.regulatormodule.RegulatorReading = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorReading, jspb.Message);
@@ -390,7 +390,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorReadingProfile = function (opt_data) {
+proto.regulatormodule.RegulatorReadingProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, proto.regulatormodule.RegulatorReadingProfile.repeatedFields_, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorReadingProfile, jspb.Message);
@@ -411,7 +411,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorStatus = function (opt_data) {
+proto.regulatormodule.RegulatorStatus = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorStatus, jspb.Message);
@@ -432,7 +432,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.regulatormodule.RegulatorStatusProfile = function (opt_data) {
+proto.regulatormodule.RegulatorStatusProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.regulatormodule.RegulatorStatusProfile, jspb.Message);
@@ -447,47 +447,47 @@ if (goog.DEBUG && !COMPILED) {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.DirectionalATCC.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.DirectionalATCC.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.DirectionalATCC.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.DirectionalATCC.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.DirectionalATCC} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.DirectionalATCC.toObject = function(includeInstance, msg) {
+  var f, obj = {
+bndwid: (f = msg.getBndwid()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
+ctldltmms: (f = msg.getCtldltmms()) && commonmodule_commonmodule_pb.PhaseISC.toObject(includeInstance, f),
+ldcr: (f = msg.getLdcr()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
+ldcx: (f = msg.getLdcx()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
+volspt: (f = msg.getVolspt()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
+voltagesetpointenabled: (f = msg.getVoltagesetpointenabled()) && commonmodule_commonmodule_pb.PhaseDPC.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.DirectionalATCC} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.DirectionalATCC.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      bndwid: (f = msg.getBndwid()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
-      ctldltmms: (f = msg.getCtldltmms()) && commonmodule_commonmodule_pb.PhaseISC.toObject(includeInstance, f),
-      ldcr: (f = msg.getLdcr()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
-      ldcx: (f = msg.getLdcx()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
-      volspt: (f = msg.getVolspt()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
-      voltagesetpointenabled: (f = msg.getVoltagesetpointenabled()) && commonmodule_commonmodule_pb.PhaseDPC.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -496,7 +496,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.DirectionalATCC}
  */
-proto.regulatormodule.DirectionalATCC.deserializeBinary = function (bytes) {
+proto.regulatormodule.DirectionalATCC.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.DirectionalATCC;
   return proto.regulatormodule.DirectionalATCC.deserializeBinaryFromReader(msg, reader);
@@ -510,46 +510,46 @@ proto.regulatormodule.DirectionalATCC.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.DirectionalATCC}
  */
-proto.regulatormodule.DirectionalATCC.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.DirectionalATCC.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.PhaseAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-        msg.setBndwid(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.PhaseISC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseISC.deserializeBinaryFromReader);
-        msg.setCtldltmms(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.PhaseAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-        msg.setLdcr(value);
-        break;
-      case 4:
-        var value = new commonmodule_commonmodule_pb.PhaseAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-        msg.setLdcx(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.PhaseAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-        msg.setVolspt(value);
-        break;
-      case 6:
-        var value = new commonmodule_commonmodule_pb.PhaseDPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseDPC.deserializeBinaryFromReader);
-        msg.setVoltagesetpointenabled(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.PhaseAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+      msg.setBndwid(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.PhaseISC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseISC.deserializeBinaryFromReader);
+      msg.setCtldltmms(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.PhaseAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+      msg.setLdcr(value);
+      break;
+    case 4:
+      var value = new commonmodule_commonmodule_pb.PhaseAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+      msg.setLdcx(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.PhaseAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+      msg.setVolspt(value);
+      break;
+    case 6:
+      var value = new commonmodule_commonmodule_pb.PhaseDPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseDPC.deserializeBinaryFromReader);
+      msg.setVoltagesetpointenabled(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -560,7 +560,7 @@ proto.regulatormodule.DirectionalATCC.deserializeBinaryFromReader = function (ms
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.DirectionalATCC.prototype.serializeBinary = function () {
+proto.regulatormodule.DirectionalATCC.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.DirectionalATCC.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -574,7 +574,7 @@ proto.regulatormodule.DirectionalATCC.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.DirectionalATCC.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.DirectionalATCC.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getBndwid();
   if (f != null) {
@@ -631,7 +631,7 @@ proto.regulatormodule.DirectionalATCC.serializeBinaryToWriter = function (messag
  * optional commonmodule.PhaseAPC BndWid = 1;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.regulatormodule.DirectionalATCC.prototype.getBndwid = function () {
+proto.regulatormodule.DirectionalATCC.prototype.getBndwid = function() {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 1));
 };
@@ -641,7 +641,7 @@ proto.regulatormodule.DirectionalATCC.prototype.getBndwid = function () {
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.regulatormodule.DirectionalATCC} returns this
 */
-proto.regulatormodule.DirectionalATCC.prototype.setBndwid = function (value) {
+proto.regulatormodule.DirectionalATCC.prototype.setBndwid = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -650,7 +650,7 @@ proto.regulatormodule.DirectionalATCC.prototype.setBndwid = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.DirectionalATCC} returns this
  */
-proto.regulatormodule.DirectionalATCC.prototype.clearBndwid = function () {
+proto.regulatormodule.DirectionalATCC.prototype.clearBndwid = function() {
   return this.setBndwid(undefined);
 };
 
@@ -659,7 +659,7 @@ proto.regulatormodule.DirectionalATCC.prototype.clearBndwid = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.DirectionalATCC.prototype.hasBndwid = function () {
+proto.regulatormodule.DirectionalATCC.prototype.hasBndwid = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -668,7 +668,7 @@ proto.regulatormodule.DirectionalATCC.prototype.hasBndwid = function () {
  * optional commonmodule.PhaseISC CtlDlTmms = 2;
  * @return {?proto.commonmodule.PhaseISC}
  */
-proto.regulatormodule.DirectionalATCC.prototype.getCtldltmms = function () {
+proto.regulatormodule.DirectionalATCC.prototype.getCtldltmms = function() {
   return /** @type{?proto.commonmodule.PhaseISC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseISC, 2));
 };
@@ -678,7 +678,7 @@ proto.regulatormodule.DirectionalATCC.prototype.getCtldltmms = function () {
  * @param {?proto.commonmodule.PhaseISC|undefined} value
  * @return {!proto.regulatormodule.DirectionalATCC} returns this
 */
-proto.regulatormodule.DirectionalATCC.prototype.setCtldltmms = function (value) {
+proto.regulatormodule.DirectionalATCC.prototype.setCtldltmms = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -687,7 +687,7 @@ proto.regulatormodule.DirectionalATCC.prototype.setCtldltmms = function (value) 
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.DirectionalATCC} returns this
  */
-proto.regulatormodule.DirectionalATCC.prototype.clearCtldltmms = function () {
+proto.regulatormodule.DirectionalATCC.prototype.clearCtldltmms = function() {
   return this.setCtldltmms(undefined);
 };
 
@@ -696,7 +696,7 @@ proto.regulatormodule.DirectionalATCC.prototype.clearCtldltmms = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.DirectionalATCC.prototype.hasCtldltmms = function () {
+proto.regulatormodule.DirectionalATCC.prototype.hasCtldltmms = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -705,7 +705,7 @@ proto.regulatormodule.DirectionalATCC.prototype.hasCtldltmms = function () {
  * optional commonmodule.PhaseAPC LDCR = 3;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.regulatormodule.DirectionalATCC.prototype.getLdcr = function () {
+proto.regulatormodule.DirectionalATCC.prototype.getLdcr = function() {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 3));
 };
@@ -715,7 +715,7 @@ proto.regulatormodule.DirectionalATCC.prototype.getLdcr = function () {
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.regulatormodule.DirectionalATCC} returns this
 */
-proto.regulatormodule.DirectionalATCC.prototype.setLdcr = function (value) {
+proto.regulatormodule.DirectionalATCC.prototype.setLdcr = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -724,7 +724,7 @@ proto.regulatormodule.DirectionalATCC.prototype.setLdcr = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.DirectionalATCC} returns this
  */
-proto.regulatormodule.DirectionalATCC.prototype.clearLdcr = function () {
+proto.regulatormodule.DirectionalATCC.prototype.clearLdcr = function() {
   return this.setLdcr(undefined);
 };
 
@@ -733,7 +733,7 @@ proto.regulatormodule.DirectionalATCC.prototype.clearLdcr = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.DirectionalATCC.prototype.hasLdcr = function () {
+proto.regulatormodule.DirectionalATCC.prototype.hasLdcr = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -742,7 +742,7 @@ proto.regulatormodule.DirectionalATCC.prototype.hasLdcr = function () {
  * optional commonmodule.PhaseAPC LDCX = 4;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.regulatormodule.DirectionalATCC.prototype.getLdcx = function () {
+proto.regulatormodule.DirectionalATCC.prototype.getLdcx = function() {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 4));
 };
@@ -752,7 +752,7 @@ proto.regulatormodule.DirectionalATCC.prototype.getLdcx = function () {
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.regulatormodule.DirectionalATCC} returns this
 */
-proto.regulatormodule.DirectionalATCC.prototype.setLdcx = function (value) {
+proto.regulatormodule.DirectionalATCC.prototype.setLdcx = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -761,7 +761,7 @@ proto.regulatormodule.DirectionalATCC.prototype.setLdcx = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.DirectionalATCC} returns this
  */
-proto.regulatormodule.DirectionalATCC.prototype.clearLdcx = function () {
+proto.regulatormodule.DirectionalATCC.prototype.clearLdcx = function() {
   return this.setLdcx(undefined);
 };
 
@@ -770,7 +770,7 @@ proto.regulatormodule.DirectionalATCC.prototype.clearLdcx = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.DirectionalATCC.prototype.hasLdcx = function () {
+proto.regulatormodule.DirectionalATCC.prototype.hasLdcx = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -779,7 +779,7 @@ proto.regulatormodule.DirectionalATCC.prototype.hasLdcx = function () {
  * optional commonmodule.PhaseAPC VolSpt = 5;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.regulatormodule.DirectionalATCC.prototype.getVolspt = function () {
+proto.regulatormodule.DirectionalATCC.prototype.getVolspt = function() {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 5));
 };
@@ -789,7 +789,7 @@ proto.regulatormodule.DirectionalATCC.prototype.getVolspt = function () {
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.regulatormodule.DirectionalATCC} returns this
 */
-proto.regulatormodule.DirectionalATCC.prototype.setVolspt = function (value) {
+proto.regulatormodule.DirectionalATCC.prototype.setVolspt = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -798,7 +798,7 @@ proto.regulatormodule.DirectionalATCC.prototype.setVolspt = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.DirectionalATCC} returns this
  */
-proto.regulatormodule.DirectionalATCC.prototype.clearVolspt = function () {
+proto.regulatormodule.DirectionalATCC.prototype.clearVolspt = function() {
   return this.setVolspt(undefined);
 };
 
@@ -807,7 +807,7 @@ proto.regulatormodule.DirectionalATCC.prototype.clearVolspt = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.DirectionalATCC.prototype.hasVolspt = function () {
+proto.regulatormodule.DirectionalATCC.prototype.hasVolspt = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -816,7 +816,7 @@ proto.regulatormodule.DirectionalATCC.prototype.hasVolspt = function () {
  * optional commonmodule.PhaseDPC voltageSetPointEnabled = 6;
  * @return {?proto.commonmodule.PhaseDPC}
  */
-proto.regulatormodule.DirectionalATCC.prototype.getVoltagesetpointenabled = function () {
+proto.regulatormodule.DirectionalATCC.prototype.getVoltagesetpointenabled = function() {
   return /** @type{?proto.commonmodule.PhaseDPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseDPC, 6));
 };
@@ -826,7 +826,7 @@ proto.regulatormodule.DirectionalATCC.prototype.getVoltagesetpointenabled = func
  * @param {?proto.commonmodule.PhaseDPC|undefined} value
  * @return {!proto.regulatormodule.DirectionalATCC} returns this
 */
-proto.regulatormodule.DirectionalATCC.prototype.setVoltagesetpointenabled = function (value) {
+proto.regulatormodule.DirectionalATCC.prototype.setVoltagesetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 6, value);
 };
 
@@ -835,7 +835,7 @@ proto.regulatormodule.DirectionalATCC.prototype.setVoltagesetpointenabled = func
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.DirectionalATCC} returns this
  */
-proto.regulatormodule.DirectionalATCC.prototype.clearVoltagesetpointenabled = function () {
+proto.regulatormodule.DirectionalATCC.prototype.clearVoltagesetpointenabled = function() {
   return this.setVoltagesetpointenabled(undefined);
 };
 
@@ -844,7 +844,7 @@ proto.regulatormodule.DirectionalATCC.prototype.clearVoltagesetpointenabled = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.DirectionalATCC.prototype.hasVoltagesetpointenabled = function () {
+proto.regulatormodule.DirectionalATCC.prototype.hasVoltagesetpointenabled = function() {
   return jspb.Message.getField(this, 6) != null;
 };
 
@@ -853,54 +853,54 @@ proto.regulatormodule.DirectionalATCC.prototype.hasVoltagesetpointenabled = func
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorControlATCC.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorControlATCC.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorControlATCC.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorControlATCC.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorControlATCC} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorControlATCC.toObject = function(includeInstance, msg) {
+  var f, obj = {
+logicalnodeforcontrol: (f = msg.getLogicalnodeforcontrol()) && commonmodule_commonmodule_pb.LogicalNodeForControl.toObject(includeInstance, f),
+dirfwd: (f = msg.getDirfwd()) && proto.regulatormodule.DirectionalATCC.toObject(includeInstance, f),
+dirmode: (f = msg.getDirmode()) && commonmodule_commonmodule_pb.Optional_DirectionModeKind.toObject(includeInstance, f),
+dirrev: (f = msg.getDirrev()) && proto.regulatormodule.DirectionalATCC.toObject(includeInstance, f),
+dirthd: (f = msg.getDirthd()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
+parop: (f = msg.getParop()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
+ramprates: (f = msg.getRamprates()) && commonmodule_commonmodule_pb.RampRate.toObject(includeInstance, f),
+state: (f = msg.getState()) && commonmodule_commonmodule_pb.Optional_StateKind.toObject(includeInstance, f),
+tapopl: (f = msg.getTapopl()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
+tapopr: (f = msg.getTapopr()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
+vollmthi: (f = msg.getVollmthi()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
+vollmtlo: (f = msg.getVollmtlo()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
+vollmtmode: (f = msg.getVollmtmode()) && commonmodule_commonmodule_pb.Optional_VoltLimitModeKind.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorControlATCC} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorControlATCC.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      logicalnodeforcontrol: (f = msg.getLogicalnodeforcontrol()) && commonmodule_commonmodule_pb.LogicalNodeForControl.toObject(includeInstance, f),
-      dirfwd: (f = msg.getDirfwd()) && proto.regulatormodule.DirectionalATCC.toObject(includeInstance, f),
-      dirmode: (f = msg.getDirmode()) && commonmodule_commonmodule_pb.Optional_DirectionModeKind.toObject(includeInstance, f),
-      dirrev: (f = msg.getDirrev()) && proto.regulatormodule.DirectionalATCC.toObject(includeInstance, f),
-      dirthd: (f = msg.getDirthd()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
-      parop: (f = msg.getParop()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
-      ramprates: (f = msg.getRamprates()) && commonmodule_commonmodule_pb.RampRate.toObject(includeInstance, f),
-      state: (f = msg.getState()) && commonmodule_commonmodule_pb.Optional_StateKind.toObject(includeInstance, f),
-      tapopl: (f = msg.getTapopl()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
-      tapopr: (f = msg.getTapopr()) && commonmodule_commonmodule_pb.PhaseSPC.toObject(includeInstance, f),
-      vollmthi: (f = msg.getVollmthi()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
-      vollmtlo: (f = msg.getVollmtlo()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
-      vollmtmode: (f = msg.getVollmtmode()) && commonmodule_commonmodule_pb.Optional_VoltLimitModeKind.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -909,7 +909,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorControlATCC}
  */
-proto.regulatormodule.RegulatorControlATCC.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorControlATCC.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorControlATCC;
   return proto.regulatormodule.RegulatorControlATCC.deserializeBinaryFromReader(msg, reader);
@@ -923,81 +923,81 @@ proto.regulatormodule.RegulatorControlATCC.deserializeBinary = function (bytes) 
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorControlATCC}
  */
-proto.regulatormodule.RegulatorControlATCC.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorControlATCC.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.LogicalNodeForControl;
-        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNodeForControl.deserializeBinaryFromReader);
-        msg.setLogicalnodeforcontrol(value);
-        break;
-      case 2:
-        var value = new proto.regulatormodule.DirectionalATCC;
-        reader.readMessage(value, proto.regulatormodule.DirectionalATCC.deserializeBinaryFromReader);
-        msg.setDirfwd(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.Optional_DirectionModeKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_DirectionModeKind.deserializeBinaryFromReader);
-        msg.setDirmode(value);
-        break;
-      case 4:
-        var value = new proto.regulatormodule.DirectionalATCC;
-        reader.readMessage(value, proto.regulatormodule.DirectionalATCC.deserializeBinaryFromReader);
-        msg.setDirrev(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.PhaseAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-        msg.setDirthd(value);
-        break;
-      case 6:
-        var value = new commonmodule_commonmodule_pb.PhaseSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
-        msg.setParop(value);
-        break;
-      case 7:
-        var value = new commonmodule_commonmodule_pb.RampRate;
-        reader.readMessage(value, commonmodule_commonmodule_pb.RampRate.deserializeBinaryFromReader);
-        msg.setRamprates(value);
-        break;
-      case 8:
-        var value = new commonmodule_commonmodule_pb.Optional_StateKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_StateKind.deserializeBinaryFromReader);
-        msg.setState(value);
-        break;
-      case 9:
-        var value = new commonmodule_commonmodule_pb.PhaseSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
-        msg.setTapopl(value);
-        break;
-      case 10:
-        var value = new commonmodule_commonmodule_pb.PhaseSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
-        msg.setTapopr(value);
-        break;
-      case 11:
-        var value = new commonmodule_commonmodule_pb.PhaseAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-        msg.setVollmthi(value);
-        break;
-      case 12:
-        var value = new commonmodule_commonmodule_pb.PhaseAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-        msg.setVollmtlo(value);
-        break;
-      case 13:
-        var value = new commonmodule_commonmodule_pb.Optional_VoltLimitModeKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_VoltLimitModeKind.deserializeBinaryFromReader);
-        msg.setVollmtmode(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.LogicalNodeForControl;
+      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNodeForControl.deserializeBinaryFromReader);
+      msg.setLogicalnodeforcontrol(value);
+      break;
+    case 2:
+      var value = new proto.regulatormodule.DirectionalATCC;
+      reader.readMessage(value,proto.regulatormodule.DirectionalATCC.deserializeBinaryFromReader);
+      msg.setDirfwd(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.Optional_DirectionModeKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_DirectionModeKind.deserializeBinaryFromReader);
+      msg.setDirmode(value);
+      break;
+    case 4:
+      var value = new proto.regulatormodule.DirectionalATCC;
+      reader.readMessage(value,proto.regulatormodule.DirectionalATCC.deserializeBinaryFromReader);
+      msg.setDirrev(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.PhaseAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+      msg.setDirthd(value);
+      break;
+    case 6:
+      var value = new commonmodule_commonmodule_pb.PhaseSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
+      msg.setParop(value);
+      break;
+    case 7:
+      var value = new commonmodule_commonmodule_pb.RampRate;
+      reader.readMessage(value,commonmodule_commonmodule_pb.RampRate.deserializeBinaryFromReader);
+      msg.setRamprates(value);
+      break;
+    case 8:
+      var value = new commonmodule_commonmodule_pb.Optional_StateKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_StateKind.deserializeBinaryFromReader);
+      msg.setState(value);
+      break;
+    case 9:
+      var value = new commonmodule_commonmodule_pb.PhaseSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
+      msg.setTapopl(value);
+      break;
+    case 10:
+      var value = new commonmodule_commonmodule_pb.PhaseSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPC.deserializeBinaryFromReader);
+      msg.setTapopr(value);
+      break;
+    case 11:
+      var value = new commonmodule_commonmodule_pb.PhaseAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+      msg.setVollmthi(value);
+      break;
+    case 12:
+      var value = new commonmodule_commonmodule_pb.PhaseAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+      msg.setVollmtlo(value);
+      break;
+    case 13:
+      var value = new commonmodule_commonmodule_pb.Optional_VoltLimitModeKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_VoltLimitModeKind.deserializeBinaryFromReader);
+      msg.setVollmtmode(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1008,7 +1008,7 @@ proto.regulatormodule.RegulatorControlATCC.deserializeBinaryFromReader = functio
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorControlATCC.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1022,7 +1022,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.serializeBinary = function 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorControlATCC.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorControlATCC.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getLogicalnodeforcontrol();
   if (f != null) {
@@ -1135,7 +1135,7 @@ proto.regulatormodule.RegulatorControlATCC.serializeBinaryToWriter = function (m
  * optional commonmodule.LogicalNodeForControl logicalNodeForControl = 1;
  * @return {?proto.commonmodule.LogicalNodeForControl}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.getLogicalnodeforcontrol = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.getLogicalnodeforcontrol = function() {
   return /** @type{?proto.commonmodule.LogicalNodeForControl} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNodeForControl, 1));
 };
@@ -1145,7 +1145,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.getLogicalnodeforcontrol = 
  * @param {?proto.commonmodule.LogicalNodeForControl|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
 */
-proto.regulatormodule.RegulatorControlATCC.prototype.setLogicalnodeforcontrol = function (value) {
+proto.regulatormodule.RegulatorControlATCC.prototype.setLogicalnodeforcontrol = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1154,7 +1154,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.setLogicalnodeforcontrol = 
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.clearLogicalnodeforcontrol = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.clearLogicalnodeforcontrol = function() {
   return this.setLogicalnodeforcontrol(undefined);
 };
 
@@ -1163,7 +1163,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.clearLogicalnodeforcontrol 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.hasLogicalnodeforcontrol = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.hasLogicalnodeforcontrol = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1172,7 +1172,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.hasLogicalnodeforcontrol = 
  * optional DirectionalATCC DirFwd = 2;
  * @return {?proto.regulatormodule.DirectionalATCC}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.getDirfwd = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.getDirfwd = function() {
   return /** @type{?proto.regulatormodule.DirectionalATCC} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.DirectionalATCC, 2));
 };
@@ -1182,7 +1182,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.getDirfwd = function () {
  * @param {?proto.regulatormodule.DirectionalATCC|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
 */
-proto.regulatormodule.RegulatorControlATCC.prototype.setDirfwd = function (value) {
+proto.regulatormodule.RegulatorControlATCC.prototype.setDirfwd = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1191,7 +1191,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.setDirfwd = function (value
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.clearDirfwd = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.clearDirfwd = function() {
   return this.setDirfwd(undefined);
 };
 
@@ -1200,7 +1200,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.clearDirfwd = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.hasDirfwd = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.hasDirfwd = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1209,7 +1209,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.hasDirfwd = function () {
  * optional commonmodule.Optional_DirectionModeKind DirMode = 3;
  * @return {?proto.commonmodule.Optional_DirectionModeKind}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.getDirmode = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.getDirmode = function() {
   return /** @type{?proto.commonmodule.Optional_DirectionModeKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_DirectionModeKind, 3));
 };
@@ -1219,7 +1219,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.getDirmode = function () {
  * @param {?proto.commonmodule.Optional_DirectionModeKind|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
 */
-proto.regulatormodule.RegulatorControlATCC.prototype.setDirmode = function (value) {
+proto.regulatormodule.RegulatorControlATCC.prototype.setDirmode = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1228,7 +1228,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.setDirmode = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.clearDirmode = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.clearDirmode = function() {
   return this.setDirmode(undefined);
 };
 
@@ -1237,7 +1237,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.clearDirmode = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.hasDirmode = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.hasDirmode = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1246,7 +1246,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.hasDirmode = function () {
  * optional DirectionalATCC DirRev = 4;
  * @return {?proto.regulatormodule.DirectionalATCC}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.getDirrev = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.getDirrev = function() {
   return /** @type{?proto.regulatormodule.DirectionalATCC} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.DirectionalATCC, 4));
 };
@@ -1256,7 +1256,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.getDirrev = function () {
  * @param {?proto.regulatormodule.DirectionalATCC|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
 */
-proto.regulatormodule.RegulatorControlATCC.prototype.setDirrev = function (value) {
+proto.regulatormodule.RegulatorControlATCC.prototype.setDirrev = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -1265,7 +1265,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.setDirrev = function (value
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.clearDirrev = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.clearDirrev = function() {
   return this.setDirrev(undefined);
 };
 
@@ -1274,7 +1274,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.clearDirrev = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.hasDirrev = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.hasDirrev = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -1283,7 +1283,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.hasDirrev = function () {
  * optional commonmodule.PhaseAPC DirThd = 5;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.getDirthd = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.getDirthd = function() {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 5));
 };
@@ -1293,7 +1293,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.getDirthd = function () {
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
 */
-proto.regulatormodule.RegulatorControlATCC.prototype.setDirthd = function (value) {
+proto.regulatormodule.RegulatorControlATCC.prototype.setDirthd = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -1302,7 +1302,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.setDirthd = function (value
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.clearDirthd = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.clearDirthd = function() {
   return this.setDirthd(undefined);
 };
 
@@ -1311,7 +1311,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.clearDirthd = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.hasDirthd = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.hasDirthd = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -1320,7 +1320,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.hasDirthd = function () {
  * optional commonmodule.PhaseSPC ParOp = 6;
  * @return {?proto.commonmodule.PhaseSPC}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.getParop = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.getParop = function() {
   return /** @type{?proto.commonmodule.PhaseSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPC, 6));
 };
@@ -1330,7 +1330,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.getParop = function () {
  * @param {?proto.commonmodule.PhaseSPC|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
 */
-proto.regulatormodule.RegulatorControlATCC.prototype.setParop = function (value) {
+proto.regulatormodule.RegulatorControlATCC.prototype.setParop = function(value) {
   return jspb.Message.setWrapperField(this, 6, value);
 };
 
@@ -1339,7 +1339,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.setParop = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.clearParop = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.clearParop = function() {
   return this.setParop(undefined);
 };
 
@@ -1348,7 +1348,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.clearParop = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.hasParop = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.hasParop = function() {
   return jspb.Message.getField(this, 6) != null;
 };
 
@@ -1357,7 +1357,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.hasParop = function () {
  * optional commonmodule.RampRate rampRates = 7;
  * @return {?proto.commonmodule.RampRate}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.getRamprates = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.getRamprates = function() {
   return /** @type{?proto.commonmodule.RampRate} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.RampRate, 7));
 };
@@ -1367,7 +1367,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.getRamprates = function () 
  * @param {?proto.commonmodule.RampRate|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
 */
-proto.regulatormodule.RegulatorControlATCC.prototype.setRamprates = function (value) {
+proto.regulatormodule.RegulatorControlATCC.prototype.setRamprates = function(value) {
   return jspb.Message.setWrapperField(this, 7, value);
 };
 
@@ -1376,7 +1376,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.setRamprates = function (va
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.clearRamprates = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.clearRamprates = function() {
   return this.setRamprates(undefined);
 };
 
@@ -1385,7 +1385,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.clearRamprates = function (
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.hasRamprates = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.hasRamprates = function() {
   return jspb.Message.getField(this, 7) != null;
 };
 
@@ -1394,7 +1394,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.hasRamprates = function () 
  * optional commonmodule.Optional_StateKind state = 8;
  * @return {?proto.commonmodule.Optional_StateKind}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.getState = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.getState = function() {
   return /** @type{?proto.commonmodule.Optional_StateKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_StateKind, 8));
 };
@@ -1404,7 +1404,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.getState = function () {
  * @param {?proto.commonmodule.Optional_StateKind|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
 */
-proto.regulatormodule.RegulatorControlATCC.prototype.setState = function (value) {
+proto.regulatormodule.RegulatorControlATCC.prototype.setState = function(value) {
   return jspb.Message.setWrapperField(this, 8, value);
 };
 
@@ -1413,7 +1413,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.setState = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.clearState = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.clearState = function() {
   return this.setState(undefined);
 };
 
@@ -1422,7 +1422,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.clearState = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.hasState = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.hasState = function() {
   return jspb.Message.getField(this, 8) != null;
 };
 
@@ -1431,7 +1431,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.hasState = function () {
  * optional commonmodule.PhaseSPC TapOpL = 9;
  * @return {?proto.commonmodule.PhaseSPC}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.getTapopl = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.getTapopl = function() {
   return /** @type{?proto.commonmodule.PhaseSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPC, 9));
 };
@@ -1441,7 +1441,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.getTapopl = function () {
  * @param {?proto.commonmodule.PhaseSPC|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
 */
-proto.regulatormodule.RegulatorControlATCC.prototype.setTapopl = function (value) {
+proto.regulatormodule.RegulatorControlATCC.prototype.setTapopl = function(value) {
   return jspb.Message.setWrapperField(this, 9, value);
 };
 
@@ -1450,7 +1450,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.setTapopl = function (value
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.clearTapopl = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.clearTapopl = function() {
   return this.setTapopl(undefined);
 };
 
@@ -1459,7 +1459,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.clearTapopl = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.hasTapopl = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.hasTapopl = function() {
   return jspb.Message.getField(this, 9) != null;
 };
 
@@ -1468,7 +1468,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.hasTapopl = function () {
  * optional commonmodule.PhaseSPC TapOpR = 10;
  * @return {?proto.commonmodule.PhaseSPC}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.getTapopr = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.getTapopr = function() {
   return /** @type{?proto.commonmodule.PhaseSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPC, 10));
 };
@@ -1478,7 +1478,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.getTapopr = function () {
  * @param {?proto.commonmodule.PhaseSPC|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
 */
-proto.regulatormodule.RegulatorControlATCC.prototype.setTapopr = function (value) {
+proto.regulatormodule.RegulatorControlATCC.prototype.setTapopr = function(value) {
   return jspb.Message.setWrapperField(this, 10, value);
 };
 
@@ -1487,7 +1487,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.setTapopr = function (value
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.clearTapopr = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.clearTapopr = function() {
   return this.setTapopr(undefined);
 };
 
@@ -1496,7 +1496,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.clearTapopr = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.hasTapopr = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.hasTapopr = function() {
   return jspb.Message.getField(this, 10) != null;
 };
 
@@ -1505,7 +1505,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.hasTapopr = function () {
  * optional commonmodule.PhaseAPC VolLmtHi = 11;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.getVollmthi = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.getVollmthi = function() {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 11));
 };
@@ -1515,7 +1515,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.getVollmthi = function () {
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
 */
-proto.regulatormodule.RegulatorControlATCC.prototype.setVollmthi = function (value) {
+proto.regulatormodule.RegulatorControlATCC.prototype.setVollmthi = function(value) {
   return jspb.Message.setWrapperField(this, 11, value);
 };
 
@@ -1524,7 +1524,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.setVollmthi = function (val
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.clearVollmthi = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.clearVollmthi = function() {
   return this.setVollmthi(undefined);
 };
 
@@ -1533,7 +1533,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.clearVollmthi = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.hasVollmthi = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.hasVollmthi = function() {
   return jspb.Message.getField(this, 11) != null;
 };
 
@@ -1542,7 +1542,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.hasVollmthi = function () {
  * optional commonmodule.PhaseAPC VolLmtLo = 12;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.getVollmtlo = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.getVollmtlo = function() {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 12));
 };
@@ -1552,7 +1552,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.getVollmtlo = function () {
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
 */
-proto.regulatormodule.RegulatorControlATCC.prototype.setVollmtlo = function (value) {
+proto.regulatormodule.RegulatorControlATCC.prototype.setVollmtlo = function(value) {
   return jspb.Message.setWrapperField(this, 12, value);
 };
 
@@ -1561,7 +1561,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.setVollmtlo = function (val
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.clearVollmtlo = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.clearVollmtlo = function() {
   return this.setVollmtlo(undefined);
 };
 
@@ -1570,7 +1570,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.clearVollmtlo = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.hasVollmtlo = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.hasVollmtlo = function() {
   return jspb.Message.getField(this, 12) != null;
 };
 
@@ -1579,7 +1579,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.hasVollmtlo = function () {
  * optional commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;
  * @return {?proto.commonmodule.Optional_VoltLimitModeKind}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.getVollmtmode = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.getVollmtmode = function() {
   return /** @type{?proto.commonmodule.Optional_VoltLimitModeKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_VoltLimitModeKind, 13));
 };
@@ -1589,7 +1589,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.getVollmtmode = function ()
  * @param {?proto.commonmodule.Optional_VoltLimitModeKind|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
 */
-proto.regulatormodule.RegulatorControlATCC.prototype.setVollmtmode = function (value) {
+proto.regulatormodule.RegulatorControlATCC.prototype.setVollmtmode = function(value) {
   return jspb.Message.setWrapperField(this, 13, value);
 };
 
@@ -1598,7 +1598,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.setVollmtmode = function (v
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlATCC} returns this
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.clearVollmtmode = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.clearVollmtmode = function() {
   return this.setVollmtmode(undefined);
 };
 
@@ -1607,7 +1607,7 @@ proto.regulatormodule.RegulatorControlATCC.prototype.clearVollmtmode = function 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlATCC.prototype.hasVollmtmode = function () {
+proto.regulatormodule.RegulatorControlATCC.prototype.hasVollmtmode = function() {
   return jspb.Message.getField(this, 13) != null;
 };
 
@@ -1616,43 +1616,43 @@ proto.regulatormodule.RegulatorControlATCC.prototype.hasVollmtmode = function ()
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorPoint.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorPoint.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorPoint.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorPoint.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorPoint} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorPoint.toObject = function(includeInstance, msg) {
+  var f, obj = {
+control: (f = msg.getControl()) && proto.regulatormodule.RegulatorControlATCC.toObject(includeInstance, f),
+starttime: (f = msg.getStarttime()) && commonmodule_commonmodule_pb.Timestamp.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorPoint} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorPoint.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      control: (f = msg.getControl()) && proto.regulatormodule.RegulatorControlATCC.toObject(includeInstance, f),
-      starttime: (f = msg.getStarttime()) && commonmodule_commonmodule_pb.Timestamp.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1661,7 +1661,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorPoint}
  */
-proto.regulatormodule.RegulatorPoint.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorPoint.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorPoint;
   return proto.regulatormodule.RegulatorPoint.deserializeBinaryFromReader(msg, reader);
@@ -1675,26 +1675,26 @@ proto.regulatormodule.RegulatorPoint.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorPoint}
  */
-proto.regulatormodule.RegulatorPoint.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorPoint.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.regulatormodule.RegulatorControlATCC;
-        reader.readMessage(value, proto.regulatormodule.RegulatorControlATCC.deserializeBinaryFromReader);
-        msg.setControl(value);
-        break;
-      case 8:
-        var value = new commonmodule_commonmodule_pb.Timestamp;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Timestamp.deserializeBinaryFromReader);
-        msg.setStarttime(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.regulatormodule.RegulatorControlATCC;
+      reader.readMessage(value,proto.regulatormodule.RegulatorControlATCC.deserializeBinaryFromReader);
+      msg.setControl(value);
+      break;
+    case 8:
+      var value = new commonmodule_commonmodule_pb.Timestamp;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Timestamp.deserializeBinaryFromReader);
+      msg.setStarttime(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1705,7 +1705,7 @@ proto.regulatormodule.RegulatorPoint.deserializeBinaryFromReader = function (msg
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorPoint.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorPoint.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorPoint.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1719,7 +1719,7 @@ proto.regulatormodule.RegulatorPoint.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorPoint.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorPoint.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControl();
   if (f != null) {
@@ -1744,7 +1744,7 @@ proto.regulatormodule.RegulatorPoint.serializeBinaryToWriter = function (message
  * optional RegulatorControlATCC control = 1;
  * @return {?proto.regulatormodule.RegulatorControlATCC}
  */
-proto.regulatormodule.RegulatorPoint.prototype.getControl = function () {
+proto.regulatormodule.RegulatorPoint.prototype.getControl = function() {
   return /** @type{?proto.regulatormodule.RegulatorControlATCC} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorControlATCC, 1));
 };
@@ -1754,7 +1754,7 @@ proto.regulatormodule.RegulatorPoint.prototype.getControl = function () {
  * @param {?proto.regulatormodule.RegulatorControlATCC|undefined} value
  * @return {!proto.regulatormodule.RegulatorPoint} returns this
 */
-proto.regulatormodule.RegulatorPoint.prototype.setControl = function (value) {
+proto.regulatormodule.RegulatorPoint.prototype.setControl = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1763,7 +1763,7 @@ proto.regulatormodule.RegulatorPoint.prototype.setControl = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorPoint} returns this
  */
-proto.regulatormodule.RegulatorPoint.prototype.clearControl = function () {
+proto.regulatormodule.RegulatorPoint.prototype.clearControl = function() {
   return this.setControl(undefined);
 };
 
@@ -1772,7 +1772,7 @@ proto.regulatormodule.RegulatorPoint.prototype.clearControl = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorPoint.prototype.hasControl = function () {
+proto.regulatormodule.RegulatorPoint.prototype.hasControl = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1781,7 +1781,7 @@ proto.regulatormodule.RegulatorPoint.prototype.hasControl = function () {
  * optional commonmodule.Timestamp startTime = 8;
  * @return {?proto.commonmodule.Timestamp}
  */
-proto.regulatormodule.RegulatorPoint.prototype.getStarttime = function () {
+proto.regulatormodule.RegulatorPoint.prototype.getStarttime = function() {
   return /** @type{?proto.commonmodule.Timestamp} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Timestamp, 8));
 };
@@ -1791,7 +1791,7 @@ proto.regulatormodule.RegulatorPoint.prototype.getStarttime = function () {
  * @param {?proto.commonmodule.Timestamp|undefined} value
  * @return {!proto.regulatormodule.RegulatorPoint} returns this
 */
-proto.regulatormodule.RegulatorPoint.prototype.setStarttime = function (value) {
+proto.regulatormodule.RegulatorPoint.prototype.setStarttime = function(value) {
   return jspb.Message.setWrapperField(this, 8, value);
 };
 
@@ -1800,7 +1800,7 @@ proto.regulatormodule.RegulatorPoint.prototype.setStarttime = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorPoint} returns this
  */
-proto.regulatormodule.RegulatorPoint.prototype.clearStarttime = function () {
+proto.regulatormodule.RegulatorPoint.prototype.clearStarttime = function() {
   return this.setStarttime(undefined);
 };
 
@@ -1809,7 +1809,7 @@ proto.regulatormodule.RegulatorPoint.prototype.clearStarttime = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorPoint.prototype.hasStarttime = function () {
+proto.regulatormodule.RegulatorPoint.prototype.hasStarttime = function() {
   return jspb.Message.getField(this, 8) != null;
 };
 
@@ -1825,43 +1825,43 @@ proto.regulatormodule.RegulatorCSG.repeatedFields_ = [1];
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorCSG.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorCSG.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorCSG.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorCSG.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorCSG} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorCSG.toObject = function(includeInstance, msg) {
+  var f, obj = {
+crvptsList: jspb.Message.toObjectList(msg.getCrvptsList(),
+    proto.regulatormodule.RegulatorPoint.toObject, includeInstance)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorCSG} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorCSG.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      crvptsList: jspb.Message.toObjectList(msg.getCrvptsList(),
-        proto.regulatormodule.RegulatorPoint.toObject, includeInstance)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1870,7 +1870,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorCSG}
  */
-proto.regulatormodule.RegulatorCSG.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorCSG.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorCSG;
   return proto.regulatormodule.RegulatorCSG.deserializeBinaryFromReader(msg, reader);
@@ -1884,21 +1884,21 @@ proto.regulatormodule.RegulatorCSG.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorCSG}
  */
-proto.regulatormodule.RegulatorCSG.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorCSG.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.regulatormodule.RegulatorPoint;
-        reader.readMessage(value, proto.regulatormodule.RegulatorPoint.deserializeBinaryFromReader);
-        msg.addCrvpts(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.regulatormodule.RegulatorPoint;
+      reader.readMessage(value,proto.regulatormodule.RegulatorPoint.deserializeBinaryFromReader);
+      msg.addCrvpts(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1909,7 +1909,7 @@ proto.regulatormodule.RegulatorCSG.deserializeBinaryFromReader = function (msg, 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorCSG.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorCSG.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorCSG.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1923,7 +1923,7 @@ proto.regulatormodule.RegulatorCSG.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorCSG.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorCSG.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getCrvptsList();
   if (f.length > 0) {
@@ -1940,7 +1940,7 @@ proto.regulatormodule.RegulatorCSG.serializeBinaryToWriter = function (message, 
  * repeated RegulatorPoint crvPts = 1;
  * @return {!Array<!proto.regulatormodule.RegulatorPoint>}
  */
-proto.regulatormodule.RegulatorCSG.prototype.getCrvptsList = function () {
+proto.regulatormodule.RegulatorCSG.prototype.getCrvptsList = function() {
   return /** @type{!Array<!proto.regulatormodule.RegulatorPoint>} */ (
     jspb.Message.getRepeatedWrapperField(this, proto.regulatormodule.RegulatorPoint, 1));
 };
@@ -1950,7 +1950,7 @@ proto.regulatormodule.RegulatorCSG.prototype.getCrvptsList = function () {
  * @param {!Array<!proto.regulatormodule.RegulatorPoint>} value
  * @return {!proto.regulatormodule.RegulatorCSG} returns this
 */
-proto.regulatormodule.RegulatorCSG.prototype.setCrvptsList = function (value) {
+proto.regulatormodule.RegulatorCSG.prototype.setCrvptsList = function(value) {
   return jspb.Message.setRepeatedWrapperField(this, 1, value);
 };
 
@@ -1960,7 +1960,7 @@ proto.regulatormodule.RegulatorCSG.prototype.setCrvptsList = function (value) {
  * @param {number=} opt_index
  * @return {!proto.regulatormodule.RegulatorPoint}
  */
-proto.regulatormodule.RegulatorCSG.prototype.addCrvpts = function (opt_value, opt_index) {
+proto.regulatormodule.RegulatorCSG.prototype.addCrvpts = function(opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 1, opt_value, proto.regulatormodule.RegulatorPoint, opt_index);
 };
 
@@ -1969,7 +1969,7 @@ proto.regulatormodule.RegulatorCSG.prototype.addCrvpts = function (opt_value, op
  * Clears the list making it empty but non-null.
  * @return {!proto.regulatormodule.RegulatorCSG} returns this
  */
-proto.regulatormodule.RegulatorCSG.prototype.clearCrvptsList = function () {
+proto.regulatormodule.RegulatorCSG.prototype.clearCrvptsList = function() {
   return this.setCrvptsList([]);
 };
 
@@ -1978,42 +1978,42 @@ proto.regulatormodule.RegulatorCSG.prototype.clearCrvptsList = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorControlScheduleFSCH.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorControlScheduleFSCH.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorControlScheduleFSCH} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorControlScheduleFSCH.toObject = function(includeInstance, msg) {
+  var f, obj = {
+valdcsg: (f = msg.getValdcsg()) && proto.regulatormodule.RegulatorCSG.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorControlScheduleFSCH} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorControlScheduleFSCH.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      valdcsg: (f = msg.getValdcsg()) && proto.regulatormodule.RegulatorCSG.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -2022,7 +2022,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorControlScheduleFSCH}
  */
-proto.regulatormodule.RegulatorControlScheduleFSCH.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorControlScheduleFSCH.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorControlScheduleFSCH;
   return proto.regulatormodule.RegulatorControlScheduleFSCH.deserializeBinaryFromReader(msg, reader);
@@ -2036,21 +2036,21 @@ proto.regulatormodule.RegulatorControlScheduleFSCH.deserializeBinary = function 
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorControlScheduleFSCH}
  */
-proto.regulatormodule.RegulatorControlScheduleFSCH.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorControlScheduleFSCH.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.regulatormodule.RegulatorCSG;
-        reader.readMessage(value, proto.regulatormodule.RegulatorCSG.deserializeBinaryFromReader);
-        msg.setValdcsg(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.regulatormodule.RegulatorCSG;
+      reader.readMessage(value,proto.regulatormodule.RegulatorCSG.deserializeBinaryFromReader);
+      msg.setValdcsg(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -2061,7 +2061,7 @@ proto.regulatormodule.RegulatorControlScheduleFSCH.deserializeBinaryFromReader =
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorControlScheduleFSCH.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2075,7 +2075,7 @@ proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.serializeBinary = f
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorControlScheduleFSCH.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorControlScheduleFSCH.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getValdcsg();
   if (f != null) {
@@ -2092,7 +2092,7 @@ proto.regulatormodule.RegulatorControlScheduleFSCH.serializeBinaryToWriter = fun
  * optional RegulatorCSG ValDCSG = 1;
  * @return {?proto.regulatormodule.RegulatorCSG}
  */
-proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.getValdcsg = function () {
+proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.getValdcsg = function() {
   return /** @type{?proto.regulatormodule.RegulatorCSG} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorCSG, 1));
 };
@@ -2102,7 +2102,7 @@ proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.getValdcsg = functi
  * @param {?proto.regulatormodule.RegulatorCSG|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlScheduleFSCH} returns this
 */
-proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.setValdcsg = function (value) {
+proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.setValdcsg = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2111,7 +2111,7 @@ proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.setValdcsg = functi
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlScheduleFSCH} returns this
  */
-proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.clearValdcsg = function () {
+proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.clearValdcsg = function() {
   return this.setValdcsg(undefined);
 };
 
@@ -2120,7 +2120,7 @@ proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.clearValdcsg = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.hasValdcsg = function () {
+proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.hasValdcsg = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2129,43 +2129,43 @@ proto.regulatormodule.RegulatorControlScheduleFSCH.prototype.hasValdcsg = functi
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorControlFSCC.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorControlFSCC.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorControlFSCC.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorControlFSCC.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorControlFSCC} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorControlFSCC.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlfscc: (f = msg.getControlfscc()) && commonmodule_commonmodule_pb.ControlFSCC.toObject(includeInstance, f),
+regulatorcontrolschedulefsch: (f = msg.getRegulatorcontrolschedulefsch()) && proto.regulatormodule.RegulatorControlScheduleFSCH.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorControlFSCC} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorControlFSCC.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlfscc: (f = msg.getControlfscc()) && commonmodule_commonmodule_pb.ControlFSCC.toObject(includeInstance, f),
-      regulatorcontrolschedulefsch: (f = msg.getRegulatorcontrolschedulefsch()) && proto.regulatormodule.RegulatorControlScheduleFSCH.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -2174,7 +2174,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorControlFSCC}
  */
-proto.regulatormodule.RegulatorControlFSCC.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorControlFSCC.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorControlFSCC;
   return proto.regulatormodule.RegulatorControlFSCC.deserializeBinaryFromReader(msg, reader);
@@ -2188,26 +2188,26 @@ proto.regulatormodule.RegulatorControlFSCC.deserializeBinary = function (bytes) 
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorControlFSCC}
  */
-proto.regulatormodule.RegulatorControlFSCC.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorControlFSCC.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlFSCC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlFSCC.deserializeBinaryFromReader);
-        msg.setControlfscc(value);
-        break;
-      case 2:
-        var value = new proto.regulatormodule.RegulatorControlScheduleFSCH;
-        reader.readMessage(value, proto.regulatormodule.RegulatorControlScheduleFSCH.deserializeBinaryFromReader);
-        msg.setRegulatorcontrolschedulefsch(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlFSCC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlFSCC.deserializeBinaryFromReader);
+      msg.setControlfscc(value);
+      break;
+    case 2:
+      var value = new proto.regulatormodule.RegulatorControlScheduleFSCH;
+      reader.readMessage(value,proto.regulatormodule.RegulatorControlScheduleFSCH.deserializeBinaryFromReader);
+      msg.setRegulatorcontrolschedulefsch(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -2218,7 +2218,7 @@ proto.regulatormodule.RegulatorControlFSCC.deserializeBinaryFromReader = functio
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorControlFSCC.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorControlFSCC.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorControlFSCC.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2232,7 +2232,7 @@ proto.regulatormodule.RegulatorControlFSCC.prototype.serializeBinary = function 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorControlFSCC.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorControlFSCC.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlfscc();
   if (f != null) {
@@ -2257,7 +2257,7 @@ proto.regulatormodule.RegulatorControlFSCC.serializeBinaryToWriter = function (m
  * optional commonmodule.ControlFSCC controlFSCC = 1;
  * @return {?proto.commonmodule.ControlFSCC}
  */
-proto.regulatormodule.RegulatorControlFSCC.prototype.getControlfscc = function () {
+proto.regulatormodule.RegulatorControlFSCC.prototype.getControlfscc = function() {
   return /** @type{?proto.commonmodule.ControlFSCC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlFSCC, 1));
 };
@@ -2267,7 +2267,7 @@ proto.regulatormodule.RegulatorControlFSCC.prototype.getControlfscc = function (
  * @param {?proto.commonmodule.ControlFSCC|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlFSCC} returns this
 */
-proto.regulatormodule.RegulatorControlFSCC.prototype.setControlfscc = function (value) {
+proto.regulatormodule.RegulatorControlFSCC.prototype.setControlfscc = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2276,7 +2276,7 @@ proto.regulatormodule.RegulatorControlFSCC.prototype.setControlfscc = function (
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlFSCC} returns this
  */
-proto.regulatormodule.RegulatorControlFSCC.prototype.clearControlfscc = function () {
+proto.regulatormodule.RegulatorControlFSCC.prototype.clearControlfscc = function() {
   return this.setControlfscc(undefined);
 };
 
@@ -2285,7 +2285,7 @@ proto.regulatormodule.RegulatorControlFSCC.prototype.clearControlfscc = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlFSCC.prototype.hasControlfscc = function () {
+proto.regulatormodule.RegulatorControlFSCC.prototype.hasControlfscc = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2294,7 +2294,7 @@ proto.regulatormodule.RegulatorControlFSCC.prototype.hasControlfscc = function (
  * optional RegulatorControlScheduleFSCH regulatorControlScheduleFSCH = 2;
  * @return {?proto.regulatormodule.RegulatorControlScheduleFSCH}
  */
-proto.regulatormodule.RegulatorControlFSCC.prototype.getRegulatorcontrolschedulefsch = function () {
+proto.regulatormodule.RegulatorControlFSCC.prototype.getRegulatorcontrolschedulefsch = function() {
   return /** @type{?proto.regulatormodule.RegulatorControlScheduleFSCH} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorControlScheduleFSCH, 2));
 };
@@ -2304,7 +2304,7 @@ proto.regulatormodule.RegulatorControlFSCC.prototype.getRegulatorcontrolschedule
  * @param {?proto.regulatormodule.RegulatorControlScheduleFSCH|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlFSCC} returns this
 */
-proto.regulatormodule.RegulatorControlFSCC.prototype.setRegulatorcontrolschedulefsch = function (value) {
+proto.regulatormodule.RegulatorControlFSCC.prototype.setRegulatorcontrolschedulefsch = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2313,7 +2313,7 @@ proto.regulatormodule.RegulatorControlFSCC.prototype.setRegulatorcontrolschedule
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlFSCC} returns this
  */
-proto.regulatormodule.RegulatorControlFSCC.prototype.clearRegulatorcontrolschedulefsch = function () {
+proto.regulatormodule.RegulatorControlFSCC.prototype.clearRegulatorcontrolschedulefsch = function() {
   return this.setRegulatorcontrolschedulefsch(undefined);
 };
 
@@ -2322,7 +2322,7 @@ proto.regulatormodule.RegulatorControlFSCC.prototype.clearRegulatorcontrolschedu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlFSCC.prototype.hasRegulatorcontrolschedulefsch = function () {
+proto.regulatormodule.RegulatorControlFSCC.prototype.hasRegulatorcontrolschedulefsch = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2331,44 +2331,44 @@ proto.regulatormodule.RegulatorControlFSCC.prototype.hasRegulatorcontrolschedule
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorControl.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorControl.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorControl.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorControl.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorControl} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorControl.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
+check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
+regulatorcontrolfscc: (f = msg.getRegulatorcontrolfscc()) && proto.regulatormodule.RegulatorControlFSCC.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorControl} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorControl.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
-      check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
-      regulatorcontrolfscc: (f = msg.getRegulatorcontrolfscc()) && proto.regulatormodule.RegulatorControlFSCC.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -2377,7 +2377,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorControl}
  */
-proto.regulatormodule.RegulatorControl.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorControl.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorControl;
   return proto.regulatormodule.RegulatorControl.deserializeBinaryFromReader(msg, reader);
@@ -2391,31 +2391,31 @@ proto.regulatormodule.RegulatorControl.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorControl}
  */
-proto.regulatormodule.RegulatorControl.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorControl.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
-        msg.setControlvalue(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.CheckConditions;
-        reader.readMessage(value, commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
-        msg.setCheck(value);
-        break;
-      case 3:
-        var value = new proto.regulatormodule.RegulatorControlFSCC;
-        reader.readMessage(value, proto.regulatormodule.RegulatorControlFSCC.deserializeBinaryFromReader);
-        msg.setRegulatorcontrolfscc(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
+      msg.setControlvalue(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.CheckConditions;
+      reader.readMessage(value,commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
+      msg.setCheck(value);
+      break;
+    case 3:
+      var value = new proto.regulatormodule.RegulatorControlFSCC;
+      reader.readMessage(value,proto.regulatormodule.RegulatorControlFSCC.deserializeBinaryFromReader);
+      msg.setRegulatorcontrolfscc(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -2426,7 +2426,7 @@ proto.regulatormodule.RegulatorControl.deserializeBinaryFromReader = function (m
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorControl.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorControl.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2440,7 +2440,7 @@ proto.regulatormodule.RegulatorControl.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorControl.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorControl.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlvalue();
   if (f != null) {
@@ -2473,7 +2473,7 @@ proto.regulatormodule.RegulatorControl.serializeBinaryToWriter = function (messa
  * optional commonmodule.ControlValue controlValue = 1;
  * @return {?proto.commonmodule.ControlValue}
  */
-proto.regulatormodule.RegulatorControl.prototype.getControlvalue = function () {
+proto.regulatormodule.RegulatorControl.prototype.getControlvalue = function() {
   return /** @type{?proto.commonmodule.ControlValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlValue, 1));
 };
@@ -2483,7 +2483,7 @@ proto.regulatormodule.RegulatorControl.prototype.getControlvalue = function () {
  * @param {?proto.commonmodule.ControlValue|undefined} value
  * @return {!proto.regulatormodule.RegulatorControl} returns this
 */
-proto.regulatormodule.RegulatorControl.prototype.setControlvalue = function (value) {
+proto.regulatormodule.RegulatorControl.prototype.setControlvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2492,7 +2492,7 @@ proto.regulatormodule.RegulatorControl.prototype.setControlvalue = function (val
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControl} returns this
  */
-proto.regulatormodule.RegulatorControl.prototype.clearControlvalue = function () {
+proto.regulatormodule.RegulatorControl.prototype.clearControlvalue = function() {
   return this.setControlvalue(undefined);
 };
 
@@ -2501,7 +2501,7 @@ proto.regulatormodule.RegulatorControl.prototype.clearControlvalue = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControl.prototype.hasControlvalue = function () {
+proto.regulatormodule.RegulatorControl.prototype.hasControlvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2510,7 +2510,7 @@ proto.regulatormodule.RegulatorControl.prototype.hasControlvalue = function () {
  * optional commonmodule.CheckConditions check = 2;
  * @return {?proto.commonmodule.CheckConditions}
  */
-proto.regulatormodule.RegulatorControl.prototype.getCheck = function () {
+proto.regulatormodule.RegulatorControl.prototype.getCheck = function() {
   return /** @type{?proto.commonmodule.CheckConditions} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CheckConditions, 2));
 };
@@ -2520,7 +2520,7 @@ proto.regulatormodule.RegulatorControl.prototype.getCheck = function () {
  * @param {?proto.commonmodule.CheckConditions|undefined} value
  * @return {!proto.regulatormodule.RegulatorControl} returns this
 */
-proto.regulatormodule.RegulatorControl.prototype.setCheck = function (value) {
+proto.regulatormodule.RegulatorControl.prototype.setCheck = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2529,7 +2529,7 @@ proto.regulatormodule.RegulatorControl.prototype.setCheck = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControl} returns this
  */
-proto.regulatormodule.RegulatorControl.prototype.clearCheck = function () {
+proto.regulatormodule.RegulatorControl.prototype.clearCheck = function() {
   return this.setCheck(undefined);
 };
 
@@ -2538,7 +2538,7 @@ proto.regulatormodule.RegulatorControl.prototype.clearCheck = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControl.prototype.hasCheck = function () {
+proto.regulatormodule.RegulatorControl.prototype.hasCheck = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2547,7 +2547,7 @@ proto.regulatormodule.RegulatorControl.prototype.hasCheck = function () {
  * optional RegulatorControlFSCC regulatorControlFSCC = 3;
  * @return {?proto.regulatormodule.RegulatorControlFSCC}
  */
-proto.regulatormodule.RegulatorControl.prototype.getRegulatorcontrolfscc = function () {
+proto.regulatormodule.RegulatorControl.prototype.getRegulatorcontrolfscc = function() {
   return /** @type{?proto.regulatormodule.RegulatorControlFSCC} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorControlFSCC, 3));
 };
@@ -2557,7 +2557,7 @@ proto.regulatormodule.RegulatorControl.prototype.getRegulatorcontrolfscc = funct
  * @param {?proto.regulatormodule.RegulatorControlFSCC|undefined} value
  * @return {!proto.regulatormodule.RegulatorControl} returns this
 */
-proto.regulatormodule.RegulatorControl.prototype.setRegulatorcontrolfscc = function (value) {
+proto.regulatormodule.RegulatorControl.prototype.setRegulatorcontrolfscc = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -2566,7 +2566,7 @@ proto.regulatormodule.RegulatorControl.prototype.setRegulatorcontrolfscc = funct
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControl} returns this
  */
-proto.regulatormodule.RegulatorControl.prototype.clearRegulatorcontrolfscc = function () {
+proto.regulatormodule.RegulatorControl.prototype.clearRegulatorcontrolfscc = function() {
   return this.setRegulatorcontrolfscc(undefined);
 };
 
@@ -2575,7 +2575,7 @@ proto.regulatormodule.RegulatorControl.prototype.clearRegulatorcontrolfscc = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControl.prototype.hasRegulatorcontrolfscc = function () {
+proto.regulatormodule.RegulatorControl.prototype.hasRegulatorcontrolfscc = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -2584,42 +2584,42 @@ proto.regulatormodule.RegulatorControl.prototype.hasRegulatorcontrolfscc = funct
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorSystem.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorSystem.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorSystem.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorSystem.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorSystem} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorSystem.toObject = function(includeInstance, msg) {
+  var f, obj = {
+conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorSystem} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorSystem.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -2628,7 +2628,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorSystem}
  */
-proto.regulatormodule.RegulatorSystem.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorSystem.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorSystem;
   return proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader(msg, reader);
@@ -2642,21 +2642,21 @@ proto.regulatormodule.RegulatorSystem.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorSystem}
  */
-proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ConductingEquipment;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
-        msg.setConductingequipment(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ConductingEquipment;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
+      msg.setConductingequipment(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -2667,7 +2667,7 @@ proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader = function (ms
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorSystem.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorSystem.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorSystem.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2681,7 +2681,7 @@ proto.regulatormodule.RegulatorSystem.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorSystem.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorSystem.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getConductingequipment();
   if (f != null) {
@@ -2698,7 +2698,7 @@ proto.regulatormodule.RegulatorSystem.serializeBinaryToWriter = function (messag
  * optional commonmodule.ConductingEquipment conductingEquipment = 1;
  * @return {?proto.commonmodule.ConductingEquipment}
  */
-proto.regulatormodule.RegulatorSystem.prototype.getConductingequipment = function () {
+proto.regulatormodule.RegulatorSystem.prototype.getConductingequipment = function() {
   return /** @type{?proto.commonmodule.ConductingEquipment} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipment, 1));
 };
@@ -2708,7 +2708,7 @@ proto.regulatormodule.RegulatorSystem.prototype.getConductingequipment = functio
  * @param {?proto.commonmodule.ConductingEquipment|undefined} value
  * @return {!proto.regulatormodule.RegulatorSystem} returns this
 */
-proto.regulatormodule.RegulatorSystem.prototype.setConductingequipment = function (value) {
+proto.regulatormodule.RegulatorSystem.prototype.setConductingequipment = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2717,7 +2717,7 @@ proto.regulatormodule.RegulatorSystem.prototype.setConductingequipment = functio
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorSystem} returns this
  */
-proto.regulatormodule.RegulatorSystem.prototype.clearConductingequipment = function () {
+proto.regulatormodule.RegulatorSystem.prototype.clearConductingequipment = function() {
   return this.setConductingequipment(undefined);
 };
 
@@ -2726,7 +2726,7 @@ proto.regulatormodule.RegulatorSystem.prototype.clearConductingequipment = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorSystem.prototype.hasConductingequipment = function () {
+proto.regulatormodule.RegulatorSystem.prototype.hasConductingequipment = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2735,44 +2735,44 @@ proto.regulatormodule.RegulatorSystem.prototype.hasConductingequipment = functio
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorControlProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorControlProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorControlProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorControlProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorControlProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorControlProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+regulatorcontrol: (f = msg.getRegulatorcontrol()) && proto.regulatormodule.RegulatorControl.toObject(includeInstance, f),
+regulatorsystem: (f = msg.getRegulatorsystem()) && proto.regulatormodule.RegulatorSystem.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorControlProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorControlProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-      regulatorcontrol: (f = msg.getRegulatorcontrol()) && proto.regulatormodule.RegulatorControl.toObject(includeInstance, f),
-      regulatorsystem: (f = msg.getRegulatorsystem()) && proto.regulatormodule.RegulatorSystem.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -2781,7 +2781,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorControlProfile}
  */
-proto.regulatormodule.RegulatorControlProfile.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorControlProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorControlProfile;
   return proto.regulatormodule.RegulatorControlProfile.deserializeBinaryFromReader(msg, reader);
@@ -2795,31 +2795,31 @@ proto.regulatormodule.RegulatorControlProfile.deserializeBinary = function (byte
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorControlProfile}
  */
-proto.regulatormodule.RegulatorControlProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorControlProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-        msg.setControlmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.regulatormodule.RegulatorControl;
-        reader.readMessage(value, proto.regulatormodule.RegulatorControl.deserializeBinaryFromReader);
-        msg.setRegulatorcontrol(value);
-        break;
-      case 3:
-        var value = new proto.regulatormodule.RegulatorSystem;
-        reader.readMessage(value, proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader);
-        msg.setRegulatorsystem(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+      msg.setControlmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.regulatormodule.RegulatorControl;
+      reader.readMessage(value,proto.regulatormodule.RegulatorControl.deserializeBinaryFromReader);
+      msg.setRegulatorcontrol(value);
+      break;
+    case 3:
+      var value = new proto.regulatormodule.RegulatorSystem;
+      reader.readMessage(value,proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader);
+      msg.setRegulatorsystem(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -2830,7 +2830,7 @@ proto.regulatormodule.RegulatorControlProfile.deserializeBinaryFromReader = func
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorControlProfile.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorControlProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorControlProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2844,7 +2844,7 @@ proto.regulatormodule.RegulatorControlProfile.prototype.serializeBinary = functi
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorControlProfile.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorControlProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -2877,7 +2877,7 @@ proto.regulatormodule.RegulatorControlProfile.serializeBinaryToWriter = function
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.regulatormodule.RegulatorControlProfile.prototype.getControlmessageinfo = function () {
+proto.regulatormodule.RegulatorControlProfile.prototype.getControlmessageinfo = function() {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -2887,7 +2887,7 @@ proto.regulatormodule.RegulatorControlProfile.prototype.getControlmessageinfo = 
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlProfile} returns this
 */
-proto.regulatormodule.RegulatorControlProfile.prototype.setControlmessageinfo = function (value) {
+proto.regulatormodule.RegulatorControlProfile.prototype.setControlmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2896,7 +2896,7 @@ proto.regulatormodule.RegulatorControlProfile.prototype.setControlmessageinfo = 
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlProfile} returns this
  */
-proto.regulatormodule.RegulatorControlProfile.prototype.clearControlmessageinfo = function () {
+proto.regulatormodule.RegulatorControlProfile.prototype.clearControlmessageinfo = function() {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -2905,7 +2905,7 @@ proto.regulatormodule.RegulatorControlProfile.prototype.clearControlmessageinfo 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlProfile.prototype.hasControlmessageinfo = function () {
+proto.regulatormodule.RegulatorControlProfile.prototype.hasControlmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2914,7 +2914,7 @@ proto.regulatormodule.RegulatorControlProfile.prototype.hasControlmessageinfo = 
  * optional RegulatorControl regulatorControl = 2;
  * @return {?proto.regulatormodule.RegulatorControl}
  */
-proto.regulatormodule.RegulatorControlProfile.prototype.getRegulatorcontrol = function () {
+proto.regulatormodule.RegulatorControlProfile.prototype.getRegulatorcontrol = function() {
   return /** @type{?proto.regulatormodule.RegulatorControl} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorControl, 2));
 };
@@ -2924,7 +2924,7 @@ proto.regulatormodule.RegulatorControlProfile.prototype.getRegulatorcontrol = fu
  * @param {?proto.regulatormodule.RegulatorControl|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlProfile} returns this
 */
-proto.regulatormodule.RegulatorControlProfile.prototype.setRegulatorcontrol = function (value) {
+proto.regulatormodule.RegulatorControlProfile.prototype.setRegulatorcontrol = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2933,7 +2933,7 @@ proto.regulatormodule.RegulatorControlProfile.prototype.setRegulatorcontrol = fu
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlProfile} returns this
  */
-proto.regulatormodule.RegulatorControlProfile.prototype.clearRegulatorcontrol = function () {
+proto.regulatormodule.RegulatorControlProfile.prototype.clearRegulatorcontrol = function() {
   return this.setRegulatorcontrol(undefined);
 };
 
@@ -2942,7 +2942,7 @@ proto.regulatormodule.RegulatorControlProfile.prototype.clearRegulatorcontrol = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlProfile.prototype.hasRegulatorcontrol = function () {
+proto.regulatormodule.RegulatorControlProfile.prototype.hasRegulatorcontrol = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2951,7 +2951,7 @@ proto.regulatormodule.RegulatorControlProfile.prototype.hasRegulatorcontrol = fu
  * optional RegulatorSystem regulatorSystem = 3;
  * @return {?proto.regulatormodule.RegulatorSystem}
  */
-proto.regulatormodule.RegulatorControlProfile.prototype.getRegulatorsystem = function () {
+proto.regulatormodule.RegulatorControlProfile.prototype.getRegulatorsystem = function() {
   return /** @type{?proto.regulatormodule.RegulatorSystem} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorSystem, 3));
 };
@@ -2961,7 +2961,7 @@ proto.regulatormodule.RegulatorControlProfile.prototype.getRegulatorsystem = fun
  * @param {?proto.regulatormodule.RegulatorSystem|undefined} value
  * @return {!proto.regulatormodule.RegulatorControlProfile} returns this
 */
-proto.regulatormodule.RegulatorControlProfile.prototype.setRegulatorsystem = function (value) {
+proto.regulatormodule.RegulatorControlProfile.prototype.setRegulatorsystem = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -2970,7 +2970,7 @@ proto.regulatormodule.RegulatorControlProfile.prototype.setRegulatorsystem = fun
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorControlProfile} returns this
  */
-proto.regulatormodule.RegulatorControlProfile.prototype.clearRegulatorsystem = function () {
+proto.regulatormodule.RegulatorControlProfile.prototype.clearRegulatorsystem = function() {
   return this.setRegulatorsystem(undefined);
 };
 
@@ -2979,7 +2979,7 @@ proto.regulatormodule.RegulatorControlProfile.prototype.clearRegulatorsystem = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorControlProfile.prototype.hasRegulatorsystem = function () {
+proto.regulatormodule.RegulatorControlProfile.prototype.hasRegulatorsystem = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -2988,44 +2988,44 @@ proto.regulatormodule.RegulatorControlProfile.prototype.hasRegulatorsystem = fun
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorDiscreteControl.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorDiscreteControl.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorDiscreteControl.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorDiscreteControl.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorDiscreteControl} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorDiscreteControl.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
+check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
+regulatorcontrolatcc: (f = msg.getRegulatorcontrolatcc()) && proto.regulatormodule.RegulatorControlATCC.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorDiscreteControl} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorDiscreteControl.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
-      check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
-      regulatorcontrolatcc: (f = msg.getRegulatorcontrolatcc()) && proto.regulatormodule.RegulatorControlATCC.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3034,7 +3034,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorDiscreteControl}
  */
-proto.regulatormodule.RegulatorDiscreteControl.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorDiscreteControl.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorDiscreteControl;
   return proto.regulatormodule.RegulatorDiscreteControl.deserializeBinaryFromReader(msg, reader);
@@ -3048,31 +3048,31 @@ proto.regulatormodule.RegulatorDiscreteControl.deserializeBinary = function (byt
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorDiscreteControl}
  */
-proto.regulatormodule.RegulatorDiscreteControl.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorDiscreteControl.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
-        msg.setControlvalue(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.CheckConditions;
-        reader.readMessage(value, commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
-        msg.setCheck(value);
-        break;
-      case 3:
-        var value = new proto.regulatormodule.RegulatorControlATCC;
-        reader.readMessage(value, proto.regulatormodule.RegulatorControlATCC.deserializeBinaryFromReader);
-        msg.setRegulatorcontrolatcc(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
+      msg.setControlvalue(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.CheckConditions;
+      reader.readMessage(value,commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
+      msg.setCheck(value);
+      break;
+    case 3:
+      var value = new proto.regulatormodule.RegulatorControlATCC;
+      reader.readMessage(value,proto.regulatormodule.RegulatorControlATCC.deserializeBinaryFromReader);
+      msg.setRegulatorcontrolatcc(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -3083,7 +3083,7 @@ proto.regulatormodule.RegulatorDiscreteControl.deserializeBinaryFromReader = fun
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorDiscreteControl.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorDiscreteControl.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorDiscreteControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3097,7 +3097,7 @@ proto.regulatormodule.RegulatorDiscreteControl.prototype.serializeBinary = funct
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorDiscreteControl.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorDiscreteControl.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlvalue();
   if (f != null) {
@@ -3130,7 +3130,7 @@ proto.regulatormodule.RegulatorDiscreteControl.serializeBinaryToWriter = functio
  * optional commonmodule.ControlValue controlValue = 1;
  * @return {?proto.commonmodule.ControlValue}
  */
-proto.regulatormodule.RegulatorDiscreteControl.prototype.getControlvalue = function () {
+proto.regulatormodule.RegulatorDiscreteControl.prototype.getControlvalue = function() {
   return /** @type{?proto.commonmodule.ControlValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlValue, 1));
 };
@@ -3140,7 +3140,7 @@ proto.regulatormodule.RegulatorDiscreteControl.prototype.getControlvalue = funct
  * @param {?proto.commonmodule.ControlValue|undefined} value
  * @return {!proto.regulatormodule.RegulatorDiscreteControl} returns this
 */
-proto.regulatormodule.RegulatorDiscreteControl.prototype.setControlvalue = function (value) {
+proto.regulatormodule.RegulatorDiscreteControl.prototype.setControlvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3149,7 +3149,7 @@ proto.regulatormodule.RegulatorDiscreteControl.prototype.setControlvalue = funct
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorDiscreteControl} returns this
  */
-proto.regulatormodule.RegulatorDiscreteControl.prototype.clearControlvalue = function () {
+proto.regulatormodule.RegulatorDiscreteControl.prototype.clearControlvalue = function() {
   return this.setControlvalue(undefined);
 };
 
@@ -3158,7 +3158,7 @@ proto.regulatormodule.RegulatorDiscreteControl.prototype.clearControlvalue = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorDiscreteControl.prototype.hasControlvalue = function () {
+proto.regulatormodule.RegulatorDiscreteControl.prototype.hasControlvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3167,7 +3167,7 @@ proto.regulatormodule.RegulatorDiscreteControl.prototype.hasControlvalue = funct
  * optional commonmodule.CheckConditions check = 2;
  * @return {?proto.commonmodule.CheckConditions}
  */
-proto.regulatormodule.RegulatorDiscreteControl.prototype.getCheck = function () {
+proto.regulatormodule.RegulatorDiscreteControl.prototype.getCheck = function() {
   return /** @type{?proto.commonmodule.CheckConditions} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CheckConditions, 2));
 };
@@ -3177,7 +3177,7 @@ proto.regulatormodule.RegulatorDiscreteControl.prototype.getCheck = function () 
  * @param {?proto.commonmodule.CheckConditions|undefined} value
  * @return {!proto.regulatormodule.RegulatorDiscreteControl} returns this
 */
-proto.regulatormodule.RegulatorDiscreteControl.prototype.setCheck = function (value) {
+proto.regulatormodule.RegulatorDiscreteControl.prototype.setCheck = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3186,7 +3186,7 @@ proto.regulatormodule.RegulatorDiscreteControl.prototype.setCheck = function (va
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorDiscreteControl} returns this
  */
-proto.regulatormodule.RegulatorDiscreteControl.prototype.clearCheck = function () {
+proto.regulatormodule.RegulatorDiscreteControl.prototype.clearCheck = function() {
   return this.setCheck(undefined);
 };
 
@@ -3195,7 +3195,7 @@ proto.regulatormodule.RegulatorDiscreteControl.prototype.clearCheck = function (
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorDiscreteControl.prototype.hasCheck = function () {
+proto.regulatormodule.RegulatorDiscreteControl.prototype.hasCheck = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3204,7 +3204,7 @@ proto.regulatormodule.RegulatorDiscreteControl.prototype.hasCheck = function () 
  * optional RegulatorControlATCC regulatorControlATCC = 3;
  * @return {?proto.regulatormodule.RegulatorControlATCC}
  */
-proto.regulatormodule.RegulatorDiscreteControl.prototype.getRegulatorcontrolatcc = function () {
+proto.regulatormodule.RegulatorDiscreteControl.prototype.getRegulatorcontrolatcc = function() {
   return /** @type{?proto.regulatormodule.RegulatorControlATCC} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorControlATCC, 3));
 };
@@ -3214,7 +3214,7 @@ proto.regulatormodule.RegulatorDiscreteControl.prototype.getRegulatorcontrolatcc
  * @param {?proto.regulatormodule.RegulatorControlATCC|undefined} value
  * @return {!proto.regulatormodule.RegulatorDiscreteControl} returns this
 */
-proto.regulatormodule.RegulatorDiscreteControl.prototype.setRegulatorcontrolatcc = function (value) {
+proto.regulatormodule.RegulatorDiscreteControl.prototype.setRegulatorcontrolatcc = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -3223,7 +3223,7 @@ proto.regulatormodule.RegulatorDiscreteControl.prototype.setRegulatorcontrolatcc
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorDiscreteControl} returns this
  */
-proto.regulatormodule.RegulatorDiscreteControl.prototype.clearRegulatorcontrolatcc = function () {
+proto.regulatormodule.RegulatorDiscreteControl.prototype.clearRegulatorcontrolatcc = function() {
   return this.setRegulatorcontrolatcc(undefined);
 };
 
@@ -3232,7 +3232,7 @@ proto.regulatormodule.RegulatorDiscreteControl.prototype.clearRegulatorcontrolat
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorDiscreteControl.prototype.hasRegulatorcontrolatcc = function () {
+proto.regulatormodule.RegulatorDiscreteControl.prototype.hasRegulatorcontrolatcc = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -3241,44 +3241,44 @@ proto.regulatormodule.RegulatorDiscreteControl.prototype.hasRegulatorcontrolatcc
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorDiscreteControlProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorDiscreteControlProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorDiscreteControlProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorDiscreteControlProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+regulatordiscretecontrol: (f = msg.getRegulatordiscretecontrol()) && proto.regulatormodule.RegulatorDiscreteControl.toObject(includeInstance, f),
+regulatorsystem: (f = msg.getRegulatorsystem()) && proto.regulatormodule.RegulatorSystem.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorDiscreteControlProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorDiscreteControlProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-      regulatordiscretecontrol: (f = msg.getRegulatordiscretecontrol()) && proto.regulatormodule.RegulatorDiscreteControl.toObject(includeInstance, f),
-      regulatorsystem: (f = msg.getRegulatorsystem()) && proto.regulatormodule.RegulatorSystem.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3287,7 +3287,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorDiscreteControlProfile}
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorDiscreteControlProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorDiscreteControlProfile;
   return proto.regulatormodule.RegulatorDiscreteControlProfile.deserializeBinaryFromReader(msg, reader);
@@ -3301,31 +3301,31 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.deserializeBinary = functi
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorDiscreteControlProfile}
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorDiscreteControlProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-        msg.setControlmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.regulatormodule.RegulatorDiscreteControl;
-        reader.readMessage(value, proto.regulatormodule.RegulatorDiscreteControl.deserializeBinaryFromReader);
-        msg.setRegulatordiscretecontrol(value);
-        break;
-      case 3:
-        var value = new proto.regulatormodule.RegulatorSystem;
-        reader.readMessage(value, proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader);
-        msg.setRegulatorsystem(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+      msg.setControlmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.regulatormodule.RegulatorDiscreteControl;
+      reader.readMessage(value,proto.regulatormodule.RegulatorDiscreteControl.deserializeBinaryFromReader);
+      msg.setRegulatordiscretecontrol(value);
+      break;
+    case 3:
+      var value = new proto.regulatormodule.RegulatorSystem;
+      reader.readMessage(value,proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader);
+      msg.setRegulatorsystem(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -3336,7 +3336,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.deserializeBinaryFromReade
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorDiscreteControlProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3350,7 +3350,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.serializeBinary 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorDiscreteControlProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -3383,7 +3383,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.serializeBinaryToWriter = 
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.getControlmessageinfo = function () {
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.getControlmessageinfo = function() {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -3393,7 +3393,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.getControlmessag
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.regulatormodule.RegulatorDiscreteControlProfile} returns this
 */
-proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.setControlmessageinfo = function (value) {
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.setControlmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3402,7 +3402,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.setControlmessag
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorDiscreteControlProfile} returns this
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.clearControlmessageinfo = function () {
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.clearControlmessageinfo = function() {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -3411,7 +3411,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.clearControlmess
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.hasControlmessageinfo = function () {
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.hasControlmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3420,7 +3420,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.hasControlmessag
  * optional RegulatorDiscreteControl regulatorDiscreteControl = 2;
  * @return {?proto.regulatormodule.RegulatorDiscreteControl}
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.getRegulatordiscretecontrol = function () {
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.getRegulatordiscretecontrol = function() {
   return /** @type{?proto.regulatormodule.RegulatorDiscreteControl} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorDiscreteControl, 2));
 };
@@ -3430,7 +3430,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.getRegulatordisc
  * @param {?proto.regulatormodule.RegulatorDiscreteControl|undefined} value
  * @return {!proto.regulatormodule.RegulatorDiscreteControlProfile} returns this
 */
-proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.setRegulatordiscretecontrol = function (value) {
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.setRegulatordiscretecontrol = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3439,7 +3439,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.setRegulatordisc
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorDiscreteControlProfile} returns this
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.clearRegulatordiscretecontrol = function () {
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.clearRegulatordiscretecontrol = function() {
   return this.setRegulatordiscretecontrol(undefined);
 };
 
@@ -3448,7 +3448,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.clearRegulatordi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.hasRegulatordiscretecontrol = function () {
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.hasRegulatordiscretecontrol = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3457,7 +3457,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.hasRegulatordisc
  * optional RegulatorSystem regulatorSystem = 3;
  * @return {?proto.regulatormodule.RegulatorSystem}
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.getRegulatorsystem = function () {
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.getRegulatorsystem = function() {
   return /** @type{?proto.regulatormodule.RegulatorSystem} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorSystem, 3));
 };
@@ -3467,7 +3467,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.getRegulatorsyst
  * @param {?proto.regulatormodule.RegulatorSystem|undefined} value
  * @return {!proto.regulatormodule.RegulatorDiscreteControlProfile} returns this
 */
-proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.setRegulatorsystem = function (value) {
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.setRegulatorsystem = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -3476,7 +3476,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.setRegulatorsyst
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorDiscreteControlProfile} returns this
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.clearRegulatorsystem = function () {
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.clearRegulatorsystem = function() {
   return this.setRegulatorsystem(undefined);
 };
 
@@ -3485,7 +3485,7 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.clearRegulatorsy
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.hasRegulatorsystem = function () {
+proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.hasRegulatorsystem = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -3494,60 +3494,62 @@ proto.regulatormodule.RegulatorDiscreteControlProfile.prototype.hasRegulatorsyst
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorEventAndStatusATCC.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorEventAndStatusATCC.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorEventAndStatusATCC} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorEventAndStatusATCC.toObject = function(includeInstance, msg) {
+  var f, obj = {
+bndctr: (f = msg.getBndctr()) && commonmodule_commonmodule_pb.ASG.toObject(includeInstance, f),
+bndwid: (f = msg.getBndwid()) && commonmodule_commonmodule_pb.ASG.toObject(includeInstance, f),
+bndwidhi: (f = msg.getBndwidhi()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
+bndwidlo: (f = msg.getBndwidlo()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
+dirctlrev: (f = msg.getDirctlrev()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
+dirindt: (f = msg.getDirindt()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
+dirrev: (f = msg.getDirrev()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
+ldcr: (f = msg.getLdcr()) && commonmodule_commonmodule_pb.ASG.toObject(includeInstance, f),
+ldcx: (f = msg.getLdcx()) && commonmodule_commonmodule_pb.ASG.toObject(includeInstance, f),
+parop: (f = msg.getParop()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+ramprates: (f = msg.getRamprates()) && commonmodule_commonmodule_pb.RampRate.toObject(includeInstance, f),
+state: (f = msg.getState()) && commonmodule_commonmodule_pb.Optional_StateKind.toObject(includeInstance, f),
+stdltmms: (f = msg.getStdltmms()) && commonmodule_commonmodule_pb.StatusINC.toObject(includeInstance, f),
+tapoperr: (f = msg.getTapoperr()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+tappos: (f = msg.getTappos()) && commonmodule_commonmodule_pb.PhaseINS.toObject(includeInstance, f),
+vollmthi: (f = msg.getVollmthi()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
+vollmtlo: (f = msg.getVollmtlo()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
+volspt: (f = msg.getVolspt()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
+voltagesetpointenabled: (f = msg.getVoltagesetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+dirmod: (f = msg.getDirmod()) && commonmodule_commonmodule_pb.Optional_DirectionModeKind.toObject(includeInstance, f),
+vollmtmode: (f = msg.getVollmtmode()) && commonmodule_commonmodule_pb.Optional_VoltLimitModeKind.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorEventAndStatusATCC} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorEventAndStatusATCC.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      bndctr: (f = msg.getBndctr()) && commonmodule_commonmodule_pb.ASG.toObject(includeInstance, f),
-      bndwid: (f = msg.getBndwid()) && commonmodule_commonmodule_pb.ASG.toObject(includeInstance, f),
-      bndwidhi: (f = msg.getBndwidhi()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
-      bndwidlo: (f = msg.getBndwidlo()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
-      dirctlrev: (f = msg.getDirctlrev()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
-      dirindt: (f = msg.getDirindt()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
-      dirrev: (f = msg.getDirrev()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
-      ldcr: (f = msg.getLdcr()) && commonmodule_commonmodule_pb.ASG.toObject(includeInstance, f),
-      ldcx: (f = msg.getLdcx()) && commonmodule_commonmodule_pb.ASG.toObject(includeInstance, f),
-      parop: (f = msg.getParop()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      ramprates: (f = msg.getRamprates()) && commonmodule_commonmodule_pb.RampRate.toObject(includeInstance, f),
-      state: (f = msg.getState()) && commonmodule_commonmodule_pb.Optional_StateKind.toObject(includeInstance, f),
-      stdltmms: (f = msg.getStdltmms()) && commonmodule_commonmodule_pb.StatusINC.toObject(includeInstance, f),
-      tapoperr: (f = msg.getTapoperr()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      tappos: (f = msg.getTappos()) && commonmodule_commonmodule_pb.PhaseINS.toObject(includeInstance, f),
-      vollmthi: (f = msg.getVollmthi()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
-      vollmtlo: (f = msg.getVollmtlo()) && commonmodule_commonmodule_pb.PhaseSPS.toObject(includeInstance, f),
-      volspt: (f = msg.getVolspt()) && commonmodule_commonmodule_pb.PhaseAPC.toObject(includeInstance, f),
-      voltagesetpointenabled: (f = msg.getVoltagesetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3556,7 +3558,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorEventAndStatusATCC;
   return proto.regulatormodule.RegulatorEventAndStatusATCC.deserializeBinaryFromReader(msg, reader);
@@ -3570,111 +3572,121 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.deserializeBinary = function (
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ASG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ASG.deserializeBinaryFromReader);
-        msg.setBndctr(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ASG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ASG.deserializeBinaryFromReader);
-        msg.setBndwid(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.PhaseSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
-        msg.setBndwidhi(value);
-        break;
-      case 4:
-        var value = new commonmodule_commonmodule_pb.PhaseSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
-        msg.setBndwidlo(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.PhaseSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
-        msg.setDirctlrev(value);
-        break;
-      case 6:
-        var value = new commonmodule_commonmodule_pb.PhaseSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
-        msg.setDirindt(value);
-        break;
-      case 7:
-        var value = new commonmodule_commonmodule_pb.PhaseSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
-        msg.setDirrev(value);
-        break;
-      case 8:
-        var value = new commonmodule_commonmodule_pb.ASG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ASG.deserializeBinaryFromReader);
-        msg.setLdcr(value);
-        break;
-      case 9:
-        var value = new commonmodule_commonmodule_pb.ASG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ASG.deserializeBinaryFromReader);
-        msg.setLdcx(value);
-        break;
-      case 10:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setParop(value);
-        break;
-      case 11:
-        var value = new commonmodule_commonmodule_pb.RampRate;
-        reader.readMessage(value, commonmodule_commonmodule_pb.RampRate.deserializeBinaryFromReader);
-        msg.setRamprates(value);
-        break;
-      case 12:
-        var value = new commonmodule_commonmodule_pb.Optional_StateKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_StateKind.deserializeBinaryFromReader);
-        msg.setState(value);
-        break;
-      case 13:
-        var value = new commonmodule_commonmodule_pb.StatusINC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusINC.deserializeBinaryFromReader);
-        msg.setStdltmms(value);
-        break;
-      case 14:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setTapoperr(value);
-        break;
-      case 15:
-        var value = new commonmodule_commonmodule_pb.PhaseINS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseINS.deserializeBinaryFromReader);
-        msg.setTappos(value);
-        break;
-      case 16:
-        var value = new commonmodule_commonmodule_pb.PhaseSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
-        msg.setVollmthi(value);
-        break;
-      case 17:
-        var value = new commonmodule_commonmodule_pb.PhaseSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
-        msg.setVollmtlo(value);
-        break;
-      case 18:
-        var value = new commonmodule_commonmodule_pb.PhaseAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
-        msg.setVolspt(value);
-        break;
-      case 19:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setVoltagesetpointenabled(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ASG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ASG.deserializeBinaryFromReader);
+      msg.setBndctr(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ASG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ASG.deserializeBinaryFromReader);
+      msg.setBndwid(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.PhaseSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
+      msg.setBndwidhi(value);
+      break;
+    case 4:
+      var value = new commonmodule_commonmodule_pb.PhaseSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
+      msg.setBndwidlo(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.PhaseSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
+      msg.setDirctlrev(value);
+      break;
+    case 6:
+      var value = new commonmodule_commonmodule_pb.PhaseSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
+      msg.setDirindt(value);
+      break;
+    case 7:
+      var value = new commonmodule_commonmodule_pb.PhaseSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
+      msg.setDirrev(value);
+      break;
+    case 8:
+      var value = new commonmodule_commonmodule_pb.ASG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ASG.deserializeBinaryFromReader);
+      msg.setLdcr(value);
+      break;
+    case 9:
+      var value = new commonmodule_commonmodule_pb.ASG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ASG.deserializeBinaryFromReader);
+      msg.setLdcx(value);
+      break;
+    case 10:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setParop(value);
+      break;
+    case 11:
+      var value = new commonmodule_commonmodule_pb.RampRate;
+      reader.readMessage(value,commonmodule_commonmodule_pb.RampRate.deserializeBinaryFromReader);
+      msg.setRamprates(value);
+      break;
+    case 12:
+      var value = new commonmodule_commonmodule_pb.Optional_StateKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_StateKind.deserializeBinaryFromReader);
+      msg.setState(value);
+      break;
+    case 13:
+      var value = new commonmodule_commonmodule_pb.StatusINC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusINC.deserializeBinaryFromReader);
+      msg.setStdltmms(value);
+      break;
+    case 14:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setTapoperr(value);
+      break;
+    case 15:
+      var value = new commonmodule_commonmodule_pb.PhaseINS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseINS.deserializeBinaryFromReader);
+      msg.setTappos(value);
+      break;
+    case 16:
+      var value = new commonmodule_commonmodule_pb.PhaseSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
+      msg.setVollmthi(value);
+      break;
+    case 17:
+      var value = new commonmodule_commonmodule_pb.PhaseSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseSPS.deserializeBinaryFromReader);
+      msg.setVollmtlo(value);
+      break;
+    case 18:
+      var value = new commonmodule_commonmodule_pb.PhaseAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseAPC.deserializeBinaryFromReader);
+      msg.setVolspt(value);
+      break;
+    case 19:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setVoltagesetpointenabled(value);
+      break;
+    case 20:
+      var value = new commonmodule_commonmodule_pb.Optional_DirectionModeKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_DirectionModeKind.deserializeBinaryFromReader);
+      msg.setDirmod(value);
+      break;
+    case 21:
+      var value = new commonmodule_commonmodule_pb.Optional_VoltLimitModeKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_VoltLimitModeKind.deserializeBinaryFromReader);
+      msg.setVollmtmode(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -3685,7 +3697,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.deserializeBinaryFromReader = 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorEventAndStatusATCC.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3699,7 +3711,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.serializeBinary = fu
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getBndctr();
   if (f != null) {
@@ -3853,6 +3865,22 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.serializeBinaryToWriter = func
       commonmodule_commonmodule_pb.StatusSPS.serializeBinaryToWriter
     );
   }
+  f = message.getDirmod();
+  if (f != null) {
+    writer.writeMessage(
+      20,
+      f,
+      commonmodule_commonmodule_pb.Optional_DirectionModeKind.serializeBinaryToWriter
+    );
+  }
+  f = message.getVollmtmode();
+  if (f != null) {
+    writer.writeMessage(
+      21,
+      f,
+      commonmodule_commonmodule_pb.Optional_VoltLimitModeKind.serializeBinaryToWriter
+    );
+  }
 };
 
 
@@ -3860,7 +3888,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.serializeBinaryToWriter = func
  * optional commonmodule.ASG BndCtr = 1;
  * @return {?proto.commonmodule.ASG}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getBndctr = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getBndctr = function() {
   return /** @type{?proto.commonmodule.ASG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ASG, 1));
 };
@@ -3870,7 +3898,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getBndctr = function
  * @param {?proto.commonmodule.ASG|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setBndctr = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setBndctr = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3879,7 +3907,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setBndctr = function
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearBndctr = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearBndctr = function() {
   return this.setBndctr(undefined);
 };
 
@@ -3888,7 +3916,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearBndctr = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasBndctr = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasBndctr = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3897,7 +3925,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasBndctr = function
  * optional commonmodule.ASG BndWid = 2;
  * @return {?proto.commonmodule.ASG}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getBndwid = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getBndwid = function() {
   return /** @type{?proto.commonmodule.ASG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ASG, 2));
 };
@@ -3907,7 +3935,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getBndwid = function
  * @param {?proto.commonmodule.ASG|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setBndwid = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setBndwid = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3916,7 +3944,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setBndwid = function
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearBndwid = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearBndwid = function() {
   return this.setBndwid(undefined);
 };
 
@@ -3925,7 +3953,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearBndwid = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasBndwid = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasBndwid = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3934,7 +3962,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasBndwid = function
  * optional commonmodule.PhaseSPS BndWidHi = 3;
  * @return {?proto.commonmodule.PhaseSPS}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getBndwidhi = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getBndwidhi = function() {
   return /** @type{?proto.commonmodule.PhaseSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPS, 3));
 };
@@ -3944,7 +3972,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getBndwidhi = functi
  * @param {?proto.commonmodule.PhaseSPS|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setBndwidhi = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setBndwidhi = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -3953,7 +3981,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setBndwidhi = functi
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearBndwidhi = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearBndwidhi = function() {
   return this.setBndwidhi(undefined);
 };
 
@@ -3962,7 +3990,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearBndwidhi = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasBndwidhi = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasBndwidhi = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -3971,7 +3999,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasBndwidhi = functi
  * optional commonmodule.PhaseSPS BndWidLo = 4;
  * @return {?proto.commonmodule.PhaseSPS}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getBndwidlo = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getBndwidlo = function() {
   return /** @type{?proto.commonmodule.PhaseSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPS, 4));
 };
@@ -3981,7 +4009,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getBndwidlo = functi
  * @param {?proto.commonmodule.PhaseSPS|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setBndwidlo = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setBndwidlo = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -3990,7 +4018,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setBndwidlo = functi
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearBndwidlo = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearBndwidlo = function() {
   return this.setBndwidlo(undefined);
 };
 
@@ -3999,7 +4027,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearBndwidlo = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasBndwidlo = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasBndwidlo = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -4008,7 +4036,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasBndwidlo = functi
  * optional commonmodule.PhaseSPS DirCtlRev = 5;
  * @return {?proto.commonmodule.PhaseSPS}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getDirctlrev = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getDirctlrev = function() {
   return /** @type{?proto.commonmodule.PhaseSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPS, 5));
 };
@@ -4018,7 +4046,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getDirctlrev = funct
  * @param {?proto.commonmodule.PhaseSPS|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setDirctlrev = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setDirctlrev = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -4027,7 +4055,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setDirctlrev = funct
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearDirctlrev = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearDirctlrev = function() {
   return this.setDirctlrev(undefined);
 };
 
@@ -4036,7 +4064,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearDirctlrev = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasDirctlrev = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasDirctlrev = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -4045,7 +4073,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasDirctlrev = funct
  * optional commonmodule.PhaseSPS DirIndt = 6;
  * @return {?proto.commonmodule.PhaseSPS}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getDirindt = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getDirindt = function() {
   return /** @type{?proto.commonmodule.PhaseSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPS, 6));
 };
@@ -4055,7 +4083,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getDirindt = functio
  * @param {?proto.commonmodule.PhaseSPS|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setDirindt = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setDirindt = function(value) {
   return jspb.Message.setWrapperField(this, 6, value);
 };
 
@@ -4064,7 +4092,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setDirindt = functio
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearDirindt = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearDirindt = function() {
   return this.setDirindt(undefined);
 };
 
@@ -4073,7 +4101,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearDirindt = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasDirindt = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasDirindt = function() {
   return jspb.Message.getField(this, 6) != null;
 };
 
@@ -4082,7 +4110,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasDirindt = functio
  * optional commonmodule.PhaseSPS DirRev = 7;
  * @return {?proto.commonmodule.PhaseSPS}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getDirrev = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getDirrev = function() {
   return /** @type{?proto.commonmodule.PhaseSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPS, 7));
 };
@@ -4092,7 +4120,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getDirrev = function
  * @param {?proto.commonmodule.PhaseSPS|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setDirrev = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setDirrev = function(value) {
   return jspb.Message.setWrapperField(this, 7, value);
 };
 
@@ -4101,7 +4129,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setDirrev = function
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearDirrev = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearDirrev = function() {
   return this.setDirrev(undefined);
 };
 
@@ -4110,7 +4138,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearDirrev = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasDirrev = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasDirrev = function() {
   return jspb.Message.getField(this, 7) != null;
 };
 
@@ -4119,7 +4147,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasDirrev = function
  * optional commonmodule.ASG LDCR = 8;
  * @return {?proto.commonmodule.ASG}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getLdcr = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getLdcr = function() {
   return /** @type{?proto.commonmodule.ASG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ASG, 8));
 };
@@ -4129,7 +4157,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getLdcr = function (
  * @param {?proto.commonmodule.ASG|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setLdcr = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setLdcr = function(value) {
   return jspb.Message.setWrapperField(this, 8, value);
 };
 
@@ -4138,7 +4166,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setLdcr = function (
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearLdcr = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearLdcr = function() {
   return this.setLdcr(undefined);
 };
 
@@ -4147,7 +4175,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearLdcr = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasLdcr = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasLdcr = function() {
   return jspb.Message.getField(this, 8) != null;
 };
 
@@ -4156,7 +4184,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasLdcr = function (
  * optional commonmodule.ASG LDCX = 9;
  * @return {?proto.commonmodule.ASG}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getLdcx = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getLdcx = function() {
   return /** @type{?proto.commonmodule.ASG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ASG, 9));
 };
@@ -4166,7 +4194,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getLdcx = function (
  * @param {?proto.commonmodule.ASG|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setLdcx = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setLdcx = function(value) {
   return jspb.Message.setWrapperField(this, 9, value);
 };
 
@@ -4175,7 +4203,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setLdcx = function (
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearLdcx = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearLdcx = function() {
   return this.setLdcx(undefined);
 };
 
@@ -4184,7 +4212,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearLdcx = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasLdcx = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasLdcx = function() {
   return jspb.Message.getField(this, 9) != null;
 };
 
@@ -4193,7 +4221,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasLdcx = function (
  * optional commonmodule.StatusSPS ParOp = 10;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getParop = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getParop = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 10));
 };
@@ -4203,7 +4231,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getParop = function 
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setParop = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setParop = function(value) {
   return jspb.Message.setWrapperField(this, 10, value);
 };
 
@@ -4212,7 +4240,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setParop = function 
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearParop = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearParop = function() {
   return this.setParop(undefined);
 };
 
@@ -4221,7 +4249,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearParop = functio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasParop = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasParop = function() {
   return jspb.Message.getField(this, 10) != null;
 };
 
@@ -4230,7 +4258,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasParop = function 
  * optional commonmodule.RampRate rampRates = 11;
  * @return {?proto.commonmodule.RampRate}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getRamprates = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getRamprates = function() {
   return /** @type{?proto.commonmodule.RampRate} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.RampRate, 11));
 };
@@ -4240,7 +4268,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getRamprates = funct
  * @param {?proto.commonmodule.RampRate|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setRamprates = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setRamprates = function(value) {
   return jspb.Message.setWrapperField(this, 11, value);
 };
 
@@ -4249,7 +4277,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setRamprates = funct
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearRamprates = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearRamprates = function() {
   return this.setRamprates(undefined);
 };
 
@@ -4258,7 +4286,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearRamprates = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasRamprates = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasRamprates = function() {
   return jspb.Message.getField(this, 11) != null;
 };
 
@@ -4267,7 +4295,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasRamprates = funct
  * optional commonmodule.Optional_StateKind state = 12;
  * @return {?proto.commonmodule.Optional_StateKind}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getState = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getState = function() {
   return /** @type{?proto.commonmodule.Optional_StateKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_StateKind, 12));
 };
@@ -4277,7 +4305,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getState = function 
  * @param {?proto.commonmodule.Optional_StateKind|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setState = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setState = function(value) {
   return jspb.Message.setWrapperField(this, 12, value);
 };
 
@@ -4286,7 +4314,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setState = function 
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearState = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearState = function() {
   return this.setState(undefined);
 };
 
@@ -4295,7 +4323,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearState = functio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasState = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasState = function() {
   return jspb.Message.getField(this, 12) != null;
 };
 
@@ -4304,7 +4332,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasState = function 
  * optional commonmodule.StatusINC StDlTmms = 13;
  * @return {?proto.commonmodule.StatusINC}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getStdltmms = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getStdltmms = function() {
   return /** @type{?proto.commonmodule.StatusINC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusINC, 13));
 };
@@ -4314,7 +4342,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getStdltmms = functi
  * @param {?proto.commonmodule.StatusINC|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setStdltmms = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setStdltmms = function(value) {
   return jspb.Message.setWrapperField(this, 13, value);
 };
 
@@ -4323,7 +4351,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setStdltmms = functi
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearStdltmms = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearStdltmms = function() {
   return this.setStdltmms(undefined);
 };
 
@@ -4332,7 +4360,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearStdltmms = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasStdltmms = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasStdltmms = function() {
   return jspb.Message.getField(this, 13) != null;
 };
 
@@ -4341,7 +4369,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasStdltmms = functi
  * optional commonmodule.StatusSPS TapOpErr = 14;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getTapoperr = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getTapoperr = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 14));
 };
@@ -4351,7 +4379,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getTapoperr = functi
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setTapoperr = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setTapoperr = function(value) {
   return jspb.Message.setWrapperField(this, 14, value);
 };
 
@@ -4360,7 +4388,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setTapoperr = functi
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearTapoperr = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearTapoperr = function() {
   return this.setTapoperr(undefined);
 };
 
@@ -4369,7 +4397,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearTapoperr = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasTapoperr = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasTapoperr = function() {
   return jspb.Message.getField(this, 14) != null;
 };
 
@@ -4378,7 +4406,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasTapoperr = functi
  * optional commonmodule.PhaseINS TapPos = 15;
  * @return {?proto.commonmodule.PhaseINS}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getTappos = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getTappos = function() {
   return /** @type{?proto.commonmodule.PhaseINS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseINS, 15));
 };
@@ -4388,7 +4416,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getTappos = function
  * @param {?proto.commonmodule.PhaseINS|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setTappos = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setTappos = function(value) {
   return jspb.Message.setWrapperField(this, 15, value);
 };
 
@@ -4397,7 +4425,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setTappos = function
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearTappos = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearTappos = function() {
   return this.setTappos(undefined);
 };
 
@@ -4406,7 +4434,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearTappos = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasTappos = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasTappos = function() {
   return jspb.Message.getField(this, 15) != null;
 };
 
@@ -4415,7 +4443,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasTappos = function
  * optional commonmodule.PhaseSPS VolLmtHi = 16;
  * @return {?proto.commonmodule.PhaseSPS}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getVollmthi = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getVollmthi = function() {
   return /** @type{?proto.commonmodule.PhaseSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPS, 16));
 };
@@ -4425,7 +4453,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getVollmthi = functi
  * @param {?proto.commonmodule.PhaseSPS|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setVollmthi = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setVollmthi = function(value) {
   return jspb.Message.setWrapperField(this, 16, value);
 };
 
@@ -4434,7 +4462,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setVollmthi = functi
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearVollmthi = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearVollmthi = function() {
   return this.setVollmthi(undefined);
 };
 
@@ -4443,7 +4471,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearVollmthi = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasVollmthi = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasVollmthi = function() {
   return jspb.Message.getField(this, 16) != null;
 };
 
@@ -4452,7 +4480,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasVollmthi = functi
  * optional commonmodule.PhaseSPS VolLmtLo = 17;
  * @return {?proto.commonmodule.PhaseSPS}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getVollmtlo = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getVollmtlo = function() {
   return /** @type{?proto.commonmodule.PhaseSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseSPS, 17));
 };
@@ -4462,7 +4490,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getVollmtlo = functi
  * @param {?proto.commonmodule.PhaseSPS|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setVollmtlo = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setVollmtlo = function(value) {
   return jspb.Message.setWrapperField(this, 17, value);
 };
 
@@ -4471,7 +4499,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setVollmtlo = functi
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearVollmtlo = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearVollmtlo = function() {
   return this.setVollmtlo(undefined);
 };
 
@@ -4480,7 +4508,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearVollmtlo = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasVollmtlo = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasVollmtlo = function() {
   return jspb.Message.getField(this, 17) != null;
 };
 
@@ -4489,7 +4517,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasVollmtlo = functi
  * optional commonmodule.PhaseAPC VolSpt = 18;
  * @return {?proto.commonmodule.PhaseAPC}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getVolspt = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getVolspt = function() {
   return /** @type{?proto.commonmodule.PhaseAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseAPC, 18));
 };
@@ -4499,7 +4527,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getVolspt = function
  * @param {?proto.commonmodule.PhaseAPC|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setVolspt = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setVolspt = function(value) {
   return jspb.Message.setWrapperField(this, 18, value);
 };
 
@@ -4508,7 +4536,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setVolspt = function
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearVolspt = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearVolspt = function() {
   return this.setVolspt(undefined);
 };
 
@@ -4517,7 +4545,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearVolspt = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasVolspt = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasVolspt = function() {
   return jspb.Message.getField(this, 18) != null;
 };
 
@@ -4526,7 +4554,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasVolspt = function
  * optional commonmodule.StatusSPS voltageSetPointEnabled = 19;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getVoltagesetpointenabled = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getVoltagesetpointenabled = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 19));
 };
@@ -4536,7 +4564,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getVoltagesetpointen
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setVoltagesetpointenabled = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setVoltagesetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 19, value);
 };
 
@@ -4545,7 +4573,7 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setVoltagesetpointen
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearVoltagesetpointenabled = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearVoltagesetpointenabled = function() {
   return this.setVoltagesetpointenabled(undefined);
 };
 
@@ -4554,8 +4582,82 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearVoltagesetpoint
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasVoltagesetpointenabled = function () {
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasVoltagesetpointenabled = function() {
   return jspb.Message.getField(this, 19) != null;
+};
+
+
+/**
+ * optional commonmodule.Optional_DirectionModeKind DirMod = 20;
+ * @return {?proto.commonmodule.Optional_DirectionModeKind}
+ */
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getDirmod = function() {
+  return /** @type{?proto.commonmodule.Optional_DirectionModeKind} */ (
+    jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_DirectionModeKind, 20));
+};
+
+
+/**
+ * @param {?proto.commonmodule.Optional_DirectionModeKind|undefined} value
+ * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
+*/
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setDirmod = function(value) {
+  return jspb.Message.setWrapperField(this, 20, value);
+};
+
+
+/**
+ * Clears the message field making it undefined.
+ * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
+ */
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearDirmod = function() {
+  return this.setDirmod(undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasDirmod = function() {
+  return jspb.Message.getField(this, 20) != null;
+};
+
+
+/**
+ * optional commonmodule.Optional_VoltLimitModeKind VolLmtMode = 21;
+ * @return {?proto.commonmodule.Optional_VoltLimitModeKind}
+ */
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.getVollmtmode = function() {
+  return /** @type{?proto.commonmodule.Optional_VoltLimitModeKind} */ (
+    jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_VoltLimitModeKind, 21));
+};
+
+
+/**
+ * @param {?proto.commonmodule.Optional_VoltLimitModeKind|undefined} value
+ * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
+*/
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.setVollmtmode = function(value) {
+  return jspb.Message.setWrapperField(this, 21, value);
+};
+
+
+/**
+ * Clears the message field making it undefined.
+ * @return {!proto.regulatormodule.RegulatorEventAndStatusATCC} returns this
+ */
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.clearVollmtmode = function() {
+  return this.setVollmtmode(undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasVollmtmode = function() {
+  return jspb.Message.getField(this, 21) != null;
 };
 
 
@@ -4563,44 +4665,44 @@ proto.regulatormodule.RegulatorEventAndStatusATCC.prototype.hasVoltagesetpointen
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorEventAndStatusANCR.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorEventAndStatusANCR.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorEventAndStatusANCR} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorEventAndStatusANCR.toObject = function(includeInstance, msg) {
+  var f, obj = {
+logicalnodeforeventandstatus: (f = msg.getLogicalnodeforeventandstatus()) && commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.toObject(includeInstance, f),
+dynamictest: (f = msg.getDynamictest()) && commonmodule_commonmodule_pb.ENS_DynamicTestKind.toObject(includeInstance, f),
+pointstatus: (f = msg.getPointstatus()) && proto.regulatormodule.RegulatorEventAndStatusATCC.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorEventAndStatusANCR} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorEventAndStatusANCR.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      logicalnodeforeventandstatus: (f = msg.getLogicalnodeforeventandstatus()) && commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.toObject(includeInstance, f),
-      dynamictest: (f = msg.getDynamictest()) && commonmodule_commonmodule_pb.ENS_DynamicTestKind.toObject(includeInstance, f),
-      pointstatus: (f = msg.getPointstatus()) && proto.regulatormodule.RegulatorEventAndStatusATCC.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -4609,7 +4711,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusANCR}
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorEventAndStatusANCR.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorEventAndStatusANCR;
   return proto.regulatormodule.RegulatorEventAndStatusANCR.deserializeBinaryFromReader(msg, reader);
@@ -4623,31 +4725,31 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.deserializeBinary = function (
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusANCR}
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorEventAndStatusANCR.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus;
-        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.deserializeBinaryFromReader);
-        msg.setLogicalnodeforeventandstatus(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ENS_DynamicTestKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ENS_DynamicTestKind.deserializeBinaryFromReader);
-        msg.setDynamictest(value);
-        break;
-      case 3:
-        var value = new proto.regulatormodule.RegulatorEventAndStatusATCC;
-        reader.readMessage(value, proto.regulatormodule.RegulatorEventAndStatusATCC.deserializeBinaryFromReader);
-        msg.setPointstatus(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus;
+      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.deserializeBinaryFromReader);
+      msg.setLogicalnodeforeventandstatus(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ENS_DynamicTestKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ENS_DynamicTestKind.deserializeBinaryFromReader);
+      msg.setDynamictest(value);
+      break;
+    case 3:
+      var value = new proto.regulatormodule.RegulatorEventAndStatusATCC;
+      reader.readMessage(value,proto.regulatormodule.RegulatorEventAndStatusATCC.deserializeBinaryFromReader);
+      msg.setPointstatus(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -4658,7 +4760,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.deserializeBinaryFromReader = 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorEventAndStatusANCR.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4672,7 +4774,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.serializeBinary = fu
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorEventAndStatusANCR.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getLogicalnodeforeventandstatus();
   if (f != null) {
@@ -4705,7 +4807,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.serializeBinaryToWriter = func
  * optional commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1;
  * @return {?proto.commonmodule.LogicalNodeForEventAndStatus}
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.getLogicalnodeforeventandstatus = function () {
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.getLogicalnodeforeventandstatus = function() {
   return /** @type{?proto.commonmodule.LogicalNodeForEventAndStatus} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus, 1));
 };
@@ -4715,7 +4817,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.getLogicalnodeforeve
  * @param {?proto.commonmodule.LogicalNodeForEventAndStatus|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusANCR} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.setLogicalnodeforeventandstatus = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.setLogicalnodeforeventandstatus = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4724,7 +4826,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.setLogicalnodeforeve
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusANCR} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.clearLogicalnodeforeventandstatus = function () {
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.clearLogicalnodeforeventandstatus = function() {
   return this.setLogicalnodeforeventandstatus(undefined);
 };
 
@@ -4733,7 +4835,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.clearLogicalnodefore
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.hasLogicalnodeforeventandstatus = function () {
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.hasLogicalnodeforeventandstatus = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -4742,7 +4844,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.hasLogicalnodeforeve
  * optional commonmodule.ENS_DynamicTestKind DynamicTest = 2;
  * @return {?proto.commonmodule.ENS_DynamicTestKind}
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.getDynamictest = function () {
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.getDynamictest = function() {
   return /** @type{?proto.commonmodule.ENS_DynamicTestKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ENS_DynamicTestKind, 2));
 };
@@ -4752,7 +4854,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.getDynamictest = fun
  * @param {?proto.commonmodule.ENS_DynamicTestKind|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusANCR} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.setDynamictest = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.setDynamictest = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -4761,7 +4863,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.setDynamictest = fun
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusANCR} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.clearDynamictest = function () {
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.clearDynamictest = function() {
   return this.setDynamictest(undefined);
 };
 
@@ -4770,7 +4872,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.clearDynamictest = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.hasDynamictest = function () {
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.hasDynamictest = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -4779,7 +4881,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.hasDynamictest = fun
  * optional RegulatorEventAndStatusATCC PointStatus = 3;
  * @return {?proto.regulatormodule.RegulatorEventAndStatusATCC}
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.getPointstatus = function () {
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.getPointstatus = function() {
   return /** @type{?proto.regulatormodule.RegulatorEventAndStatusATCC} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorEventAndStatusATCC, 3));
 };
@@ -4789,7 +4891,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.getPointstatus = fun
  * @param {?proto.regulatormodule.RegulatorEventAndStatusATCC|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventAndStatusANCR} returns this
 */
-proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.setPointstatus = function (value) {
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.setPointstatus = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -4798,7 +4900,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.setPointstatus = fun
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventAndStatusANCR} returns this
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.clearPointstatus = function () {
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.clearPointstatus = function() {
   return this.setPointstatus(undefined);
 };
 
@@ -4807,7 +4909,7 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.clearPointstatus = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.hasPointstatus = function () {
+proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.hasPointstatus = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -4816,43 +4918,43 @@ proto.regulatormodule.RegulatorEventAndStatusANCR.prototype.hasPointstatus = fun
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorEvent.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorEvent.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorEvent.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorEvent.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorEvent} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorEvent.toObject = function(includeInstance, msg) {
+  var f, obj = {
+eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
+regulatoreventandstatusancr: (f = msg.getRegulatoreventandstatusancr()) && proto.regulatormodule.RegulatorEventAndStatusANCR.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorEvent} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorEvent.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
-      regulatoreventandstatusancr: (f = msg.getRegulatoreventandstatusancr()) && proto.regulatormodule.RegulatorEventAndStatusANCR.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -4861,7 +4963,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorEvent}
  */
-proto.regulatormodule.RegulatorEvent.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorEvent.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorEvent;
   return proto.regulatormodule.RegulatorEvent.deserializeBinaryFromReader(msg, reader);
@@ -4875,26 +4977,26 @@ proto.regulatormodule.RegulatorEvent.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorEvent}
  */
-proto.regulatormodule.RegulatorEvent.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorEvent.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.EventValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
-        msg.setEventvalue(value);
-        break;
-      case 2:
-        var value = new proto.regulatormodule.RegulatorEventAndStatusANCR;
-        reader.readMessage(value, proto.regulatormodule.RegulatorEventAndStatusANCR.deserializeBinaryFromReader);
-        msg.setRegulatoreventandstatusancr(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.EventValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
+      msg.setEventvalue(value);
+      break;
+    case 2:
+      var value = new proto.regulatormodule.RegulatorEventAndStatusANCR;
+      reader.readMessage(value,proto.regulatormodule.RegulatorEventAndStatusANCR.deserializeBinaryFromReader);
+      msg.setRegulatoreventandstatusancr(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -4905,7 +5007,7 @@ proto.regulatormodule.RegulatorEvent.deserializeBinaryFromReader = function (msg
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorEvent.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorEvent.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorEvent.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4919,7 +5021,7 @@ proto.regulatormodule.RegulatorEvent.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorEvent.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorEvent.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getEventvalue();
   if (f != null) {
@@ -4944,7 +5046,7 @@ proto.regulatormodule.RegulatorEvent.serializeBinaryToWriter = function (message
  * optional commonmodule.EventValue eventValue = 1;
  * @return {?proto.commonmodule.EventValue}
  */
-proto.regulatormodule.RegulatorEvent.prototype.getEventvalue = function () {
+proto.regulatormodule.RegulatorEvent.prototype.getEventvalue = function() {
   return /** @type{?proto.commonmodule.EventValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventValue, 1));
 };
@@ -4954,7 +5056,7 @@ proto.regulatormodule.RegulatorEvent.prototype.getEventvalue = function () {
  * @param {?proto.commonmodule.EventValue|undefined} value
  * @return {!proto.regulatormodule.RegulatorEvent} returns this
 */
-proto.regulatormodule.RegulatorEvent.prototype.setEventvalue = function (value) {
+proto.regulatormodule.RegulatorEvent.prototype.setEventvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4963,7 +5065,7 @@ proto.regulatormodule.RegulatorEvent.prototype.setEventvalue = function (value) 
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEvent} returns this
  */
-proto.regulatormodule.RegulatorEvent.prototype.clearEventvalue = function () {
+proto.regulatormodule.RegulatorEvent.prototype.clearEventvalue = function() {
   return this.setEventvalue(undefined);
 };
 
@@ -4972,7 +5074,7 @@ proto.regulatormodule.RegulatorEvent.prototype.clearEventvalue = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEvent.prototype.hasEventvalue = function () {
+proto.regulatormodule.RegulatorEvent.prototype.hasEventvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -4981,7 +5083,7 @@ proto.regulatormodule.RegulatorEvent.prototype.hasEventvalue = function () {
  * optional RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;
  * @return {?proto.regulatormodule.RegulatorEventAndStatusANCR}
  */
-proto.regulatormodule.RegulatorEvent.prototype.getRegulatoreventandstatusancr = function () {
+proto.regulatormodule.RegulatorEvent.prototype.getRegulatoreventandstatusancr = function() {
   return /** @type{?proto.regulatormodule.RegulatorEventAndStatusANCR} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorEventAndStatusANCR, 2));
 };
@@ -4991,7 +5093,7 @@ proto.regulatormodule.RegulatorEvent.prototype.getRegulatoreventandstatusancr = 
  * @param {?proto.regulatormodule.RegulatorEventAndStatusANCR|undefined} value
  * @return {!proto.regulatormodule.RegulatorEvent} returns this
 */
-proto.regulatormodule.RegulatorEvent.prototype.setRegulatoreventandstatusancr = function (value) {
+proto.regulatormodule.RegulatorEvent.prototype.setRegulatoreventandstatusancr = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -5000,7 +5102,7 @@ proto.regulatormodule.RegulatorEvent.prototype.setRegulatoreventandstatusancr = 
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEvent} returns this
  */
-proto.regulatormodule.RegulatorEvent.prototype.clearRegulatoreventandstatusancr = function () {
+proto.regulatormodule.RegulatorEvent.prototype.clearRegulatoreventandstatusancr = function() {
   return this.setRegulatoreventandstatusancr(undefined);
 };
 
@@ -5009,7 +5111,7 @@ proto.regulatormodule.RegulatorEvent.prototype.clearRegulatoreventandstatusancr 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEvent.prototype.hasRegulatoreventandstatusancr = function () {
+proto.regulatormodule.RegulatorEvent.prototype.hasRegulatoreventandstatusancr = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -5018,44 +5120,44 @@ proto.regulatormodule.RegulatorEvent.prototype.hasRegulatoreventandstatusancr = 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorEventProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorEventProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorEventProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorEventProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorEventProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorEventProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
+regulatorevent: (f = msg.getRegulatorevent()) && proto.regulatormodule.RegulatorEvent.toObject(includeInstance, f),
+regulatorsystem: (f = msg.getRegulatorsystem()) && proto.regulatormodule.RegulatorSystem.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorEventProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorEventProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
-      regulatorevent: (f = msg.getRegulatorevent()) && proto.regulatormodule.RegulatorEvent.toObject(includeInstance, f),
-      regulatorsystem: (f = msg.getRegulatorsystem()) && proto.regulatormodule.RegulatorSystem.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -5064,7 +5166,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorEventProfile}
  */
-proto.regulatormodule.RegulatorEventProfile.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorEventProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorEventProfile;
   return proto.regulatormodule.RegulatorEventProfile.deserializeBinaryFromReader(msg, reader);
@@ -5078,31 +5180,31 @@ proto.regulatormodule.RegulatorEventProfile.deserializeBinary = function (bytes)
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorEventProfile}
  */
-proto.regulatormodule.RegulatorEventProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorEventProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.EventMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
-        msg.setEventmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.regulatormodule.RegulatorEvent;
-        reader.readMessage(value, proto.regulatormodule.RegulatorEvent.deserializeBinaryFromReader);
-        msg.setRegulatorevent(value);
-        break;
-      case 3:
-        var value = new proto.regulatormodule.RegulatorSystem;
-        reader.readMessage(value, proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader);
-        msg.setRegulatorsystem(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.EventMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
+      msg.setEventmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.regulatormodule.RegulatorEvent;
+      reader.readMessage(value,proto.regulatormodule.RegulatorEvent.deserializeBinaryFromReader);
+      msg.setRegulatorevent(value);
+      break;
+    case 3:
+      var value = new proto.regulatormodule.RegulatorSystem;
+      reader.readMessage(value,proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader);
+      msg.setRegulatorsystem(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -5113,7 +5215,7 @@ proto.regulatormodule.RegulatorEventProfile.deserializeBinaryFromReader = functi
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorEventProfile.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorEventProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorEventProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -5127,7 +5229,7 @@ proto.regulatormodule.RegulatorEventProfile.prototype.serializeBinary = function
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorEventProfile.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorEventProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getEventmessageinfo();
   if (f != null) {
@@ -5160,7 +5262,7 @@ proto.regulatormodule.RegulatorEventProfile.serializeBinaryToWriter = function (
  * optional commonmodule.EventMessageInfo eventMessageInfo = 1;
  * @return {?proto.commonmodule.EventMessageInfo}
  */
-proto.regulatormodule.RegulatorEventProfile.prototype.getEventmessageinfo = function () {
+proto.regulatormodule.RegulatorEventProfile.prototype.getEventmessageinfo = function() {
   return /** @type{?proto.commonmodule.EventMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventMessageInfo, 1));
 };
@@ -5170,7 +5272,7 @@ proto.regulatormodule.RegulatorEventProfile.prototype.getEventmessageinfo = func
  * @param {?proto.commonmodule.EventMessageInfo|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventProfile} returns this
 */
-proto.regulatormodule.RegulatorEventProfile.prototype.setEventmessageinfo = function (value) {
+proto.regulatormodule.RegulatorEventProfile.prototype.setEventmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -5179,7 +5281,7 @@ proto.regulatormodule.RegulatorEventProfile.prototype.setEventmessageinfo = func
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventProfile} returns this
  */
-proto.regulatormodule.RegulatorEventProfile.prototype.clearEventmessageinfo = function () {
+proto.regulatormodule.RegulatorEventProfile.prototype.clearEventmessageinfo = function() {
   return this.setEventmessageinfo(undefined);
 };
 
@@ -5188,7 +5290,7 @@ proto.regulatormodule.RegulatorEventProfile.prototype.clearEventmessageinfo = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventProfile.prototype.hasEventmessageinfo = function () {
+proto.regulatormodule.RegulatorEventProfile.prototype.hasEventmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -5197,7 +5299,7 @@ proto.regulatormodule.RegulatorEventProfile.prototype.hasEventmessageinfo = func
  * optional RegulatorEvent regulatorEvent = 2;
  * @return {?proto.regulatormodule.RegulatorEvent}
  */
-proto.regulatormodule.RegulatorEventProfile.prototype.getRegulatorevent = function () {
+proto.regulatormodule.RegulatorEventProfile.prototype.getRegulatorevent = function() {
   return /** @type{?proto.regulatormodule.RegulatorEvent} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorEvent, 2));
 };
@@ -5207,7 +5309,7 @@ proto.regulatormodule.RegulatorEventProfile.prototype.getRegulatorevent = functi
  * @param {?proto.regulatormodule.RegulatorEvent|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventProfile} returns this
 */
-proto.regulatormodule.RegulatorEventProfile.prototype.setRegulatorevent = function (value) {
+proto.regulatormodule.RegulatorEventProfile.prototype.setRegulatorevent = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -5216,7 +5318,7 @@ proto.regulatormodule.RegulatorEventProfile.prototype.setRegulatorevent = functi
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventProfile} returns this
  */
-proto.regulatormodule.RegulatorEventProfile.prototype.clearRegulatorevent = function () {
+proto.regulatormodule.RegulatorEventProfile.prototype.clearRegulatorevent = function() {
   return this.setRegulatorevent(undefined);
 };
 
@@ -5225,7 +5327,7 @@ proto.regulatormodule.RegulatorEventProfile.prototype.clearRegulatorevent = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventProfile.prototype.hasRegulatorevent = function () {
+proto.regulatormodule.RegulatorEventProfile.prototype.hasRegulatorevent = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -5234,7 +5336,7 @@ proto.regulatormodule.RegulatorEventProfile.prototype.hasRegulatorevent = functi
  * optional RegulatorSystem regulatorSystem = 3;
  * @return {?proto.regulatormodule.RegulatorSystem}
  */
-proto.regulatormodule.RegulatorEventProfile.prototype.getRegulatorsystem = function () {
+proto.regulatormodule.RegulatorEventProfile.prototype.getRegulatorsystem = function() {
   return /** @type{?proto.regulatormodule.RegulatorSystem} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorSystem, 3));
 };
@@ -5244,7 +5346,7 @@ proto.regulatormodule.RegulatorEventProfile.prototype.getRegulatorsystem = funct
  * @param {?proto.regulatormodule.RegulatorSystem|undefined} value
  * @return {!proto.regulatormodule.RegulatorEventProfile} returns this
 */
-proto.regulatormodule.RegulatorEventProfile.prototype.setRegulatorsystem = function (value) {
+proto.regulatormodule.RegulatorEventProfile.prototype.setRegulatorsystem = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -5253,7 +5355,7 @@ proto.regulatormodule.RegulatorEventProfile.prototype.setRegulatorsystem = funct
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorEventProfile} returns this
  */
-proto.regulatormodule.RegulatorEventProfile.prototype.clearRegulatorsystem = function () {
+proto.regulatormodule.RegulatorEventProfile.prototype.clearRegulatorsystem = function() {
   return this.setRegulatorsystem(undefined);
 };
 
@@ -5262,7 +5364,7 @@ proto.regulatormodule.RegulatorEventProfile.prototype.clearRegulatorsystem = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorEventProfile.prototype.hasRegulatorsystem = function () {
+proto.regulatormodule.RegulatorEventProfile.prototype.hasRegulatorsystem = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -5271,46 +5373,47 @@ proto.regulatormodule.RegulatorEventProfile.prototype.hasRegulatorsystem = funct
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorReading.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorReading.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorReading.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorReading.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorReading} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorReading.toObject = function(includeInstance, msg) {
+  var f, obj = {
+conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
+phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
+readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
+readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
+secondaryreadingmmxu: (f = msg.getSecondaryreadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
+readingmmdc: (f = msg.getReadingmmdc()) && commonmodule_commonmodule_pb.ReadingMMDC.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorReading} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorReading.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
-      phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
-      readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
-      readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
-      secondaryreadingmmxu: (f = msg.getSecondaryreadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -5319,7 +5422,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorReading}
  */
-proto.regulatormodule.RegulatorReading.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorReading.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorReading;
   return proto.regulatormodule.RegulatorReading.deserializeBinaryFromReader(msg, reader);
@@ -5333,41 +5436,46 @@ proto.regulatormodule.RegulatorReading.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorReading}
  */
-proto.regulatormodule.RegulatorReading.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorReading.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
-        msg.setConductingequipmentterminalreading(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.PhaseMMTN;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
-        msg.setPhasemmtn(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.ReadingMMTR;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
-        msg.setReadingmmtr(value);
-        break;
-      case 4:
-        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-        msg.setReadingmmxu(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-        msg.setSecondaryreadingmmxu(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
+      msg.setConductingequipmentterminalreading(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.PhaseMMTN;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
+      msg.setPhasemmtn(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.ReadingMMTR;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
+      msg.setReadingmmtr(value);
+      break;
+    case 4:
+      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+      msg.setReadingmmxu(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+      msg.setSecondaryreadingmmxu(value);
+      break;
+    case 6:
+      var value = new commonmodule_commonmodule_pb.ReadingMMDC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMDC.deserializeBinaryFromReader);
+      msg.setReadingmmdc(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -5378,7 +5486,7 @@ proto.regulatormodule.RegulatorReading.deserializeBinaryFromReader = function (m
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorReading.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorReading.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorReading.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -5392,7 +5500,7 @@ proto.regulatormodule.RegulatorReading.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorReading.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorReading.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getConductingequipmentterminalreading();
   if (f != null) {
@@ -5434,6 +5542,14 @@ proto.regulatormodule.RegulatorReading.serializeBinaryToWriter = function (messa
       commonmodule_commonmodule_pb.ReadingMMXU.serializeBinaryToWriter
     );
   }
+  f = message.getReadingmmdc();
+  if (f != null) {
+    writer.writeMessage(
+      6,
+      f,
+      commonmodule_commonmodule_pb.ReadingMMDC.serializeBinaryToWriter
+    );
+  }
 };
 
 
@@ -5441,7 +5557,7 @@ proto.regulatormodule.RegulatorReading.serializeBinaryToWriter = function (messa
  * optional commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1;
  * @return {?proto.commonmodule.ConductingEquipmentTerminalReading}
  */
-proto.regulatormodule.RegulatorReading.prototype.getConductingequipmentterminalreading = function () {
+proto.regulatormodule.RegulatorReading.prototype.getConductingequipmentterminalreading = function() {
   return /** @type{?proto.commonmodule.ConductingEquipmentTerminalReading} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading, 1));
 };
@@ -5451,7 +5567,7 @@ proto.regulatormodule.RegulatorReading.prototype.getConductingequipmentterminalr
  * @param {?proto.commonmodule.ConductingEquipmentTerminalReading|undefined} value
  * @return {!proto.regulatormodule.RegulatorReading} returns this
 */
-proto.regulatormodule.RegulatorReading.prototype.setConductingequipmentterminalreading = function (value) {
+proto.regulatormodule.RegulatorReading.prototype.setConductingequipmentterminalreading = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -5460,7 +5576,7 @@ proto.regulatormodule.RegulatorReading.prototype.setConductingequipmentterminalr
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorReading} returns this
  */
-proto.regulatormodule.RegulatorReading.prototype.clearConductingequipmentterminalreading = function () {
+proto.regulatormodule.RegulatorReading.prototype.clearConductingequipmentterminalreading = function() {
   return this.setConductingequipmentterminalreading(undefined);
 };
 
@@ -5469,7 +5585,7 @@ proto.regulatormodule.RegulatorReading.prototype.clearConductingequipmenttermina
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorReading.prototype.hasConductingequipmentterminalreading = function () {
+proto.regulatormodule.RegulatorReading.prototype.hasConductingequipmentterminalreading = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -5478,7 +5594,7 @@ proto.regulatormodule.RegulatorReading.prototype.hasConductingequipmentterminalr
  * optional commonmodule.PhaseMMTN phaseMMTN = 2;
  * @return {?proto.commonmodule.PhaseMMTN}
  */
-proto.regulatormodule.RegulatorReading.prototype.getPhasemmtn = function () {
+proto.regulatormodule.RegulatorReading.prototype.getPhasemmtn = function() {
   return /** @type{?proto.commonmodule.PhaseMMTN} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseMMTN, 2));
 };
@@ -5488,7 +5604,7 @@ proto.regulatormodule.RegulatorReading.prototype.getPhasemmtn = function () {
  * @param {?proto.commonmodule.PhaseMMTN|undefined} value
  * @return {!proto.regulatormodule.RegulatorReading} returns this
 */
-proto.regulatormodule.RegulatorReading.prototype.setPhasemmtn = function (value) {
+proto.regulatormodule.RegulatorReading.prototype.setPhasemmtn = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -5497,7 +5613,7 @@ proto.regulatormodule.RegulatorReading.prototype.setPhasemmtn = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorReading} returns this
  */
-proto.regulatormodule.RegulatorReading.prototype.clearPhasemmtn = function () {
+proto.regulatormodule.RegulatorReading.prototype.clearPhasemmtn = function() {
   return this.setPhasemmtn(undefined);
 };
 
@@ -5506,7 +5622,7 @@ proto.regulatormodule.RegulatorReading.prototype.clearPhasemmtn = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorReading.prototype.hasPhasemmtn = function () {
+proto.regulatormodule.RegulatorReading.prototype.hasPhasemmtn = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -5515,7 +5631,7 @@ proto.regulatormodule.RegulatorReading.prototype.hasPhasemmtn = function () {
  * optional commonmodule.ReadingMMTR readingMMTR = 3;
  * @return {?proto.commonmodule.ReadingMMTR}
  */
-proto.regulatormodule.RegulatorReading.prototype.getReadingmmtr = function () {
+proto.regulatormodule.RegulatorReading.prototype.getReadingmmtr = function() {
   return /** @type{?proto.commonmodule.ReadingMMTR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMTR, 3));
 };
@@ -5525,7 +5641,7 @@ proto.regulatormodule.RegulatorReading.prototype.getReadingmmtr = function () {
  * @param {?proto.commonmodule.ReadingMMTR|undefined} value
  * @return {!proto.regulatormodule.RegulatorReading} returns this
 */
-proto.regulatormodule.RegulatorReading.prototype.setReadingmmtr = function (value) {
+proto.regulatormodule.RegulatorReading.prototype.setReadingmmtr = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -5534,7 +5650,7 @@ proto.regulatormodule.RegulatorReading.prototype.setReadingmmtr = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorReading} returns this
  */
-proto.regulatormodule.RegulatorReading.prototype.clearReadingmmtr = function () {
+proto.regulatormodule.RegulatorReading.prototype.clearReadingmmtr = function() {
   return this.setReadingmmtr(undefined);
 };
 
@@ -5543,7 +5659,7 @@ proto.regulatormodule.RegulatorReading.prototype.clearReadingmmtr = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorReading.prototype.hasReadingmmtr = function () {
+proto.regulatormodule.RegulatorReading.prototype.hasReadingmmtr = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -5552,7 +5668,7 @@ proto.regulatormodule.RegulatorReading.prototype.hasReadingmmtr = function () {
  * optional commonmodule.ReadingMMXU readingMMXU = 4;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.regulatormodule.RegulatorReading.prototype.getReadingmmxu = function () {
+proto.regulatormodule.RegulatorReading.prototype.getReadingmmxu = function() {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 4));
 };
@@ -5562,7 +5678,7 @@ proto.regulatormodule.RegulatorReading.prototype.getReadingmmxu = function () {
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.regulatormodule.RegulatorReading} returns this
 */
-proto.regulatormodule.RegulatorReading.prototype.setReadingmmxu = function (value) {
+proto.regulatormodule.RegulatorReading.prototype.setReadingmmxu = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -5571,7 +5687,7 @@ proto.regulatormodule.RegulatorReading.prototype.setReadingmmxu = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorReading} returns this
  */
-proto.regulatormodule.RegulatorReading.prototype.clearReadingmmxu = function () {
+proto.regulatormodule.RegulatorReading.prototype.clearReadingmmxu = function() {
   return this.setReadingmmxu(undefined);
 };
 
@@ -5580,7 +5696,7 @@ proto.regulatormodule.RegulatorReading.prototype.clearReadingmmxu = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorReading.prototype.hasReadingmmxu = function () {
+proto.regulatormodule.RegulatorReading.prototype.hasReadingmmxu = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -5589,7 +5705,7 @@ proto.regulatormodule.RegulatorReading.prototype.hasReadingmmxu = function () {
  * optional commonmodule.ReadingMMXU secondaryReadingMMXU = 5;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.regulatormodule.RegulatorReading.prototype.getSecondaryreadingmmxu = function () {
+proto.regulatormodule.RegulatorReading.prototype.getSecondaryreadingmmxu = function() {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 5));
 };
@@ -5599,7 +5715,7 @@ proto.regulatormodule.RegulatorReading.prototype.getSecondaryreadingmmxu = funct
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.regulatormodule.RegulatorReading} returns this
 */
-proto.regulatormodule.RegulatorReading.prototype.setSecondaryreadingmmxu = function (value) {
+proto.regulatormodule.RegulatorReading.prototype.setSecondaryreadingmmxu = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -5608,7 +5724,7 @@ proto.regulatormodule.RegulatorReading.prototype.setSecondaryreadingmmxu = funct
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorReading} returns this
  */
-proto.regulatormodule.RegulatorReading.prototype.clearSecondaryreadingmmxu = function () {
+proto.regulatormodule.RegulatorReading.prototype.clearSecondaryreadingmmxu = function() {
   return this.setSecondaryreadingmmxu(undefined);
 };
 
@@ -5617,8 +5733,45 @@ proto.regulatormodule.RegulatorReading.prototype.clearSecondaryreadingmmxu = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorReading.prototype.hasSecondaryreadingmmxu = function () {
+proto.regulatormodule.RegulatorReading.prototype.hasSecondaryreadingmmxu = function() {
   return jspb.Message.getField(this, 5) != null;
+};
+
+
+/**
+ * optional commonmodule.ReadingMMDC readingMMDC = 6;
+ * @return {?proto.commonmodule.ReadingMMDC}
+ */
+proto.regulatormodule.RegulatorReading.prototype.getReadingmmdc = function() {
+  return /** @type{?proto.commonmodule.ReadingMMDC} */ (
+    jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMDC, 6));
+};
+
+
+/**
+ * @param {?proto.commonmodule.ReadingMMDC|undefined} value
+ * @return {!proto.regulatormodule.RegulatorReading} returns this
+*/
+proto.regulatormodule.RegulatorReading.prototype.setReadingmmdc = function(value) {
+  return jspb.Message.setWrapperField(this, 6, value);
+};
+
+
+/**
+ * Clears the message field making it undefined.
+ * @return {!proto.regulatormodule.RegulatorReading} returns this
+ */
+proto.regulatormodule.RegulatorReading.prototype.clearReadingmmdc = function() {
+  return this.setReadingmmdc(undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.regulatormodule.RegulatorReading.prototype.hasReadingmmdc = function() {
+  return jspb.Message.getField(this, 6) != null;
 };
 
 
@@ -5633,45 +5786,45 @@ proto.regulatormodule.RegulatorReadingProfile.repeatedFields_ = [2];
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorReadingProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorReadingProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorReadingProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorReadingProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorReadingProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorReadingProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
+regulatorreadingList: jspb.Message.toObjectList(msg.getRegulatorreadingList(),
+    proto.regulatormodule.RegulatorReading.toObject, includeInstance),
+regulatorsystem: (f = msg.getRegulatorsystem()) && proto.regulatormodule.RegulatorSystem.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorReadingProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorReadingProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
-      regulatorreadingList: jspb.Message.toObjectList(msg.getRegulatorreadingList(),
-        proto.regulatormodule.RegulatorReading.toObject, includeInstance),
-      regulatorsystem: (f = msg.getRegulatorsystem()) && proto.regulatormodule.RegulatorSystem.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -5680,7 +5833,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorReadingProfile}
  */
-proto.regulatormodule.RegulatorReadingProfile.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorReadingProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorReadingProfile;
   return proto.regulatormodule.RegulatorReadingProfile.deserializeBinaryFromReader(msg, reader);
@@ -5694,31 +5847,31 @@ proto.regulatormodule.RegulatorReadingProfile.deserializeBinary = function (byte
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorReadingProfile}
  */
-proto.regulatormodule.RegulatorReadingProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorReadingProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
-        msg.setReadingmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.regulatormodule.RegulatorReading;
-        reader.readMessage(value, proto.regulatormodule.RegulatorReading.deserializeBinaryFromReader);
-        msg.addRegulatorreading(value);
-        break;
-      case 3:
-        var value = new proto.regulatormodule.RegulatorSystem;
-        reader.readMessage(value, proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader);
-        msg.setRegulatorsystem(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
+      msg.setReadingmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.regulatormodule.RegulatorReading;
+      reader.readMessage(value,proto.regulatormodule.RegulatorReading.deserializeBinaryFromReader);
+      msg.addRegulatorreading(value);
+      break;
+    case 3:
+      var value = new proto.regulatormodule.RegulatorSystem;
+      reader.readMessage(value,proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader);
+      msg.setRegulatorsystem(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -5729,7 +5882,7 @@ proto.regulatormodule.RegulatorReadingProfile.deserializeBinaryFromReader = func
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorReadingProfile.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorReadingProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorReadingProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -5743,7 +5896,7 @@ proto.regulatormodule.RegulatorReadingProfile.prototype.serializeBinary = functi
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorReadingProfile.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorReadingProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getReadingmessageinfo();
   if (f != null) {
@@ -5776,7 +5929,7 @@ proto.regulatormodule.RegulatorReadingProfile.serializeBinaryToWriter = function
  * optional commonmodule.ReadingMessageInfo readingMessageInfo = 1;
  * @return {?proto.commonmodule.ReadingMessageInfo}
  */
-proto.regulatormodule.RegulatorReadingProfile.prototype.getReadingmessageinfo = function () {
+proto.regulatormodule.RegulatorReadingProfile.prototype.getReadingmessageinfo = function() {
   return /** @type{?proto.commonmodule.ReadingMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMessageInfo, 1));
 };
@@ -5786,7 +5939,7 @@ proto.regulatormodule.RegulatorReadingProfile.prototype.getReadingmessageinfo = 
  * @param {?proto.commonmodule.ReadingMessageInfo|undefined} value
  * @return {!proto.regulatormodule.RegulatorReadingProfile} returns this
 */
-proto.regulatormodule.RegulatorReadingProfile.prototype.setReadingmessageinfo = function (value) {
+proto.regulatormodule.RegulatorReadingProfile.prototype.setReadingmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -5795,7 +5948,7 @@ proto.regulatormodule.RegulatorReadingProfile.prototype.setReadingmessageinfo = 
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorReadingProfile} returns this
  */
-proto.regulatormodule.RegulatorReadingProfile.prototype.clearReadingmessageinfo = function () {
+proto.regulatormodule.RegulatorReadingProfile.prototype.clearReadingmessageinfo = function() {
   return this.setReadingmessageinfo(undefined);
 };
 
@@ -5804,7 +5957,7 @@ proto.regulatormodule.RegulatorReadingProfile.prototype.clearReadingmessageinfo 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorReadingProfile.prototype.hasReadingmessageinfo = function () {
+proto.regulatormodule.RegulatorReadingProfile.prototype.hasReadingmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -5813,7 +5966,7 @@ proto.regulatormodule.RegulatorReadingProfile.prototype.hasReadingmessageinfo = 
  * repeated RegulatorReading regulatorReading = 2;
  * @return {!Array<!proto.regulatormodule.RegulatorReading>}
  */
-proto.regulatormodule.RegulatorReadingProfile.prototype.getRegulatorreadingList = function () {
+proto.regulatormodule.RegulatorReadingProfile.prototype.getRegulatorreadingList = function() {
   return /** @type{!Array<!proto.regulatormodule.RegulatorReading>} */ (
     jspb.Message.getRepeatedWrapperField(this, proto.regulatormodule.RegulatorReading, 2));
 };
@@ -5823,7 +5976,7 @@ proto.regulatormodule.RegulatorReadingProfile.prototype.getRegulatorreadingList 
  * @param {!Array<!proto.regulatormodule.RegulatorReading>} value
  * @return {!proto.regulatormodule.RegulatorReadingProfile} returns this
 */
-proto.regulatormodule.RegulatorReadingProfile.prototype.setRegulatorreadingList = function (value) {
+proto.regulatormodule.RegulatorReadingProfile.prototype.setRegulatorreadingList = function(value) {
   return jspb.Message.setRepeatedWrapperField(this, 2, value);
 };
 
@@ -5833,7 +5986,7 @@ proto.regulatormodule.RegulatorReadingProfile.prototype.setRegulatorreadingList 
  * @param {number=} opt_index
  * @return {!proto.regulatormodule.RegulatorReading}
  */
-proto.regulatormodule.RegulatorReadingProfile.prototype.addRegulatorreading = function (opt_value, opt_index) {
+proto.regulatormodule.RegulatorReadingProfile.prototype.addRegulatorreading = function(opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 2, opt_value, proto.regulatormodule.RegulatorReading, opt_index);
 };
 
@@ -5842,7 +5995,7 @@ proto.regulatormodule.RegulatorReadingProfile.prototype.addRegulatorreading = fu
  * Clears the list making it empty but non-null.
  * @return {!proto.regulatormodule.RegulatorReadingProfile} returns this
  */
-proto.regulatormodule.RegulatorReadingProfile.prototype.clearRegulatorreadingList = function () {
+proto.regulatormodule.RegulatorReadingProfile.prototype.clearRegulatorreadingList = function() {
   return this.setRegulatorreadingList([]);
 };
 
@@ -5851,7 +6004,7 @@ proto.regulatormodule.RegulatorReadingProfile.prototype.clearRegulatorreadingLis
  * optional RegulatorSystem regulatorSystem = 3;
  * @return {?proto.regulatormodule.RegulatorSystem}
  */
-proto.regulatormodule.RegulatorReadingProfile.prototype.getRegulatorsystem = function () {
+proto.regulatormodule.RegulatorReadingProfile.prototype.getRegulatorsystem = function() {
   return /** @type{?proto.regulatormodule.RegulatorSystem} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorSystem, 3));
 };
@@ -5861,7 +6014,7 @@ proto.regulatormodule.RegulatorReadingProfile.prototype.getRegulatorsystem = fun
  * @param {?proto.regulatormodule.RegulatorSystem|undefined} value
  * @return {!proto.regulatormodule.RegulatorReadingProfile} returns this
 */
-proto.regulatormodule.RegulatorReadingProfile.prototype.setRegulatorsystem = function (value) {
+proto.regulatormodule.RegulatorReadingProfile.prototype.setRegulatorsystem = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -5870,7 +6023,7 @@ proto.regulatormodule.RegulatorReadingProfile.prototype.setRegulatorsystem = fun
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorReadingProfile} returns this
  */
-proto.regulatormodule.RegulatorReadingProfile.prototype.clearRegulatorsystem = function () {
+proto.regulatormodule.RegulatorReadingProfile.prototype.clearRegulatorsystem = function() {
   return this.setRegulatorsystem(undefined);
 };
 
@@ -5879,7 +6032,7 @@ proto.regulatormodule.RegulatorReadingProfile.prototype.clearRegulatorsystem = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorReadingProfile.prototype.hasRegulatorsystem = function () {
+proto.regulatormodule.RegulatorReadingProfile.prototype.hasRegulatorsystem = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -5888,43 +6041,43 @@ proto.regulatormodule.RegulatorReadingProfile.prototype.hasRegulatorsystem = fun
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorStatus.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorStatus.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorStatus.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorStatus.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorStatus} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorStatus.toObject = function(includeInstance, msg) {
+  var f, obj = {
+statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
+regulatoreventandstatusancr: (f = msg.getRegulatoreventandstatusancr()) && proto.regulatormodule.RegulatorEventAndStatusANCR.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorStatus} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorStatus.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
-      regulatoreventandstatusancr: (f = msg.getRegulatoreventandstatusancr()) && proto.regulatormodule.RegulatorEventAndStatusANCR.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -5933,7 +6086,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorStatus}
  */
-proto.regulatormodule.RegulatorStatus.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorStatus.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorStatus;
   return proto.regulatormodule.RegulatorStatus.deserializeBinaryFromReader(msg, reader);
@@ -5947,26 +6100,26 @@ proto.regulatormodule.RegulatorStatus.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorStatus}
  */
-proto.regulatormodule.RegulatorStatus.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorStatus.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.StatusValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
-        msg.setStatusvalue(value);
-        break;
-      case 2:
-        var value = new proto.regulatormodule.RegulatorEventAndStatusANCR;
-        reader.readMessage(value, proto.regulatormodule.RegulatorEventAndStatusANCR.deserializeBinaryFromReader);
-        msg.setRegulatoreventandstatusancr(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.StatusValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
+      msg.setStatusvalue(value);
+      break;
+    case 2:
+      var value = new proto.regulatormodule.RegulatorEventAndStatusANCR;
+      reader.readMessage(value,proto.regulatormodule.RegulatorEventAndStatusANCR.deserializeBinaryFromReader);
+      msg.setRegulatoreventandstatusancr(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -5977,7 +6130,7 @@ proto.regulatormodule.RegulatorStatus.deserializeBinaryFromReader = function (ms
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorStatus.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorStatus.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorStatus.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -5991,7 +6144,7 @@ proto.regulatormodule.RegulatorStatus.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorStatus.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorStatus.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getStatusvalue();
   if (f != null) {
@@ -6016,7 +6169,7 @@ proto.regulatormodule.RegulatorStatus.serializeBinaryToWriter = function (messag
  * optional commonmodule.StatusValue statusValue = 1;
  * @return {?proto.commonmodule.StatusValue}
  */
-proto.regulatormodule.RegulatorStatus.prototype.getStatusvalue = function () {
+proto.regulatormodule.RegulatorStatus.prototype.getStatusvalue = function() {
   return /** @type{?proto.commonmodule.StatusValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusValue, 1));
 };
@@ -6026,7 +6179,7 @@ proto.regulatormodule.RegulatorStatus.prototype.getStatusvalue = function () {
  * @param {?proto.commonmodule.StatusValue|undefined} value
  * @return {!proto.regulatormodule.RegulatorStatus} returns this
 */
-proto.regulatormodule.RegulatorStatus.prototype.setStatusvalue = function (value) {
+proto.regulatormodule.RegulatorStatus.prototype.setStatusvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -6035,7 +6188,7 @@ proto.regulatormodule.RegulatorStatus.prototype.setStatusvalue = function (value
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorStatus} returns this
  */
-proto.regulatormodule.RegulatorStatus.prototype.clearStatusvalue = function () {
+proto.regulatormodule.RegulatorStatus.prototype.clearStatusvalue = function() {
   return this.setStatusvalue(undefined);
 };
 
@@ -6044,7 +6197,7 @@ proto.regulatormodule.RegulatorStatus.prototype.clearStatusvalue = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorStatus.prototype.hasStatusvalue = function () {
+proto.regulatormodule.RegulatorStatus.prototype.hasStatusvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -6053,7 +6206,7 @@ proto.regulatormodule.RegulatorStatus.prototype.hasStatusvalue = function () {
  * optional RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;
  * @return {?proto.regulatormodule.RegulatorEventAndStatusANCR}
  */
-proto.regulatormodule.RegulatorStatus.prototype.getRegulatoreventandstatusancr = function () {
+proto.regulatormodule.RegulatorStatus.prototype.getRegulatoreventandstatusancr = function() {
   return /** @type{?proto.regulatormodule.RegulatorEventAndStatusANCR} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorEventAndStatusANCR, 2));
 };
@@ -6063,7 +6216,7 @@ proto.regulatormodule.RegulatorStatus.prototype.getRegulatoreventandstatusancr =
  * @param {?proto.regulatormodule.RegulatorEventAndStatusANCR|undefined} value
  * @return {!proto.regulatormodule.RegulatorStatus} returns this
 */
-proto.regulatormodule.RegulatorStatus.prototype.setRegulatoreventandstatusancr = function (value) {
+proto.regulatormodule.RegulatorStatus.prototype.setRegulatoreventandstatusancr = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -6072,7 +6225,7 @@ proto.regulatormodule.RegulatorStatus.prototype.setRegulatoreventandstatusancr =
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorStatus} returns this
  */
-proto.regulatormodule.RegulatorStatus.prototype.clearRegulatoreventandstatusancr = function () {
+proto.regulatormodule.RegulatorStatus.prototype.clearRegulatoreventandstatusancr = function() {
   return this.setRegulatoreventandstatusancr(undefined);
 };
 
@@ -6081,7 +6234,7 @@ proto.regulatormodule.RegulatorStatus.prototype.clearRegulatoreventandstatusancr
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorStatus.prototype.hasRegulatoreventandstatusancr = function () {
+proto.regulatormodule.RegulatorStatus.prototype.hasRegulatoreventandstatusancr = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -6090,44 +6243,44 @@ proto.regulatormodule.RegulatorStatus.prototype.hasRegulatoreventandstatusancr =
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.regulatormodule.RegulatorStatusProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.regulatormodule.RegulatorStatusProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.regulatormodule.RegulatorStatusProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.regulatormodule.RegulatorStatusProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.regulatormodule.RegulatorStatusProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.regulatormodule.RegulatorStatusProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
+regulatorstatus: (f = msg.getRegulatorstatus()) && proto.regulatormodule.RegulatorStatus.toObject(includeInstance, f),
+regulatorsystem: (f = msg.getRegulatorsystem()) && proto.regulatormodule.RegulatorSystem.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.regulatormodule.RegulatorStatusProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.regulatormodule.RegulatorStatusProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
-      regulatorstatus: (f = msg.getRegulatorstatus()) && proto.regulatormodule.RegulatorStatus.toObject(includeInstance, f),
-      regulatorsystem: (f = msg.getRegulatorsystem()) && proto.regulatormodule.RegulatorSystem.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -6136,7 +6289,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.regulatormodule.RegulatorStatusProfile}
  */
-proto.regulatormodule.RegulatorStatusProfile.deserializeBinary = function (bytes) {
+proto.regulatormodule.RegulatorStatusProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.regulatormodule.RegulatorStatusProfile;
   return proto.regulatormodule.RegulatorStatusProfile.deserializeBinaryFromReader(msg, reader);
@@ -6150,31 +6303,31 @@ proto.regulatormodule.RegulatorStatusProfile.deserializeBinary = function (bytes
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.regulatormodule.RegulatorStatusProfile}
  */
-proto.regulatormodule.RegulatorStatusProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.regulatormodule.RegulatorStatusProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
-        msg.setStatusmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.regulatormodule.RegulatorStatus;
-        reader.readMessage(value, proto.regulatormodule.RegulatorStatus.deserializeBinaryFromReader);
-        msg.setRegulatorstatus(value);
-        break;
-      case 3:
-        var value = new proto.regulatormodule.RegulatorSystem;
-        reader.readMessage(value, proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader);
-        msg.setRegulatorsystem(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
+      msg.setStatusmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.regulatormodule.RegulatorStatus;
+      reader.readMessage(value,proto.regulatormodule.RegulatorStatus.deserializeBinaryFromReader);
+      msg.setRegulatorstatus(value);
+      break;
+    case 3:
+      var value = new proto.regulatormodule.RegulatorSystem;
+      reader.readMessage(value,proto.regulatormodule.RegulatorSystem.deserializeBinaryFromReader);
+      msg.setRegulatorsystem(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -6185,7 +6338,7 @@ proto.regulatormodule.RegulatorStatusProfile.deserializeBinaryFromReader = funct
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.regulatormodule.RegulatorStatusProfile.prototype.serializeBinary = function () {
+proto.regulatormodule.RegulatorStatusProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.regulatormodule.RegulatorStatusProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -6199,7 +6352,7 @@ proto.regulatormodule.RegulatorStatusProfile.prototype.serializeBinary = functio
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.regulatormodule.RegulatorStatusProfile.serializeBinaryToWriter = function (message, writer) {
+proto.regulatormodule.RegulatorStatusProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getStatusmessageinfo();
   if (f != null) {
@@ -6232,7 +6385,7 @@ proto.regulatormodule.RegulatorStatusProfile.serializeBinaryToWriter = function 
  * optional commonmodule.StatusMessageInfo statusMessageInfo = 1;
  * @return {?proto.commonmodule.StatusMessageInfo}
  */
-proto.regulatormodule.RegulatorStatusProfile.prototype.getStatusmessageinfo = function () {
+proto.regulatormodule.RegulatorStatusProfile.prototype.getStatusmessageinfo = function() {
   return /** @type{?proto.commonmodule.StatusMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusMessageInfo, 1));
 };
@@ -6242,7 +6395,7 @@ proto.regulatormodule.RegulatorStatusProfile.prototype.getStatusmessageinfo = fu
  * @param {?proto.commonmodule.StatusMessageInfo|undefined} value
  * @return {!proto.regulatormodule.RegulatorStatusProfile} returns this
 */
-proto.regulatormodule.RegulatorStatusProfile.prototype.setStatusmessageinfo = function (value) {
+proto.regulatormodule.RegulatorStatusProfile.prototype.setStatusmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -6251,7 +6404,7 @@ proto.regulatormodule.RegulatorStatusProfile.prototype.setStatusmessageinfo = fu
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorStatusProfile} returns this
  */
-proto.regulatormodule.RegulatorStatusProfile.prototype.clearStatusmessageinfo = function () {
+proto.regulatormodule.RegulatorStatusProfile.prototype.clearStatusmessageinfo = function() {
   return this.setStatusmessageinfo(undefined);
 };
 
@@ -6260,7 +6413,7 @@ proto.regulatormodule.RegulatorStatusProfile.prototype.clearStatusmessageinfo = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorStatusProfile.prototype.hasStatusmessageinfo = function () {
+proto.regulatormodule.RegulatorStatusProfile.prototype.hasStatusmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -6269,7 +6422,7 @@ proto.regulatormodule.RegulatorStatusProfile.prototype.hasStatusmessageinfo = fu
  * optional RegulatorStatus regulatorStatus = 2;
  * @return {?proto.regulatormodule.RegulatorStatus}
  */
-proto.regulatormodule.RegulatorStatusProfile.prototype.getRegulatorstatus = function () {
+proto.regulatormodule.RegulatorStatusProfile.prototype.getRegulatorstatus = function() {
   return /** @type{?proto.regulatormodule.RegulatorStatus} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorStatus, 2));
 };
@@ -6279,7 +6432,7 @@ proto.regulatormodule.RegulatorStatusProfile.prototype.getRegulatorstatus = func
  * @param {?proto.regulatormodule.RegulatorStatus|undefined} value
  * @return {!proto.regulatormodule.RegulatorStatusProfile} returns this
 */
-proto.regulatormodule.RegulatorStatusProfile.prototype.setRegulatorstatus = function (value) {
+proto.regulatormodule.RegulatorStatusProfile.prototype.setRegulatorstatus = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -6288,7 +6441,7 @@ proto.regulatormodule.RegulatorStatusProfile.prototype.setRegulatorstatus = func
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorStatusProfile} returns this
  */
-proto.regulatormodule.RegulatorStatusProfile.prototype.clearRegulatorstatus = function () {
+proto.regulatormodule.RegulatorStatusProfile.prototype.clearRegulatorstatus = function() {
   return this.setRegulatorstatus(undefined);
 };
 
@@ -6297,7 +6450,7 @@ proto.regulatormodule.RegulatorStatusProfile.prototype.clearRegulatorstatus = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorStatusProfile.prototype.hasRegulatorstatus = function () {
+proto.regulatormodule.RegulatorStatusProfile.prototype.hasRegulatorstatus = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -6306,7 +6459,7 @@ proto.regulatormodule.RegulatorStatusProfile.prototype.hasRegulatorstatus = func
  * optional RegulatorSystem regulatorSystem = 3;
  * @return {?proto.regulatormodule.RegulatorSystem}
  */
-proto.regulatormodule.RegulatorStatusProfile.prototype.getRegulatorsystem = function () {
+proto.regulatormodule.RegulatorStatusProfile.prototype.getRegulatorsystem = function() {
   return /** @type{?proto.regulatormodule.RegulatorSystem} */ (
     jspb.Message.getWrapperField(this, proto.regulatormodule.RegulatorSystem, 3));
 };
@@ -6316,7 +6469,7 @@ proto.regulatormodule.RegulatorStatusProfile.prototype.getRegulatorsystem = func
  * @param {?proto.regulatormodule.RegulatorSystem|undefined} value
  * @return {!proto.regulatormodule.RegulatorStatusProfile} returns this
 */
-proto.regulatormodule.RegulatorStatusProfile.prototype.setRegulatorsystem = function (value) {
+proto.regulatormodule.RegulatorStatusProfile.prototype.setRegulatorsystem = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -6325,7 +6478,7 @@ proto.regulatormodule.RegulatorStatusProfile.prototype.setRegulatorsystem = func
  * Clears the message field making it undefined.
  * @return {!proto.regulatormodule.RegulatorStatusProfile} returns this
  */
-proto.regulatormodule.RegulatorStatusProfile.prototype.clearRegulatorsystem = function () {
+proto.regulatormodule.RegulatorStatusProfile.prototype.clearRegulatorsystem = function() {
   return this.setRegulatorsystem(undefined);
 };
 
@@ -6334,7 +6487,7 @@ proto.regulatormodule.RegulatorStatusProfile.prototype.clearRegulatorsystem = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.regulatormodule.RegulatorStatusProfile.prototype.hasRegulatorsystem = function () {
+proto.regulatormodule.RegulatorStatusProfile.prototype.hasRegulatorsystem = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 

@@ -14,12 +14,12 @@
 var jspb = require('google-protobuf');
 var goog = jspb;
 var global =
-  (typeof globalThis !== 'undefined' && globalThis) ||
-  (typeof window !== 'undefined' && window) ||
-  (typeof global !== 'undefined' && global) ||
-  (typeof self !== 'undefined' && self) ||
-  (function () { return this; }).call(null) ||
-  Function('return this')();
+    (typeof globalThis !== 'undefined' && globalThis) ||
+    (typeof window !== 'undefined' && window) ||
+    (typeof global !== 'undefined' && global) ||
+    (typeof self !== 'undefined' && self) ||
+    (function () { return this; }).call(null) ||
+    Function('return this')();
 
 var uml_pb = require('../uml_pb.js');
 goog.object.extend(proto, uml_pb);
@@ -65,7 +65,7 @@ goog.exportSymbol('proto.generationmodule.RealPowerControl', null, global);
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GeneratingUnit = function (opt_data) {
+proto.generationmodule.GeneratingUnit = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GeneratingUnit, jspb.Message);
@@ -86,7 +86,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationCapabilityConfiguration = function (opt_data) {
+proto.generationmodule.GenerationCapabilityConfiguration = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationCapabilityConfiguration, jspb.Message);
@@ -107,7 +107,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationCapabilityOverride = function (opt_data) {
+proto.generationmodule.GenerationCapabilityOverride = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationCapabilityOverride, jspb.Message);
@@ -128,7 +128,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile = function (opt_data) {
+proto.generationmodule.GenerationCapabilityOverrideProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationCapabilityOverrideProfile, jspb.Message);
@@ -149,7 +149,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationCapabilityRatings = function (opt_data) {
+proto.generationmodule.GenerationCapabilityRatings = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationCapabilityRatings, jspb.Message);
@@ -170,7 +170,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationCapability = function (opt_data) {
+proto.generationmodule.GenerationCapability = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationCapability, jspb.Message);
@@ -191,7 +191,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationCapabilityProfile = function (opt_data) {
+proto.generationmodule.GenerationCapabilityProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationCapabilityProfile, jspb.Message);
@@ -212,7 +212,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationPoint = function (opt_data) {
+proto.generationmodule.GenerationPoint = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationPoint, jspb.Message);
@@ -233,7 +233,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationCSG = function (opt_data) {
+proto.generationmodule.GenerationCSG = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, proto.generationmodule.GenerationCSG.repeatedFields_, null);
 };
 goog.inherits(proto.generationmodule.GenerationCSG, jspb.Message);
@@ -254,7 +254,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationControlScheduleFSCH = function (opt_data) {
+proto.generationmodule.GenerationControlScheduleFSCH = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationControlScheduleFSCH, jspb.Message);
@@ -275,7 +275,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationControlFSCC = function (opt_data) {
+proto.generationmodule.GenerationControlFSCC = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationControlFSCC, jspb.Message);
@@ -296,7 +296,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationControl = function (opt_data) {
+proto.generationmodule.GenerationControl = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationControl, jspb.Message);
@@ -317,7 +317,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationControlProfile = function (opt_data) {
+proto.generationmodule.GenerationControlProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationControlProfile, jspb.Message);
@@ -338,7 +338,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.DroopParameter = function (opt_data) {
+proto.generationmodule.DroopParameter = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.DroopParameter, jspb.Message);
@@ -359,7 +359,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.RealPowerControl = function (opt_data) {
+proto.generationmodule.RealPowerControl = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.RealPowerControl, jspb.Message);
@@ -380,7 +380,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.ReactivePowerControl = function (opt_data) {
+proto.generationmodule.ReactivePowerControl = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.ReactivePowerControl, jspb.Message);
@@ -401,7 +401,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationDiscreteControl = function (opt_data) {
+proto.generationmodule.GenerationDiscreteControl = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationDiscreteControl, jspb.Message);
@@ -422,7 +422,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationDiscreteControlProfile = function (opt_data) {
+proto.generationmodule.GenerationDiscreteControlProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationDiscreteControlProfile, jspb.Message);
@@ -443,7 +443,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationReading = function (opt_data) {
+proto.generationmodule.GenerationReading = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationReading, jspb.Message);
@@ -464,7 +464,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationReadingProfile = function (opt_data) {
+proto.generationmodule.GenerationReadingProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationReadingProfile, jspb.Message);
@@ -485,7 +485,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationPointStatus = function (opt_data) {
+proto.generationmodule.GenerationPointStatus = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationPointStatus, jspb.Message);
@@ -506,7 +506,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationEventAndStatusZGEN = function (opt_data) {
+proto.generationmodule.GenerationEventAndStatusZGEN = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationEventAndStatusZGEN, jspb.Message);
@@ -527,7 +527,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationEventZGEN = function (opt_data) {
+proto.generationmodule.GenerationEventZGEN = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationEventZGEN, jspb.Message);
@@ -548,7 +548,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationEvent = function (opt_data) {
+proto.generationmodule.GenerationEvent = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationEvent, jspb.Message);
@@ -569,7 +569,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationEventProfile = function (opt_data) {
+proto.generationmodule.GenerationEventProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationEventProfile, jspb.Message);
@@ -590,7 +590,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationStatusZGEN = function (opt_data) {
+proto.generationmodule.GenerationStatusZGEN = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationStatusZGEN, jspb.Message);
@@ -611,7 +611,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationStatus = function (opt_data) {
+proto.generationmodule.GenerationStatus = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationStatus, jspb.Message);
@@ -632,7 +632,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.generationmodule.GenerationStatusProfile = function (opt_data) {
+proto.generationmodule.GenerationStatusProfile = function(opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.generationmodule.GenerationStatusProfile, jspb.Message);
@@ -647,43 +647,43 @@ if (goog.DEBUG && !COMPILED) {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GeneratingUnit.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GeneratingUnit.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GeneratingUnit.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GeneratingUnit.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GeneratingUnit} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GeneratingUnit.toObject = function(includeInstance, msg) {
+  var f, obj = {
+conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f),
+maxoperatingp: (f = msg.getMaxoperatingp()) && commonmodule_commonmodule_pb.ActivePower.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GeneratingUnit} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GeneratingUnit.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      conductingequipment: (f = msg.getConductingequipment()) && commonmodule_commonmodule_pb.ConductingEquipment.toObject(includeInstance, f),
-      maxoperatingp: (f = msg.getMaxoperatingp()) && commonmodule_commonmodule_pb.ActivePower.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -692,7 +692,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GeneratingUnit}
  */
-proto.generationmodule.GeneratingUnit.deserializeBinary = function (bytes) {
+proto.generationmodule.GeneratingUnit.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GeneratingUnit;
   return proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader(msg, reader);
@@ -706,26 +706,26 @@ proto.generationmodule.GeneratingUnit.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GeneratingUnit}
  */
-proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ConductingEquipment;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
-        msg.setConductingequipment(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ActivePower;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ActivePower.deserializeBinaryFromReader);
-        msg.setMaxoperatingp(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ConductingEquipment;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipment.deserializeBinaryFromReader);
+      msg.setConductingequipment(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ActivePower;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ActivePower.deserializeBinaryFromReader);
+      msg.setMaxoperatingp(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -736,7 +736,7 @@ proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader = function (ms
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GeneratingUnit.prototype.serializeBinary = function () {
+proto.generationmodule.GeneratingUnit.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GeneratingUnit.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -750,7 +750,7 @@ proto.generationmodule.GeneratingUnit.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GeneratingUnit.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GeneratingUnit.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getConductingequipment();
   if (f != null) {
@@ -775,7 +775,7 @@ proto.generationmodule.GeneratingUnit.serializeBinaryToWriter = function (messag
  * optional commonmodule.ConductingEquipment conductingEquipment = 1;
  * @return {?proto.commonmodule.ConductingEquipment}
  */
-proto.generationmodule.GeneratingUnit.prototype.getConductingequipment = function () {
+proto.generationmodule.GeneratingUnit.prototype.getConductingequipment = function() {
   return /** @type{?proto.commonmodule.ConductingEquipment} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipment, 1));
 };
@@ -785,7 +785,7 @@ proto.generationmodule.GeneratingUnit.prototype.getConductingequipment = functio
  * @param {?proto.commonmodule.ConductingEquipment|undefined} value
  * @return {!proto.generationmodule.GeneratingUnit} returns this
 */
-proto.generationmodule.GeneratingUnit.prototype.setConductingequipment = function (value) {
+proto.generationmodule.GeneratingUnit.prototype.setConductingequipment = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -794,7 +794,7 @@ proto.generationmodule.GeneratingUnit.prototype.setConductingequipment = functio
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GeneratingUnit} returns this
  */
-proto.generationmodule.GeneratingUnit.prototype.clearConductingequipment = function () {
+proto.generationmodule.GeneratingUnit.prototype.clearConductingequipment = function() {
   return this.setConductingequipment(undefined);
 };
 
@@ -803,7 +803,7 @@ proto.generationmodule.GeneratingUnit.prototype.clearConductingequipment = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GeneratingUnit.prototype.hasConductingequipment = function () {
+proto.generationmodule.GeneratingUnit.prototype.hasConductingequipment = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -812,7 +812,7 @@ proto.generationmodule.GeneratingUnit.prototype.hasConductingequipment = functio
  * optional commonmodule.ActivePower maxOperatingP = 2;
  * @return {?proto.commonmodule.ActivePower}
  */
-proto.generationmodule.GeneratingUnit.prototype.getMaxoperatingp = function () {
+proto.generationmodule.GeneratingUnit.prototype.getMaxoperatingp = function() {
   return /** @type{?proto.commonmodule.ActivePower} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ActivePower, 2));
 };
@@ -822,7 +822,7 @@ proto.generationmodule.GeneratingUnit.prototype.getMaxoperatingp = function () {
  * @param {?proto.commonmodule.ActivePower|undefined} value
  * @return {!proto.generationmodule.GeneratingUnit} returns this
 */
-proto.generationmodule.GeneratingUnit.prototype.setMaxoperatingp = function (value) {
+proto.generationmodule.GeneratingUnit.prototype.setMaxoperatingp = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -831,7 +831,7 @@ proto.generationmodule.GeneratingUnit.prototype.setMaxoperatingp = function (val
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GeneratingUnit} returns this
  */
-proto.generationmodule.GeneratingUnit.prototype.clearMaxoperatingp = function () {
+proto.generationmodule.GeneratingUnit.prototype.clearMaxoperatingp = function() {
   return this.setMaxoperatingp(undefined);
 };
 
@@ -840,7 +840,7 @@ proto.generationmodule.GeneratingUnit.prototype.clearMaxoperatingp = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GeneratingUnit.prototype.hasMaxoperatingp = function () {
+proto.generationmodule.GeneratingUnit.prototype.hasMaxoperatingp = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -849,42 +849,42 @@ proto.generationmodule.GeneratingUnit.prototype.hasMaxoperatingp = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationCapabilityConfiguration.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationCapabilityConfiguration.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationCapabilityConfiguration.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationCapabilityConfiguration.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationCapabilityConfiguration} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationCapabilityConfiguration.toObject = function(includeInstance, msg) {
+  var f, obj = {
+sourcecapabilityconfiguration: (f = msg.getSourcecapabilityconfiguration()) && commonmodule_commonmodule_pb.SourceCapabilityConfiguration.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationCapabilityConfiguration} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationCapabilityConfiguration.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      sourcecapabilityconfiguration: (f = msg.getSourcecapabilityconfiguration()) && commonmodule_commonmodule_pb.SourceCapabilityConfiguration.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -893,7 +893,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationCapabilityConfiguration}
  */
-proto.generationmodule.GenerationCapabilityConfiguration.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationCapabilityConfiguration.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationCapabilityConfiguration;
   return proto.generationmodule.GenerationCapabilityConfiguration.deserializeBinaryFromReader(msg, reader);
@@ -907,21 +907,21 @@ proto.generationmodule.GenerationCapabilityConfiguration.deserializeBinary = fun
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationCapabilityConfiguration}
  */
-proto.generationmodule.GenerationCapabilityConfiguration.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationCapabilityConfiguration.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.SourceCapabilityConfiguration;
-        reader.readMessage(value, commonmodule_commonmodule_pb.SourceCapabilityConfiguration.deserializeBinaryFromReader);
-        msg.setSourcecapabilityconfiguration(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.SourceCapabilityConfiguration;
+      reader.readMessage(value,commonmodule_commonmodule_pb.SourceCapabilityConfiguration.deserializeBinaryFromReader);
+      msg.setSourcecapabilityconfiguration(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -932,7 +932,7 @@ proto.generationmodule.GenerationCapabilityConfiguration.deserializeBinaryFromRe
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationCapabilityConfiguration.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationCapabilityConfiguration.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationCapabilityConfiguration.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -946,7 +946,7 @@ proto.generationmodule.GenerationCapabilityConfiguration.prototype.serializeBina
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationCapabilityConfiguration.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationCapabilityConfiguration.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getSourcecapabilityconfiguration();
   if (f != null) {
@@ -963,7 +963,7 @@ proto.generationmodule.GenerationCapabilityConfiguration.serializeBinaryToWriter
  * optional commonmodule.SourceCapabilityConfiguration sourceCapabilityConfiguration = 1;
  * @return {?proto.commonmodule.SourceCapabilityConfiguration}
  */
-proto.generationmodule.GenerationCapabilityConfiguration.prototype.getSourcecapabilityconfiguration = function () {
+proto.generationmodule.GenerationCapabilityConfiguration.prototype.getSourcecapabilityconfiguration = function() {
   return /** @type{?proto.commonmodule.SourceCapabilityConfiguration} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.SourceCapabilityConfiguration, 1));
 };
@@ -973,7 +973,7 @@ proto.generationmodule.GenerationCapabilityConfiguration.prototype.getSourcecapa
  * @param {?proto.commonmodule.SourceCapabilityConfiguration|undefined} value
  * @return {!proto.generationmodule.GenerationCapabilityConfiguration} returns this
 */
-proto.generationmodule.GenerationCapabilityConfiguration.prototype.setSourcecapabilityconfiguration = function (value) {
+proto.generationmodule.GenerationCapabilityConfiguration.prototype.setSourcecapabilityconfiguration = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -982,7 +982,7 @@ proto.generationmodule.GenerationCapabilityConfiguration.prototype.setSourcecapa
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationCapabilityConfiguration} returns this
  */
-proto.generationmodule.GenerationCapabilityConfiguration.prototype.clearSourcecapabilityconfiguration = function () {
+proto.generationmodule.GenerationCapabilityConfiguration.prototype.clearSourcecapabilityconfiguration = function() {
   return this.setSourcecapabilityconfiguration(undefined);
 };
 
@@ -991,7 +991,7 @@ proto.generationmodule.GenerationCapabilityConfiguration.prototype.clearSourceca
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationCapabilityConfiguration.prototype.hasSourcecapabilityconfiguration = function () {
+proto.generationmodule.GenerationCapabilityConfiguration.prototype.hasSourcecapabilityconfiguration = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1000,43 +1000,43 @@ proto.generationmodule.GenerationCapabilityConfiguration.prototype.hasSourcecapa
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationCapabilityOverride.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationCapabilityOverride.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationCapabilityOverride.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationCapabilityOverride.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationCapabilityOverride} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationCapabilityOverride.toObject = function(includeInstance, msg) {
+  var f, obj = {
+identifiedobject: (f = msg.getIdentifiedobject()) && commonmodule_commonmodule_pb.IdentifiedObject.toObject(includeInstance, f),
+generationcapabilityconfiguration: (f = msg.getGenerationcapabilityconfiguration()) && proto.generationmodule.GenerationCapabilityConfiguration.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationCapabilityOverride} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationCapabilityOverride.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      identifiedobject: (f = msg.getIdentifiedobject()) && commonmodule_commonmodule_pb.IdentifiedObject.toObject(includeInstance, f),
-      generationcapabilityconfiguration: (f = msg.getGenerationcapabilityconfiguration()) && proto.generationmodule.GenerationCapabilityConfiguration.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1045,7 +1045,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationCapabilityOverride}
  */
-proto.generationmodule.GenerationCapabilityOverride.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationCapabilityOverride.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationCapabilityOverride;
   return proto.generationmodule.GenerationCapabilityOverride.deserializeBinaryFromReader(msg, reader);
@@ -1059,26 +1059,26 @@ proto.generationmodule.GenerationCapabilityOverride.deserializeBinary = function
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationCapabilityOverride}
  */
-proto.generationmodule.GenerationCapabilityOverride.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationCapabilityOverride.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.IdentifiedObject;
-        reader.readMessage(value, commonmodule_commonmodule_pb.IdentifiedObject.deserializeBinaryFromReader);
-        msg.setIdentifiedobject(value);
-        break;
-      case 2:
-        var value = new proto.generationmodule.GenerationCapabilityConfiguration;
-        reader.readMessage(value, proto.generationmodule.GenerationCapabilityConfiguration.deserializeBinaryFromReader);
-        msg.setGenerationcapabilityconfiguration(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.IdentifiedObject;
+      reader.readMessage(value,commonmodule_commonmodule_pb.IdentifiedObject.deserializeBinaryFromReader);
+      msg.setIdentifiedobject(value);
+      break;
+    case 2:
+      var value = new proto.generationmodule.GenerationCapabilityConfiguration;
+      reader.readMessage(value,proto.generationmodule.GenerationCapabilityConfiguration.deserializeBinaryFromReader);
+      msg.setGenerationcapabilityconfiguration(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1089,7 +1089,7 @@ proto.generationmodule.GenerationCapabilityOverride.deserializeBinaryFromReader 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationCapabilityOverride.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationCapabilityOverride.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationCapabilityOverride.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1103,7 +1103,7 @@ proto.generationmodule.GenerationCapabilityOverride.prototype.serializeBinary = 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationCapabilityOverride.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationCapabilityOverride.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getIdentifiedobject();
   if (f != null) {
@@ -1128,7 +1128,7 @@ proto.generationmodule.GenerationCapabilityOverride.serializeBinaryToWriter = fu
  * optional commonmodule.IdentifiedObject identifiedObject = 1;
  * @return {?proto.commonmodule.IdentifiedObject}
  */
-proto.generationmodule.GenerationCapabilityOverride.prototype.getIdentifiedobject = function () {
+proto.generationmodule.GenerationCapabilityOverride.prototype.getIdentifiedobject = function() {
   return /** @type{?proto.commonmodule.IdentifiedObject} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.IdentifiedObject, 1));
 };
@@ -1138,7 +1138,7 @@ proto.generationmodule.GenerationCapabilityOverride.prototype.getIdentifiedobjec
  * @param {?proto.commonmodule.IdentifiedObject|undefined} value
  * @return {!proto.generationmodule.GenerationCapabilityOverride} returns this
 */
-proto.generationmodule.GenerationCapabilityOverride.prototype.setIdentifiedobject = function (value) {
+proto.generationmodule.GenerationCapabilityOverride.prototype.setIdentifiedobject = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1147,7 +1147,7 @@ proto.generationmodule.GenerationCapabilityOverride.prototype.setIdentifiedobjec
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationCapabilityOverride} returns this
  */
-proto.generationmodule.GenerationCapabilityOverride.prototype.clearIdentifiedobject = function () {
+proto.generationmodule.GenerationCapabilityOverride.prototype.clearIdentifiedobject = function() {
   return this.setIdentifiedobject(undefined);
 };
 
@@ -1156,7 +1156,7 @@ proto.generationmodule.GenerationCapabilityOverride.prototype.clearIdentifiedobj
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationCapabilityOverride.prototype.hasIdentifiedobject = function () {
+proto.generationmodule.GenerationCapabilityOverride.prototype.hasIdentifiedobject = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1165,7 +1165,7 @@ proto.generationmodule.GenerationCapabilityOverride.prototype.hasIdentifiedobjec
  * optional GenerationCapabilityConfiguration generationCapabilityConfiguration = 2;
  * @return {?proto.generationmodule.GenerationCapabilityConfiguration}
  */
-proto.generationmodule.GenerationCapabilityOverride.prototype.getGenerationcapabilityconfiguration = function () {
+proto.generationmodule.GenerationCapabilityOverride.prototype.getGenerationcapabilityconfiguration = function() {
   return /** @type{?proto.generationmodule.GenerationCapabilityConfiguration} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationCapabilityConfiguration, 2));
 };
@@ -1175,7 +1175,7 @@ proto.generationmodule.GenerationCapabilityOverride.prototype.getGenerationcapab
  * @param {?proto.generationmodule.GenerationCapabilityConfiguration|undefined} value
  * @return {!proto.generationmodule.GenerationCapabilityOverride} returns this
 */
-proto.generationmodule.GenerationCapabilityOverride.prototype.setGenerationcapabilityconfiguration = function (value) {
+proto.generationmodule.GenerationCapabilityOverride.prototype.setGenerationcapabilityconfiguration = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1184,7 +1184,7 @@ proto.generationmodule.GenerationCapabilityOverride.prototype.setGenerationcapab
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationCapabilityOverride} returns this
  */
-proto.generationmodule.GenerationCapabilityOverride.prototype.clearGenerationcapabilityconfiguration = function () {
+proto.generationmodule.GenerationCapabilityOverride.prototype.clearGenerationcapabilityconfiguration = function() {
   return this.setGenerationcapabilityconfiguration(undefined);
 };
 
@@ -1193,7 +1193,7 @@ proto.generationmodule.GenerationCapabilityOverride.prototype.clearGenerationcap
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationCapabilityOverride.prototype.hasGenerationcapabilityconfiguration = function () {
+proto.generationmodule.GenerationCapabilityOverride.prototype.hasGenerationcapabilityconfiguration = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1202,44 +1202,44 @@ proto.generationmodule.GenerationCapabilityOverride.prototype.hasGenerationcapab
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationCapabilityOverrideProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationCapabilityOverrideProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationCapabilityOverrideProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationCapabilityOverrideProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+capabilitymessageinfo: (f = msg.getCapabilitymessageinfo()) && commonmodule_commonmodule_pb.CapabilityMessageInfo.toObject(includeInstance, f),
+generationcapabilityoverride: (f = msg.getGenerationcapabilityoverride()) && proto.generationmodule.GenerationCapabilityOverride.toObject(includeInstance, f),
+generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationCapabilityOverrideProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationCapabilityOverrideProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      capabilitymessageinfo: (f = msg.getCapabilitymessageinfo()) && commonmodule_commonmodule_pb.CapabilityMessageInfo.toObject(includeInstance, f),
-      generationcapabilityoverride: (f = msg.getGenerationcapabilityoverride()) && proto.generationmodule.GenerationCapabilityOverride.toObject(includeInstance, f),
-      generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1248,7 +1248,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationCapabilityOverrideProfile}
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationCapabilityOverrideProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationCapabilityOverrideProfile;
   return proto.generationmodule.GenerationCapabilityOverrideProfile.deserializeBinaryFromReader(msg, reader);
@@ -1262,31 +1262,31 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.deserializeBinary = f
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationCapabilityOverrideProfile}
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationCapabilityOverrideProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.CapabilityMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.CapabilityMessageInfo.deserializeBinaryFromReader);
-        msg.setCapabilitymessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.generationmodule.GenerationCapabilityOverride;
-        reader.readMessage(value, proto.generationmodule.GenerationCapabilityOverride.deserializeBinaryFromReader);
-        msg.setGenerationcapabilityoverride(value);
-        break;
-      case 3:
-        var value = new proto.generationmodule.GeneratingUnit;
-        reader.readMessage(value, proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
-        msg.setGeneratingunit(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.CapabilityMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.CapabilityMessageInfo.deserializeBinaryFromReader);
+      msg.setCapabilitymessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.generationmodule.GenerationCapabilityOverride;
+      reader.readMessage(value,proto.generationmodule.GenerationCapabilityOverride.deserializeBinaryFromReader);
+      msg.setGenerationcapabilityoverride(value);
+      break;
+    case 3:
+      var value = new proto.generationmodule.GeneratingUnit;
+      reader.readMessage(value,proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
+      msg.setGeneratingunit(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1297,7 +1297,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.deserializeBinaryFrom
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationCapabilityOverrideProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1311,7 +1311,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.serializeBi
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationCapabilityOverrideProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getCapabilitymessageinfo();
   if (f != null) {
@@ -1344,7 +1344,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.serializeBinaryToWrit
  * optional commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1;
  * @return {?proto.commonmodule.CapabilityMessageInfo}
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.getCapabilitymessageinfo = function () {
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.getCapabilitymessageinfo = function() {
   return /** @type{?proto.commonmodule.CapabilityMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CapabilityMessageInfo, 1));
 };
@@ -1354,7 +1354,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.getCapabili
  * @param {?proto.commonmodule.CapabilityMessageInfo|undefined} value
  * @return {!proto.generationmodule.GenerationCapabilityOverrideProfile} returns this
 */
-proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.setCapabilitymessageinfo = function (value) {
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.setCapabilitymessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1363,7 +1363,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.setCapabili
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationCapabilityOverrideProfile} returns this
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.clearCapabilitymessageinfo = function () {
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.clearCapabilitymessageinfo = function() {
   return this.setCapabilitymessageinfo(undefined);
 };
 
@@ -1372,7 +1372,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.clearCapabi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.hasCapabilitymessageinfo = function () {
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.hasCapabilitymessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1381,7 +1381,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.hasCapabili
  * optional GenerationCapabilityOverride generationCapabilityOverride = 2;
  * @return {?proto.generationmodule.GenerationCapabilityOverride}
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.getGenerationcapabilityoverride = function () {
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.getGenerationcapabilityoverride = function() {
   return /** @type{?proto.generationmodule.GenerationCapabilityOverride} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationCapabilityOverride, 2));
 };
@@ -1391,7 +1391,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.getGenerati
  * @param {?proto.generationmodule.GenerationCapabilityOverride|undefined} value
  * @return {!proto.generationmodule.GenerationCapabilityOverrideProfile} returns this
 */
-proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.setGenerationcapabilityoverride = function (value) {
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.setGenerationcapabilityoverride = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1400,7 +1400,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.setGenerati
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationCapabilityOverrideProfile} returns this
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.clearGenerationcapabilityoverride = function () {
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.clearGenerationcapabilityoverride = function() {
   return this.setGenerationcapabilityoverride(undefined);
 };
 
@@ -1409,7 +1409,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.clearGenera
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.hasGenerationcapabilityoverride = function () {
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.hasGenerationcapabilityoverride = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1418,7 +1418,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.hasGenerati
  * optional GeneratingUnit generatingUnit = 3;
  * @return {?proto.generationmodule.GeneratingUnit}
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.getGeneratingunit = function () {
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.getGeneratingunit = function() {
   return /** @type{?proto.generationmodule.GeneratingUnit} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GeneratingUnit, 3));
 };
@@ -1428,7 +1428,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.getGenerati
  * @param {?proto.generationmodule.GeneratingUnit|undefined} value
  * @return {!proto.generationmodule.GenerationCapabilityOverrideProfile} returns this
 */
-proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.setGeneratingunit = function (value) {
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.setGeneratingunit = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1437,7 +1437,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.setGenerati
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationCapabilityOverrideProfile} returns this
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.clearGeneratingunit = function () {
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.clearGeneratingunit = function() {
   return this.setGeneratingunit(undefined);
 };
 
@@ -1446,7 +1446,7 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.clearGenera
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.hasGeneratingunit = function () {
+proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.hasGeneratingunit = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1455,42 +1455,42 @@ proto.generationmodule.GenerationCapabilityOverrideProfile.prototype.hasGenerati
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationCapabilityRatings.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationCapabilityRatings.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationCapabilityRatings.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationCapabilityRatings.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationCapabilityRatings} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationCapabilityRatings.toObject = function(includeInstance, msg) {
+  var f, obj = {
+sourcecapabilityratings: (f = msg.getSourcecapabilityratings()) && commonmodule_commonmodule_pb.SourceCapabilityRatings.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationCapabilityRatings} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationCapabilityRatings.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      sourcecapabilityratings: (f = msg.getSourcecapabilityratings()) && commonmodule_commonmodule_pb.SourceCapabilityRatings.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1499,7 +1499,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationCapabilityRatings}
  */
-proto.generationmodule.GenerationCapabilityRatings.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationCapabilityRatings.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationCapabilityRatings;
   return proto.generationmodule.GenerationCapabilityRatings.deserializeBinaryFromReader(msg, reader);
@@ -1513,21 +1513,21 @@ proto.generationmodule.GenerationCapabilityRatings.deserializeBinary = function 
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationCapabilityRatings}
  */
-proto.generationmodule.GenerationCapabilityRatings.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationCapabilityRatings.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.SourceCapabilityRatings;
-        reader.readMessage(value, commonmodule_commonmodule_pb.SourceCapabilityRatings.deserializeBinaryFromReader);
-        msg.setSourcecapabilityratings(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.SourceCapabilityRatings;
+      reader.readMessage(value,commonmodule_commonmodule_pb.SourceCapabilityRatings.deserializeBinaryFromReader);
+      msg.setSourcecapabilityratings(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1538,7 +1538,7 @@ proto.generationmodule.GenerationCapabilityRatings.deserializeBinaryFromReader =
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationCapabilityRatings.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationCapabilityRatings.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationCapabilityRatings.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1552,7 +1552,7 @@ proto.generationmodule.GenerationCapabilityRatings.prototype.serializeBinary = f
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationCapabilityRatings.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationCapabilityRatings.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getSourcecapabilityratings();
   if (f != null) {
@@ -1569,7 +1569,7 @@ proto.generationmodule.GenerationCapabilityRatings.serializeBinaryToWriter = fun
  * optional commonmodule.SourceCapabilityRatings sourceCapabilityRatings = 1;
  * @return {?proto.commonmodule.SourceCapabilityRatings}
  */
-proto.generationmodule.GenerationCapabilityRatings.prototype.getSourcecapabilityratings = function () {
+proto.generationmodule.GenerationCapabilityRatings.prototype.getSourcecapabilityratings = function() {
   return /** @type{?proto.commonmodule.SourceCapabilityRatings} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.SourceCapabilityRatings, 1));
 };
@@ -1579,7 +1579,7 @@ proto.generationmodule.GenerationCapabilityRatings.prototype.getSourcecapability
  * @param {?proto.commonmodule.SourceCapabilityRatings|undefined} value
  * @return {!proto.generationmodule.GenerationCapabilityRatings} returns this
 */
-proto.generationmodule.GenerationCapabilityRatings.prototype.setSourcecapabilityratings = function (value) {
+proto.generationmodule.GenerationCapabilityRatings.prototype.setSourcecapabilityratings = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1588,7 +1588,7 @@ proto.generationmodule.GenerationCapabilityRatings.prototype.setSourcecapability
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationCapabilityRatings} returns this
  */
-proto.generationmodule.GenerationCapabilityRatings.prototype.clearSourcecapabilityratings = function () {
+proto.generationmodule.GenerationCapabilityRatings.prototype.clearSourcecapabilityratings = function() {
   return this.setSourcecapabilityratings(undefined);
 };
 
@@ -1597,7 +1597,7 @@ proto.generationmodule.GenerationCapabilityRatings.prototype.clearSourcecapabili
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationCapabilityRatings.prototype.hasSourcecapabilityratings = function () {
+proto.generationmodule.GenerationCapabilityRatings.prototype.hasSourcecapabilityratings = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1606,44 +1606,44 @@ proto.generationmodule.GenerationCapabilityRatings.prototype.hasSourcecapability
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationCapability.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationCapability.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationCapability.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationCapability.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationCapability} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationCapability.toObject = function(includeInstance, msg) {
+  var f, obj = {
+nameplatevalue: (f = msg.getNameplatevalue()) && commonmodule_commonmodule_pb.NameplateValue.toObject(includeInstance, f),
+generationcapabilityratings: (f = msg.getGenerationcapabilityratings()) && proto.generationmodule.GenerationCapabilityRatings.toObject(includeInstance, f),
+generationcapabilityconfiguration: (f = msg.getGenerationcapabilityconfiguration()) && proto.generationmodule.GenerationCapabilityConfiguration.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationCapability} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationCapability.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      nameplatevalue: (f = msg.getNameplatevalue()) && commonmodule_commonmodule_pb.NameplateValue.toObject(includeInstance, f),
-      generationcapabilityratings: (f = msg.getGenerationcapabilityratings()) && proto.generationmodule.GenerationCapabilityRatings.toObject(includeInstance, f),
-      generationcapabilityconfiguration: (f = msg.getGenerationcapabilityconfiguration()) && proto.generationmodule.GenerationCapabilityConfiguration.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1652,7 +1652,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationCapability}
  */
-proto.generationmodule.GenerationCapability.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationCapability.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationCapability;
   return proto.generationmodule.GenerationCapability.deserializeBinaryFromReader(msg, reader);
@@ -1666,31 +1666,31 @@ proto.generationmodule.GenerationCapability.deserializeBinary = function (bytes)
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationCapability}
  */
-proto.generationmodule.GenerationCapability.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationCapability.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.NameplateValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.NameplateValue.deserializeBinaryFromReader);
-        msg.setNameplatevalue(value);
-        break;
-      case 2:
-        var value = new proto.generationmodule.GenerationCapabilityRatings;
-        reader.readMessage(value, proto.generationmodule.GenerationCapabilityRatings.deserializeBinaryFromReader);
-        msg.setGenerationcapabilityratings(value);
-        break;
-      case 3:
-        var value = new proto.generationmodule.GenerationCapabilityConfiguration;
-        reader.readMessage(value, proto.generationmodule.GenerationCapabilityConfiguration.deserializeBinaryFromReader);
-        msg.setGenerationcapabilityconfiguration(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.NameplateValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.NameplateValue.deserializeBinaryFromReader);
+      msg.setNameplatevalue(value);
+      break;
+    case 2:
+      var value = new proto.generationmodule.GenerationCapabilityRatings;
+      reader.readMessage(value,proto.generationmodule.GenerationCapabilityRatings.deserializeBinaryFromReader);
+      msg.setGenerationcapabilityratings(value);
+      break;
+    case 3:
+      var value = new proto.generationmodule.GenerationCapabilityConfiguration;
+      reader.readMessage(value,proto.generationmodule.GenerationCapabilityConfiguration.deserializeBinaryFromReader);
+      msg.setGenerationcapabilityconfiguration(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1701,7 +1701,7 @@ proto.generationmodule.GenerationCapability.deserializeBinaryFromReader = functi
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationCapability.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationCapability.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationCapability.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1715,7 +1715,7 @@ proto.generationmodule.GenerationCapability.prototype.serializeBinary = function
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationCapability.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationCapability.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getNameplatevalue();
   if (f != null) {
@@ -1748,7 +1748,7 @@ proto.generationmodule.GenerationCapability.serializeBinaryToWriter = function (
  * optional commonmodule.NameplateValue nameplateValue = 1;
  * @return {?proto.commonmodule.NameplateValue}
  */
-proto.generationmodule.GenerationCapability.prototype.getNameplatevalue = function () {
+proto.generationmodule.GenerationCapability.prototype.getNameplatevalue = function() {
   return /** @type{?proto.commonmodule.NameplateValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.NameplateValue, 1));
 };
@@ -1758,7 +1758,7 @@ proto.generationmodule.GenerationCapability.prototype.getNameplatevalue = functi
  * @param {?proto.commonmodule.NameplateValue|undefined} value
  * @return {!proto.generationmodule.GenerationCapability} returns this
 */
-proto.generationmodule.GenerationCapability.prototype.setNameplatevalue = function (value) {
+proto.generationmodule.GenerationCapability.prototype.setNameplatevalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -1767,7 +1767,7 @@ proto.generationmodule.GenerationCapability.prototype.setNameplatevalue = functi
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationCapability} returns this
  */
-proto.generationmodule.GenerationCapability.prototype.clearNameplatevalue = function () {
+proto.generationmodule.GenerationCapability.prototype.clearNameplatevalue = function() {
   return this.setNameplatevalue(undefined);
 };
 
@@ -1776,7 +1776,7 @@ proto.generationmodule.GenerationCapability.prototype.clearNameplatevalue = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationCapability.prototype.hasNameplatevalue = function () {
+proto.generationmodule.GenerationCapability.prototype.hasNameplatevalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -1785,7 +1785,7 @@ proto.generationmodule.GenerationCapability.prototype.hasNameplatevalue = functi
  * optional GenerationCapabilityRatings generationCapabilityRatings = 2;
  * @return {?proto.generationmodule.GenerationCapabilityRatings}
  */
-proto.generationmodule.GenerationCapability.prototype.getGenerationcapabilityratings = function () {
+proto.generationmodule.GenerationCapability.prototype.getGenerationcapabilityratings = function() {
   return /** @type{?proto.generationmodule.GenerationCapabilityRatings} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationCapabilityRatings, 2));
 };
@@ -1795,7 +1795,7 @@ proto.generationmodule.GenerationCapability.prototype.getGenerationcapabilityrat
  * @param {?proto.generationmodule.GenerationCapabilityRatings|undefined} value
  * @return {!proto.generationmodule.GenerationCapability} returns this
 */
-proto.generationmodule.GenerationCapability.prototype.setGenerationcapabilityratings = function (value) {
+proto.generationmodule.GenerationCapability.prototype.setGenerationcapabilityratings = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -1804,7 +1804,7 @@ proto.generationmodule.GenerationCapability.prototype.setGenerationcapabilityrat
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationCapability} returns this
  */
-proto.generationmodule.GenerationCapability.prototype.clearGenerationcapabilityratings = function () {
+proto.generationmodule.GenerationCapability.prototype.clearGenerationcapabilityratings = function() {
   return this.setGenerationcapabilityratings(undefined);
 };
 
@@ -1813,7 +1813,7 @@ proto.generationmodule.GenerationCapability.prototype.clearGenerationcapabilityr
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationCapability.prototype.hasGenerationcapabilityratings = function () {
+proto.generationmodule.GenerationCapability.prototype.hasGenerationcapabilityratings = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -1822,7 +1822,7 @@ proto.generationmodule.GenerationCapability.prototype.hasGenerationcapabilityrat
  * optional GenerationCapabilityConfiguration generationCapabilityConfiguration = 3;
  * @return {?proto.generationmodule.GenerationCapabilityConfiguration}
  */
-proto.generationmodule.GenerationCapability.prototype.getGenerationcapabilityconfiguration = function () {
+proto.generationmodule.GenerationCapability.prototype.getGenerationcapabilityconfiguration = function() {
   return /** @type{?proto.generationmodule.GenerationCapabilityConfiguration} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationCapabilityConfiguration, 3));
 };
@@ -1832,7 +1832,7 @@ proto.generationmodule.GenerationCapability.prototype.getGenerationcapabilitycon
  * @param {?proto.generationmodule.GenerationCapabilityConfiguration|undefined} value
  * @return {!proto.generationmodule.GenerationCapability} returns this
 */
-proto.generationmodule.GenerationCapability.prototype.setGenerationcapabilityconfiguration = function (value) {
+proto.generationmodule.GenerationCapability.prototype.setGenerationcapabilityconfiguration = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -1841,7 +1841,7 @@ proto.generationmodule.GenerationCapability.prototype.setGenerationcapabilitycon
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationCapability} returns this
  */
-proto.generationmodule.GenerationCapability.prototype.clearGenerationcapabilityconfiguration = function () {
+proto.generationmodule.GenerationCapability.prototype.clearGenerationcapabilityconfiguration = function() {
   return this.setGenerationcapabilityconfiguration(undefined);
 };
 
@@ -1850,7 +1850,7 @@ proto.generationmodule.GenerationCapability.prototype.clearGenerationcapabilityc
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationCapability.prototype.hasGenerationcapabilityconfiguration = function () {
+proto.generationmodule.GenerationCapability.prototype.hasGenerationcapabilityconfiguration = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -1859,44 +1859,44 @@ proto.generationmodule.GenerationCapability.prototype.hasGenerationcapabilitycon
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationCapabilityProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationCapabilityProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationCapabilityProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationCapabilityProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationCapabilityProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationCapabilityProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+capabilitymessageinfo: (f = msg.getCapabilitymessageinfo()) && commonmodule_commonmodule_pb.CapabilityMessageInfo.toObject(includeInstance, f),
+generationcapability: (f = msg.getGenerationcapability()) && proto.generationmodule.GenerationCapability.toObject(includeInstance, f),
+generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationCapabilityProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationCapabilityProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      capabilitymessageinfo: (f = msg.getCapabilitymessageinfo()) && commonmodule_commonmodule_pb.CapabilityMessageInfo.toObject(includeInstance, f),
-      generationcapability: (f = msg.getGenerationcapability()) && proto.generationmodule.GenerationCapability.toObject(includeInstance, f),
-      generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -1905,7 +1905,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationCapabilityProfile}
  */
-proto.generationmodule.GenerationCapabilityProfile.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationCapabilityProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationCapabilityProfile;
   return proto.generationmodule.GenerationCapabilityProfile.deserializeBinaryFromReader(msg, reader);
@@ -1919,31 +1919,31 @@ proto.generationmodule.GenerationCapabilityProfile.deserializeBinary = function 
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationCapabilityProfile}
  */
-proto.generationmodule.GenerationCapabilityProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationCapabilityProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.CapabilityMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.CapabilityMessageInfo.deserializeBinaryFromReader);
-        msg.setCapabilitymessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.generationmodule.GenerationCapability;
-        reader.readMessage(value, proto.generationmodule.GenerationCapability.deserializeBinaryFromReader);
-        msg.setGenerationcapability(value);
-        break;
-      case 3:
-        var value = new proto.generationmodule.GeneratingUnit;
-        reader.readMessage(value, proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
-        msg.setGeneratingunit(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.CapabilityMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.CapabilityMessageInfo.deserializeBinaryFromReader);
+      msg.setCapabilitymessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.generationmodule.GenerationCapability;
+      reader.readMessage(value,proto.generationmodule.GenerationCapability.deserializeBinaryFromReader);
+      msg.setGenerationcapability(value);
+      break;
+    case 3:
+      var value = new proto.generationmodule.GeneratingUnit;
+      reader.readMessage(value,proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
+      msg.setGeneratingunit(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -1954,7 +1954,7 @@ proto.generationmodule.GenerationCapabilityProfile.deserializeBinaryFromReader =
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationCapabilityProfile.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationCapabilityProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationCapabilityProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -1968,7 +1968,7 @@ proto.generationmodule.GenerationCapabilityProfile.prototype.serializeBinary = f
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationCapabilityProfile.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationCapabilityProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getCapabilitymessageinfo();
   if (f != null) {
@@ -2001,7 +2001,7 @@ proto.generationmodule.GenerationCapabilityProfile.serializeBinaryToWriter = fun
  * optional commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1;
  * @return {?proto.commonmodule.CapabilityMessageInfo}
  */
-proto.generationmodule.GenerationCapabilityProfile.prototype.getCapabilitymessageinfo = function () {
+proto.generationmodule.GenerationCapabilityProfile.prototype.getCapabilitymessageinfo = function() {
   return /** @type{?proto.commonmodule.CapabilityMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CapabilityMessageInfo, 1));
 };
@@ -2011,7 +2011,7 @@ proto.generationmodule.GenerationCapabilityProfile.prototype.getCapabilitymessag
  * @param {?proto.commonmodule.CapabilityMessageInfo|undefined} value
  * @return {!proto.generationmodule.GenerationCapabilityProfile} returns this
 */
-proto.generationmodule.GenerationCapabilityProfile.prototype.setCapabilitymessageinfo = function (value) {
+proto.generationmodule.GenerationCapabilityProfile.prototype.setCapabilitymessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2020,7 +2020,7 @@ proto.generationmodule.GenerationCapabilityProfile.prototype.setCapabilitymessag
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationCapabilityProfile} returns this
  */
-proto.generationmodule.GenerationCapabilityProfile.prototype.clearCapabilitymessageinfo = function () {
+proto.generationmodule.GenerationCapabilityProfile.prototype.clearCapabilitymessageinfo = function() {
   return this.setCapabilitymessageinfo(undefined);
 };
 
@@ -2029,7 +2029,7 @@ proto.generationmodule.GenerationCapabilityProfile.prototype.clearCapabilitymess
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationCapabilityProfile.prototype.hasCapabilitymessageinfo = function () {
+proto.generationmodule.GenerationCapabilityProfile.prototype.hasCapabilitymessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2038,7 +2038,7 @@ proto.generationmodule.GenerationCapabilityProfile.prototype.hasCapabilitymessag
  * optional GenerationCapability generationCapability = 2;
  * @return {?proto.generationmodule.GenerationCapability}
  */
-proto.generationmodule.GenerationCapabilityProfile.prototype.getGenerationcapability = function () {
+proto.generationmodule.GenerationCapabilityProfile.prototype.getGenerationcapability = function() {
   return /** @type{?proto.generationmodule.GenerationCapability} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationCapability, 2));
 };
@@ -2048,7 +2048,7 @@ proto.generationmodule.GenerationCapabilityProfile.prototype.getGenerationcapabi
  * @param {?proto.generationmodule.GenerationCapability|undefined} value
  * @return {!proto.generationmodule.GenerationCapabilityProfile} returns this
 */
-proto.generationmodule.GenerationCapabilityProfile.prototype.setGenerationcapability = function (value) {
+proto.generationmodule.GenerationCapabilityProfile.prototype.setGenerationcapability = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2057,7 +2057,7 @@ proto.generationmodule.GenerationCapabilityProfile.prototype.setGenerationcapabi
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationCapabilityProfile} returns this
  */
-proto.generationmodule.GenerationCapabilityProfile.prototype.clearGenerationcapability = function () {
+proto.generationmodule.GenerationCapabilityProfile.prototype.clearGenerationcapability = function() {
   return this.setGenerationcapability(undefined);
 };
 
@@ -2066,7 +2066,7 @@ proto.generationmodule.GenerationCapabilityProfile.prototype.clearGenerationcapa
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationCapabilityProfile.prototype.hasGenerationcapability = function () {
+proto.generationmodule.GenerationCapabilityProfile.prototype.hasGenerationcapability = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2075,7 +2075,7 @@ proto.generationmodule.GenerationCapabilityProfile.prototype.hasGenerationcapabi
  * optional GeneratingUnit generatingUnit = 3;
  * @return {?proto.generationmodule.GeneratingUnit}
  */
-proto.generationmodule.GenerationCapabilityProfile.prototype.getGeneratingunit = function () {
+proto.generationmodule.GenerationCapabilityProfile.prototype.getGeneratingunit = function() {
   return /** @type{?proto.generationmodule.GeneratingUnit} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GeneratingUnit, 3));
 };
@@ -2085,7 +2085,7 @@ proto.generationmodule.GenerationCapabilityProfile.prototype.getGeneratingunit =
  * @param {?proto.generationmodule.GeneratingUnit|undefined} value
  * @return {!proto.generationmodule.GenerationCapabilityProfile} returns this
 */
-proto.generationmodule.GenerationCapabilityProfile.prototype.setGeneratingunit = function (value) {
+proto.generationmodule.GenerationCapabilityProfile.prototype.setGeneratingunit = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -2094,7 +2094,7 @@ proto.generationmodule.GenerationCapabilityProfile.prototype.setGeneratingunit =
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationCapabilityProfile} returns this
  */
-proto.generationmodule.GenerationCapabilityProfile.prototype.clearGeneratingunit = function () {
+proto.generationmodule.GenerationCapabilityProfile.prototype.clearGeneratingunit = function() {
   return this.setGeneratingunit(undefined);
 };
 
@@ -2103,7 +2103,7 @@ proto.generationmodule.GenerationCapabilityProfile.prototype.clearGeneratingunit
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationCapabilityProfile.prototype.hasGeneratingunit = function () {
+proto.generationmodule.GenerationCapabilityProfile.prototype.hasGeneratingunit = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -2112,64 +2112,64 @@ proto.generationmodule.GenerationCapabilityProfile.prototype.hasGeneratingunit =
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationPoint.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationPoint.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationPoint.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationPoint.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationPoint} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationPoint.toObject = function(includeInstance, msg) {
+  var f, obj = {
+blackstartenabled: (f = msg.getBlackstartenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+frequencysetpointenabled: (f = msg.getFrequencysetpointenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+pcthzdroop: (f = msg.getPcthzdroop()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
+pctvdroop: (f = msg.getPctvdroop()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
+ramprates: (f = msg.getRamprates()) && commonmodule_commonmodule_pb.RampRate.toObject(includeInstance, f),
+reactivepwrsetpointenabled: (f = msg.getReactivepwrsetpointenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+realpwrsetpointenabled: (f = msg.getRealpwrsetpointenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+reset: (f = msg.getReset()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+state: (f = msg.getState()) && commonmodule_commonmodule_pb.Optional_StateKind.toObject(includeInstance, f),
+syncbacktogrid: (f = msg.getSyncbacktogrid()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+transtoislndongridlossenabled: (f = msg.getTranstoislndongridlossenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+voltagesetpointenabled: (f = msg.getVoltagesetpointenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
+starttime: (f = msg.getStarttime()) && commonmodule_commonmodule_pb.ControlTimestamp.toObject(includeInstance, f),
+enterserviceoperation: (f = msg.getEnterserviceoperation()) && commonmodule_commonmodule_pb.EnterServiceAPC.toObject(includeInstance, f),
+hzwoperation: (f = msg.getHzwoperation()) && commonmodule_commonmodule_pb.HzWAPC.toObject(includeInstance, f),
+limitwoperation: (f = msg.getLimitwoperation()) && commonmodule_commonmodule_pb.LimitWAPC.toObject(includeInstance, f),
+pfoperation: (f = msg.getPfoperation()) && commonmodule_commonmodule_pb.PFSPC.toObject(includeInstance, f),
+tmhztripoperation: (f = msg.getTmhztripoperation()) && commonmodule_commonmodule_pb.TmHzCSG.toObject(includeInstance, f),
+tmvolttripoperation: (f = msg.getTmvolttripoperation()) && commonmodule_commonmodule_pb.TmVoltCSG.toObject(includeInstance, f),
+varoperation: (f = msg.getVaroperation()) && commonmodule_commonmodule_pb.VarSPC.toObject(includeInstance, f),
+voltvaroperation: (f = msg.getVoltvaroperation()) && commonmodule_commonmodule_pb.VoltVarCSG.toObject(includeInstance, f),
+voltwoperation: (f = msg.getVoltwoperation()) && commonmodule_commonmodule_pb.VoltWCSG.toObject(includeInstance, f),
+wvaroperation: (f = msg.getWvaroperation()) && commonmodule_commonmodule_pb.WVarCSG.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationPoint} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationPoint.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      blackstartenabled: (f = msg.getBlackstartenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-      frequencysetpointenabled: (f = msg.getFrequencysetpointenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-      pcthzdroop: (f = msg.getPcthzdroop()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
-      pctvdroop: (f = msg.getPctvdroop()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
-      ramprates: (f = msg.getRamprates()) && commonmodule_commonmodule_pb.RampRate.toObject(includeInstance, f),
-      reactivepwrsetpointenabled: (f = msg.getReactivepwrsetpointenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-      realpwrsetpointenabled: (f = msg.getRealpwrsetpointenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-      reset: (f = msg.getReset()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-      state: (f = msg.getState()) && commonmodule_commonmodule_pb.Optional_StateKind.toObject(includeInstance, f),
-      syncbacktogrid: (f = msg.getSyncbacktogrid()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-      transtoislndongridlossenabled: (f = msg.getTranstoislndongridlossenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-      voltagesetpointenabled: (f = msg.getVoltagesetpointenabled()) && commonmodule_commonmodule_pb.ControlSPC.toObject(includeInstance, f),
-      starttime: (f = msg.getStarttime()) && commonmodule_commonmodule_pb.ControlTimestamp.toObject(includeInstance, f),
-      enterserviceoperation: (f = msg.getEnterserviceoperation()) && commonmodule_commonmodule_pb.EnterServiceAPC.toObject(includeInstance, f),
-      hzwoperation: (f = msg.getHzwoperation()) && commonmodule_commonmodule_pb.HzWAPC.toObject(includeInstance, f),
-      limitwoperation: (f = msg.getLimitwoperation()) && commonmodule_commonmodule_pb.LimitWAPC.toObject(includeInstance, f),
-      pfoperation: (f = msg.getPfoperation()) && commonmodule_commonmodule_pb.PFSPC.toObject(includeInstance, f),
-      tmhztripoperation: (f = msg.getTmhztripoperation()) && commonmodule_commonmodule_pb.TmHzCSG.toObject(includeInstance, f),
-      tmvolttripoperation: (f = msg.getTmvolttripoperation()) && commonmodule_commonmodule_pb.TmVoltCSG.toObject(includeInstance, f),
-      varoperation: (f = msg.getVaroperation()) && commonmodule_commonmodule_pb.VarSPC.toObject(includeInstance, f),
-      voltvaroperation: (f = msg.getVoltvaroperation()) && commonmodule_commonmodule_pb.VoltVarCSG.toObject(includeInstance, f),
-      voltwoperation: (f = msg.getVoltwoperation()) && commonmodule_commonmodule_pb.VoltWCSG.toObject(includeInstance, f),
-      wvaroperation: (f = msg.getWvaroperation()) && commonmodule_commonmodule_pb.WVarCSG.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -2178,7 +2178,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationPoint}
  */
-proto.generationmodule.GenerationPoint.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationPoint.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationPoint;
   return proto.generationmodule.GenerationPoint.deserializeBinaryFromReader(msg, reader);
@@ -2192,131 +2192,131 @@ proto.generationmodule.GenerationPoint.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationPoint}
  */
-proto.generationmodule.GenerationPoint.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationPoint.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-        msg.setBlackstartenabled(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.ControlSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-        msg.setFrequencysetpointenabled(value);
-        break;
-      case 3:
-        var value = new google_protobuf_wrappers_pb.FloatValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
-        msg.setPcthzdroop(value);
-        break;
-      case 4:
-        var value = new google_protobuf_wrappers_pb.FloatValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
-        msg.setPctvdroop(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.RampRate;
-        reader.readMessage(value, commonmodule_commonmodule_pb.RampRate.deserializeBinaryFromReader);
-        msg.setRamprates(value);
-        break;
-      case 6:
-        var value = new commonmodule_commonmodule_pb.ControlSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-        msg.setReactivepwrsetpointenabled(value);
-        break;
-      case 7:
-        var value = new commonmodule_commonmodule_pb.ControlSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-        msg.setRealpwrsetpointenabled(value);
-        break;
-      case 8:
-        var value = new commonmodule_commonmodule_pb.ControlSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-        msg.setReset(value);
-        break;
-      case 9:
-        var value = new commonmodule_commonmodule_pb.Optional_StateKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_StateKind.deserializeBinaryFromReader);
-        msg.setState(value);
-        break;
-      case 10:
-        var value = new commonmodule_commonmodule_pb.ControlSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-        msg.setSyncbacktogrid(value);
-        break;
-      case 11:
-        var value = new commonmodule_commonmodule_pb.ControlSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-        msg.setTranstoislndongridlossenabled(value);
-        break;
-      case 12:
-        var value = new commonmodule_commonmodule_pb.ControlSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
-        msg.setVoltagesetpointenabled(value);
-        break;
-      case 13:
-        var value = new commonmodule_commonmodule_pb.ControlTimestamp;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlTimestamp.deserializeBinaryFromReader);
-        msg.setStarttime(value);
-        break;
-      case 14:
-        var value = new commonmodule_commonmodule_pb.EnterServiceAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EnterServiceAPC.deserializeBinaryFromReader);
-        msg.setEnterserviceoperation(value);
-        break;
-      case 15:
-        var value = new commonmodule_commonmodule_pb.HzWAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.HzWAPC.deserializeBinaryFromReader);
-        msg.setHzwoperation(value);
-        break;
-      case 16:
-        var value = new commonmodule_commonmodule_pb.LimitWAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.LimitWAPC.deserializeBinaryFromReader);
-        msg.setLimitwoperation(value);
-        break;
-      case 17:
-        var value = new commonmodule_commonmodule_pb.PFSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PFSPC.deserializeBinaryFromReader);
-        msg.setPfoperation(value);
-        break;
-      case 18:
-        var value = new commonmodule_commonmodule_pb.TmHzCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.TmHzCSG.deserializeBinaryFromReader);
-        msg.setTmhztripoperation(value);
-        break;
-      case 19:
-        var value = new commonmodule_commonmodule_pb.TmVoltCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.TmVoltCSG.deserializeBinaryFromReader);
-        msg.setTmvolttripoperation(value);
-        break;
-      case 20:
-        var value = new commonmodule_commonmodule_pb.VarSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.VarSPC.deserializeBinaryFromReader);
-        msg.setVaroperation(value);
-        break;
-      case 21:
-        var value = new commonmodule_commonmodule_pb.VoltVarCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.VoltVarCSG.deserializeBinaryFromReader);
-        msg.setVoltvaroperation(value);
-        break;
-      case 22:
-        var value = new commonmodule_commonmodule_pb.VoltWCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.VoltWCSG.deserializeBinaryFromReader);
-        msg.setVoltwoperation(value);
-        break;
-      case 23:
-        var value = new commonmodule_commonmodule_pb.WVarCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.WVarCSG.deserializeBinaryFromReader);
-        msg.setWvaroperation(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+      msg.setBlackstartenabled(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.ControlSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+      msg.setFrequencysetpointenabled(value);
+      break;
+    case 3:
+      var value = new google_protobuf_wrappers_pb.FloatValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
+      msg.setPcthzdroop(value);
+      break;
+    case 4:
+      var value = new google_protobuf_wrappers_pb.FloatValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
+      msg.setPctvdroop(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.RampRate;
+      reader.readMessage(value,commonmodule_commonmodule_pb.RampRate.deserializeBinaryFromReader);
+      msg.setRamprates(value);
+      break;
+    case 6:
+      var value = new commonmodule_commonmodule_pb.ControlSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+      msg.setReactivepwrsetpointenabled(value);
+      break;
+    case 7:
+      var value = new commonmodule_commonmodule_pb.ControlSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+      msg.setRealpwrsetpointenabled(value);
+      break;
+    case 8:
+      var value = new commonmodule_commonmodule_pb.ControlSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+      msg.setReset(value);
+      break;
+    case 9:
+      var value = new commonmodule_commonmodule_pb.Optional_StateKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_StateKind.deserializeBinaryFromReader);
+      msg.setState(value);
+      break;
+    case 10:
+      var value = new commonmodule_commonmodule_pb.ControlSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+      msg.setSyncbacktogrid(value);
+      break;
+    case 11:
+      var value = new commonmodule_commonmodule_pb.ControlSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+      msg.setTranstoislndongridlossenabled(value);
+      break;
+    case 12:
+      var value = new commonmodule_commonmodule_pb.ControlSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlSPC.deserializeBinaryFromReader);
+      msg.setVoltagesetpointenabled(value);
+      break;
+    case 13:
+      var value = new commonmodule_commonmodule_pb.ControlTimestamp;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlTimestamp.deserializeBinaryFromReader);
+      msg.setStarttime(value);
+      break;
+    case 14:
+      var value = new commonmodule_commonmodule_pb.EnterServiceAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EnterServiceAPC.deserializeBinaryFromReader);
+      msg.setEnterserviceoperation(value);
+      break;
+    case 15:
+      var value = new commonmodule_commonmodule_pb.HzWAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.HzWAPC.deserializeBinaryFromReader);
+      msg.setHzwoperation(value);
+      break;
+    case 16:
+      var value = new commonmodule_commonmodule_pb.LimitWAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.LimitWAPC.deserializeBinaryFromReader);
+      msg.setLimitwoperation(value);
+      break;
+    case 17:
+      var value = new commonmodule_commonmodule_pb.PFSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PFSPC.deserializeBinaryFromReader);
+      msg.setPfoperation(value);
+      break;
+    case 18:
+      var value = new commonmodule_commonmodule_pb.TmHzCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.TmHzCSG.deserializeBinaryFromReader);
+      msg.setTmhztripoperation(value);
+      break;
+    case 19:
+      var value = new commonmodule_commonmodule_pb.TmVoltCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.TmVoltCSG.deserializeBinaryFromReader);
+      msg.setTmvolttripoperation(value);
+      break;
+    case 20:
+      var value = new commonmodule_commonmodule_pb.VarSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.VarSPC.deserializeBinaryFromReader);
+      msg.setVaroperation(value);
+      break;
+    case 21:
+      var value = new commonmodule_commonmodule_pb.VoltVarCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.VoltVarCSG.deserializeBinaryFromReader);
+      msg.setVoltvaroperation(value);
+      break;
+    case 22:
+      var value = new commonmodule_commonmodule_pb.VoltWCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.VoltWCSG.deserializeBinaryFromReader);
+      msg.setVoltwoperation(value);
+      break;
+    case 23:
+      var value = new commonmodule_commonmodule_pb.WVarCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.WVarCSG.deserializeBinaryFromReader);
+      msg.setWvaroperation(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -2327,7 +2327,7 @@ proto.generationmodule.GenerationPoint.deserializeBinaryFromReader = function (m
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationPoint.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationPoint.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationPoint.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -2341,7 +2341,7 @@ proto.generationmodule.GenerationPoint.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationPoint.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationPoint.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getBlackstartenabled();
   if (f != null) {
@@ -2534,7 +2534,7 @@ proto.generationmodule.GenerationPoint.serializeBinaryToWriter = function (messa
  * optional commonmodule.ControlSPC blackStartEnabled = 1;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.generationmodule.GenerationPoint.prototype.getBlackstartenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.getBlackstartenabled = function() {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 1));
 };
@@ -2544,7 +2544,7 @@ proto.generationmodule.GenerationPoint.prototype.getBlackstartenabled = function
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setBlackstartenabled = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setBlackstartenabled = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -2553,7 +2553,7 @@ proto.generationmodule.GenerationPoint.prototype.setBlackstartenabled = function
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearBlackstartenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.clearBlackstartenabled = function() {
   return this.setBlackstartenabled(undefined);
 };
 
@@ -2562,7 +2562,7 @@ proto.generationmodule.GenerationPoint.prototype.clearBlackstartenabled = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasBlackstartenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.hasBlackstartenabled = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -2571,7 +2571,7 @@ proto.generationmodule.GenerationPoint.prototype.hasBlackstartenabled = function
  * optional commonmodule.ControlSPC frequencySetPointEnabled = 2;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.generationmodule.GenerationPoint.prototype.getFrequencysetpointenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.getFrequencysetpointenabled = function() {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 2));
 };
@@ -2581,7 +2581,7 @@ proto.generationmodule.GenerationPoint.prototype.getFrequencysetpointenabled = f
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setFrequencysetpointenabled = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setFrequencysetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -2590,7 +2590,7 @@ proto.generationmodule.GenerationPoint.prototype.setFrequencysetpointenabled = f
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearFrequencysetpointenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.clearFrequencysetpointenabled = function() {
   return this.setFrequencysetpointenabled(undefined);
 };
 
@@ -2599,7 +2599,7 @@ proto.generationmodule.GenerationPoint.prototype.clearFrequencysetpointenabled =
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasFrequencysetpointenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.hasFrequencysetpointenabled = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -2608,7 +2608,7 @@ proto.generationmodule.GenerationPoint.prototype.hasFrequencysetpointenabled = f
  * optional google.protobuf.FloatValue pctHzDroop = 3;
  * @return {?proto.google.protobuf.FloatValue}
  */
-proto.generationmodule.GenerationPoint.prototype.getPcthzdroop = function () {
+proto.generationmodule.GenerationPoint.prototype.getPcthzdroop = function() {
   return /** @type{?proto.google.protobuf.FloatValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.FloatValue, 3));
 };
@@ -2618,7 +2618,7 @@ proto.generationmodule.GenerationPoint.prototype.getPcthzdroop = function () {
  * @param {?proto.google.protobuf.FloatValue|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setPcthzdroop = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setPcthzdroop = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -2627,7 +2627,7 @@ proto.generationmodule.GenerationPoint.prototype.setPcthzdroop = function (value
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearPcthzdroop = function () {
+proto.generationmodule.GenerationPoint.prototype.clearPcthzdroop = function() {
   return this.setPcthzdroop(undefined);
 };
 
@@ -2636,7 +2636,7 @@ proto.generationmodule.GenerationPoint.prototype.clearPcthzdroop = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasPcthzdroop = function () {
+proto.generationmodule.GenerationPoint.prototype.hasPcthzdroop = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -2645,7 +2645,7 @@ proto.generationmodule.GenerationPoint.prototype.hasPcthzdroop = function () {
  * optional google.protobuf.FloatValue pctVDroop = 4;
  * @return {?proto.google.protobuf.FloatValue}
  */
-proto.generationmodule.GenerationPoint.prototype.getPctvdroop = function () {
+proto.generationmodule.GenerationPoint.prototype.getPctvdroop = function() {
   return /** @type{?proto.google.protobuf.FloatValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.FloatValue, 4));
 };
@@ -2655,7 +2655,7 @@ proto.generationmodule.GenerationPoint.prototype.getPctvdroop = function () {
  * @param {?proto.google.protobuf.FloatValue|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setPctvdroop = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setPctvdroop = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -2664,7 +2664,7 @@ proto.generationmodule.GenerationPoint.prototype.setPctvdroop = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearPctvdroop = function () {
+proto.generationmodule.GenerationPoint.prototype.clearPctvdroop = function() {
   return this.setPctvdroop(undefined);
 };
 
@@ -2673,7 +2673,7 @@ proto.generationmodule.GenerationPoint.prototype.clearPctvdroop = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasPctvdroop = function () {
+proto.generationmodule.GenerationPoint.prototype.hasPctvdroop = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -2682,7 +2682,7 @@ proto.generationmodule.GenerationPoint.prototype.hasPctvdroop = function () {
  * optional commonmodule.RampRate rampRates = 5;
  * @return {?proto.commonmodule.RampRate}
  */
-proto.generationmodule.GenerationPoint.prototype.getRamprates = function () {
+proto.generationmodule.GenerationPoint.prototype.getRamprates = function() {
   return /** @type{?proto.commonmodule.RampRate} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.RampRate, 5));
 };
@@ -2692,7 +2692,7 @@ proto.generationmodule.GenerationPoint.prototype.getRamprates = function () {
  * @param {?proto.commonmodule.RampRate|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setRamprates = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setRamprates = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -2701,7 +2701,7 @@ proto.generationmodule.GenerationPoint.prototype.setRamprates = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearRamprates = function () {
+proto.generationmodule.GenerationPoint.prototype.clearRamprates = function() {
   return this.setRamprates(undefined);
 };
 
@@ -2710,7 +2710,7 @@ proto.generationmodule.GenerationPoint.prototype.clearRamprates = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasRamprates = function () {
+proto.generationmodule.GenerationPoint.prototype.hasRamprates = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -2719,7 +2719,7 @@ proto.generationmodule.GenerationPoint.prototype.hasRamprates = function () {
  * optional commonmodule.ControlSPC reactivePwrSetPointEnabled = 6;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.generationmodule.GenerationPoint.prototype.getReactivepwrsetpointenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.getReactivepwrsetpointenabled = function() {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 6));
 };
@@ -2729,7 +2729,7 @@ proto.generationmodule.GenerationPoint.prototype.getReactivepwrsetpointenabled =
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setReactivepwrsetpointenabled = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setReactivepwrsetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 6, value);
 };
 
@@ -2738,7 +2738,7 @@ proto.generationmodule.GenerationPoint.prototype.setReactivepwrsetpointenabled =
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearReactivepwrsetpointenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.clearReactivepwrsetpointenabled = function() {
   return this.setReactivepwrsetpointenabled(undefined);
 };
 
@@ -2747,7 +2747,7 @@ proto.generationmodule.GenerationPoint.prototype.clearReactivepwrsetpointenabled
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasReactivepwrsetpointenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.hasReactivepwrsetpointenabled = function() {
   return jspb.Message.getField(this, 6) != null;
 };
 
@@ -2756,7 +2756,7 @@ proto.generationmodule.GenerationPoint.prototype.hasReactivepwrsetpointenabled =
  * optional commonmodule.ControlSPC realPwrSetPointEnabled = 7;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.generationmodule.GenerationPoint.prototype.getRealpwrsetpointenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.getRealpwrsetpointenabled = function() {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 7));
 };
@@ -2766,7 +2766,7 @@ proto.generationmodule.GenerationPoint.prototype.getRealpwrsetpointenabled = fun
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setRealpwrsetpointenabled = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setRealpwrsetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 7, value);
 };
 
@@ -2775,7 +2775,7 @@ proto.generationmodule.GenerationPoint.prototype.setRealpwrsetpointenabled = fun
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearRealpwrsetpointenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.clearRealpwrsetpointenabled = function() {
   return this.setRealpwrsetpointenabled(undefined);
 };
 
@@ -2784,7 +2784,7 @@ proto.generationmodule.GenerationPoint.prototype.clearRealpwrsetpointenabled = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasRealpwrsetpointenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.hasRealpwrsetpointenabled = function() {
   return jspb.Message.getField(this, 7) != null;
 };
 
@@ -2793,7 +2793,7 @@ proto.generationmodule.GenerationPoint.prototype.hasRealpwrsetpointenabled = fun
  * optional commonmodule.ControlSPC reset = 8;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.generationmodule.GenerationPoint.prototype.getReset = function () {
+proto.generationmodule.GenerationPoint.prototype.getReset = function() {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 8));
 };
@@ -2803,7 +2803,7 @@ proto.generationmodule.GenerationPoint.prototype.getReset = function () {
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setReset = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setReset = function(value) {
   return jspb.Message.setWrapperField(this, 8, value);
 };
 
@@ -2812,7 +2812,7 @@ proto.generationmodule.GenerationPoint.prototype.setReset = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearReset = function () {
+proto.generationmodule.GenerationPoint.prototype.clearReset = function() {
   return this.setReset(undefined);
 };
 
@@ -2821,7 +2821,7 @@ proto.generationmodule.GenerationPoint.prototype.clearReset = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasReset = function () {
+proto.generationmodule.GenerationPoint.prototype.hasReset = function() {
   return jspb.Message.getField(this, 8) != null;
 };
 
@@ -2830,7 +2830,7 @@ proto.generationmodule.GenerationPoint.prototype.hasReset = function () {
  * optional commonmodule.Optional_StateKind state = 9;
  * @return {?proto.commonmodule.Optional_StateKind}
  */
-proto.generationmodule.GenerationPoint.prototype.getState = function () {
+proto.generationmodule.GenerationPoint.prototype.getState = function() {
   return /** @type{?proto.commonmodule.Optional_StateKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_StateKind, 9));
 };
@@ -2840,7 +2840,7 @@ proto.generationmodule.GenerationPoint.prototype.getState = function () {
  * @param {?proto.commonmodule.Optional_StateKind|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setState = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setState = function(value) {
   return jspb.Message.setWrapperField(this, 9, value);
 };
 
@@ -2849,7 +2849,7 @@ proto.generationmodule.GenerationPoint.prototype.setState = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearState = function () {
+proto.generationmodule.GenerationPoint.prototype.clearState = function() {
   return this.setState(undefined);
 };
 
@@ -2858,7 +2858,7 @@ proto.generationmodule.GenerationPoint.prototype.clearState = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasState = function () {
+proto.generationmodule.GenerationPoint.prototype.hasState = function() {
   return jspb.Message.getField(this, 9) != null;
 };
 
@@ -2867,7 +2867,7 @@ proto.generationmodule.GenerationPoint.prototype.hasState = function () {
  * optional commonmodule.ControlSPC syncBackToGrid = 10;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.generationmodule.GenerationPoint.prototype.getSyncbacktogrid = function () {
+proto.generationmodule.GenerationPoint.prototype.getSyncbacktogrid = function() {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 10));
 };
@@ -2877,7 +2877,7 @@ proto.generationmodule.GenerationPoint.prototype.getSyncbacktogrid = function ()
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setSyncbacktogrid = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setSyncbacktogrid = function(value) {
   return jspb.Message.setWrapperField(this, 10, value);
 };
 
@@ -2886,7 +2886,7 @@ proto.generationmodule.GenerationPoint.prototype.setSyncbacktogrid = function (v
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearSyncbacktogrid = function () {
+proto.generationmodule.GenerationPoint.prototype.clearSyncbacktogrid = function() {
   return this.setSyncbacktogrid(undefined);
 };
 
@@ -2895,7 +2895,7 @@ proto.generationmodule.GenerationPoint.prototype.clearSyncbacktogrid = function 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasSyncbacktogrid = function () {
+proto.generationmodule.GenerationPoint.prototype.hasSyncbacktogrid = function() {
   return jspb.Message.getField(this, 10) != null;
 };
 
@@ -2904,7 +2904,7 @@ proto.generationmodule.GenerationPoint.prototype.hasSyncbacktogrid = function ()
  * optional commonmodule.ControlSPC transToIslndOnGridLossEnabled = 11;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.generationmodule.GenerationPoint.prototype.getTranstoislndongridlossenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.getTranstoislndongridlossenabled = function() {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 11));
 };
@@ -2914,7 +2914,7 @@ proto.generationmodule.GenerationPoint.prototype.getTranstoislndongridlossenable
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setTranstoislndongridlossenabled = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setTranstoislndongridlossenabled = function(value) {
   return jspb.Message.setWrapperField(this, 11, value);
 };
 
@@ -2923,7 +2923,7 @@ proto.generationmodule.GenerationPoint.prototype.setTranstoislndongridlossenable
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearTranstoislndongridlossenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.clearTranstoislndongridlossenabled = function() {
   return this.setTranstoislndongridlossenabled(undefined);
 };
 
@@ -2932,7 +2932,7 @@ proto.generationmodule.GenerationPoint.prototype.clearTranstoislndongridlossenab
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasTranstoislndongridlossenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.hasTranstoislndongridlossenabled = function() {
   return jspb.Message.getField(this, 11) != null;
 };
 
@@ -2941,7 +2941,7 @@ proto.generationmodule.GenerationPoint.prototype.hasTranstoislndongridlossenable
  * optional commonmodule.ControlSPC voltageSetPointEnabled = 12;
  * @return {?proto.commonmodule.ControlSPC}
  */
-proto.generationmodule.GenerationPoint.prototype.getVoltagesetpointenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.getVoltagesetpointenabled = function() {
   return /** @type{?proto.commonmodule.ControlSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlSPC, 12));
 };
@@ -2951,7 +2951,7 @@ proto.generationmodule.GenerationPoint.prototype.getVoltagesetpointenabled = fun
  * @param {?proto.commonmodule.ControlSPC|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setVoltagesetpointenabled = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setVoltagesetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 12, value);
 };
 
@@ -2960,7 +2960,7 @@ proto.generationmodule.GenerationPoint.prototype.setVoltagesetpointenabled = fun
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearVoltagesetpointenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.clearVoltagesetpointenabled = function() {
   return this.setVoltagesetpointenabled(undefined);
 };
 
@@ -2969,7 +2969,7 @@ proto.generationmodule.GenerationPoint.prototype.clearVoltagesetpointenabled = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasVoltagesetpointenabled = function () {
+proto.generationmodule.GenerationPoint.prototype.hasVoltagesetpointenabled = function() {
   return jspb.Message.getField(this, 12) != null;
 };
 
@@ -2978,7 +2978,7 @@ proto.generationmodule.GenerationPoint.prototype.hasVoltagesetpointenabled = fun
  * optional commonmodule.ControlTimestamp startTime = 13;
  * @return {?proto.commonmodule.ControlTimestamp}
  */
-proto.generationmodule.GenerationPoint.prototype.getStarttime = function () {
+proto.generationmodule.GenerationPoint.prototype.getStarttime = function() {
   return /** @type{?proto.commonmodule.ControlTimestamp} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlTimestamp, 13));
 };
@@ -2988,7 +2988,7 @@ proto.generationmodule.GenerationPoint.prototype.getStarttime = function () {
  * @param {?proto.commonmodule.ControlTimestamp|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setStarttime = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setStarttime = function(value) {
   return jspb.Message.setWrapperField(this, 13, value);
 };
 
@@ -2997,7 +2997,7 @@ proto.generationmodule.GenerationPoint.prototype.setStarttime = function (value)
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearStarttime = function () {
+proto.generationmodule.GenerationPoint.prototype.clearStarttime = function() {
   return this.setStarttime(undefined);
 };
 
@@ -3006,7 +3006,7 @@ proto.generationmodule.GenerationPoint.prototype.clearStarttime = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasStarttime = function () {
+proto.generationmodule.GenerationPoint.prototype.hasStarttime = function() {
   return jspb.Message.getField(this, 13) != null;
 };
 
@@ -3015,7 +3015,7 @@ proto.generationmodule.GenerationPoint.prototype.hasStarttime = function () {
  * optional commonmodule.EnterServiceAPC enterServiceOperation = 14;
  * @return {?proto.commonmodule.EnterServiceAPC}
  */
-proto.generationmodule.GenerationPoint.prototype.getEnterserviceoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.getEnterserviceoperation = function() {
   return /** @type{?proto.commonmodule.EnterServiceAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EnterServiceAPC, 14));
 };
@@ -3025,7 +3025,7 @@ proto.generationmodule.GenerationPoint.prototype.getEnterserviceoperation = func
  * @param {?proto.commonmodule.EnterServiceAPC|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setEnterserviceoperation = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setEnterserviceoperation = function(value) {
   return jspb.Message.setWrapperField(this, 14, value);
 };
 
@@ -3034,7 +3034,7 @@ proto.generationmodule.GenerationPoint.prototype.setEnterserviceoperation = func
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearEnterserviceoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.clearEnterserviceoperation = function() {
   return this.setEnterserviceoperation(undefined);
 };
 
@@ -3043,7 +3043,7 @@ proto.generationmodule.GenerationPoint.prototype.clearEnterserviceoperation = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasEnterserviceoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.hasEnterserviceoperation = function() {
   return jspb.Message.getField(this, 14) != null;
 };
 
@@ -3052,7 +3052,7 @@ proto.generationmodule.GenerationPoint.prototype.hasEnterserviceoperation = func
  * optional commonmodule.HzWAPC hzWOperation = 15;
  * @return {?proto.commonmodule.HzWAPC}
  */
-proto.generationmodule.GenerationPoint.prototype.getHzwoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.getHzwoperation = function() {
   return /** @type{?proto.commonmodule.HzWAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.HzWAPC, 15));
 };
@@ -3062,7 +3062,7 @@ proto.generationmodule.GenerationPoint.prototype.getHzwoperation = function () {
  * @param {?proto.commonmodule.HzWAPC|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setHzwoperation = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setHzwoperation = function(value) {
   return jspb.Message.setWrapperField(this, 15, value);
 };
 
@@ -3071,7 +3071,7 @@ proto.generationmodule.GenerationPoint.prototype.setHzwoperation = function (val
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearHzwoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.clearHzwoperation = function() {
   return this.setHzwoperation(undefined);
 };
 
@@ -3080,7 +3080,7 @@ proto.generationmodule.GenerationPoint.prototype.clearHzwoperation = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasHzwoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.hasHzwoperation = function() {
   return jspb.Message.getField(this, 15) != null;
 };
 
@@ -3089,7 +3089,7 @@ proto.generationmodule.GenerationPoint.prototype.hasHzwoperation = function () {
  * optional commonmodule.LimitWAPC limitWOperation = 16;
  * @return {?proto.commonmodule.LimitWAPC}
  */
-proto.generationmodule.GenerationPoint.prototype.getLimitwoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.getLimitwoperation = function() {
   return /** @type{?proto.commonmodule.LimitWAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LimitWAPC, 16));
 };
@@ -3099,7 +3099,7 @@ proto.generationmodule.GenerationPoint.prototype.getLimitwoperation = function (
  * @param {?proto.commonmodule.LimitWAPC|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setLimitwoperation = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setLimitwoperation = function(value) {
   return jspb.Message.setWrapperField(this, 16, value);
 };
 
@@ -3108,7 +3108,7 @@ proto.generationmodule.GenerationPoint.prototype.setLimitwoperation = function (
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearLimitwoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.clearLimitwoperation = function() {
   return this.setLimitwoperation(undefined);
 };
 
@@ -3117,7 +3117,7 @@ proto.generationmodule.GenerationPoint.prototype.clearLimitwoperation = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasLimitwoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.hasLimitwoperation = function() {
   return jspb.Message.getField(this, 16) != null;
 };
 
@@ -3126,7 +3126,7 @@ proto.generationmodule.GenerationPoint.prototype.hasLimitwoperation = function (
  * optional commonmodule.PFSPC pFOperation = 17;
  * @return {?proto.commonmodule.PFSPC}
  */
-proto.generationmodule.GenerationPoint.prototype.getPfoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.getPfoperation = function() {
   return /** @type{?proto.commonmodule.PFSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PFSPC, 17));
 };
@@ -3136,7 +3136,7 @@ proto.generationmodule.GenerationPoint.prototype.getPfoperation = function () {
  * @param {?proto.commonmodule.PFSPC|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setPfoperation = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setPfoperation = function(value) {
   return jspb.Message.setWrapperField(this, 17, value);
 };
 
@@ -3145,7 +3145,7 @@ proto.generationmodule.GenerationPoint.prototype.setPfoperation = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearPfoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.clearPfoperation = function() {
   return this.setPfoperation(undefined);
 };
 
@@ -3154,7 +3154,7 @@ proto.generationmodule.GenerationPoint.prototype.clearPfoperation = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasPfoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.hasPfoperation = function() {
   return jspb.Message.getField(this, 17) != null;
 };
 
@@ -3163,7 +3163,7 @@ proto.generationmodule.GenerationPoint.prototype.hasPfoperation = function () {
  * optional commonmodule.TmHzCSG tmHzTripOperation = 18;
  * @return {?proto.commonmodule.TmHzCSG}
  */
-proto.generationmodule.GenerationPoint.prototype.getTmhztripoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.getTmhztripoperation = function() {
   return /** @type{?proto.commonmodule.TmHzCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.TmHzCSG, 18));
 };
@@ -3173,7 +3173,7 @@ proto.generationmodule.GenerationPoint.prototype.getTmhztripoperation = function
  * @param {?proto.commonmodule.TmHzCSG|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setTmhztripoperation = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setTmhztripoperation = function(value) {
   return jspb.Message.setWrapperField(this, 18, value);
 };
 
@@ -3182,7 +3182,7 @@ proto.generationmodule.GenerationPoint.prototype.setTmhztripoperation = function
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearTmhztripoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.clearTmhztripoperation = function() {
   return this.setTmhztripoperation(undefined);
 };
 
@@ -3191,7 +3191,7 @@ proto.generationmodule.GenerationPoint.prototype.clearTmhztripoperation = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasTmhztripoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.hasTmhztripoperation = function() {
   return jspb.Message.getField(this, 18) != null;
 };
 
@@ -3200,7 +3200,7 @@ proto.generationmodule.GenerationPoint.prototype.hasTmhztripoperation = function
  * optional commonmodule.TmVoltCSG tmVoltTripOperation = 19;
  * @return {?proto.commonmodule.TmVoltCSG}
  */
-proto.generationmodule.GenerationPoint.prototype.getTmvolttripoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.getTmvolttripoperation = function() {
   return /** @type{?proto.commonmodule.TmVoltCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.TmVoltCSG, 19));
 };
@@ -3210,7 +3210,7 @@ proto.generationmodule.GenerationPoint.prototype.getTmvolttripoperation = functi
  * @param {?proto.commonmodule.TmVoltCSG|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setTmvolttripoperation = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setTmvolttripoperation = function(value) {
   return jspb.Message.setWrapperField(this, 19, value);
 };
 
@@ -3219,7 +3219,7 @@ proto.generationmodule.GenerationPoint.prototype.setTmvolttripoperation = functi
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearTmvolttripoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.clearTmvolttripoperation = function() {
   return this.setTmvolttripoperation(undefined);
 };
 
@@ -3228,7 +3228,7 @@ proto.generationmodule.GenerationPoint.prototype.clearTmvolttripoperation = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasTmvolttripoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.hasTmvolttripoperation = function() {
   return jspb.Message.getField(this, 19) != null;
 };
 
@@ -3237,7 +3237,7 @@ proto.generationmodule.GenerationPoint.prototype.hasTmvolttripoperation = functi
  * optional commonmodule.VarSPC vArOperation = 20;
  * @return {?proto.commonmodule.VarSPC}
  */
-proto.generationmodule.GenerationPoint.prototype.getVaroperation = function () {
+proto.generationmodule.GenerationPoint.prototype.getVaroperation = function() {
   return /** @type{?proto.commonmodule.VarSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.VarSPC, 20));
 };
@@ -3247,7 +3247,7 @@ proto.generationmodule.GenerationPoint.prototype.getVaroperation = function () {
  * @param {?proto.commonmodule.VarSPC|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setVaroperation = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setVaroperation = function(value) {
   return jspb.Message.setWrapperField(this, 20, value);
 };
 
@@ -3256,7 +3256,7 @@ proto.generationmodule.GenerationPoint.prototype.setVaroperation = function (val
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearVaroperation = function () {
+proto.generationmodule.GenerationPoint.prototype.clearVaroperation = function() {
   return this.setVaroperation(undefined);
 };
 
@@ -3265,7 +3265,7 @@ proto.generationmodule.GenerationPoint.prototype.clearVaroperation = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasVaroperation = function () {
+proto.generationmodule.GenerationPoint.prototype.hasVaroperation = function() {
   return jspb.Message.getField(this, 20) != null;
 };
 
@@ -3274,7 +3274,7 @@ proto.generationmodule.GenerationPoint.prototype.hasVaroperation = function () {
  * optional commonmodule.VoltVarCSG voltVarOperation = 21;
  * @return {?proto.commonmodule.VoltVarCSG}
  */
-proto.generationmodule.GenerationPoint.prototype.getVoltvaroperation = function () {
+proto.generationmodule.GenerationPoint.prototype.getVoltvaroperation = function() {
   return /** @type{?proto.commonmodule.VoltVarCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.VoltVarCSG, 21));
 };
@@ -3284,7 +3284,7 @@ proto.generationmodule.GenerationPoint.prototype.getVoltvaroperation = function 
  * @param {?proto.commonmodule.VoltVarCSG|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setVoltvaroperation = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setVoltvaroperation = function(value) {
   return jspb.Message.setWrapperField(this, 21, value);
 };
 
@@ -3293,7 +3293,7 @@ proto.generationmodule.GenerationPoint.prototype.setVoltvaroperation = function 
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearVoltvaroperation = function () {
+proto.generationmodule.GenerationPoint.prototype.clearVoltvaroperation = function() {
   return this.setVoltvaroperation(undefined);
 };
 
@@ -3302,7 +3302,7 @@ proto.generationmodule.GenerationPoint.prototype.clearVoltvaroperation = functio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasVoltvaroperation = function () {
+proto.generationmodule.GenerationPoint.prototype.hasVoltvaroperation = function() {
   return jspb.Message.getField(this, 21) != null;
 };
 
@@ -3311,7 +3311,7 @@ proto.generationmodule.GenerationPoint.prototype.hasVoltvaroperation = function 
  * optional commonmodule.VoltWCSG voltWOperation = 22;
  * @return {?proto.commonmodule.VoltWCSG}
  */
-proto.generationmodule.GenerationPoint.prototype.getVoltwoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.getVoltwoperation = function() {
   return /** @type{?proto.commonmodule.VoltWCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.VoltWCSG, 22));
 };
@@ -3321,7 +3321,7 @@ proto.generationmodule.GenerationPoint.prototype.getVoltwoperation = function ()
  * @param {?proto.commonmodule.VoltWCSG|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setVoltwoperation = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setVoltwoperation = function(value) {
   return jspb.Message.setWrapperField(this, 22, value);
 };
 
@@ -3330,7 +3330,7 @@ proto.generationmodule.GenerationPoint.prototype.setVoltwoperation = function (v
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearVoltwoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.clearVoltwoperation = function() {
   return this.setVoltwoperation(undefined);
 };
 
@@ -3339,7 +3339,7 @@ proto.generationmodule.GenerationPoint.prototype.clearVoltwoperation = function 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasVoltwoperation = function () {
+proto.generationmodule.GenerationPoint.prototype.hasVoltwoperation = function() {
   return jspb.Message.getField(this, 22) != null;
 };
 
@@ -3348,7 +3348,7 @@ proto.generationmodule.GenerationPoint.prototype.hasVoltwoperation = function ()
  * optional commonmodule.WVarCSG wVarOperation = 23;
  * @return {?proto.commonmodule.WVarCSG}
  */
-proto.generationmodule.GenerationPoint.prototype.getWvaroperation = function () {
+proto.generationmodule.GenerationPoint.prototype.getWvaroperation = function() {
   return /** @type{?proto.commonmodule.WVarCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.WVarCSG, 23));
 };
@@ -3358,7 +3358,7 @@ proto.generationmodule.GenerationPoint.prototype.getWvaroperation = function () 
  * @param {?proto.commonmodule.WVarCSG|undefined} value
  * @return {!proto.generationmodule.GenerationPoint} returns this
 */
-proto.generationmodule.GenerationPoint.prototype.setWvaroperation = function (value) {
+proto.generationmodule.GenerationPoint.prototype.setWvaroperation = function(value) {
   return jspb.Message.setWrapperField(this, 23, value);
 };
 
@@ -3367,7 +3367,7 @@ proto.generationmodule.GenerationPoint.prototype.setWvaroperation = function (va
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPoint} returns this
  */
-proto.generationmodule.GenerationPoint.prototype.clearWvaroperation = function () {
+proto.generationmodule.GenerationPoint.prototype.clearWvaroperation = function() {
   return this.setWvaroperation(undefined);
 };
 
@@ -3376,7 +3376,7 @@ proto.generationmodule.GenerationPoint.prototype.clearWvaroperation = function (
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPoint.prototype.hasWvaroperation = function () {
+proto.generationmodule.GenerationPoint.prototype.hasWvaroperation = function() {
   return jspb.Message.getField(this, 23) != null;
 };
 
@@ -3392,43 +3392,43 @@ proto.generationmodule.GenerationCSG.repeatedFields_ = [1];
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationCSG.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationCSG.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationCSG.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationCSG.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationCSG} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationCSG.toObject = function(includeInstance, msg) {
+  var f, obj = {
+crvptsList: jspb.Message.toObjectList(msg.getCrvptsList(),
+    proto.generationmodule.GenerationPoint.toObject, includeInstance)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationCSG} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationCSG.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      crvptsList: jspb.Message.toObjectList(msg.getCrvptsList(),
-        proto.generationmodule.GenerationPoint.toObject, includeInstance)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3437,7 +3437,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationCSG}
  */
-proto.generationmodule.GenerationCSG.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationCSG.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationCSG;
   return proto.generationmodule.GenerationCSG.deserializeBinaryFromReader(msg, reader);
@@ -3451,21 +3451,21 @@ proto.generationmodule.GenerationCSG.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationCSG}
  */
-proto.generationmodule.GenerationCSG.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationCSG.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.generationmodule.GenerationPoint;
-        reader.readMessage(value, proto.generationmodule.GenerationPoint.deserializeBinaryFromReader);
-        msg.addCrvpts(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.generationmodule.GenerationPoint;
+      reader.readMessage(value,proto.generationmodule.GenerationPoint.deserializeBinaryFromReader);
+      msg.addCrvpts(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -3476,7 +3476,7 @@ proto.generationmodule.GenerationCSG.deserializeBinaryFromReader = function (msg
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationCSG.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationCSG.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationCSG.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3490,7 +3490,7 @@ proto.generationmodule.GenerationCSG.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationCSG.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationCSG.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getCrvptsList();
   if (f.length > 0) {
@@ -3507,7 +3507,7 @@ proto.generationmodule.GenerationCSG.serializeBinaryToWriter = function (message
  * repeated GenerationPoint crvPts = 1;
  * @return {!Array<!proto.generationmodule.GenerationPoint>}
  */
-proto.generationmodule.GenerationCSG.prototype.getCrvptsList = function () {
+proto.generationmodule.GenerationCSG.prototype.getCrvptsList = function() {
   return /** @type{!Array<!proto.generationmodule.GenerationPoint>} */ (
     jspb.Message.getRepeatedWrapperField(this, proto.generationmodule.GenerationPoint, 1));
 };
@@ -3517,7 +3517,7 @@ proto.generationmodule.GenerationCSG.prototype.getCrvptsList = function () {
  * @param {!Array<!proto.generationmodule.GenerationPoint>} value
  * @return {!proto.generationmodule.GenerationCSG} returns this
 */
-proto.generationmodule.GenerationCSG.prototype.setCrvptsList = function (value) {
+proto.generationmodule.GenerationCSG.prototype.setCrvptsList = function(value) {
   return jspb.Message.setRepeatedWrapperField(this, 1, value);
 };
 
@@ -3527,7 +3527,7 @@ proto.generationmodule.GenerationCSG.prototype.setCrvptsList = function (value) 
  * @param {number=} opt_index
  * @return {!proto.generationmodule.GenerationPoint}
  */
-proto.generationmodule.GenerationCSG.prototype.addCrvpts = function (opt_value, opt_index) {
+proto.generationmodule.GenerationCSG.prototype.addCrvpts = function(opt_value, opt_index) {
   return jspb.Message.addToRepeatedWrapperField(this, 1, opt_value, proto.generationmodule.GenerationPoint, opt_index);
 };
 
@@ -3536,7 +3536,7 @@ proto.generationmodule.GenerationCSG.prototype.addCrvpts = function (opt_value, 
  * Clears the list making it empty but non-null.
  * @return {!proto.generationmodule.GenerationCSG} returns this
  */
-proto.generationmodule.GenerationCSG.prototype.clearCrvptsList = function () {
+proto.generationmodule.GenerationCSG.prototype.clearCrvptsList = function() {
   return this.setCrvptsList([]);
 };
 
@@ -3545,42 +3545,42 @@ proto.generationmodule.GenerationCSG.prototype.clearCrvptsList = function () {
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationControlScheduleFSCH.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationControlScheduleFSCH.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationControlScheduleFSCH.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationControlScheduleFSCH.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationControlScheduleFSCH} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationControlScheduleFSCH.toObject = function(includeInstance, msg) {
+  var f, obj = {
+valdcsg: (f = msg.getValdcsg()) && proto.generationmodule.GenerationCSG.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationControlScheduleFSCH} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationControlScheduleFSCH.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      valdcsg: (f = msg.getValdcsg()) && proto.generationmodule.GenerationCSG.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3589,7 +3589,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationControlScheduleFSCH}
  */
-proto.generationmodule.GenerationControlScheduleFSCH.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationControlScheduleFSCH.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationControlScheduleFSCH;
   return proto.generationmodule.GenerationControlScheduleFSCH.deserializeBinaryFromReader(msg, reader);
@@ -3603,21 +3603,21 @@ proto.generationmodule.GenerationControlScheduleFSCH.deserializeBinary = functio
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationControlScheduleFSCH}
  */
-proto.generationmodule.GenerationControlScheduleFSCH.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationControlScheduleFSCH.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.generationmodule.GenerationCSG;
-        reader.readMessage(value, proto.generationmodule.GenerationCSG.deserializeBinaryFromReader);
-        msg.setValdcsg(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.generationmodule.GenerationCSG;
+      reader.readMessage(value,proto.generationmodule.GenerationCSG.deserializeBinaryFromReader);
+      msg.setValdcsg(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -3628,7 +3628,7 @@ proto.generationmodule.GenerationControlScheduleFSCH.deserializeBinaryFromReader
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationControlScheduleFSCH.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationControlScheduleFSCH.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationControlScheduleFSCH.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3642,7 +3642,7 @@ proto.generationmodule.GenerationControlScheduleFSCH.prototype.serializeBinary =
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationControlScheduleFSCH.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationControlScheduleFSCH.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getValdcsg();
   if (f != null) {
@@ -3659,7 +3659,7 @@ proto.generationmodule.GenerationControlScheduleFSCH.serializeBinaryToWriter = f
  * optional GenerationCSG ValDCSG = 1;
  * @return {?proto.generationmodule.GenerationCSG}
  */
-proto.generationmodule.GenerationControlScheduleFSCH.prototype.getValdcsg = function () {
+proto.generationmodule.GenerationControlScheduleFSCH.prototype.getValdcsg = function() {
   return /** @type{?proto.generationmodule.GenerationCSG} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationCSG, 1));
 };
@@ -3669,7 +3669,7 @@ proto.generationmodule.GenerationControlScheduleFSCH.prototype.getValdcsg = func
  * @param {?proto.generationmodule.GenerationCSG|undefined} value
  * @return {!proto.generationmodule.GenerationControlScheduleFSCH} returns this
 */
-proto.generationmodule.GenerationControlScheduleFSCH.prototype.setValdcsg = function (value) {
+proto.generationmodule.GenerationControlScheduleFSCH.prototype.setValdcsg = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3678,7 +3678,7 @@ proto.generationmodule.GenerationControlScheduleFSCH.prototype.setValdcsg = func
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationControlScheduleFSCH} returns this
  */
-proto.generationmodule.GenerationControlScheduleFSCH.prototype.clearValdcsg = function () {
+proto.generationmodule.GenerationControlScheduleFSCH.prototype.clearValdcsg = function() {
   return this.setValdcsg(undefined);
 };
 
@@ -3687,7 +3687,7 @@ proto.generationmodule.GenerationControlScheduleFSCH.prototype.clearValdcsg = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationControlScheduleFSCH.prototype.hasValdcsg = function () {
+proto.generationmodule.GenerationControlScheduleFSCH.prototype.hasValdcsg = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3696,43 +3696,43 @@ proto.generationmodule.GenerationControlScheduleFSCH.prototype.hasValdcsg = func
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationControlFSCC.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationControlFSCC.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationControlFSCC.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationControlFSCC.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationControlFSCC} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationControlFSCC.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlfscc: (f = msg.getControlfscc()) && commonmodule_commonmodule_pb.ControlFSCC.toObject(includeInstance, f),
+generationcontrolschedulefsch: (f = msg.getGenerationcontrolschedulefsch()) && proto.generationmodule.GenerationControlScheduleFSCH.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationControlFSCC} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationControlFSCC.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlfscc: (f = msg.getControlfscc()) && commonmodule_commonmodule_pb.ControlFSCC.toObject(includeInstance, f),
-      generationcontrolschedulefsch: (f = msg.getGenerationcontrolschedulefsch()) && proto.generationmodule.GenerationControlScheduleFSCH.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3741,7 +3741,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationControlFSCC}
  */
-proto.generationmodule.GenerationControlFSCC.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationControlFSCC.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationControlFSCC;
   return proto.generationmodule.GenerationControlFSCC.deserializeBinaryFromReader(msg, reader);
@@ -3755,26 +3755,26 @@ proto.generationmodule.GenerationControlFSCC.deserializeBinary = function (bytes
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationControlFSCC}
  */
-proto.generationmodule.GenerationControlFSCC.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationControlFSCC.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlFSCC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlFSCC.deserializeBinaryFromReader);
-        msg.setControlfscc(value);
-        break;
-      case 2:
-        var value = new proto.generationmodule.GenerationControlScheduleFSCH;
-        reader.readMessage(value, proto.generationmodule.GenerationControlScheduleFSCH.deserializeBinaryFromReader);
-        msg.setGenerationcontrolschedulefsch(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlFSCC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlFSCC.deserializeBinaryFromReader);
+      msg.setControlfscc(value);
+      break;
+    case 2:
+      var value = new proto.generationmodule.GenerationControlScheduleFSCH;
+      reader.readMessage(value,proto.generationmodule.GenerationControlScheduleFSCH.deserializeBinaryFromReader);
+      msg.setGenerationcontrolschedulefsch(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -3785,7 +3785,7 @@ proto.generationmodule.GenerationControlFSCC.deserializeBinaryFromReader = funct
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationControlFSCC.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationControlFSCC.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationControlFSCC.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -3799,7 +3799,7 @@ proto.generationmodule.GenerationControlFSCC.prototype.serializeBinary = functio
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationControlFSCC.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationControlFSCC.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlfscc();
   if (f != null) {
@@ -3824,7 +3824,7 @@ proto.generationmodule.GenerationControlFSCC.serializeBinaryToWriter = function 
  * optional commonmodule.ControlFSCC controlFSCC = 1;
  * @return {?proto.commonmodule.ControlFSCC}
  */
-proto.generationmodule.GenerationControlFSCC.prototype.getControlfscc = function () {
+proto.generationmodule.GenerationControlFSCC.prototype.getControlfscc = function() {
   return /** @type{?proto.commonmodule.ControlFSCC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlFSCC, 1));
 };
@@ -3834,7 +3834,7 @@ proto.generationmodule.GenerationControlFSCC.prototype.getControlfscc = function
  * @param {?proto.commonmodule.ControlFSCC|undefined} value
  * @return {!proto.generationmodule.GenerationControlFSCC} returns this
 */
-proto.generationmodule.GenerationControlFSCC.prototype.setControlfscc = function (value) {
+proto.generationmodule.GenerationControlFSCC.prototype.setControlfscc = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -3843,7 +3843,7 @@ proto.generationmodule.GenerationControlFSCC.prototype.setControlfscc = function
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationControlFSCC} returns this
  */
-proto.generationmodule.GenerationControlFSCC.prototype.clearControlfscc = function () {
+proto.generationmodule.GenerationControlFSCC.prototype.clearControlfscc = function() {
   return this.setControlfscc(undefined);
 };
 
@@ -3852,7 +3852,7 @@ proto.generationmodule.GenerationControlFSCC.prototype.clearControlfscc = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationControlFSCC.prototype.hasControlfscc = function () {
+proto.generationmodule.GenerationControlFSCC.prototype.hasControlfscc = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -3861,7 +3861,7 @@ proto.generationmodule.GenerationControlFSCC.prototype.hasControlfscc = function
  * optional GenerationControlScheduleFSCH GenerationControlScheduleFSCH = 2;
  * @return {?proto.generationmodule.GenerationControlScheduleFSCH}
  */
-proto.generationmodule.GenerationControlFSCC.prototype.getGenerationcontrolschedulefsch = function () {
+proto.generationmodule.GenerationControlFSCC.prototype.getGenerationcontrolschedulefsch = function() {
   return /** @type{?proto.generationmodule.GenerationControlScheduleFSCH} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationControlScheduleFSCH, 2));
 };
@@ -3871,7 +3871,7 @@ proto.generationmodule.GenerationControlFSCC.prototype.getGenerationcontrolsched
  * @param {?proto.generationmodule.GenerationControlScheduleFSCH|undefined} value
  * @return {!proto.generationmodule.GenerationControlFSCC} returns this
 */
-proto.generationmodule.GenerationControlFSCC.prototype.setGenerationcontrolschedulefsch = function (value) {
+proto.generationmodule.GenerationControlFSCC.prototype.setGenerationcontrolschedulefsch = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -3880,7 +3880,7 @@ proto.generationmodule.GenerationControlFSCC.prototype.setGenerationcontrolsched
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationControlFSCC} returns this
  */
-proto.generationmodule.GenerationControlFSCC.prototype.clearGenerationcontrolschedulefsch = function () {
+proto.generationmodule.GenerationControlFSCC.prototype.clearGenerationcontrolschedulefsch = function() {
   return this.setGenerationcontrolschedulefsch(undefined);
 };
 
@@ -3889,7 +3889,7 @@ proto.generationmodule.GenerationControlFSCC.prototype.clearGenerationcontrolsch
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationControlFSCC.prototype.hasGenerationcontrolschedulefsch = function () {
+proto.generationmodule.GenerationControlFSCC.prototype.hasGenerationcontrolschedulefsch = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -3898,44 +3898,44 @@ proto.generationmodule.GenerationControlFSCC.prototype.hasGenerationcontrolsched
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationControl.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationControl.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationControl.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationControl.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationControl} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationControl.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
+check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
+generationcontrolfscc: (f = msg.getGenerationcontrolfscc()) && proto.generationmodule.GenerationControlFSCC.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationControl} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationControl.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
-      check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
-      generationcontrolfscc: (f = msg.getGenerationcontrolfscc()) && proto.generationmodule.GenerationControlFSCC.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -3944,7 +3944,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationControl}
  */
-proto.generationmodule.GenerationControl.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationControl.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationControl;
   return proto.generationmodule.GenerationControl.deserializeBinaryFromReader(msg, reader);
@@ -3958,31 +3958,31 @@ proto.generationmodule.GenerationControl.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationControl}
  */
-proto.generationmodule.GenerationControl.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationControl.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
-        msg.setControlvalue(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.CheckConditions;
-        reader.readMessage(value, commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
-        msg.setCheck(value);
-        break;
-      case 3:
-        var value = new proto.generationmodule.GenerationControlFSCC;
-        reader.readMessage(value, proto.generationmodule.GenerationControlFSCC.deserializeBinaryFromReader);
-        msg.setGenerationcontrolfscc(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
+      msg.setControlvalue(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.CheckConditions;
+      reader.readMessage(value,commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
+      msg.setCheck(value);
+      break;
+    case 3:
+      var value = new proto.generationmodule.GenerationControlFSCC;
+      reader.readMessage(value,proto.generationmodule.GenerationControlFSCC.deserializeBinaryFromReader);
+      msg.setGenerationcontrolfscc(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -3993,7 +3993,7 @@ proto.generationmodule.GenerationControl.deserializeBinaryFromReader = function 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationControl.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationControl.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4007,7 +4007,7 @@ proto.generationmodule.GenerationControl.prototype.serializeBinary = function ()
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationControl.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationControl.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlvalue();
   if (f != null) {
@@ -4040,7 +4040,7 @@ proto.generationmodule.GenerationControl.serializeBinaryToWriter = function (mes
  * optional commonmodule.ControlValue controlValue = 1;
  * @return {?proto.commonmodule.ControlValue}
  */
-proto.generationmodule.GenerationControl.prototype.getControlvalue = function () {
+proto.generationmodule.GenerationControl.prototype.getControlvalue = function() {
   return /** @type{?proto.commonmodule.ControlValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlValue, 1));
 };
@@ -4050,7 +4050,7 @@ proto.generationmodule.GenerationControl.prototype.getControlvalue = function ()
  * @param {?proto.commonmodule.ControlValue|undefined} value
  * @return {!proto.generationmodule.GenerationControl} returns this
 */
-proto.generationmodule.GenerationControl.prototype.setControlvalue = function (value) {
+proto.generationmodule.GenerationControl.prototype.setControlvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4059,7 +4059,7 @@ proto.generationmodule.GenerationControl.prototype.setControlvalue = function (v
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationControl} returns this
  */
-proto.generationmodule.GenerationControl.prototype.clearControlvalue = function () {
+proto.generationmodule.GenerationControl.prototype.clearControlvalue = function() {
   return this.setControlvalue(undefined);
 };
 
@@ -4068,7 +4068,7 @@ proto.generationmodule.GenerationControl.prototype.clearControlvalue = function 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationControl.prototype.hasControlvalue = function () {
+proto.generationmodule.GenerationControl.prototype.hasControlvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -4077,7 +4077,7 @@ proto.generationmodule.GenerationControl.prototype.hasControlvalue = function ()
  * optional commonmodule.CheckConditions check = 2;
  * @return {?proto.commonmodule.CheckConditions}
  */
-proto.generationmodule.GenerationControl.prototype.getCheck = function () {
+proto.generationmodule.GenerationControl.prototype.getCheck = function() {
   return /** @type{?proto.commonmodule.CheckConditions} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CheckConditions, 2));
 };
@@ -4087,7 +4087,7 @@ proto.generationmodule.GenerationControl.prototype.getCheck = function () {
  * @param {?proto.commonmodule.CheckConditions|undefined} value
  * @return {!proto.generationmodule.GenerationControl} returns this
 */
-proto.generationmodule.GenerationControl.prototype.setCheck = function (value) {
+proto.generationmodule.GenerationControl.prototype.setCheck = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -4096,7 +4096,7 @@ proto.generationmodule.GenerationControl.prototype.setCheck = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationControl} returns this
  */
-proto.generationmodule.GenerationControl.prototype.clearCheck = function () {
+proto.generationmodule.GenerationControl.prototype.clearCheck = function() {
   return this.setCheck(undefined);
 };
 
@@ -4105,7 +4105,7 @@ proto.generationmodule.GenerationControl.prototype.clearCheck = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationControl.prototype.hasCheck = function () {
+proto.generationmodule.GenerationControl.prototype.hasCheck = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -4114,7 +4114,7 @@ proto.generationmodule.GenerationControl.prototype.hasCheck = function () {
  * optional GenerationControlFSCC generationControlFSCC = 3;
  * @return {?proto.generationmodule.GenerationControlFSCC}
  */
-proto.generationmodule.GenerationControl.prototype.getGenerationcontrolfscc = function () {
+proto.generationmodule.GenerationControl.prototype.getGenerationcontrolfscc = function() {
   return /** @type{?proto.generationmodule.GenerationControlFSCC} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationControlFSCC, 3));
 };
@@ -4124,7 +4124,7 @@ proto.generationmodule.GenerationControl.prototype.getGenerationcontrolfscc = fu
  * @param {?proto.generationmodule.GenerationControlFSCC|undefined} value
  * @return {!proto.generationmodule.GenerationControl} returns this
 */
-proto.generationmodule.GenerationControl.prototype.setGenerationcontrolfscc = function (value) {
+proto.generationmodule.GenerationControl.prototype.setGenerationcontrolfscc = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -4133,7 +4133,7 @@ proto.generationmodule.GenerationControl.prototype.setGenerationcontrolfscc = fu
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationControl} returns this
  */
-proto.generationmodule.GenerationControl.prototype.clearGenerationcontrolfscc = function () {
+proto.generationmodule.GenerationControl.prototype.clearGenerationcontrolfscc = function() {
   return this.setGenerationcontrolfscc(undefined);
 };
 
@@ -4142,7 +4142,7 @@ proto.generationmodule.GenerationControl.prototype.clearGenerationcontrolfscc = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationControl.prototype.hasGenerationcontrolfscc = function () {
+proto.generationmodule.GenerationControl.prototype.hasGenerationcontrolfscc = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -4151,44 +4151,44 @@ proto.generationmodule.GenerationControl.prototype.hasGenerationcontrolfscc = fu
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationControlProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationControlProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationControlProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationControlProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationControlProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationControlProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f),
+generationcontrol: (f = msg.getGenerationcontrol()) && proto.generationmodule.GenerationControl.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationControlProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationControlProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-      generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f),
-      generationcontrol: (f = msg.getGenerationcontrol()) && proto.generationmodule.GenerationControl.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -4197,7 +4197,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationControlProfile}
  */
-proto.generationmodule.GenerationControlProfile.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationControlProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationControlProfile;
   return proto.generationmodule.GenerationControlProfile.deserializeBinaryFromReader(msg, reader);
@@ -4211,31 +4211,31 @@ proto.generationmodule.GenerationControlProfile.deserializeBinary = function (by
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationControlProfile}
  */
-proto.generationmodule.GenerationControlProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationControlProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-        msg.setControlmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.generationmodule.GeneratingUnit;
-        reader.readMessage(value, proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
-        msg.setGeneratingunit(value);
-        break;
-      case 3:
-        var value = new proto.generationmodule.GenerationControl;
-        reader.readMessage(value, proto.generationmodule.GenerationControl.deserializeBinaryFromReader);
-        msg.setGenerationcontrol(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+      msg.setControlmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.generationmodule.GeneratingUnit;
+      reader.readMessage(value,proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
+      msg.setGeneratingunit(value);
+      break;
+    case 3:
+      var value = new proto.generationmodule.GenerationControl;
+      reader.readMessage(value,proto.generationmodule.GenerationControl.deserializeBinaryFromReader);
+      msg.setGenerationcontrol(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -4246,7 +4246,7 @@ proto.generationmodule.GenerationControlProfile.deserializeBinaryFromReader = fu
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationControlProfile.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationControlProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationControlProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4260,7 +4260,7 @@ proto.generationmodule.GenerationControlProfile.prototype.serializeBinary = func
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationControlProfile.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationControlProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -4293,7 +4293,7 @@ proto.generationmodule.GenerationControlProfile.serializeBinaryToWriter = functi
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.generationmodule.GenerationControlProfile.prototype.getControlmessageinfo = function () {
+proto.generationmodule.GenerationControlProfile.prototype.getControlmessageinfo = function() {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -4303,7 +4303,7 @@ proto.generationmodule.GenerationControlProfile.prototype.getControlmessageinfo 
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.generationmodule.GenerationControlProfile} returns this
 */
-proto.generationmodule.GenerationControlProfile.prototype.setControlmessageinfo = function (value) {
+proto.generationmodule.GenerationControlProfile.prototype.setControlmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4312,7 +4312,7 @@ proto.generationmodule.GenerationControlProfile.prototype.setControlmessageinfo 
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationControlProfile} returns this
  */
-proto.generationmodule.GenerationControlProfile.prototype.clearControlmessageinfo = function () {
+proto.generationmodule.GenerationControlProfile.prototype.clearControlmessageinfo = function() {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -4321,7 +4321,7 @@ proto.generationmodule.GenerationControlProfile.prototype.clearControlmessageinf
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationControlProfile.prototype.hasControlmessageinfo = function () {
+proto.generationmodule.GenerationControlProfile.prototype.hasControlmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -4330,7 +4330,7 @@ proto.generationmodule.GenerationControlProfile.prototype.hasControlmessageinfo 
  * optional GeneratingUnit generatingUnit = 2;
  * @return {?proto.generationmodule.GeneratingUnit}
  */
-proto.generationmodule.GenerationControlProfile.prototype.getGeneratingunit = function () {
+proto.generationmodule.GenerationControlProfile.prototype.getGeneratingunit = function() {
   return /** @type{?proto.generationmodule.GeneratingUnit} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GeneratingUnit, 2));
 };
@@ -4340,7 +4340,7 @@ proto.generationmodule.GenerationControlProfile.prototype.getGeneratingunit = fu
  * @param {?proto.generationmodule.GeneratingUnit|undefined} value
  * @return {!proto.generationmodule.GenerationControlProfile} returns this
 */
-proto.generationmodule.GenerationControlProfile.prototype.setGeneratingunit = function (value) {
+proto.generationmodule.GenerationControlProfile.prototype.setGeneratingunit = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -4349,7 +4349,7 @@ proto.generationmodule.GenerationControlProfile.prototype.setGeneratingunit = fu
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationControlProfile} returns this
  */
-proto.generationmodule.GenerationControlProfile.prototype.clearGeneratingunit = function () {
+proto.generationmodule.GenerationControlProfile.prototype.clearGeneratingunit = function() {
   return this.setGeneratingunit(undefined);
 };
 
@@ -4358,7 +4358,7 @@ proto.generationmodule.GenerationControlProfile.prototype.clearGeneratingunit = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationControlProfile.prototype.hasGeneratingunit = function () {
+proto.generationmodule.GenerationControlProfile.prototype.hasGeneratingunit = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -4367,7 +4367,7 @@ proto.generationmodule.GenerationControlProfile.prototype.hasGeneratingunit = fu
  * optional GenerationControl generationControl = 3;
  * @return {?proto.generationmodule.GenerationControl}
  */
-proto.generationmodule.GenerationControlProfile.prototype.getGenerationcontrol = function () {
+proto.generationmodule.GenerationControlProfile.prototype.getGenerationcontrol = function() {
   return /** @type{?proto.generationmodule.GenerationControl} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationControl, 3));
 };
@@ -4377,7 +4377,7 @@ proto.generationmodule.GenerationControlProfile.prototype.getGenerationcontrol =
  * @param {?proto.generationmodule.GenerationControl|undefined} value
  * @return {!proto.generationmodule.GenerationControlProfile} returns this
 */
-proto.generationmodule.GenerationControlProfile.prototype.setGenerationcontrol = function (value) {
+proto.generationmodule.GenerationControlProfile.prototype.setGenerationcontrol = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -4386,7 +4386,7 @@ proto.generationmodule.GenerationControlProfile.prototype.setGenerationcontrol =
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationControlProfile} returns this
  */
-proto.generationmodule.GenerationControlProfile.prototype.clearGenerationcontrol = function () {
+proto.generationmodule.GenerationControlProfile.prototype.clearGenerationcontrol = function() {
   return this.setGenerationcontrol(undefined);
 };
 
@@ -4395,7 +4395,7 @@ proto.generationmodule.GenerationControlProfile.prototype.clearGenerationcontrol
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationControlProfile.prototype.hasGenerationcontrol = function () {
+proto.generationmodule.GenerationControlProfile.prototype.hasGenerationcontrol = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -4404,43 +4404,43 @@ proto.generationmodule.GenerationControlProfile.prototype.hasGenerationcontrol =
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.DroopParameter.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.DroopParameter.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.DroopParameter.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.DroopParameter.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.DroopParameter} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.DroopParameter.toObject = function(includeInstance, msg) {
+  var f, obj = {
+slope: (f = msg.getSlope()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
+unloadedoffset: (f = msg.getUnloadedoffset()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.DroopParameter} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.DroopParameter.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      slope: (f = msg.getSlope()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
-      unloadedoffset: (f = msg.getUnloadedoffset()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -4449,7 +4449,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.DroopParameter}
  */
-proto.generationmodule.DroopParameter.deserializeBinary = function (bytes) {
+proto.generationmodule.DroopParameter.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.DroopParameter;
   return proto.generationmodule.DroopParameter.deserializeBinaryFromReader(msg, reader);
@@ -4463,26 +4463,26 @@ proto.generationmodule.DroopParameter.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.DroopParameter}
  */
-proto.generationmodule.DroopParameter.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.DroopParameter.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new google_protobuf_wrappers_pb.FloatValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
-        msg.setSlope(value);
-        break;
-      case 2:
-        var value = new google_protobuf_wrappers_pb.FloatValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
-        msg.setUnloadedoffset(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new google_protobuf_wrappers_pb.FloatValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
+      msg.setSlope(value);
+      break;
+    case 2:
+      var value = new google_protobuf_wrappers_pb.FloatValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
+      msg.setUnloadedoffset(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -4493,7 +4493,7 @@ proto.generationmodule.DroopParameter.deserializeBinaryFromReader = function (ms
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.DroopParameter.prototype.serializeBinary = function () {
+proto.generationmodule.DroopParameter.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.DroopParameter.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4507,7 +4507,7 @@ proto.generationmodule.DroopParameter.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.DroopParameter.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.DroopParameter.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getSlope();
   if (f != null) {
@@ -4532,7 +4532,7 @@ proto.generationmodule.DroopParameter.serializeBinaryToWriter = function (messag
  * optional google.protobuf.FloatValue slope = 1;
  * @return {?proto.google.protobuf.FloatValue}
  */
-proto.generationmodule.DroopParameter.prototype.getSlope = function () {
+proto.generationmodule.DroopParameter.prototype.getSlope = function() {
   return /** @type{?proto.google.protobuf.FloatValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.FloatValue, 1));
 };
@@ -4542,7 +4542,7 @@ proto.generationmodule.DroopParameter.prototype.getSlope = function () {
  * @param {?proto.google.protobuf.FloatValue|undefined} value
  * @return {!proto.generationmodule.DroopParameter} returns this
 */
-proto.generationmodule.DroopParameter.prototype.setSlope = function (value) {
+proto.generationmodule.DroopParameter.prototype.setSlope = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4551,7 +4551,7 @@ proto.generationmodule.DroopParameter.prototype.setSlope = function (value) {
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.DroopParameter} returns this
  */
-proto.generationmodule.DroopParameter.prototype.clearSlope = function () {
+proto.generationmodule.DroopParameter.prototype.clearSlope = function() {
   return this.setSlope(undefined);
 };
 
@@ -4560,7 +4560,7 @@ proto.generationmodule.DroopParameter.prototype.clearSlope = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.DroopParameter.prototype.hasSlope = function () {
+proto.generationmodule.DroopParameter.prototype.hasSlope = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -4569,7 +4569,7 @@ proto.generationmodule.DroopParameter.prototype.hasSlope = function () {
  * optional google.protobuf.FloatValue unloadedOffset = 2;
  * @return {?proto.google.protobuf.FloatValue}
  */
-proto.generationmodule.DroopParameter.prototype.getUnloadedoffset = function () {
+proto.generationmodule.DroopParameter.prototype.getUnloadedoffset = function() {
   return /** @type{?proto.google.protobuf.FloatValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.FloatValue, 2));
 };
@@ -4579,7 +4579,7 @@ proto.generationmodule.DroopParameter.prototype.getUnloadedoffset = function () 
  * @param {?proto.google.protobuf.FloatValue|undefined} value
  * @return {!proto.generationmodule.DroopParameter} returns this
 */
-proto.generationmodule.DroopParameter.prototype.setUnloadedoffset = function (value) {
+proto.generationmodule.DroopParameter.prototype.setUnloadedoffset = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -4588,7 +4588,7 @@ proto.generationmodule.DroopParameter.prototype.setUnloadedoffset = function (va
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.DroopParameter} returns this
  */
-proto.generationmodule.DroopParameter.prototype.clearUnloadedoffset = function () {
+proto.generationmodule.DroopParameter.prototype.clearUnloadedoffset = function() {
   return this.setUnloadedoffset(undefined);
 };
 
@@ -4597,7 +4597,7 @@ proto.generationmodule.DroopParameter.prototype.clearUnloadedoffset = function (
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.DroopParameter.prototype.hasUnloadedoffset = function () {
+proto.generationmodule.DroopParameter.prototype.hasUnloadedoffset = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -4606,45 +4606,45 @@ proto.generationmodule.DroopParameter.prototype.hasUnloadedoffset = function () 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.RealPowerControl.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.RealPowerControl.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.RealPowerControl.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.RealPowerControl.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.RealPowerControl} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.RealPowerControl.toObject = function(includeInstance, msg) {
+  var f, obj = {
+droopsetpoint: (f = msg.getDroopsetpoint()) && proto.generationmodule.DroopParameter.toObject(includeInstance, f),
+isochronoussetpoint: (f = msg.getIsochronoussetpoint()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
+realpowercontrolmode: (f = msg.getRealpowercontrolmode()) && commonmodule_commonmodule_pb.Optional_RealPowerControlKind.toObject(includeInstance, f),
+realpowersetpoint: (f = msg.getRealpowersetpoint()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.RealPowerControl} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.RealPowerControl.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      droopsetpoint: (f = msg.getDroopsetpoint()) && proto.generationmodule.DroopParameter.toObject(includeInstance, f),
-      isochronoussetpoint: (f = msg.getIsochronoussetpoint()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
-      realpowercontrolmode: (f = msg.getRealpowercontrolmode()) && commonmodule_commonmodule_pb.Optional_RealPowerControlKind.toObject(includeInstance, f),
-      realpowersetpoint: (f = msg.getRealpowersetpoint()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -4653,7 +4653,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.RealPowerControl}
  */
-proto.generationmodule.RealPowerControl.deserializeBinary = function (bytes) {
+proto.generationmodule.RealPowerControl.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.RealPowerControl;
   return proto.generationmodule.RealPowerControl.deserializeBinaryFromReader(msg, reader);
@@ -4667,36 +4667,36 @@ proto.generationmodule.RealPowerControl.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.RealPowerControl}
  */
-proto.generationmodule.RealPowerControl.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.RealPowerControl.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.generationmodule.DroopParameter;
-        reader.readMessage(value, proto.generationmodule.DroopParameter.deserializeBinaryFromReader);
-        msg.setDroopsetpoint(value);
-        break;
-      case 2:
-        var value = new google_protobuf_wrappers_pb.FloatValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
-        msg.setIsochronoussetpoint(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.Optional_RealPowerControlKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_RealPowerControlKind.deserializeBinaryFromReader);
-        msg.setRealpowercontrolmode(value);
-        break;
-      case 4:
-        var value = new google_protobuf_wrappers_pb.FloatValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
-        msg.setRealpowersetpoint(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.generationmodule.DroopParameter;
+      reader.readMessage(value,proto.generationmodule.DroopParameter.deserializeBinaryFromReader);
+      msg.setDroopsetpoint(value);
+      break;
+    case 2:
+      var value = new google_protobuf_wrappers_pb.FloatValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
+      msg.setIsochronoussetpoint(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.Optional_RealPowerControlKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_RealPowerControlKind.deserializeBinaryFromReader);
+      msg.setRealpowercontrolmode(value);
+      break;
+    case 4:
+      var value = new google_protobuf_wrappers_pb.FloatValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
+      msg.setRealpowersetpoint(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -4707,7 +4707,7 @@ proto.generationmodule.RealPowerControl.deserializeBinaryFromReader = function (
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.RealPowerControl.prototype.serializeBinary = function () {
+proto.generationmodule.RealPowerControl.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.RealPowerControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -4721,7 +4721,7 @@ proto.generationmodule.RealPowerControl.prototype.serializeBinary = function () 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.RealPowerControl.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.RealPowerControl.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getDroopsetpoint();
   if (f != null) {
@@ -4762,7 +4762,7 @@ proto.generationmodule.RealPowerControl.serializeBinaryToWriter = function (mess
  * optional DroopParameter droopSetpoint = 1;
  * @return {?proto.generationmodule.DroopParameter}
  */
-proto.generationmodule.RealPowerControl.prototype.getDroopsetpoint = function () {
+proto.generationmodule.RealPowerControl.prototype.getDroopsetpoint = function() {
   return /** @type{?proto.generationmodule.DroopParameter} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.DroopParameter, 1));
 };
@@ -4772,7 +4772,7 @@ proto.generationmodule.RealPowerControl.prototype.getDroopsetpoint = function ()
  * @param {?proto.generationmodule.DroopParameter|undefined} value
  * @return {!proto.generationmodule.RealPowerControl} returns this
 */
-proto.generationmodule.RealPowerControl.prototype.setDroopsetpoint = function (value) {
+proto.generationmodule.RealPowerControl.prototype.setDroopsetpoint = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -4781,7 +4781,7 @@ proto.generationmodule.RealPowerControl.prototype.setDroopsetpoint = function (v
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.RealPowerControl} returns this
  */
-proto.generationmodule.RealPowerControl.prototype.clearDroopsetpoint = function () {
+proto.generationmodule.RealPowerControl.prototype.clearDroopsetpoint = function() {
   return this.setDroopsetpoint(undefined);
 };
 
@@ -4790,7 +4790,7 @@ proto.generationmodule.RealPowerControl.prototype.clearDroopsetpoint = function 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.RealPowerControl.prototype.hasDroopsetpoint = function () {
+proto.generationmodule.RealPowerControl.prototype.hasDroopsetpoint = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -4799,7 +4799,7 @@ proto.generationmodule.RealPowerControl.prototype.hasDroopsetpoint = function ()
  * optional google.protobuf.FloatValue isochronousSetpoint = 2;
  * @return {?proto.google.protobuf.FloatValue}
  */
-proto.generationmodule.RealPowerControl.prototype.getIsochronoussetpoint = function () {
+proto.generationmodule.RealPowerControl.prototype.getIsochronoussetpoint = function() {
   return /** @type{?proto.google.protobuf.FloatValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.FloatValue, 2));
 };
@@ -4809,7 +4809,7 @@ proto.generationmodule.RealPowerControl.prototype.getIsochronoussetpoint = funct
  * @param {?proto.google.protobuf.FloatValue|undefined} value
  * @return {!proto.generationmodule.RealPowerControl} returns this
 */
-proto.generationmodule.RealPowerControl.prototype.setIsochronoussetpoint = function (value) {
+proto.generationmodule.RealPowerControl.prototype.setIsochronoussetpoint = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -4818,7 +4818,7 @@ proto.generationmodule.RealPowerControl.prototype.setIsochronoussetpoint = funct
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.RealPowerControl} returns this
  */
-proto.generationmodule.RealPowerControl.prototype.clearIsochronoussetpoint = function () {
+proto.generationmodule.RealPowerControl.prototype.clearIsochronoussetpoint = function() {
   return this.setIsochronoussetpoint(undefined);
 };
 
@@ -4827,7 +4827,7 @@ proto.generationmodule.RealPowerControl.prototype.clearIsochronoussetpoint = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.RealPowerControl.prototype.hasIsochronoussetpoint = function () {
+proto.generationmodule.RealPowerControl.prototype.hasIsochronoussetpoint = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -4836,7 +4836,7 @@ proto.generationmodule.RealPowerControl.prototype.hasIsochronoussetpoint = funct
  * optional commonmodule.Optional_RealPowerControlKind realPowerControlMode = 3;
  * @return {?proto.commonmodule.Optional_RealPowerControlKind}
  */
-proto.generationmodule.RealPowerControl.prototype.getRealpowercontrolmode = function () {
+proto.generationmodule.RealPowerControl.prototype.getRealpowercontrolmode = function() {
   return /** @type{?proto.commonmodule.Optional_RealPowerControlKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_RealPowerControlKind, 3));
 };
@@ -4846,7 +4846,7 @@ proto.generationmodule.RealPowerControl.prototype.getRealpowercontrolmode = func
  * @param {?proto.commonmodule.Optional_RealPowerControlKind|undefined} value
  * @return {!proto.generationmodule.RealPowerControl} returns this
 */
-proto.generationmodule.RealPowerControl.prototype.setRealpowercontrolmode = function (value) {
+proto.generationmodule.RealPowerControl.prototype.setRealpowercontrolmode = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -4855,7 +4855,7 @@ proto.generationmodule.RealPowerControl.prototype.setRealpowercontrolmode = func
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.RealPowerControl} returns this
  */
-proto.generationmodule.RealPowerControl.prototype.clearRealpowercontrolmode = function () {
+proto.generationmodule.RealPowerControl.prototype.clearRealpowercontrolmode = function() {
   return this.setRealpowercontrolmode(undefined);
 };
 
@@ -4864,7 +4864,7 @@ proto.generationmodule.RealPowerControl.prototype.clearRealpowercontrolmode = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.RealPowerControl.prototype.hasRealpowercontrolmode = function () {
+proto.generationmodule.RealPowerControl.prototype.hasRealpowercontrolmode = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -4873,7 +4873,7 @@ proto.generationmodule.RealPowerControl.prototype.hasRealpowercontrolmode = func
  * optional google.protobuf.FloatValue realPowerSetpoint = 4;
  * @return {?proto.google.protobuf.FloatValue}
  */
-proto.generationmodule.RealPowerControl.prototype.getRealpowersetpoint = function () {
+proto.generationmodule.RealPowerControl.prototype.getRealpowersetpoint = function() {
   return /** @type{?proto.google.protobuf.FloatValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.FloatValue, 4));
 };
@@ -4883,7 +4883,7 @@ proto.generationmodule.RealPowerControl.prototype.getRealpowersetpoint = functio
  * @param {?proto.google.protobuf.FloatValue|undefined} value
  * @return {!proto.generationmodule.RealPowerControl} returns this
 */
-proto.generationmodule.RealPowerControl.prototype.setRealpowersetpoint = function (value) {
+proto.generationmodule.RealPowerControl.prototype.setRealpowersetpoint = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -4892,7 +4892,7 @@ proto.generationmodule.RealPowerControl.prototype.setRealpowersetpoint = functio
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.RealPowerControl} returns this
  */
-proto.generationmodule.RealPowerControl.prototype.clearRealpowersetpoint = function () {
+proto.generationmodule.RealPowerControl.prototype.clearRealpowersetpoint = function() {
   return this.setRealpowersetpoint(undefined);
 };
 
@@ -4901,7 +4901,7 @@ proto.generationmodule.RealPowerControl.prototype.clearRealpowersetpoint = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.RealPowerControl.prototype.hasRealpowersetpoint = function () {
+proto.generationmodule.RealPowerControl.prototype.hasRealpowersetpoint = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -4910,46 +4910,46 @@ proto.generationmodule.RealPowerControl.prototype.hasRealpowersetpoint = functio
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.ReactivePowerControl.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.ReactivePowerControl.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.ReactivePowerControl.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.ReactivePowerControl.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.ReactivePowerControl} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.ReactivePowerControl.toObject = function(includeInstance, msg) {
+  var f, obj = {
+droopsetpoint: (f = msg.getDroopsetpoint()) && proto.generationmodule.DroopParameter.toObject(includeInstance, f),
+powerfactorsetpoint: (f = msg.getPowerfactorsetpoint()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
+reactivepowercontrolmode: (f = msg.getReactivepowercontrolmode()) && commonmodule_commonmodule_pb.Optional_ReactivePowerControlKind.toObject(includeInstance, f),
+reactivepowersetpoint: (f = msg.getReactivepowersetpoint()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
+voltagesetpoint: (f = msg.getVoltagesetpoint()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.ReactivePowerControl} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.ReactivePowerControl.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      droopsetpoint: (f = msg.getDroopsetpoint()) && proto.generationmodule.DroopParameter.toObject(includeInstance, f),
-      powerfactorsetpoint: (f = msg.getPowerfactorsetpoint()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
-      reactivepowercontrolmode: (f = msg.getReactivepowercontrolmode()) && commonmodule_commonmodule_pb.Optional_ReactivePowerControlKind.toObject(includeInstance, f),
-      reactivepowersetpoint: (f = msg.getReactivepowersetpoint()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
-      voltagesetpoint: (f = msg.getVoltagesetpoint()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -4958,7 +4958,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.ReactivePowerControl}
  */
-proto.generationmodule.ReactivePowerControl.deserializeBinary = function (bytes) {
+proto.generationmodule.ReactivePowerControl.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.ReactivePowerControl;
   return proto.generationmodule.ReactivePowerControl.deserializeBinaryFromReader(msg, reader);
@@ -4972,41 +4972,41 @@ proto.generationmodule.ReactivePowerControl.deserializeBinary = function (bytes)
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.ReactivePowerControl}
  */
-proto.generationmodule.ReactivePowerControl.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.ReactivePowerControl.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.generationmodule.DroopParameter;
-        reader.readMessage(value, proto.generationmodule.DroopParameter.deserializeBinaryFromReader);
-        msg.setDroopsetpoint(value);
-        break;
-      case 2:
-        var value = new google_protobuf_wrappers_pb.FloatValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
-        msg.setPowerfactorsetpoint(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.Optional_ReactivePowerControlKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_ReactivePowerControlKind.deserializeBinaryFromReader);
-        msg.setReactivepowercontrolmode(value);
-        break;
-      case 4:
-        var value = new google_protobuf_wrappers_pb.FloatValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
-        msg.setReactivepowersetpoint(value);
-        break;
-      case 5:
-        var value = new google_protobuf_wrappers_pb.FloatValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
-        msg.setVoltagesetpoint(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.generationmodule.DroopParameter;
+      reader.readMessage(value,proto.generationmodule.DroopParameter.deserializeBinaryFromReader);
+      msg.setDroopsetpoint(value);
+      break;
+    case 2:
+      var value = new google_protobuf_wrappers_pb.FloatValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
+      msg.setPowerfactorsetpoint(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.Optional_ReactivePowerControlKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_ReactivePowerControlKind.deserializeBinaryFromReader);
+      msg.setReactivepowercontrolmode(value);
+      break;
+    case 4:
+      var value = new google_protobuf_wrappers_pb.FloatValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
+      msg.setReactivepowersetpoint(value);
+      break;
+    case 5:
+      var value = new google_protobuf_wrappers_pb.FloatValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
+      msg.setVoltagesetpoint(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -5017,7 +5017,7 @@ proto.generationmodule.ReactivePowerControl.deserializeBinaryFromReader = functi
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.ReactivePowerControl.prototype.serializeBinary = function () {
+proto.generationmodule.ReactivePowerControl.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.ReactivePowerControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -5031,7 +5031,7 @@ proto.generationmodule.ReactivePowerControl.prototype.serializeBinary = function
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.ReactivePowerControl.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.ReactivePowerControl.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getDroopsetpoint();
   if (f != null) {
@@ -5080,7 +5080,7 @@ proto.generationmodule.ReactivePowerControl.serializeBinaryToWriter = function (
  * optional DroopParameter droopSetpoint = 1;
  * @return {?proto.generationmodule.DroopParameter}
  */
-proto.generationmodule.ReactivePowerControl.prototype.getDroopsetpoint = function () {
+proto.generationmodule.ReactivePowerControl.prototype.getDroopsetpoint = function() {
   return /** @type{?proto.generationmodule.DroopParameter} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.DroopParameter, 1));
 };
@@ -5090,7 +5090,7 @@ proto.generationmodule.ReactivePowerControl.prototype.getDroopsetpoint = functio
  * @param {?proto.generationmodule.DroopParameter|undefined} value
  * @return {!proto.generationmodule.ReactivePowerControl} returns this
 */
-proto.generationmodule.ReactivePowerControl.prototype.setDroopsetpoint = function (value) {
+proto.generationmodule.ReactivePowerControl.prototype.setDroopsetpoint = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -5099,7 +5099,7 @@ proto.generationmodule.ReactivePowerControl.prototype.setDroopsetpoint = functio
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.ReactivePowerControl} returns this
  */
-proto.generationmodule.ReactivePowerControl.prototype.clearDroopsetpoint = function () {
+proto.generationmodule.ReactivePowerControl.prototype.clearDroopsetpoint = function() {
   return this.setDroopsetpoint(undefined);
 };
 
@@ -5108,7 +5108,7 @@ proto.generationmodule.ReactivePowerControl.prototype.clearDroopsetpoint = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.ReactivePowerControl.prototype.hasDroopsetpoint = function () {
+proto.generationmodule.ReactivePowerControl.prototype.hasDroopsetpoint = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -5117,7 +5117,7 @@ proto.generationmodule.ReactivePowerControl.prototype.hasDroopsetpoint = functio
  * optional google.protobuf.FloatValue powerFactorSetpoint = 2;
  * @return {?proto.google.protobuf.FloatValue}
  */
-proto.generationmodule.ReactivePowerControl.prototype.getPowerfactorsetpoint = function () {
+proto.generationmodule.ReactivePowerControl.prototype.getPowerfactorsetpoint = function() {
   return /** @type{?proto.google.protobuf.FloatValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.FloatValue, 2));
 };
@@ -5127,7 +5127,7 @@ proto.generationmodule.ReactivePowerControl.prototype.getPowerfactorsetpoint = f
  * @param {?proto.google.protobuf.FloatValue|undefined} value
  * @return {!proto.generationmodule.ReactivePowerControl} returns this
 */
-proto.generationmodule.ReactivePowerControl.prototype.setPowerfactorsetpoint = function (value) {
+proto.generationmodule.ReactivePowerControl.prototype.setPowerfactorsetpoint = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -5136,7 +5136,7 @@ proto.generationmodule.ReactivePowerControl.prototype.setPowerfactorsetpoint = f
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.ReactivePowerControl} returns this
  */
-proto.generationmodule.ReactivePowerControl.prototype.clearPowerfactorsetpoint = function () {
+proto.generationmodule.ReactivePowerControl.prototype.clearPowerfactorsetpoint = function() {
   return this.setPowerfactorsetpoint(undefined);
 };
 
@@ -5145,7 +5145,7 @@ proto.generationmodule.ReactivePowerControl.prototype.clearPowerfactorsetpoint =
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.ReactivePowerControl.prototype.hasPowerfactorsetpoint = function () {
+proto.generationmodule.ReactivePowerControl.prototype.hasPowerfactorsetpoint = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -5154,7 +5154,7 @@ proto.generationmodule.ReactivePowerControl.prototype.hasPowerfactorsetpoint = f
  * optional commonmodule.Optional_ReactivePowerControlKind reactivePowerControlMode = 3;
  * @return {?proto.commonmodule.Optional_ReactivePowerControlKind}
  */
-proto.generationmodule.ReactivePowerControl.prototype.getReactivepowercontrolmode = function () {
+proto.generationmodule.ReactivePowerControl.prototype.getReactivepowercontrolmode = function() {
   return /** @type{?proto.commonmodule.Optional_ReactivePowerControlKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_ReactivePowerControlKind, 3));
 };
@@ -5164,7 +5164,7 @@ proto.generationmodule.ReactivePowerControl.prototype.getReactivepowercontrolmod
  * @param {?proto.commonmodule.Optional_ReactivePowerControlKind|undefined} value
  * @return {!proto.generationmodule.ReactivePowerControl} returns this
 */
-proto.generationmodule.ReactivePowerControl.prototype.setReactivepowercontrolmode = function (value) {
+proto.generationmodule.ReactivePowerControl.prototype.setReactivepowercontrolmode = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -5173,7 +5173,7 @@ proto.generationmodule.ReactivePowerControl.prototype.setReactivepowercontrolmod
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.ReactivePowerControl} returns this
  */
-proto.generationmodule.ReactivePowerControl.prototype.clearReactivepowercontrolmode = function () {
+proto.generationmodule.ReactivePowerControl.prototype.clearReactivepowercontrolmode = function() {
   return this.setReactivepowercontrolmode(undefined);
 };
 
@@ -5182,7 +5182,7 @@ proto.generationmodule.ReactivePowerControl.prototype.clearReactivepowercontrolm
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.ReactivePowerControl.prototype.hasReactivepowercontrolmode = function () {
+proto.generationmodule.ReactivePowerControl.prototype.hasReactivepowercontrolmode = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -5191,7 +5191,7 @@ proto.generationmodule.ReactivePowerControl.prototype.hasReactivepowercontrolmod
  * optional google.protobuf.FloatValue reactivePowerSetpoint = 4;
  * @return {?proto.google.protobuf.FloatValue}
  */
-proto.generationmodule.ReactivePowerControl.prototype.getReactivepowersetpoint = function () {
+proto.generationmodule.ReactivePowerControl.prototype.getReactivepowersetpoint = function() {
   return /** @type{?proto.google.protobuf.FloatValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.FloatValue, 4));
 };
@@ -5201,7 +5201,7 @@ proto.generationmodule.ReactivePowerControl.prototype.getReactivepowersetpoint =
  * @param {?proto.google.protobuf.FloatValue|undefined} value
  * @return {!proto.generationmodule.ReactivePowerControl} returns this
 */
-proto.generationmodule.ReactivePowerControl.prototype.setReactivepowersetpoint = function (value) {
+proto.generationmodule.ReactivePowerControl.prototype.setReactivepowersetpoint = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -5210,7 +5210,7 @@ proto.generationmodule.ReactivePowerControl.prototype.setReactivepowersetpoint =
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.ReactivePowerControl} returns this
  */
-proto.generationmodule.ReactivePowerControl.prototype.clearReactivepowersetpoint = function () {
+proto.generationmodule.ReactivePowerControl.prototype.clearReactivepowersetpoint = function() {
   return this.setReactivepowersetpoint(undefined);
 };
 
@@ -5219,7 +5219,7 @@ proto.generationmodule.ReactivePowerControl.prototype.clearReactivepowersetpoint
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.ReactivePowerControl.prototype.hasReactivepowersetpoint = function () {
+proto.generationmodule.ReactivePowerControl.prototype.hasReactivepowersetpoint = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -5228,7 +5228,7 @@ proto.generationmodule.ReactivePowerControl.prototype.hasReactivepowersetpoint =
  * optional google.protobuf.FloatValue voltageSetpoint = 5;
  * @return {?proto.google.protobuf.FloatValue}
  */
-proto.generationmodule.ReactivePowerControl.prototype.getVoltagesetpoint = function () {
+proto.generationmodule.ReactivePowerControl.prototype.getVoltagesetpoint = function() {
   return /** @type{?proto.google.protobuf.FloatValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.FloatValue, 5));
 };
@@ -5238,7 +5238,7 @@ proto.generationmodule.ReactivePowerControl.prototype.getVoltagesetpoint = funct
  * @param {?proto.google.protobuf.FloatValue|undefined} value
  * @return {!proto.generationmodule.ReactivePowerControl} returns this
 */
-proto.generationmodule.ReactivePowerControl.prototype.setVoltagesetpoint = function (value) {
+proto.generationmodule.ReactivePowerControl.prototype.setVoltagesetpoint = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -5247,7 +5247,7 @@ proto.generationmodule.ReactivePowerControl.prototype.setVoltagesetpoint = funct
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.ReactivePowerControl} returns this
  */
-proto.generationmodule.ReactivePowerControl.prototype.clearVoltagesetpoint = function () {
+proto.generationmodule.ReactivePowerControl.prototype.clearVoltagesetpoint = function() {
   return this.setVoltagesetpoint(undefined);
 };
 
@@ -5256,7 +5256,7 @@ proto.generationmodule.ReactivePowerControl.prototype.clearVoltagesetpoint = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.ReactivePowerControl.prototype.hasVoltagesetpoint = function () {
+proto.generationmodule.ReactivePowerControl.prototype.hasVoltagesetpoint = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -5265,45 +5265,45 @@ proto.generationmodule.ReactivePowerControl.prototype.hasVoltagesetpoint = funct
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationDiscreteControl.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationDiscreteControl.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationDiscreteControl.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationDiscreteControl.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationDiscreteControl} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationDiscreteControl.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
+check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
+reactivepowercontrol: (f = msg.getReactivepowercontrol()) && proto.generationmodule.ReactivePowerControl.toObject(includeInstance, f),
+realpowercontrol: (f = msg.getRealpowercontrol()) && proto.generationmodule.RealPowerControl.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationDiscreteControl} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationDiscreteControl.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlvalue: (f = msg.getControlvalue()) && commonmodule_commonmodule_pb.ControlValue.toObject(includeInstance, f),
-      check: (f = msg.getCheck()) && commonmodule_commonmodule_pb.CheckConditions.toObject(includeInstance, f),
-      reactivepowercontrol: (f = msg.getReactivepowercontrol()) && proto.generationmodule.ReactivePowerControl.toObject(includeInstance, f),
-      realpowercontrol: (f = msg.getRealpowercontrol()) && proto.generationmodule.RealPowerControl.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -5312,7 +5312,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationDiscreteControl}
  */
-proto.generationmodule.GenerationDiscreteControl.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationDiscreteControl.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationDiscreteControl;
   return proto.generationmodule.GenerationDiscreteControl.deserializeBinaryFromReader(msg, reader);
@@ -5326,36 +5326,36 @@ proto.generationmodule.GenerationDiscreteControl.deserializeBinary = function (b
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationDiscreteControl}
  */
-proto.generationmodule.GenerationDiscreteControl.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationDiscreteControl.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
-        msg.setControlvalue(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.CheckConditions;
-        reader.readMessage(value, commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
-        msg.setCheck(value);
-        break;
-      case 3:
-        var value = new proto.generationmodule.ReactivePowerControl;
-        reader.readMessage(value, proto.generationmodule.ReactivePowerControl.deserializeBinaryFromReader);
-        msg.setReactivepowercontrol(value);
-        break;
-      case 4:
-        var value = new proto.generationmodule.RealPowerControl;
-        reader.readMessage(value, proto.generationmodule.RealPowerControl.deserializeBinaryFromReader);
-        msg.setRealpowercontrol(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlValue.deserializeBinaryFromReader);
+      msg.setControlvalue(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.CheckConditions;
+      reader.readMessage(value,commonmodule_commonmodule_pb.CheckConditions.deserializeBinaryFromReader);
+      msg.setCheck(value);
+      break;
+    case 3:
+      var value = new proto.generationmodule.ReactivePowerControl;
+      reader.readMessage(value,proto.generationmodule.ReactivePowerControl.deserializeBinaryFromReader);
+      msg.setReactivepowercontrol(value);
+      break;
+    case 4:
+      var value = new proto.generationmodule.RealPowerControl;
+      reader.readMessage(value,proto.generationmodule.RealPowerControl.deserializeBinaryFromReader);
+      msg.setRealpowercontrol(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -5366,7 +5366,7 @@ proto.generationmodule.GenerationDiscreteControl.deserializeBinaryFromReader = f
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationDiscreteControl.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationDiscreteControl.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationDiscreteControl.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -5380,7 +5380,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.serializeBinary = fun
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationDiscreteControl.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationDiscreteControl.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlvalue();
   if (f != null) {
@@ -5421,7 +5421,7 @@ proto.generationmodule.GenerationDiscreteControl.serializeBinaryToWriter = funct
  * optional commonmodule.ControlValue controlValue = 1;
  * @return {?proto.commonmodule.ControlValue}
  */
-proto.generationmodule.GenerationDiscreteControl.prototype.getControlvalue = function () {
+proto.generationmodule.GenerationDiscreteControl.prototype.getControlvalue = function() {
   return /** @type{?proto.commonmodule.ControlValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlValue, 1));
 };
@@ -5431,7 +5431,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.getControlvalue = fun
  * @param {?proto.commonmodule.ControlValue|undefined} value
  * @return {!proto.generationmodule.GenerationDiscreteControl} returns this
 */
-proto.generationmodule.GenerationDiscreteControl.prototype.setControlvalue = function (value) {
+proto.generationmodule.GenerationDiscreteControl.prototype.setControlvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -5440,7 +5440,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.setControlvalue = fun
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationDiscreteControl} returns this
  */
-proto.generationmodule.GenerationDiscreteControl.prototype.clearControlvalue = function () {
+proto.generationmodule.GenerationDiscreteControl.prototype.clearControlvalue = function() {
   return this.setControlvalue(undefined);
 };
 
@@ -5449,7 +5449,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.clearControlvalue = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationDiscreteControl.prototype.hasControlvalue = function () {
+proto.generationmodule.GenerationDiscreteControl.prototype.hasControlvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -5458,7 +5458,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.hasControlvalue = fun
  * optional commonmodule.CheckConditions check = 2;
  * @return {?proto.commonmodule.CheckConditions}
  */
-proto.generationmodule.GenerationDiscreteControl.prototype.getCheck = function () {
+proto.generationmodule.GenerationDiscreteControl.prototype.getCheck = function() {
   return /** @type{?proto.commonmodule.CheckConditions} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.CheckConditions, 2));
 };
@@ -5468,7 +5468,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.getCheck = function (
  * @param {?proto.commonmodule.CheckConditions|undefined} value
  * @return {!proto.generationmodule.GenerationDiscreteControl} returns this
 */
-proto.generationmodule.GenerationDiscreteControl.prototype.setCheck = function (value) {
+proto.generationmodule.GenerationDiscreteControl.prototype.setCheck = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -5477,7 +5477,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.setCheck = function (
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationDiscreteControl} returns this
  */
-proto.generationmodule.GenerationDiscreteControl.prototype.clearCheck = function () {
+proto.generationmodule.GenerationDiscreteControl.prototype.clearCheck = function() {
   return this.setCheck(undefined);
 };
 
@@ -5486,7 +5486,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.clearCheck = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationDiscreteControl.prototype.hasCheck = function () {
+proto.generationmodule.GenerationDiscreteControl.prototype.hasCheck = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -5495,7 +5495,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.hasCheck = function (
  * optional ReactivePowerControl ReactivePowerControl = 3;
  * @return {?proto.generationmodule.ReactivePowerControl}
  */
-proto.generationmodule.GenerationDiscreteControl.prototype.getReactivepowercontrol = function () {
+proto.generationmodule.GenerationDiscreteControl.prototype.getReactivepowercontrol = function() {
   return /** @type{?proto.generationmodule.ReactivePowerControl} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.ReactivePowerControl, 3));
 };
@@ -5505,7 +5505,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.getReactivepowercontr
  * @param {?proto.generationmodule.ReactivePowerControl|undefined} value
  * @return {!proto.generationmodule.GenerationDiscreteControl} returns this
 */
-proto.generationmodule.GenerationDiscreteControl.prototype.setReactivepowercontrol = function (value) {
+proto.generationmodule.GenerationDiscreteControl.prototype.setReactivepowercontrol = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -5514,7 +5514,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.setReactivepowercontr
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationDiscreteControl} returns this
  */
-proto.generationmodule.GenerationDiscreteControl.prototype.clearReactivepowercontrol = function () {
+proto.generationmodule.GenerationDiscreteControl.prototype.clearReactivepowercontrol = function() {
   return this.setReactivepowercontrol(undefined);
 };
 
@@ -5523,7 +5523,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.clearReactivepowercon
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationDiscreteControl.prototype.hasReactivepowercontrol = function () {
+proto.generationmodule.GenerationDiscreteControl.prototype.hasReactivepowercontrol = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -5532,7 +5532,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.hasReactivepowercontr
  * optional RealPowerControl RealPowerControl = 4;
  * @return {?proto.generationmodule.RealPowerControl}
  */
-proto.generationmodule.GenerationDiscreteControl.prototype.getRealpowercontrol = function () {
+proto.generationmodule.GenerationDiscreteControl.prototype.getRealpowercontrol = function() {
   return /** @type{?proto.generationmodule.RealPowerControl} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.RealPowerControl, 4));
 };
@@ -5542,7 +5542,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.getRealpowercontrol =
  * @param {?proto.generationmodule.RealPowerControl|undefined} value
  * @return {!proto.generationmodule.GenerationDiscreteControl} returns this
 */
-proto.generationmodule.GenerationDiscreteControl.prototype.setRealpowercontrol = function (value) {
+proto.generationmodule.GenerationDiscreteControl.prototype.setRealpowercontrol = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -5551,7 +5551,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.setRealpowercontrol =
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationDiscreteControl} returns this
  */
-proto.generationmodule.GenerationDiscreteControl.prototype.clearRealpowercontrol = function () {
+proto.generationmodule.GenerationDiscreteControl.prototype.clearRealpowercontrol = function() {
   return this.setRealpowercontrol(undefined);
 };
 
@@ -5560,7 +5560,7 @@ proto.generationmodule.GenerationDiscreteControl.prototype.clearRealpowercontrol
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationDiscreteControl.prototype.hasRealpowercontrol = function () {
+proto.generationmodule.GenerationDiscreteControl.prototype.hasRealpowercontrol = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -5569,44 +5569,44 @@ proto.generationmodule.GenerationDiscreteControl.prototype.hasRealpowercontrol =
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationDiscreteControlProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationDiscreteControlProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationDiscreteControlProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationDiscreteControlProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationDiscreteControlProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
+generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f),
+generationdiscretecontrol: (f = msg.getGenerationdiscretecontrol()) && proto.generationmodule.GenerationDiscreteControl.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationDiscreteControlProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationDiscreteControlProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      controlmessageinfo: (f = msg.getControlmessageinfo()) && commonmodule_commonmodule_pb.ControlMessageInfo.toObject(includeInstance, f),
-      generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f),
-      generationdiscretecontrol: (f = msg.getGenerationdiscretecontrol()) && proto.generationmodule.GenerationDiscreteControl.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -5615,7 +5615,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationDiscreteControlProfile}
  */
-proto.generationmodule.GenerationDiscreteControlProfile.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationDiscreteControlProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationDiscreteControlProfile;
   return proto.generationmodule.GenerationDiscreteControlProfile.deserializeBinaryFromReader(msg, reader);
@@ -5629,31 +5629,31 @@ proto.generationmodule.GenerationDiscreteControlProfile.deserializeBinary = func
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationDiscreteControlProfile}
  */
-proto.generationmodule.GenerationDiscreteControlProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationDiscreteControlProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
-        msg.setControlmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.generationmodule.GeneratingUnit;
-        reader.readMessage(value, proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
-        msg.setGeneratingunit(value);
-        break;
-      case 3:
-        var value = new proto.generationmodule.GenerationDiscreteControl;
-        reader.readMessage(value, proto.generationmodule.GenerationDiscreteControl.deserializeBinaryFromReader);
-        msg.setGenerationdiscretecontrol(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ControlMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ControlMessageInfo.deserializeBinaryFromReader);
+      msg.setControlmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.generationmodule.GeneratingUnit;
+      reader.readMessage(value,proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
+      msg.setGeneratingunit(value);
+      break;
+    case 3:
+      var value = new proto.generationmodule.GenerationDiscreteControl;
+      reader.readMessage(value,proto.generationmodule.GenerationDiscreteControl.deserializeBinaryFromReader);
+      msg.setGenerationdiscretecontrol(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -5664,7 +5664,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.deserializeBinaryFromRea
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationDiscreteControlProfile.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationDiscreteControlProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -5678,7 +5678,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.prototype.serializeBinar
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationDiscreteControlProfile.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationDiscreteControlProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getControlmessageinfo();
   if (f != null) {
@@ -5711,7 +5711,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.serializeBinaryToWriter 
  * optional commonmodule.ControlMessageInfo controlMessageInfo = 1;
  * @return {?proto.commonmodule.ControlMessageInfo}
  */
-proto.generationmodule.GenerationDiscreteControlProfile.prototype.getControlmessageinfo = function () {
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.getControlmessageinfo = function() {
   return /** @type{?proto.commonmodule.ControlMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ControlMessageInfo, 1));
 };
@@ -5721,7 +5721,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.prototype.getControlmess
  * @param {?proto.commonmodule.ControlMessageInfo|undefined} value
  * @return {!proto.generationmodule.GenerationDiscreteControlProfile} returns this
 */
-proto.generationmodule.GenerationDiscreteControlProfile.prototype.setControlmessageinfo = function (value) {
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.setControlmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -5730,7 +5730,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.prototype.setControlmess
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationDiscreteControlProfile} returns this
  */
-proto.generationmodule.GenerationDiscreteControlProfile.prototype.clearControlmessageinfo = function () {
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.clearControlmessageinfo = function() {
   return this.setControlmessageinfo(undefined);
 };
 
@@ -5739,7 +5739,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.prototype.clearControlme
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationDiscreteControlProfile.prototype.hasControlmessageinfo = function () {
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.hasControlmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -5748,7 +5748,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.prototype.hasControlmess
  * optional GeneratingUnit generatingUnit = 2;
  * @return {?proto.generationmodule.GeneratingUnit}
  */
-proto.generationmodule.GenerationDiscreteControlProfile.prototype.getGeneratingunit = function () {
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.getGeneratingunit = function() {
   return /** @type{?proto.generationmodule.GeneratingUnit} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GeneratingUnit, 2));
 };
@@ -5758,7 +5758,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.prototype.getGeneratingu
  * @param {?proto.generationmodule.GeneratingUnit|undefined} value
  * @return {!proto.generationmodule.GenerationDiscreteControlProfile} returns this
 */
-proto.generationmodule.GenerationDiscreteControlProfile.prototype.setGeneratingunit = function (value) {
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.setGeneratingunit = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -5767,7 +5767,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.prototype.setGeneratingu
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationDiscreteControlProfile} returns this
  */
-proto.generationmodule.GenerationDiscreteControlProfile.prototype.clearGeneratingunit = function () {
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.clearGeneratingunit = function() {
   return this.setGeneratingunit(undefined);
 };
 
@@ -5776,7 +5776,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.prototype.clearGeneratin
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationDiscreteControlProfile.prototype.hasGeneratingunit = function () {
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.hasGeneratingunit = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -5785,7 +5785,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.prototype.hasGeneratingu
  * optional GenerationDiscreteControl generationDiscreteControl = 3;
  * @return {?proto.generationmodule.GenerationDiscreteControl}
  */
-proto.generationmodule.GenerationDiscreteControlProfile.prototype.getGenerationdiscretecontrol = function () {
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.getGenerationdiscretecontrol = function() {
   return /** @type{?proto.generationmodule.GenerationDiscreteControl} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationDiscreteControl, 3));
 };
@@ -5795,7 +5795,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.prototype.getGenerationd
  * @param {?proto.generationmodule.GenerationDiscreteControl|undefined} value
  * @return {!proto.generationmodule.GenerationDiscreteControlProfile} returns this
 */
-proto.generationmodule.GenerationDiscreteControlProfile.prototype.setGenerationdiscretecontrol = function (value) {
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.setGenerationdiscretecontrol = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -5804,7 +5804,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.prototype.setGenerationd
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationDiscreteControlProfile} returns this
  */
-proto.generationmodule.GenerationDiscreteControlProfile.prototype.clearGenerationdiscretecontrol = function () {
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.clearGenerationdiscretecontrol = function() {
   return this.setGenerationdiscretecontrol(undefined);
 };
 
@@ -5813,7 +5813,7 @@ proto.generationmodule.GenerationDiscreteControlProfile.prototype.clearGeneratio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationDiscreteControlProfile.prototype.hasGenerationdiscretecontrol = function () {
+proto.generationmodule.GenerationDiscreteControlProfile.prototype.hasGenerationdiscretecontrol = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -5822,45 +5822,46 @@ proto.generationmodule.GenerationDiscreteControlProfile.prototype.hasGenerationd
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationReading.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationReading.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationReading.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationReading.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationReading} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationReading.toObject = function(includeInstance, msg) {
+  var f, obj = {
+conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
+phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
+readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
+readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f),
+readingmmdc: (f = msg.getReadingmmdc()) && commonmodule_commonmodule_pb.ReadingMMDC.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationReading} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationReading.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      conductingequipmentterminalreading: (f = msg.getConductingequipmentterminalreading()) && commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.toObject(includeInstance, f),
-      phasemmtn: (f = msg.getPhasemmtn()) && commonmodule_commonmodule_pb.PhaseMMTN.toObject(includeInstance, f),
-      readingmmtr: (f = msg.getReadingmmtr()) && commonmodule_commonmodule_pb.ReadingMMTR.toObject(includeInstance, f),
-      readingmmxu: (f = msg.getReadingmmxu()) && commonmodule_commonmodule_pb.ReadingMMXU.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -5869,7 +5870,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationReading}
  */
-proto.generationmodule.GenerationReading.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationReading.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationReading;
   return proto.generationmodule.GenerationReading.deserializeBinaryFromReader(msg, reader);
@@ -5883,36 +5884,41 @@ proto.generationmodule.GenerationReading.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationReading}
  */
-proto.generationmodule.GenerationReading.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationReading.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
-        msg.setConductingequipmentterminalreading(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.PhaseMMTN;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
-        msg.setPhasemmtn(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.ReadingMMTR;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
-        msg.setReadingmmtr(value);
-        break;
-      case 4:
-        var value = new commonmodule_commonmodule_pb.ReadingMMXU;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
-        msg.setReadingmmxu(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading.deserializeBinaryFromReader);
+      msg.setConductingequipmentterminalreading(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.PhaseMMTN;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PhaseMMTN.deserializeBinaryFromReader);
+      msg.setPhasemmtn(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.ReadingMMTR;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMTR.deserializeBinaryFromReader);
+      msg.setReadingmmtr(value);
+      break;
+    case 4:
+      var value = new commonmodule_commonmodule_pb.ReadingMMXU;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMXU.deserializeBinaryFromReader);
+      msg.setReadingmmxu(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.ReadingMMDC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMMDC.deserializeBinaryFromReader);
+      msg.setReadingmmdc(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -5923,7 +5929,7 @@ proto.generationmodule.GenerationReading.deserializeBinaryFromReader = function 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationReading.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationReading.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationReading.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -5937,7 +5943,7 @@ proto.generationmodule.GenerationReading.prototype.serializeBinary = function ()
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationReading.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationReading.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getConductingequipmentterminalreading();
   if (f != null) {
@@ -5971,6 +5977,14 @@ proto.generationmodule.GenerationReading.serializeBinaryToWriter = function (mes
       commonmodule_commonmodule_pb.ReadingMMXU.serializeBinaryToWriter
     );
   }
+  f = message.getReadingmmdc();
+  if (f != null) {
+    writer.writeMessage(
+      5,
+      f,
+      commonmodule_commonmodule_pb.ReadingMMDC.serializeBinaryToWriter
+    );
+  }
 };
 
 
@@ -5978,7 +5992,7 @@ proto.generationmodule.GenerationReading.serializeBinaryToWriter = function (mes
  * optional commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1;
  * @return {?proto.commonmodule.ConductingEquipmentTerminalReading}
  */
-proto.generationmodule.GenerationReading.prototype.getConductingequipmentterminalreading = function () {
+proto.generationmodule.GenerationReading.prototype.getConductingequipmentterminalreading = function() {
   return /** @type{?proto.commonmodule.ConductingEquipmentTerminalReading} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ConductingEquipmentTerminalReading, 1));
 };
@@ -5988,7 +6002,7 @@ proto.generationmodule.GenerationReading.prototype.getConductingequipmenttermina
  * @param {?proto.commonmodule.ConductingEquipmentTerminalReading|undefined} value
  * @return {!proto.generationmodule.GenerationReading} returns this
 */
-proto.generationmodule.GenerationReading.prototype.setConductingequipmentterminalreading = function (value) {
+proto.generationmodule.GenerationReading.prototype.setConductingequipmentterminalreading = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -5997,7 +6011,7 @@ proto.generationmodule.GenerationReading.prototype.setConductingequipmenttermina
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationReading} returns this
  */
-proto.generationmodule.GenerationReading.prototype.clearConductingequipmentterminalreading = function () {
+proto.generationmodule.GenerationReading.prototype.clearConductingequipmentterminalreading = function() {
   return this.setConductingequipmentterminalreading(undefined);
 };
 
@@ -6006,7 +6020,7 @@ proto.generationmodule.GenerationReading.prototype.clearConductingequipmenttermi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationReading.prototype.hasConductingequipmentterminalreading = function () {
+proto.generationmodule.GenerationReading.prototype.hasConductingequipmentterminalreading = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -6015,7 +6029,7 @@ proto.generationmodule.GenerationReading.prototype.hasConductingequipmenttermina
  * optional commonmodule.PhaseMMTN phaseMMTN = 2;
  * @return {?proto.commonmodule.PhaseMMTN}
  */
-proto.generationmodule.GenerationReading.prototype.getPhasemmtn = function () {
+proto.generationmodule.GenerationReading.prototype.getPhasemmtn = function() {
   return /** @type{?proto.commonmodule.PhaseMMTN} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PhaseMMTN, 2));
 };
@@ -6025,7 +6039,7 @@ proto.generationmodule.GenerationReading.prototype.getPhasemmtn = function () {
  * @param {?proto.commonmodule.PhaseMMTN|undefined} value
  * @return {!proto.generationmodule.GenerationReading} returns this
 */
-proto.generationmodule.GenerationReading.prototype.setPhasemmtn = function (value) {
+proto.generationmodule.GenerationReading.prototype.setPhasemmtn = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -6034,7 +6048,7 @@ proto.generationmodule.GenerationReading.prototype.setPhasemmtn = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationReading} returns this
  */
-proto.generationmodule.GenerationReading.prototype.clearPhasemmtn = function () {
+proto.generationmodule.GenerationReading.prototype.clearPhasemmtn = function() {
   return this.setPhasemmtn(undefined);
 };
 
@@ -6043,7 +6057,7 @@ proto.generationmodule.GenerationReading.prototype.clearPhasemmtn = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationReading.prototype.hasPhasemmtn = function () {
+proto.generationmodule.GenerationReading.prototype.hasPhasemmtn = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -6052,7 +6066,7 @@ proto.generationmodule.GenerationReading.prototype.hasPhasemmtn = function () {
  * optional commonmodule.ReadingMMTR readingMMTR = 3;
  * @return {?proto.commonmodule.ReadingMMTR}
  */
-proto.generationmodule.GenerationReading.prototype.getReadingmmtr = function () {
+proto.generationmodule.GenerationReading.prototype.getReadingmmtr = function() {
   return /** @type{?proto.commonmodule.ReadingMMTR} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMTR, 3));
 };
@@ -6062,7 +6076,7 @@ proto.generationmodule.GenerationReading.prototype.getReadingmmtr = function () 
  * @param {?proto.commonmodule.ReadingMMTR|undefined} value
  * @return {!proto.generationmodule.GenerationReading} returns this
 */
-proto.generationmodule.GenerationReading.prototype.setReadingmmtr = function (value) {
+proto.generationmodule.GenerationReading.prototype.setReadingmmtr = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -6071,7 +6085,7 @@ proto.generationmodule.GenerationReading.prototype.setReadingmmtr = function (va
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationReading} returns this
  */
-proto.generationmodule.GenerationReading.prototype.clearReadingmmtr = function () {
+proto.generationmodule.GenerationReading.prototype.clearReadingmmtr = function() {
   return this.setReadingmmtr(undefined);
 };
 
@@ -6080,7 +6094,7 @@ proto.generationmodule.GenerationReading.prototype.clearReadingmmtr = function (
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationReading.prototype.hasReadingmmtr = function () {
+proto.generationmodule.GenerationReading.prototype.hasReadingmmtr = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -6089,7 +6103,7 @@ proto.generationmodule.GenerationReading.prototype.hasReadingmmtr = function () 
  * optional commonmodule.ReadingMMXU readingMMXU = 4;
  * @return {?proto.commonmodule.ReadingMMXU}
  */
-proto.generationmodule.GenerationReading.prototype.getReadingmmxu = function () {
+proto.generationmodule.GenerationReading.prototype.getReadingmmxu = function() {
   return /** @type{?proto.commonmodule.ReadingMMXU} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMXU, 4));
 };
@@ -6099,7 +6113,7 @@ proto.generationmodule.GenerationReading.prototype.getReadingmmxu = function () 
  * @param {?proto.commonmodule.ReadingMMXU|undefined} value
  * @return {!proto.generationmodule.GenerationReading} returns this
 */
-proto.generationmodule.GenerationReading.prototype.setReadingmmxu = function (value) {
+proto.generationmodule.GenerationReading.prototype.setReadingmmxu = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -6108,7 +6122,7 @@ proto.generationmodule.GenerationReading.prototype.setReadingmmxu = function (va
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationReading} returns this
  */
-proto.generationmodule.GenerationReading.prototype.clearReadingmmxu = function () {
+proto.generationmodule.GenerationReading.prototype.clearReadingmmxu = function() {
   return this.setReadingmmxu(undefined);
 };
 
@@ -6117,8 +6131,45 @@ proto.generationmodule.GenerationReading.prototype.clearReadingmmxu = function (
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationReading.prototype.hasReadingmmxu = function () {
+proto.generationmodule.GenerationReading.prototype.hasReadingmmxu = function() {
   return jspb.Message.getField(this, 4) != null;
+};
+
+
+/**
+ * optional commonmodule.ReadingMMDC readingMMDC = 5;
+ * @return {?proto.commonmodule.ReadingMMDC}
+ */
+proto.generationmodule.GenerationReading.prototype.getReadingmmdc = function() {
+  return /** @type{?proto.commonmodule.ReadingMMDC} */ (
+    jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMMDC, 5));
+};
+
+
+/**
+ * @param {?proto.commonmodule.ReadingMMDC|undefined} value
+ * @return {!proto.generationmodule.GenerationReading} returns this
+*/
+proto.generationmodule.GenerationReading.prototype.setReadingmmdc = function(value) {
+  return jspb.Message.setWrapperField(this, 5, value);
+};
+
+
+/**
+ * Clears the message field making it undefined.
+ * @return {!proto.generationmodule.GenerationReading} returns this
+ */
+proto.generationmodule.GenerationReading.prototype.clearReadingmmdc = function() {
+  return this.setReadingmmdc(undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.generationmodule.GenerationReading.prototype.hasReadingmmdc = function() {
+  return jspb.Message.getField(this, 5) != null;
 };
 
 
@@ -6126,44 +6177,44 @@ proto.generationmodule.GenerationReading.prototype.hasReadingmmxu = function () 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationReadingProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationReadingProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationReadingProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationReadingProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationReadingProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationReadingProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
+generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f),
+generationreading: (f = msg.getGenerationreading()) && proto.generationmodule.GenerationReading.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationReadingProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationReadingProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      readingmessageinfo: (f = msg.getReadingmessageinfo()) && commonmodule_commonmodule_pb.ReadingMessageInfo.toObject(includeInstance, f),
-      generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f),
-      generationreading: (f = msg.getGenerationreading()) && proto.generationmodule.GenerationReading.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -6172,7 +6223,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationReadingProfile}
  */
-proto.generationmodule.GenerationReadingProfile.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationReadingProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationReadingProfile;
   return proto.generationmodule.GenerationReadingProfile.deserializeBinaryFromReader(msg, reader);
@@ -6186,31 +6237,31 @@ proto.generationmodule.GenerationReadingProfile.deserializeBinary = function (by
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationReadingProfile}
  */
-proto.generationmodule.GenerationReadingProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationReadingProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
-        msg.setReadingmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.generationmodule.GeneratingUnit;
-        reader.readMessage(value, proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
-        msg.setGeneratingunit(value);
-        break;
-      case 3:
-        var value = new proto.generationmodule.GenerationReading;
-        reader.readMessage(value, proto.generationmodule.GenerationReading.deserializeBinaryFromReader);
-        msg.setGenerationreading(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.ReadingMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ReadingMessageInfo.deserializeBinaryFromReader);
+      msg.setReadingmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.generationmodule.GeneratingUnit;
+      reader.readMessage(value,proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
+      msg.setGeneratingunit(value);
+      break;
+    case 3:
+      var value = new proto.generationmodule.GenerationReading;
+      reader.readMessage(value,proto.generationmodule.GenerationReading.deserializeBinaryFromReader);
+      msg.setGenerationreading(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -6221,7 +6272,7 @@ proto.generationmodule.GenerationReadingProfile.deserializeBinaryFromReader = fu
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationReadingProfile.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationReadingProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationReadingProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -6235,7 +6286,7 @@ proto.generationmodule.GenerationReadingProfile.prototype.serializeBinary = func
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationReadingProfile.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationReadingProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getReadingmessageinfo();
   if (f != null) {
@@ -6268,7 +6319,7 @@ proto.generationmodule.GenerationReadingProfile.serializeBinaryToWriter = functi
  * optional commonmodule.ReadingMessageInfo readingMessageInfo = 1;
  * @return {?proto.commonmodule.ReadingMessageInfo}
  */
-proto.generationmodule.GenerationReadingProfile.prototype.getReadingmessageinfo = function () {
+proto.generationmodule.GenerationReadingProfile.prototype.getReadingmessageinfo = function() {
   return /** @type{?proto.commonmodule.ReadingMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ReadingMessageInfo, 1));
 };
@@ -6278,7 +6329,7 @@ proto.generationmodule.GenerationReadingProfile.prototype.getReadingmessageinfo 
  * @param {?proto.commonmodule.ReadingMessageInfo|undefined} value
  * @return {!proto.generationmodule.GenerationReadingProfile} returns this
 */
-proto.generationmodule.GenerationReadingProfile.prototype.setReadingmessageinfo = function (value) {
+proto.generationmodule.GenerationReadingProfile.prototype.setReadingmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -6287,7 +6338,7 @@ proto.generationmodule.GenerationReadingProfile.prototype.setReadingmessageinfo 
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationReadingProfile} returns this
  */
-proto.generationmodule.GenerationReadingProfile.prototype.clearReadingmessageinfo = function () {
+proto.generationmodule.GenerationReadingProfile.prototype.clearReadingmessageinfo = function() {
   return this.setReadingmessageinfo(undefined);
 };
 
@@ -6296,7 +6347,7 @@ proto.generationmodule.GenerationReadingProfile.prototype.clearReadingmessageinf
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationReadingProfile.prototype.hasReadingmessageinfo = function () {
+proto.generationmodule.GenerationReadingProfile.prototype.hasReadingmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -6305,7 +6356,7 @@ proto.generationmodule.GenerationReadingProfile.prototype.hasReadingmessageinfo 
  * optional GeneratingUnit generatingUnit = 2;
  * @return {?proto.generationmodule.GeneratingUnit}
  */
-proto.generationmodule.GenerationReadingProfile.prototype.getGeneratingunit = function () {
+proto.generationmodule.GenerationReadingProfile.prototype.getGeneratingunit = function() {
   return /** @type{?proto.generationmodule.GeneratingUnit} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GeneratingUnit, 2));
 };
@@ -6315,7 +6366,7 @@ proto.generationmodule.GenerationReadingProfile.prototype.getGeneratingunit = fu
  * @param {?proto.generationmodule.GeneratingUnit|undefined} value
  * @return {!proto.generationmodule.GenerationReadingProfile} returns this
 */
-proto.generationmodule.GenerationReadingProfile.prototype.setGeneratingunit = function (value) {
+proto.generationmodule.GenerationReadingProfile.prototype.setGeneratingunit = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -6324,7 +6375,7 @@ proto.generationmodule.GenerationReadingProfile.prototype.setGeneratingunit = fu
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationReadingProfile} returns this
  */
-proto.generationmodule.GenerationReadingProfile.prototype.clearGeneratingunit = function () {
+proto.generationmodule.GenerationReadingProfile.prototype.clearGeneratingunit = function() {
   return this.setGeneratingunit(undefined);
 };
 
@@ -6333,7 +6384,7 @@ proto.generationmodule.GenerationReadingProfile.prototype.clearGeneratingunit = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationReadingProfile.prototype.hasGeneratingunit = function () {
+proto.generationmodule.GenerationReadingProfile.prototype.hasGeneratingunit = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -6342,7 +6393,7 @@ proto.generationmodule.GenerationReadingProfile.prototype.hasGeneratingunit = fu
  * optional GenerationReading generationReading = 3;
  * @return {?proto.generationmodule.GenerationReading}
  */
-proto.generationmodule.GenerationReadingProfile.prototype.getGenerationreading = function () {
+proto.generationmodule.GenerationReadingProfile.prototype.getGenerationreading = function() {
   return /** @type{?proto.generationmodule.GenerationReading} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationReading, 3));
 };
@@ -6352,7 +6403,7 @@ proto.generationmodule.GenerationReadingProfile.prototype.getGenerationreading =
  * @param {?proto.generationmodule.GenerationReading|undefined} value
  * @return {!proto.generationmodule.GenerationReadingProfile} returns this
 */
-proto.generationmodule.GenerationReadingProfile.prototype.setGenerationreading = function (value) {
+proto.generationmodule.GenerationReadingProfile.prototype.setGenerationreading = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -6361,7 +6412,7 @@ proto.generationmodule.GenerationReadingProfile.prototype.setGenerationreading =
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationReadingProfile} returns this
  */
-proto.generationmodule.GenerationReadingProfile.prototype.clearGenerationreading = function () {
+proto.generationmodule.GenerationReadingProfile.prototype.clearGenerationreading = function() {
   return this.setGenerationreading(undefined);
 };
 
@@ -6370,7 +6421,7 @@ proto.generationmodule.GenerationReadingProfile.prototype.clearGenerationreading
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationReadingProfile.prototype.hasGenerationreading = function () {
+proto.generationmodule.GenerationReadingProfile.prototype.hasGenerationreading = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -6379,62 +6430,62 @@ proto.generationmodule.GenerationReadingProfile.prototype.hasGenerationreading =
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationPointStatus.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationPointStatus.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationPointStatus.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationPointStatus.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationPointStatus} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationPointStatus.toObject = function(includeInstance, msg) {
+  var f, obj = {
+blackstartenabled: (f = msg.getBlackstartenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+frequencysetpointenabled: (f = msg.getFrequencysetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+pcthzdroop: (f = msg.getPcthzdroop()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
+pctvdroop: (f = msg.getPctvdroop()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
+ramprates: (f = msg.getRamprates()) && commonmodule_commonmodule_pb.RampRate.toObject(includeInstance, f),
+reactivepwrsetpointenabled: (f = msg.getReactivepwrsetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+realpwrsetpointenabled: (f = msg.getRealpwrsetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+state: (f = msg.getState()) && commonmodule_commonmodule_pb.Optional_StateKind.toObject(includeInstance, f),
+syncbacktogrid: (f = msg.getSyncbacktogrid()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+transtoislndongridlossenabled: (f = msg.getTranstoislndongridlossenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+voltagesetpointenabled: (f = msg.getVoltagesetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+enterserviceoperation: (f = msg.getEnterserviceoperation()) && commonmodule_commonmodule_pb.EnterServiceAPC.toObject(includeInstance, f),
+hzwoperation: (f = msg.getHzwoperation()) && commonmodule_commonmodule_pb.HzWAPC.toObject(includeInstance, f),
+limitwoperation: (f = msg.getLimitwoperation()) && commonmodule_commonmodule_pb.LimitWAPC.toObject(includeInstance, f),
+pfoperation: (f = msg.getPfoperation()) && commonmodule_commonmodule_pb.PFSPC.toObject(includeInstance, f),
+tmhztripoperation: (f = msg.getTmhztripoperation()) && commonmodule_commonmodule_pb.TmHzCSG.toObject(includeInstance, f),
+tmvolttripoperation: (f = msg.getTmvolttripoperation()) && commonmodule_commonmodule_pb.TmVoltCSG.toObject(includeInstance, f),
+varoperation: (f = msg.getVaroperation()) && commonmodule_commonmodule_pb.VarSPC.toObject(includeInstance, f),
+voltvaroperation: (f = msg.getVoltvaroperation()) && commonmodule_commonmodule_pb.VoltVarCSG.toObject(includeInstance, f),
+voltwoperation: (f = msg.getVoltwoperation()) && commonmodule_commonmodule_pb.VoltWCSG.toObject(includeInstance, f),
+wvaroperation: (f = msg.getWvaroperation()) && commonmodule_commonmodule_pb.WVarCSG.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationPointStatus} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationPointStatus.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      blackstartenabled: (f = msg.getBlackstartenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      frequencysetpointenabled: (f = msg.getFrequencysetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      pcthzdroop: (f = msg.getPcthzdroop()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
-      pctvdroop: (f = msg.getPctvdroop()) && google_protobuf_wrappers_pb.FloatValue.toObject(includeInstance, f),
-      ramprates: (f = msg.getRamprates()) && commonmodule_commonmodule_pb.RampRate.toObject(includeInstance, f),
-      reactivepwrsetpointenabled: (f = msg.getReactivepwrsetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      realpwrsetpointenabled: (f = msg.getRealpwrsetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      state: (f = msg.getState()) && commonmodule_commonmodule_pb.Optional_StateKind.toObject(includeInstance, f),
-      syncbacktogrid: (f = msg.getSyncbacktogrid()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      transtoislndongridlossenabled: (f = msg.getTranstoislndongridlossenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      voltagesetpointenabled: (f = msg.getVoltagesetpointenabled()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      enterserviceoperation: (f = msg.getEnterserviceoperation()) && commonmodule_commonmodule_pb.EnterServiceAPC.toObject(includeInstance, f),
-      hzwoperation: (f = msg.getHzwoperation()) && commonmodule_commonmodule_pb.HzWAPC.toObject(includeInstance, f),
-      limitwoperation: (f = msg.getLimitwoperation()) && commonmodule_commonmodule_pb.LimitWAPC.toObject(includeInstance, f),
-      pfoperation: (f = msg.getPfoperation()) && commonmodule_commonmodule_pb.PFSPC.toObject(includeInstance, f),
-      tmhztripoperation: (f = msg.getTmhztripoperation()) && commonmodule_commonmodule_pb.TmHzCSG.toObject(includeInstance, f),
-      tmvolttripoperation: (f = msg.getTmvolttripoperation()) && commonmodule_commonmodule_pb.TmVoltCSG.toObject(includeInstance, f),
-      varoperation: (f = msg.getVaroperation()) && commonmodule_commonmodule_pb.VarSPC.toObject(includeInstance, f),
-      voltvaroperation: (f = msg.getVoltvaroperation()) && commonmodule_commonmodule_pb.VoltVarCSG.toObject(includeInstance, f),
-      voltwoperation: (f = msg.getVoltwoperation()) && commonmodule_commonmodule_pb.VoltWCSG.toObject(includeInstance, f),
-      wvaroperation: (f = msg.getWvaroperation()) && commonmodule_commonmodule_pb.WVarCSG.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -6443,7 +6494,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationPointStatus}
  */
-proto.generationmodule.GenerationPointStatus.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationPointStatus.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationPointStatus;
   return proto.generationmodule.GenerationPointStatus.deserializeBinaryFromReader(msg, reader);
@@ -6457,121 +6508,121 @@ proto.generationmodule.GenerationPointStatus.deserializeBinary = function (bytes
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationPointStatus}
  */
-proto.generationmodule.GenerationPointStatus.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationPointStatus.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setBlackstartenabled(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setFrequencysetpointenabled(value);
-        break;
-      case 3:
-        var value = new google_protobuf_wrappers_pb.FloatValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
-        msg.setPcthzdroop(value);
-        break;
-      case 4:
-        var value = new google_protobuf_wrappers_pb.FloatValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
-        msg.setPctvdroop(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.RampRate;
-        reader.readMessage(value, commonmodule_commonmodule_pb.RampRate.deserializeBinaryFromReader);
-        msg.setRamprates(value);
-        break;
-      case 6:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setReactivepwrsetpointenabled(value);
-        break;
-      case 7:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setRealpwrsetpointenabled(value);
-        break;
-      case 8:
-        var value = new commonmodule_commonmodule_pb.Optional_StateKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_StateKind.deserializeBinaryFromReader);
-        msg.setState(value);
-        break;
-      case 9:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setSyncbacktogrid(value);
-        break;
-      case 10:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setTranstoislndongridlossenabled(value);
-        break;
-      case 11:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setVoltagesetpointenabled(value);
-        break;
-      case 12:
-        var value = new commonmodule_commonmodule_pb.EnterServiceAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EnterServiceAPC.deserializeBinaryFromReader);
-        msg.setEnterserviceoperation(value);
-        break;
-      case 13:
-        var value = new commonmodule_commonmodule_pb.HzWAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.HzWAPC.deserializeBinaryFromReader);
-        msg.setHzwoperation(value);
-        break;
-      case 14:
-        var value = new commonmodule_commonmodule_pb.LimitWAPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.LimitWAPC.deserializeBinaryFromReader);
-        msg.setLimitwoperation(value);
-        break;
-      case 15:
-        var value = new commonmodule_commonmodule_pb.PFSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.PFSPC.deserializeBinaryFromReader);
-        msg.setPfoperation(value);
-        break;
-      case 16:
-        var value = new commonmodule_commonmodule_pb.TmHzCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.TmHzCSG.deserializeBinaryFromReader);
-        msg.setTmhztripoperation(value);
-        break;
-      case 17:
-        var value = new commonmodule_commonmodule_pb.TmVoltCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.TmVoltCSG.deserializeBinaryFromReader);
-        msg.setTmvolttripoperation(value);
-        break;
-      case 18:
-        var value = new commonmodule_commonmodule_pb.VarSPC;
-        reader.readMessage(value, commonmodule_commonmodule_pb.VarSPC.deserializeBinaryFromReader);
-        msg.setVaroperation(value);
-        break;
-      case 19:
-        var value = new commonmodule_commonmodule_pb.VoltVarCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.VoltVarCSG.deserializeBinaryFromReader);
-        msg.setVoltvaroperation(value);
-        break;
-      case 20:
-        var value = new commonmodule_commonmodule_pb.VoltWCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.VoltWCSG.deserializeBinaryFromReader);
-        msg.setVoltwoperation(value);
-        break;
-      case 21:
-        var value = new commonmodule_commonmodule_pb.WVarCSG;
-        reader.readMessage(value, commonmodule_commonmodule_pb.WVarCSG.deserializeBinaryFromReader);
-        msg.setWvaroperation(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setBlackstartenabled(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setFrequencysetpointenabled(value);
+      break;
+    case 3:
+      var value = new google_protobuf_wrappers_pb.FloatValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
+      msg.setPcthzdroop(value);
+      break;
+    case 4:
+      var value = new google_protobuf_wrappers_pb.FloatValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.FloatValue.deserializeBinaryFromReader);
+      msg.setPctvdroop(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.RampRate;
+      reader.readMessage(value,commonmodule_commonmodule_pb.RampRate.deserializeBinaryFromReader);
+      msg.setRamprates(value);
+      break;
+    case 6:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setReactivepwrsetpointenabled(value);
+      break;
+    case 7:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setRealpwrsetpointenabled(value);
+      break;
+    case 8:
+      var value = new commonmodule_commonmodule_pb.Optional_StateKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_StateKind.deserializeBinaryFromReader);
+      msg.setState(value);
+      break;
+    case 9:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setSyncbacktogrid(value);
+      break;
+    case 10:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setTranstoislndongridlossenabled(value);
+      break;
+    case 11:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setVoltagesetpointenabled(value);
+      break;
+    case 12:
+      var value = new commonmodule_commonmodule_pb.EnterServiceAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EnterServiceAPC.deserializeBinaryFromReader);
+      msg.setEnterserviceoperation(value);
+      break;
+    case 13:
+      var value = new commonmodule_commonmodule_pb.HzWAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.HzWAPC.deserializeBinaryFromReader);
+      msg.setHzwoperation(value);
+      break;
+    case 14:
+      var value = new commonmodule_commonmodule_pb.LimitWAPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.LimitWAPC.deserializeBinaryFromReader);
+      msg.setLimitwoperation(value);
+      break;
+    case 15:
+      var value = new commonmodule_commonmodule_pb.PFSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.PFSPC.deserializeBinaryFromReader);
+      msg.setPfoperation(value);
+      break;
+    case 16:
+      var value = new commonmodule_commonmodule_pb.TmHzCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.TmHzCSG.deserializeBinaryFromReader);
+      msg.setTmhztripoperation(value);
+      break;
+    case 17:
+      var value = new commonmodule_commonmodule_pb.TmVoltCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.TmVoltCSG.deserializeBinaryFromReader);
+      msg.setTmvolttripoperation(value);
+      break;
+    case 18:
+      var value = new commonmodule_commonmodule_pb.VarSPC;
+      reader.readMessage(value,commonmodule_commonmodule_pb.VarSPC.deserializeBinaryFromReader);
+      msg.setVaroperation(value);
+      break;
+    case 19:
+      var value = new commonmodule_commonmodule_pb.VoltVarCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.VoltVarCSG.deserializeBinaryFromReader);
+      msg.setVoltvaroperation(value);
+      break;
+    case 20:
+      var value = new commonmodule_commonmodule_pb.VoltWCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.VoltWCSG.deserializeBinaryFromReader);
+      msg.setVoltwoperation(value);
+      break;
+    case 21:
+      var value = new commonmodule_commonmodule_pb.WVarCSG;
+      reader.readMessage(value,commonmodule_commonmodule_pb.WVarCSG.deserializeBinaryFromReader);
+      msg.setWvaroperation(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -6582,7 +6633,7 @@ proto.generationmodule.GenerationPointStatus.deserializeBinaryFromReader = funct
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationPointStatus.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationPointStatus.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationPointStatus.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -6596,7 +6647,7 @@ proto.generationmodule.GenerationPointStatus.prototype.serializeBinary = functio
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationPointStatus.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationPointStatus.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getBlackstartenabled();
   if (f != null) {
@@ -6773,7 +6824,7 @@ proto.generationmodule.GenerationPointStatus.serializeBinaryToWriter = function 
  * optional commonmodule.StatusSPS blackStartEnabled = 1;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getBlackstartenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getBlackstartenabled = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 1));
 };
@@ -6783,7 +6834,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getBlackstartenabled = fu
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setBlackstartenabled = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setBlackstartenabled = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -6792,7 +6843,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setBlackstartenabled = fu
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearBlackstartenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearBlackstartenabled = function() {
   return this.setBlackstartenabled(undefined);
 };
 
@@ -6801,7 +6852,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearBlackstartenabled = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasBlackstartenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasBlackstartenabled = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -6810,7 +6861,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasBlackstartenabled = fu
  * optional commonmodule.StatusSPS frequencySetPointEnabled = 2;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getFrequencysetpointenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getFrequencysetpointenabled = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 2));
 };
@@ -6820,7 +6871,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getFrequencysetpointenabl
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setFrequencysetpointenabled = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setFrequencysetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -6829,7 +6880,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setFrequencysetpointenabl
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearFrequencysetpointenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearFrequencysetpointenabled = function() {
   return this.setFrequencysetpointenabled(undefined);
 };
 
@@ -6838,7 +6889,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearFrequencysetpointena
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasFrequencysetpointenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasFrequencysetpointenabled = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -6847,7 +6898,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasFrequencysetpointenabl
  * optional google.protobuf.FloatValue pctHzDroop = 3;
  * @return {?proto.google.protobuf.FloatValue}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getPcthzdroop = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getPcthzdroop = function() {
   return /** @type{?proto.google.protobuf.FloatValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.FloatValue, 3));
 };
@@ -6857,7 +6908,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getPcthzdroop = function 
  * @param {?proto.google.protobuf.FloatValue|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setPcthzdroop = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setPcthzdroop = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -6866,7 +6917,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setPcthzdroop = function 
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearPcthzdroop = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearPcthzdroop = function() {
   return this.setPcthzdroop(undefined);
 };
 
@@ -6875,7 +6926,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearPcthzdroop = functio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasPcthzdroop = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasPcthzdroop = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -6884,7 +6935,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasPcthzdroop = function 
  * optional google.protobuf.FloatValue pctVDroop = 4;
  * @return {?proto.google.protobuf.FloatValue}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getPctvdroop = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getPctvdroop = function() {
   return /** @type{?proto.google.protobuf.FloatValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.FloatValue, 4));
 };
@@ -6894,7 +6945,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getPctvdroop = function (
  * @param {?proto.google.protobuf.FloatValue|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setPctvdroop = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setPctvdroop = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -6903,7 +6954,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setPctvdroop = function (
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearPctvdroop = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearPctvdroop = function() {
   return this.setPctvdroop(undefined);
 };
 
@@ -6912,7 +6963,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearPctvdroop = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasPctvdroop = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasPctvdroop = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -6921,7 +6972,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasPctvdroop = function (
  * optional commonmodule.RampRate rampRates = 5;
  * @return {?proto.commonmodule.RampRate}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getRamprates = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getRamprates = function() {
   return /** @type{?proto.commonmodule.RampRate} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.RampRate, 5));
 };
@@ -6931,7 +6982,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getRamprates = function (
  * @param {?proto.commonmodule.RampRate|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setRamprates = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setRamprates = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -6940,7 +6991,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setRamprates = function (
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearRamprates = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearRamprates = function() {
   return this.setRamprates(undefined);
 };
 
@@ -6949,7 +7000,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearRamprates = function
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasRamprates = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasRamprates = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -6958,7 +7009,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasRamprates = function (
  * optional commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getReactivepwrsetpointenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getReactivepwrsetpointenabled = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 6));
 };
@@ -6968,7 +7019,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getReactivepwrsetpointena
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setReactivepwrsetpointenabled = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setReactivepwrsetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 6, value);
 };
 
@@ -6977,7 +7028,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setReactivepwrsetpointena
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearReactivepwrsetpointenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearReactivepwrsetpointenabled = function() {
   return this.setReactivepwrsetpointenabled(undefined);
 };
 
@@ -6986,7 +7037,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearReactivepwrsetpointe
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasReactivepwrsetpointenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasReactivepwrsetpointenabled = function() {
   return jspb.Message.getField(this, 6) != null;
 };
 
@@ -6995,7 +7046,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasReactivepwrsetpointena
  * optional commonmodule.StatusSPS realPwrSetPointEnabled = 7;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getRealpwrsetpointenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getRealpwrsetpointenabled = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 7));
 };
@@ -7005,7 +7056,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getRealpwrsetpointenabled
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setRealpwrsetpointenabled = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setRealpwrsetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 7, value);
 };
 
@@ -7014,7 +7065,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setRealpwrsetpointenabled
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearRealpwrsetpointenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearRealpwrsetpointenabled = function() {
   return this.setRealpwrsetpointenabled(undefined);
 };
 
@@ -7023,7 +7074,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearRealpwrsetpointenabl
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasRealpwrsetpointenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasRealpwrsetpointenabled = function() {
   return jspb.Message.getField(this, 7) != null;
 };
 
@@ -7032,7 +7083,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasRealpwrsetpointenabled
  * optional commonmodule.Optional_StateKind state = 8;
  * @return {?proto.commonmodule.Optional_StateKind}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getState = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getState = function() {
   return /** @type{?proto.commonmodule.Optional_StateKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_StateKind, 8));
 };
@@ -7042,7 +7093,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getState = function () {
  * @param {?proto.commonmodule.Optional_StateKind|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setState = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setState = function(value) {
   return jspb.Message.setWrapperField(this, 8, value);
 };
 
@@ -7051,7 +7102,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setState = function (valu
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearState = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearState = function() {
   return this.setState(undefined);
 };
 
@@ -7060,7 +7111,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearState = function () 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasState = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasState = function() {
   return jspb.Message.getField(this, 8) != null;
 };
 
@@ -7069,7 +7120,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasState = function () {
  * optional commonmodule.StatusSPS syncBackToGrid = 9;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getSyncbacktogrid = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getSyncbacktogrid = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 9));
 };
@@ -7079,7 +7130,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getSyncbacktogrid = funct
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setSyncbacktogrid = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setSyncbacktogrid = function(value) {
   return jspb.Message.setWrapperField(this, 9, value);
 };
 
@@ -7088,7 +7139,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setSyncbacktogrid = funct
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearSyncbacktogrid = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearSyncbacktogrid = function() {
   return this.setSyncbacktogrid(undefined);
 };
 
@@ -7097,7 +7148,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearSyncbacktogrid = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasSyncbacktogrid = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasSyncbacktogrid = function() {
   return jspb.Message.getField(this, 9) != null;
 };
 
@@ -7106,7 +7157,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasSyncbacktogrid = funct
  * optional commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getTranstoislndongridlossenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getTranstoislndongridlossenabled = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 10));
 };
@@ -7116,7 +7167,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getTranstoislndongridloss
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setTranstoislndongridlossenabled = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setTranstoislndongridlossenabled = function(value) {
   return jspb.Message.setWrapperField(this, 10, value);
 };
 
@@ -7125,7 +7176,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setTranstoislndongridloss
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearTranstoislndongridlossenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearTranstoislndongridlossenabled = function() {
   return this.setTranstoislndongridlossenabled(undefined);
 };
 
@@ -7134,7 +7185,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearTranstoislndongridlo
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasTranstoislndongridlossenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasTranstoislndongridlossenabled = function() {
   return jspb.Message.getField(this, 10) != null;
 };
 
@@ -7143,7 +7194,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasTranstoislndongridloss
  * optional commonmodule.StatusSPS voltageSetPointEnabled = 11;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getVoltagesetpointenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getVoltagesetpointenabled = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 11));
 };
@@ -7153,7 +7204,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getVoltagesetpointenabled
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setVoltagesetpointenabled = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setVoltagesetpointenabled = function(value) {
   return jspb.Message.setWrapperField(this, 11, value);
 };
 
@@ -7162,7 +7213,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setVoltagesetpointenabled
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearVoltagesetpointenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearVoltagesetpointenabled = function() {
   return this.setVoltagesetpointenabled(undefined);
 };
 
@@ -7171,7 +7222,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearVoltagesetpointenabl
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasVoltagesetpointenabled = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasVoltagesetpointenabled = function() {
   return jspb.Message.getField(this, 11) != null;
 };
 
@@ -7180,7 +7231,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasVoltagesetpointenabled
  * optional commonmodule.EnterServiceAPC enterServiceOperation = 12;
  * @return {?proto.commonmodule.EnterServiceAPC}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getEnterserviceoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getEnterserviceoperation = function() {
   return /** @type{?proto.commonmodule.EnterServiceAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EnterServiceAPC, 12));
 };
@@ -7190,7 +7241,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getEnterserviceoperation 
  * @param {?proto.commonmodule.EnterServiceAPC|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setEnterserviceoperation = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setEnterserviceoperation = function(value) {
   return jspb.Message.setWrapperField(this, 12, value);
 };
 
@@ -7199,7 +7250,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setEnterserviceoperation 
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearEnterserviceoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearEnterserviceoperation = function() {
   return this.setEnterserviceoperation(undefined);
 };
 
@@ -7208,7 +7259,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearEnterserviceoperatio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasEnterserviceoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasEnterserviceoperation = function() {
   return jspb.Message.getField(this, 12) != null;
 };
 
@@ -7217,7 +7268,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasEnterserviceoperation 
  * optional commonmodule.HzWAPC hzWOperation = 13;
  * @return {?proto.commonmodule.HzWAPC}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getHzwoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getHzwoperation = function() {
   return /** @type{?proto.commonmodule.HzWAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.HzWAPC, 13));
 };
@@ -7227,7 +7278,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getHzwoperation = functio
  * @param {?proto.commonmodule.HzWAPC|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setHzwoperation = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setHzwoperation = function(value) {
   return jspb.Message.setWrapperField(this, 13, value);
 };
 
@@ -7236,7 +7287,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setHzwoperation = functio
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearHzwoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearHzwoperation = function() {
   return this.setHzwoperation(undefined);
 };
 
@@ -7245,7 +7296,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearHzwoperation = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasHzwoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasHzwoperation = function() {
   return jspb.Message.getField(this, 13) != null;
 };
 
@@ -7254,7 +7305,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasHzwoperation = functio
  * optional commonmodule.LimitWAPC limitWOperation = 14;
  * @return {?proto.commonmodule.LimitWAPC}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getLimitwoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getLimitwoperation = function() {
   return /** @type{?proto.commonmodule.LimitWAPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LimitWAPC, 14));
 };
@@ -7264,7 +7315,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getLimitwoperation = func
  * @param {?proto.commonmodule.LimitWAPC|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setLimitwoperation = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setLimitwoperation = function(value) {
   return jspb.Message.setWrapperField(this, 14, value);
 };
 
@@ -7273,7 +7324,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setLimitwoperation = func
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearLimitwoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearLimitwoperation = function() {
   return this.setLimitwoperation(undefined);
 };
 
@@ -7282,7 +7333,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearLimitwoperation = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasLimitwoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasLimitwoperation = function() {
   return jspb.Message.getField(this, 14) != null;
 };
 
@@ -7291,7 +7342,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasLimitwoperation = func
  * optional commonmodule.PFSPC pFOperation = 15;
  * @return {?proto.commonmodule.PFSPC}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getPfoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getPfoperation = function() {
   return /** @type{?proto.commonmodule.PFSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.PFSPC, 15));
 };
@@ -7301,7 +7352,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getPfoperation = function
  * @param {?proto.commonmodule.PFSPC|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setPfoperation = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setPfoperation = function(value) {
   return jspb.Message.setWrapperField(this, 15, value);
 };
 
@@ -7310,7 +7361,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setPfoperation = function
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearPfoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearPfoperation = function() {
   return this.setPfoperation(undefined);
 };
 
@@ -7319,7 +7370,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearPfoperation = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasPfoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasPfoperation = function() {
   return jspb.Message.getField(this, 15) != null;
 };
 
@@ -7328,7 +7379,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasPfoperation = function
  * optional commonmodule.TmHzCSG tmHzTripOperation = 16;
  * @return {?proto.commonmodule.TmHzCSG}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getTmhztripoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getTmhztripoperation = function() {
   return /** @type{?proto.commonmodule.TmHzCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.TmHzCSG, 16));
 };
@@ -7338,7 +7389,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getTmhztripoperation = fu
  * @param {?proto.commonmodule.TmHzCSG|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setTmhztripoperation = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setTmhztripoperation = function(value) {
   return jspb.Message.setWrapperField(this, 16, value);
 };
 
@@ -7347,7 +7398,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setTmhztripoperation = fu
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearTmhztripoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearTmhztripoperation = function() {
   return this.setTmhztripoperation(undefined);
 };
 
@@ -7356,7 +7407,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearTmhztripoperation = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasTmhztripoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasTmhztripoperation = function() {
   return jspb.Message.getField(this, 16) != null;
 };
 
@@ -7365,7 +7416,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasTmhztripoperation = fu
  * optional commonmodule.TmVoltCSG tmVoltTripOperation = 17;
  * @return {?proto.commonmodule.TmVoltCSG}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getTmvolttripoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getTmvolttripoperation = function() {
   return /** @type{?proto.commonmodule.TmVoltCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.TmVoltCSG, 17));
 };
@@ -7375,7 +7426,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getTmvolttripoperation = 
  * @param {?proto.commonmodule.TmVoltCSG|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setTmvolttripoperation = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setTmvolttripoperation = function(value) {
   return jspb.Message.setWrapperField(this, 17, value);
 };
 
@@ -7384,7 +7435,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setTmvolttripoperation = 
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearTmvolttripoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearTmvolttripoperation = function() {
   return this.setTmvolttripoperation(undefined);
 };
 
@@ -7393,7 +7444,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearTmvolttripoperation 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasTmvolttripoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasTmvolttripoperation = function() {
   return jspb.Message.getField(this, 17) != null;
 };
 
@@ -7402,7 +7453,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasTmvolttripoperation = 
  * optional commonmodule.VarSPC vArOperation = 18;
  * @return {?proto.commonmodule.VarSPC}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getVaroperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getVaroperation = function() {
   return /** @type{?proto.commonmodule.VarSPC} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.VarSPC, 18));
 };
@@ -7412,7 +7463,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getVaroperation = functio
  * @param {?proto.commonmodule.VarSPC|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setVaroperation = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setVaroperation = function(value) {
   return jspb.Message.setWrapperField(this, 18, value);
 };
 
@@ -7421,7 +7472,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setVaroperation = functio
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearVaroperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearVaroperation = function() {
   return this.setVaroperation(undefined);
 };
 
@@ -7430,7 +7481,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearVaroperation = funct
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasVaroperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasVaroperation = function() {
   return jspb.Message.getField(this, 18) != null;
 };
 
@@ -7439,7 +7490,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasVaroperation = functio
  * optional commonmodule.VoltVarCSG voltVarOperation = 19;
  * @return {?proto.commonmodule.VoltVarCSG}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getVoltvaroperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getVoltvaroperation = function() {
   return /** @type{?proto.commonmodule.VoltVarCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.VoltVarCSG, 19));
 };
@@ -7449,7 +7500,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getVoltvaroperation = fun
  * @param {?proto.commonmodule.VoltVarCSG|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setVoltvaroperation = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setVoltvaroperation = function(value) {
   return jspb.Message.setWrapperField(this, 19, value);
 };
 
@@ -7458,7 +7509,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setVoltvaroperation = fun
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearVoltvaroperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearVoltvaroperation = function() {
   return this.setVoltvaroperation(undefined);
 };
 
@@ -7467,7 +7518,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearVoltvaroperation = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasVoltvaroperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasVoltvaroperation = function() {
   return jspb.Message.getField(this, 19) != null;
 };
 
@@ -7476,7 +7527,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasVoltvaroperation = fun
  * optional commonmodule.VoltWCSG voltWOperation = 20;
  * @return {?proto.commonmodule.VoltWCSG}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getVoltwoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getVoltwoperation = function() {
   return /** @type{?proto.commonmodule.VoltWCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.VoltWCSG, 20));
 };
@@ -7486,7 +7537,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getVoltwoperation = funct
  * @param {?proto.commonmodule.VoltWCSG|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setVoltwoperation = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setVoltwoperation = function(value) {
   return jspb.Message.setWrapperField(this, 20, value);
 };
 
@@ -7495,7 +7546,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setVoltwoperation = funct
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearVoltwoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearVoltwoperation = function() {
   return this.setVoltwoperation(undefined);
 };
 
@@ -7504,7 +7555,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearVoltwoperation = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasVoltwoperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasVoltwoperation = function() {
   return jspb.Message.getField(this, 20) != null;
 };
 
@@ -7513,7 +7564,7 @@ proto.generationmodule.GenerationPointStatus.prototype.hasVoltwoperation = funct
  * optional commonmodule.WVarCSG wVarOperation = 21;
  * @return {?proto.commonmodule.WVarCSG}
  */
-proto.generationmodule.GenerationPointStatus.prototype.getWvaroperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.getWvaroperation = function() {
   return /** @type{?proto.commonmodule.WVarCSG} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.WVarCSG, 21));
 };
@@ -7523,7 +7574,7 @@ proto.generationmodule.GenerationPointStatus.prototype.getWvaroperation = functi
  * @param {?proto.commonmodule.WVarCSG|undefined} value
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
 */
-proto.generationmodule.GenerationPointStatus.prototype.setWvaroperation = function (value) {
+proto.generationmodule.GenerationPointStatus.prototype.setWvaroperation = function(value) {
   return jspb.Message.setWrapperField(this, 21, value);
 };
 
@@ -7532,7 +7583,7 @@ proto.generationmodule.GenerationPointStatus.prototype.setWvaroperation = functi
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationPointStatus} returns this
  */
-proto.generationmodule.GenerationPointStatus.prototype.clearWvaroperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.clearWvaroperation = function() {
   return this.setWvaroperation(undefined);
 };
 
@@ -7541,7 +7592,7 @@ proto.generationmodule.GenerationPointStatus.prototype.clearWvaroperation = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationPointStatus.prototype.hasWvaroperation = function () {
+proto.generationmodule.GenerationPointStatus.prototype.hasWvaroperation = function() {
   return jspb.Message.getField(this, 21) != null;
 };
 
@@ -7550,51 +7601,51 @@ proto.generationmodule.GenerationPointStatus.prototype.hasWvaroperation = functi
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationEventAndStatusZGEN.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationEventAndStatusZGEN.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationEventAndStatusZGEN.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationEventAndStatusZGEN} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationEventAndStatusZGEN.toObject = function(includeInstance, msg) {
+  var f, obj = {
+logicalnodeforeventandstatus: (f = msg.getLogicalnodeforeventandstatus()) && commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.toObject(includeInstance, f),
+auxpwrst: (f = msg.getAuxpwrst()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+dynamictest: (f = msg.getDynamictest()) && commonmodule_commonmodule_pb.ENS_DynamicTestKind.toObject(includeInstance, f),
+emgstop: (f = msg.getEmgstop()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+gnsynst: (f = msg.getGnsynst()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
+pointstatus: (f = msg.getPointstatus()) && proto.generationmodule.GenerationPointStatus.toObject(includeInstance, f),
+alrm: (f = msg.getAlrm()) && commonmodule_commonmodule_pb.Optional_AlrmKind.toObject(includeInstance, f),
+gridconnectionstate: (f = msg.getGridconnectionstate()) && commonmodule_commonmodule_pb.Optional_GridConnectionStateKind.toObject(includeInstance, f),
+manalrminfo: (f = msg.getManalrminfo()) && google_protobuf_wrappers_pb.StringValue.toObject(includeInstance, f),
+operatingstate: (f = msg.getOperatingstate()) && commonmodule_commonmodule_pb.Optional_OperatingStateKind.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationEventAndStatusZGEN} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationEventAndStatusZGEN.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      logicalnodeforeventandstatus: (f = msg.getLogicalnodeforeventandstatus()) && commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.toObject(includeInstance, f),
-      auxpwrst: (f = msg.getAuxpwrst()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      dynamictest: (f = msg.getDynamictest()) && commonmodule_commonmodule_pb.ENS_DynamicTestKind.toObject(includeInstance, f),
-      emgstop: (f = msg.getEmgstop()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      gnsynst: (f = msg.getGnsynst()) && commonmodule_commonmodule_pb.StatusSPS.toObject(includeInstance, f),
-      pointstatus: (f = msg.getPointstatus()) && proto.generationmodule.GenerationPointStatus.toObject(includeInstance, f),
-      alrm: (f = msg.getAlrm()) && commonmodule_commonmodule_pb.Optional_AlrmKind.toObject(includeInstance, f),
-      gridconnectionstate: (f = msg.getGridconnectionstate()) && commonmodule_commonmodule_pb.Optional_GridConnectionStateKind.toObject(includeInstance, f),
-      manalrminfo: (f = msg.getManalrminfo()) && google_protobuf_wrappers_pb.StringValue.toObject(includeInstance, f),
-      operatingstate: (f = msg.getOperatingstate()) && commonmodule_commonmodule_pb.Optional_OperatingStateKind.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -7603,7 +7654,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationEventAndStatusZGEN.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationEventAndStatusZGEN;
   return proto.generationmodule.GenerationEventAndStatusZGEN.deserializeBinaryFromReader(msg, reader);
@@ -7617,66 +7668,66 @@ proto.generationmodule.GenerationEventAndStatusZGEN.deserializeBinary = function
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationEventAndStatusZGEN.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus;
-        reader.readMessage(value, commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.deserializeBinaryFromReader);
-        msg.setLogicalnodeforeventandstatus(value);
-        break;
-      case 2:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setAuxpwrst(value);
-        break;
-      case 3:
-        var value = new commonmodule_commonmodule_pb.ENS_DynamicTestKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.ENS_DynamicTestKind.deserializeBinaryFromReader);
-        msg.setDynamictest(value);
-        break;
-      case 4:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setEmgstop(value);
-        break;
-      case 5:
-        var value = new commonmodule_commonmodule_pb.StatusSPS;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
-        msg.setGnsynst(value);
-        break;
-      case 6:
-        var value = new proto.generationmodule.GenerationPointStatus;
-        reader.readMessage(value, proto.generationmodule.GenerationPointStatus.deserializeBinaryFromReader);
-        msg.setPointstatus(value);
-        break;
-      case 7:
-        var value = new commonmodule_commonmodule_pb.Optional_AlrmKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_AlrmKind.deserializeBinaryFromReader);
-        msg.setAlrm(value);
-        break;
-      case 8:
-        var value = new commonmodule_commonmodule_pb.Optional_GridConnectionStateKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_GridConnectionStateKind.deserializeBinaryFromReader);
-        msg.setGridconnectionstate(value);
-        break;
-      case 9:
-        var value = new google_protobuf_wrappers_pb.StringValue;
-        reader.readMessage(value, google_protobuf_wrappers_pb.StringValue.deserializeBinaryFromReader);
-        msg.setManalrminfo(value);
-        break;
-      case 10:
-        var value = new commonmodule_commonmodule_pb.Optional_OperatingStateKind;
-        reader.readMessage(value, commonmodule_commonmodule_pb.Optional_OperatingStateKind.deserializeBinaryFromReader);
-        msg.setOperatingstate(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus;
+      reader.readMessage(value,commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus.deserializeBinaryFromReader);
+      msg.setLogicalnodeforeventandstatus(value);
+      break;
+    case 2:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setAuxpwrst(value);
+      break;
+    case 3:
+      var value = new commonmodule_commonmodule_pb.ENS_DynamicTestKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.ENS_DynamicTestKind.deserializeBinaryFromReader);
+      msg.setDynamictest(value);
+      break;
+    case 4:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setEmgstop(value);
+      break;
+    case 5:
+      var value = new commonmodule_commonmodule_pb.StatusSPS;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusSPS.deserializeBinaryFromReader);
+      msg.setGnsynst(value);
+      break;
+    case 6:
+      var value = new proto.generationmodule.GenerationPointStatus;
+      reader.readMessage(value,proto.generationmodule.GenerationPointStatus.deserializeBinaryFromReader);
+      msg.setPointstatus(value);
+      break;
+    case 7:
+      var value = new commonmodule_commonmodule_pb.Optional_AlrmKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_AlrmKind.deserializeBinaryFromReader);
+      msg.setAlrm(value);
+      break;
+    case 8:
+      var value = new commonmodule_commonmodule_pb.Optional_GridConnectionStateKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_GridConnectionStateKind.deserializeBinaryFromReader);
+      msg.setGridconnectionstate(value);
+      break;
+    case 9:
+      var value = new google_protobuf_wrappers_pb.StringValue;
+      reader.readMessage(value,google_protobuf_wrappers_pb.StringValue.deserializeBinaryFromReader);
+      msg.setManalrminfo(value);
+      break;
+    case 10:
+      var value = new commonmodule_commonmodule_pb.Optional_OperatingStateKind;
+      reader.readMessage(value,commonmodule_commonmodule_pb.Optional_OperatingStateKind.deserializeBinaryFromReader);
+      msg.setOperatingstate(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -7687,7 +7738,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.deserializeBinaryFromReader 
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationEventAndStatusZGEN.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -7701,7 +7752,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.serializeBinary = 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationEventAndStatusZGEN.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getLogicalnodeforeventandstatus();
   if (f != null) {
@@ -7790,7 +7841,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.serializeBinaryToWriter = fu
  * optional commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1;
  * @return {?proto.commonmodule.LogicalNodeForEventAndStatus}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getLogicalnodeforeventandstatus = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getLogicalnodeforeventandstatus = function() {
   return /** @type{?proto.commonmodule.LogicalNodeForEventAndStatus} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.LogicalNodeForEventAndStatus, 1));
 };
@@ -7800,7 +7851,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getLogicalnodefore
  * @param {?proto.commonmodule.LogicalNodeForEventAndStatus|undefined} value
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
 */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setLogicalnodeforeventandstatus = function (value) {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setLogicalnodeforeventandstatus = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -7809,7 +7860,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setLogicalnodefore
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearLogicalnodeforeventandstatus = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearLogicalnodeforeventandstatus = function() {
   return this.setLogicalnodeforeventandstatus(undefined);
 };
 
@@ -7818,7 +7869,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearLogicalnodefo
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasLogicalnodeforeventandstatus = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasLogicalnodeforeventandstatus = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -7827,7 +7878,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasLogicalnodefore
  * optional commonmodule.StatusSPS AuxPwrSt = 2;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getAuxpwrst = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getAuxpwrst = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 2));
 };
@@ -7837,7 +7888,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getAuxpwrst = func
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
 */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setAuxpwrst = function (value) {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setAuxpwrst = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -7846,7 +7897,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setAuxpwrst = func
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearAuxpwrst = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearAuxpwrst = function() {
   return this.setAuxpwrst(undefined);
 };
 
@@ -7855,7 +7906,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearAuxpwrst = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasAuxpwrst = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasAuxpwrst = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -7864,7 +7915,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasAuxpwrst = func
  * optional commonmodule.ENS_DynamicTestKind DynamicTest = 3;
  * @return {?proto.commonmodule.ENS_DynamicTestKind}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getDynamictest = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getDynamictest = function() {
   return /** @type{?proto.commonmodule.ENS_DynamicTestKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.ENS_DynamicTestKind, 3));
 };
@@ -7874,7 +7925,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getDynamictest = f
  * @param {?proto.commonmodule.ENS_DynamicTestKind|undefined} value
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
 */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setDynamictest = function (value) {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setDynamictest = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -7883,7 +7934,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setDynamictest = f
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearDynamictest = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearDynamictest = function() {
   return this.setDynamictest(undefined);
 };
 
@@ -7892,7 +7943,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearDynamictest =
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasDynamictest = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasDynamictest = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -7901,7 +7952,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasDynamictest = f
  * optional commonmodule.StatusSPS EmgStop = 4;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getEmgstop = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getEmgstop = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 4));
 };
@@ -7911,7 +7962,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getEmgstop = funct
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
 */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setEmgstop = function (value) {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setEmgstop = function(value) {
   return jspb.Message.setWrapperField(this, 4, value);
 };
 
@@ -7920,7 +7971,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setEmgstop = funct
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearEmgstop = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearEmgstop = function() {
   return this.setEmgstop(undefined);
 };
 
@@ -7929,7 +7980,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearEmgstop = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasEmgstop = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasEmgstop = function() {
   return jspb.Message.getField(this, 4) != null;
 };
 
@@ -7938,7 +7989,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasEmgstop = funct
  * optional commonmodule.StatusSPS GnSynSt = 5;
  * @return {?proto.commonmodule.StatusSPS}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getGnsynst = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getGnsynst = function() {
   return /** @type{?proto.commonmodule.StatusSPS} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusSPS, 5));
 };
@@ -7948,7 +7999,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getGnsynst = funct
  * @param {?proto.commonmodule.StatusSPS|undefined} value
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
 */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setGnsynst = function (value) {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setGnsynst = function(value) {
   return jspb.Message.setWrapperField(this, 5, value);
 };
 
@@ -7957,7 +8008,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setGnsynst = funct
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearGnsynst = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearGnsynst = function() {
   return this.setGnsynst(undefined);
 };
 
@@ -7966,7 +8017,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearGnsynst = fun
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasGnsynst = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasGnsynst = function() {
   return jspb.Message.getField(this, 5) != null;
 };
 
@@ -7975,7 +8026,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasGnsynst = funct
  * optional GenerationPointStatus PointStatus = 6;
  * @return {?proto.generationmodule.GenerationPointStatus}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getPointstatus = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getPointstatus = function() {
   return /** @type{?proto.generationmodule.GenerationPointStatus} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationPointStatus, 6));
 };
@@ -7985,7 +8036,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getPointstatus = f
  * @param {?proto.generationmodule.GenerationPointStatus|undefined} value
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
 */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setPointstatus = function (value) {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setPointstatus = function(value) {
   return jspb.Message.setWrapperField(this, 6, value);
 };
 
@@ -7994,7 +8045,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setPointstatus = f
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearPointstatus = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearPointstatus = function() {
   return this.setPointstatus(undefined);
 };
 
@@ -8003,7 +8054,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearPointstatus =
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasPointstatus = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasPointstatus = function() {
   return jspb.Message.getField(this, 6) != null;
 };
 
@@ -8012,7 +8063,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasPointstatus = f
  * optional commonmodule.Optional_AlrmKind Alrm = 7;
  * @return {?proto.commonmodule.Optional_AlrmKind}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getAlrm = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getAlrm = function() {
   return /** @type{?proto.commonmodule.Optional_AlrmKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_AlrmKind, 7));
 };
@@ -8022,7 +8073,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getAlrm = function
  * @param {?proto.commonmodule.Optional_AlrmKind|undefined} value
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
 */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setAlrm = function (value) {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setAlrm = function(value) {
   return jspb.Message.setWrapperField(this, 7, value);
 };
 
@@ -8031,7 +8082,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setAlrm = function
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearAlrm = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearAlrm = function() {
   return this.setAlrm(undefined);
 };
 
@@ -8040,7 +8091,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearAlrm = functi
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasAlrm = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasAlrm = function() {
   return jspb.Message.getField(this, 7) != null;
 };
 
@@ -8049,7 +8100,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasAlrm = function
  * optional commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;
  * @return {?proto.commonmodule.Optional_GridConnectionStateKind}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getGridconnectionstate = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getGridconnectionstate = function() {
   return /** @type{?proto.commonmodule.Optional_GridConnectionStateKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_GridConnectionStateKind, 8));
 };
@@ -8059,7 +8110,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getGridconnections
  * @param {?proto.commonmodule.Optional_GridConnectionStateKind|undefined} value
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
 */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setGridconnectionstate = function (value) {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setGridconnectionstate = function(value) {
   return jspb.Message.setWrapperField(this, 8, value);
 };
 
@@ -8068,7 +8119,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setGridconnections
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearGridconnectionstate = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearGridconnectionstate = function() {
   return this.setGridconnectionstate(undefined);
 };
 
@@ -8077,7 +8128,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearGridconnectio
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasGridconnectionstate = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasGridconnectionstate = function() {
   return jspb.Message.getField(this, 8) != null;
 };
 
@@ -8086,7 +8137,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasGridconnections
  * optional google.protobuf.StringValue ManAlrmInfo = 9;
  * @return {?proto.google.protobuf.StringValue}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getManalrminfo = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getManalrminfo = function() {
   return /** @type{?proto.google.protobuf.StringValue} */ (
     jspb.Message.getWrapperField(this, google_protobuf_wrappers_pb.StringValue, 9));
 };
@@ -8096,7 +8147,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getManalrminfo = f
  * @param {?proto.google.protobuf.StringValue|undefined} value
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
 */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setManalrminfo = function (value) {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setManalrminfo = function(value) {
   return jspb.Message.setWrapperField(this, 9, value);
 };
 
@@ -8105,7 +8156,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setManalrminfo = f
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearManalrminfo = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearManalrminfo = function() {
   return this.setManalrminfo(undefined);
 };
 
@@ -8114,7 +8165,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearManalrminfo =
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasManalrminfo = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasManalrminfo = function() {
   return jspb.Message.getField(this, 9) != null;
 };
 
@@ -8123,7 +8174,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasManalrminfo = f
  * optional commonmodule.Optional_OperatingStateKind OperatingState = 10;
  * @return {?proto.commonmodule.Optional_OperatingStateKind}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getOperatingstate = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getOperatingstate = function() {
   return /** @type{?proto.commonmodule.Optional_OperatingStateKind} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.Optional_OperatingStateKind, 10));
 };
@@ -8133,7 +8184,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.getOperatingstate 
  * @param {?proto.commonmodule.Optional_OperatingStateKind|undefined} value
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
 */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setOperatingstate = function (value) {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setOperatingstate = function(value) {
   return jspb.Message.setWrapperField(this, 10, value);
 };
 
@@ -8142,7 +8193,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.setOperatingstate 
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventAndStatusZGEN} returns this
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearOperatingstate = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearOperatingstate = function() {
   return this.setOperatingstate(undefined);
 };
 
@@ -8151,7 +8202,7 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.clearOperatingstat
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasOperatingstate = function () {
+proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasOperatingstate = function() {
   return jspb.Message.getField(this, 10) != null;
 };
 
@@ -8160,42 +8211,42 @@ proto.generationmodule.GenerationEventAndStatusZGEN.prototype.hasOperatingstate 
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationEventZGEN.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationEventZGEN.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationEventZGEN.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationEventZGEN.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationEventZGEN} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationEventZGEN.toObject = function(includeInstance, msg) {
+  var f, obj = {
+generationeventandstatuszgen: (f = msg.getGenerationeventandstatuszgen()) && proto.generationmodule.GenerationEventAndStatusZGEN.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationEventZGEN} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationEventZGEN.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      generationeventandstatuszgen: (f = msg.getGenerationeventandstatuszgen()) && proto.generationmodule.GenerationEventAndStatusZGEN.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -8204,7 +8255,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationEventZGEN}
  */
-proto.generationmodule.GenerationEventZGEN.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationEventZGEN.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationEventZGEN;
   return proto.generationmodule.GenerationEventZGEN.deserializeBinaryFromReader(msg, reader);
@@ -8218,21 +8269,21 @@ proto.generationmodule.GenerationEventZGEN.deserializeBinary = function (bytes) 
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationEventZGEN}
  */
-proto.generationmodule.GenerationEventZGEN.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationEventZGEN.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.generationmodule.GenerationEventAndStatusZGEN;
-        reader.readMessage(value, proto.generationmodule.GenerationEventAndStatusZGEN.deserializeBinaryFromReader);
-        msg.setGenerationeventandstatuszgen(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.generationmodule.GenerationEventAndStatusZGEN;
+      reader.readMessage(value,proto.generationmodule.GenerationEventAndStatusZGEN.deserializeBinaryFromReader);
+      msg.setGenerationeventandstatuszgen(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -8243,7 +8294,7 @@ proto.generationmodule.GenerationEventZGEN.deserializeBinaryFromReader = functio
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationEventZGEN.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationEventZGEN.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationEventZGEN.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -8257,7 +8308,7 @@ proto.generationmodule.GenerationEventZGEN.prototype.serializeBinary = function 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationEventZGEN.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationEventZGEN.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getGenerationeventandstatuszgen();
   if (f != null) {
@@ -8274,7 +8325,7 @@ proto.generationmodule.GenerationEventZGEN.serializeBinaryToWriter = function (m
  * optional GenerationEventAndStatusZGEN generationEventAndStatusZGEN = 1;
  * @return {?proto.generationmodule.GenerationEventAndStatusZGEN}
  */
-proto.generationmodule.GenerationEventZGEN.prototype.getGenerationeventandstatuszgen = function () {
+proto.generationmodule.GenerationEventZGEN.prototype.getGenerationeventandstatuszgen = function() {
   return /** @type{?proto.generationmodule.GenerationEventAndStatusZGEN} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationEventAndStatusZGEN, 1));
 };
@@ -8284,7 +8335,7 @@ proto.generationmodule.GenerationEventZGEN.prototype.getGenerationeventandstatus
  * @param {?proto.generationmodule.GenerationEventAndStatusZGEN|undefined} value
  * @return {!proto.generationmodule.GenerationEventZGEN} returns this
 */
-proto.generationmodule.GenerationEventZGEN.prototype.setGenerationeventandstatuszgen = function (value) {
+proto.generationmodule.GenerationEventZGEN.prototype.setGenerationeventandstatuszgen = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -8293,7 +8344,7 @@ proto.generationmodule.GenerationEventZGEN.prototype.setGenerationeventandstatus
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventZGEN} returns this
  */
-proto.generationmodule.GenerationEventZGEN.prototype.clearGenerationeventandstatuszgen = function () {
+proto.generationmodule.GenerationEventZGEN.prototype.clearGenerationeventandstatuszgen = function() {
   return this.setGenerationeventandstatuszgen(undefined);
 };
 
@@ -8302,7 +8353,7 @@ proto.generationmodule.GenerationEventZGEN.prototype.clearGenerationeventandstat
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventZGEN.prototype.hasGenerationeventandstatuszgen = function () {
+proto.generationmodule.GenerationEventZGEN.prototype.hasGenerationeventandstatuszgen = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -8311,43 +8362,43 @@ proto.generationmodule.GenerationEventZGEN.prototype.hasGenerationeventandstatus
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationEvent.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationEvent.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationEvent.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationEvent.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationEvent} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationEvent.toObject = function(includeInstance, msg) {
+  var f, obj = {
+eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
+generationeventzgen: (f = msg.getGenerationeventzgen()) && proto.generationmodule.GenerationEventZGEN.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationEvent} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationEvent.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      eventvalue: (f = msg.getEventvalue()) && commonmodule_commonmodule_pb.EventValue.toObject(includeInstance, f),
-      generationeventzgen: (f = msg.getGenerationeventzgen()) && proto.generationmodule.GenerationEventZGEN.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -8356,7 +8407,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationEvent}
  */
-proto.generationmodule.GenerationEvent.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationEvent.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationEvent;
   return proto.generationmodule.GenerationEvent.deserializeBinaryFromReader(msg, reader);
@@ -8370,26 +8421,26 @@ proto.generationmodule.GenerationEvent.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationEvent}
  */
-proto.generationmodule.GenerationEvent.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationEvent.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.EventValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
-        msg.setEventvalue(value);
-        break;
-      case 2:
-        var value = new proto.generationmodule.GenerationEventZGEN;
-        reader.readMessage(value, proto.generationmodule.GenerationEventZGEN.deserializeBinaryFromReader);
-        msg.setGenerationeventzgen(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.EventValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EventValue.deserializeBinaryFromReader);
+      msg.setEventvalue(value);
+      break;
+    case 2:
+      var value = new proto.generationmodule.GenerationEventZGEN;
+      reader.readMessage(value,proto.generationmodule.GenerationEventZGEN.deserializeBinaryFromReader);
+      msg.setGenerationeventzgen(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -8400,7 +8451,7 @@ proto.generationmodule.GenerationEvent.deserializeBinaryFromReader = function (m
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationEvent.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationEvent.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationEvent.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -8414,7 +8465,7 @@ proto.generationmodule.GenerationEvent.prototype.serializeBinary = function () {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationEvent.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationEvent.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getEventvalue();
   if (f != null) {
@@ -8439,7 +8490,7 @@ proto.generationmodule.GenerationEvent.serializeBinaryToWriter = function (messa
  * optional commonmodule.EventValue eventValue = 1;
  * @return {?proto.commonmodule.EventValue}
  */
-proto.generationmodule.GenerationEvent.prototype.getEventvalue = function () {
+proto.generationmodule.GenerationEvent.prototype.getEventvalue = function() {
   return /** @type{?proto.commonmodule.EventValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventValue, 1));
 };
@@ -8449,7 +8500,7 @@ proto.generationmodule.GenerationEvent.prototype.getEventvalue = function () {
  * @param {?proto.commonmodule.EventValue|undefined} value
  * @return {!proto.generationmodule.GenerationEvent} returns this
 */
-proto.generationmodule.GenerationEvent.prototype.setEventvalue = function (value) {
+proto.generationmodule.GenerationEvent.prototype.setEventvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -8458,7 +8509,7 @@ proto.generationmodule.GenerationEvent.prototype.setEventvalue = function (value
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEvent} returns this
  */
-proto.generationmodule.GenerationEvent.prototype.clearEventvalue = function () {
+proto.generationmodule.GenerationEvent.prototype.clearEventvalue = function() {
   return this.setEventvalue(undefined);
 };
 
@@ -8467,7 +8518,7 @@ proto.generationmodule.GenerationEvent.prototype.clearEventvalue = function () {
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEvent.prototype.hasEventvalue = function () {
+proto.generationmodule.GenerationEvent.prototype.hasEventvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -8476,7 +8527,7 @@ proto.generationmodule.GenerationEvent.prototype.hasEventvalue = function () {
  * optional GenerationEventZGEN generationEventZGEN = 2;
  * @return {?proto.generationmodule.GenerationEventZGEN}
  */
-proto.generationmodule.GenerationEvent.prototype.getGenerationeventzgen = function () {
+proto.generationmodule.GenerationEvent.prototype.getGenerationeventzgen = function() {
   return /** @type{?proto.generationmodule.GenerationEventZGEN} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationEventZGEN, 2));
 };
@@ -8486,7 +8537,7 @@ proto.generationmodule.GenerationEvent.prototype.getGenerationeventzgen = functi
  * @param {?proto.generationmodule.GenerationEventZGEN|undefined} value
  * @return {!proto.generationmodule.GenerationEvent} returns this
 */
-proto.generationmodule.GenerationEvent.prototype.setGenerationeventzgen = function (value) {
+proto.generationmodule.GenerationEvent.prototype.setGenerationeventzgen = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -8495,7 +8546,7 @@ proto.generationmodule.GenerationEvent.prototype.setGenerationeventzgen = functi
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEvent} returns this
  */
-proto.generationmodule.GenerationEvent.prototype.clearGenerationeventzgen = function () {
+proto.generationmodule.GenerationEvent.prototype.clearGenerationeventzgen = function() {
   return this.setGenerationeventzgen(undefined);
 };
 
@@ -8504,7 +8555,7 @@ proto.generationmodule.GenerationEvent.prototype.clearGenerationeventzgen = func
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEvent.prototype.hasGenerationeventzgen = function () {
+proto.generationmodule.GenerationEvent.prototype.hasGenerationeventzgen = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -8513,44 +8564,44 @@ proto.generationmodule.GenerationEvent.prototype.hasGenerationeventzgen = functi
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationEventProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationEventProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationEventProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationEventProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationEventProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationEventProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
+generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f),
+generationevent: (f = msg.getGenerationevent()) && proto.generationmodule.GenerationEvent.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationEventProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationEventProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      eventmessageinfo: (f = msg.getEventmessageinfo()) && commonmodule_commonmodule_pb.EventMessageInfo.toObject(includeInstance, f),
-      generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f),
-      generationevent: (f = msg.getGenerationevent()) && proto.generationmodule.GenerationEvent.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -8559,7 +8610,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationEventProfile}
  */
-proto.generationmodule.GenerationEventProfile.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationEventProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationEventProfile;
   return proto.generationmodule.GenerationEventProfile.deserializeBinaryFromReader(msg, reader);
@@ -8573,31 +8624,31 @@ proto.generationmodule.GenerationEventProfile.deserializeBinary = function (byte
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationEventProfile}
  */
-proto.generationmodule.GenerationEventProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationEventProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.EventMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
-        msg.setEventmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.generationmodule.GeneratingUnit;
-        reader.readMessage(value, proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
-        msg.setGeneratingunit(value);
-        break;
-      case 3:
-        var value = new proto.generationmodule.GenerationEvent;
-        reader.readMessage(value, proto.generationmodule.GenerationEvent.deserializeBinaryFromReader);
-        msg.setGenerationevent(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.EventMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.EventMessageInfo.deserializeBinaryFromReader);
+      msg.setEventmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.generationmodule.GeneratingUnit;
+      reader.readMessage(value,proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
+      msg.setGeneratingunit(value);
+      break;
+    case 3:
+      var value = new proto.generationmodule.GenerationEvent;
+      reader.readMessage(value,proto.generationmodule.GenerationEvent.deserializeBinaryFromReader);
+      msg.setGenerationevent(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -8608,7 +8659,7 @@ proto.generationmodule.GenerationEventProfile.deserializeBinaryFromReader = func
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationEventProfile.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationEventProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationEventProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -8622,7 +8673,7 @@ proto.generationmodule.GenerationEventProfile.prototype.serializeBinary = functi
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationEventProfile.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationEventProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getEventmessageinfo();
   if (f != null) {
@@ -8655,7 +8706,7 @@ proto.generationmodule.GenerationEventProfile.serializeBinaryToWriter = function
  * optional commonmodule.EventMessageInfo eventMessageInfo = 1;
  * @return {?proto.commonmodule.EventMessageInfo}
  */
-proto.generationmodule.GenerationEventProfile.prototype.getEventmessageinfo = function () {
+proto.generationmodule.GenerationEventProfile.prototype.getEventmessageinfo = function() {
   return /** @type{?proto.commonmodule.EventMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.EventMessageInfo, 1));
 };
@@ -8665,7 +8716,7 @@ proto.generationmodule.GenerationEventProfile.prototype.getEventmessageinfo = fu
  * @param {?proto.commonmodule.EventMessageInfo|undefined} value
  * @return {!proto.generationmodule.GenerationEventProfile} returns this
 */
-proto.generationmodule.GenerationEventProfile.prototype.setEventmessageinfo = function (value) {
+proto.generationmodule.GenerationEventProfile.prototype.setEventmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -8674,7 +8725,7 @@ proto.generationmodule.GenerationEventProfile.prototype.setEventmessageinfo = fu
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventProfile} returns this
  */
-proto.generationmodule.GenerationEventProfile.prototype.clearEventmessageinfo = function () {
+proto.generationmodule.GenerationEventProfile.prototype.clearEventmessageinfo = function() {
   return this.setEventmessageinfo(undefined);
 };
 
@@ -8683,7 +8734,7 @@ proto.generationmodule.GenerationEventProfile.prototype.clearEventmessageinfo = 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventProfile.prototype.hasEventmessageinfo = function () {
+proto.generationmodule.GenerationEventProfile.prototype.hasEventmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -8692,7 +8743,7 @@ proto.generationmodule.GenerationEventProfile.prototype.hasEventmessageinfo = fu
  * optional GeneratingUnit generatingUnit = 2;
  * @return {?proto.generationmodule.GeneratingUnit}
  */
-proto.generationmodule.GenerationEventProfile.prototype.getGeneratingunit = function () {
+proto.generationmodule.GenerationEventProfile.prototype.getGeneratingunit = function() {
   return /** @type{?proto.generationmodule.GeneratingUnit} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GeneratingUnit, 2));
 };
@@ -8702,7 +8753,7 @@ proto.generationmodule.GenerationEventProfile.prototype.getGeneratingunit = func
  * @param {?proto.generationmodule.GeneratingUnit|undefined} value
  * @return {!proto.generationmodule.GenerationEventProfile} returns this
 */
-proto.generationmodule.GenerationEventProfile.prototype.setGeneratingunit = function (value) {
+proto.generationmodule.GenerationEventProfile.prototype.setGeneratingunit = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -8711,7 +8762,7 @@ proto.generationmodule.GenerationEventProfile.prototype.setGeneratingunit = func
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventProfile} returns this
  */
-proto.generationmodule.GenerationEventProfile.prototype.clearGeneratingunit = function () {
+proto.generationmodule.GenerationEventProfile.prototype.clearGeneratingunit = function() {
   return this.setGeneratingunit(undefined);
 };
 
@@ -8720,7 +8771,7 @@ proto.generationmodule.GenerationEventProfile.prototype.clearGeneratingunit = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventProfile.prototype.hasGeneratingunit = function () {
+proto.generationmodule.GenerationEventProfile.prototype.hasGeneratingunit = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -8729,7 +8780,7 @@ proto.generationmodule.GenerationEventProfile.prototype.hasGeneratingunit = func
  * optional GenerationEvent generationEvent = 3;
  * @return {?proto.generationmodule.GenerationEvent}
  */
-proto.generationmodule.GenerationEventProfile.prototype.getGenerationevent = function () {
+proto.generationmodule.GenerationEventProfile.prototype.getGenerationevent = function() {
   return /** @type{?proto.generationmodule.GenerationEvent} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationEvent, 3));
 };
@@ -8739,7 +8790,7 @@ proto.generationmodule.GenerationEventProfile.prototype.getGenerationevent = fun
  * @param {?proto.generationmodule.GenerationEvent|undefined} value
  * @return {!proto.generationmodule.GenerationEventProfile} returns this
 */
-proto.generationmodule.GenerationEventProfile.prototype.setGenerationevent = function (value) {
+proto.generationmodule.GenerationEventProfile.prototype.setGenerationevent = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -8748,7 +8799,7 @@ proto.generationmodule.GenerationEventProfile.prototype.setGenerationevent = fun
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationEventProfile} returns this
  */
-proto.generationmodule.GenerationEventProfile.prototype.clearGenerationevent = function () {
+proto.generationmodule.GenerationEventProfile.prototype.clearGenerationevent = function() {
   return this.setGenerationevent(undefined);
 };
 
@@ -8757,7 +8808,7 @@ proto.generationmodule.GenerationEventProfile.prototype.clearGenerationevent = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationEventProfile.prototype.hasGenerationevent = function () {
+proto.generationmodule.GenerationEventProfile.prototype.hasGenerationevent = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 
@@ -8766,42 +8817,42 @@ proto.generationmodule.GenerationEventProfile.prototype.hasGenerationevent = fun
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationStatusZGEN.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationStatusZGEN.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationStatusZGEN.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationStatusZGEN.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationStatusZGEN} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationStatusZGEN.toObject = function(includeInstance, msg) {
+  var f, obj = {
+generationeventandstatuszgen: (f = msg.getGenerationeventandstatuszgen()) && proto.generationmodule.GenerationEventAndStatusZGEN.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationStatusZGEN} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationStatusZGEN.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      generationeventandstatuszgen: (f = msg.getGenerationeventandstatuszgen()) && proto.generationmodule.GenerationEventAndStatusZGEN.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -8810,7 +8861,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationStatusZGEN}
  */
-proto.generationmodule.GenerationStatusZGEN.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationStatusZGEN.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationStatusZGEN;
   return proto.generationmodule.GenerationStatusZGEN.deserializeBinaryFromReader(msg, reader);
@@ -8824,21 +8875,21 @@ proto.generationmodule.GenerationStatusZGEN.deserializeBinary = function (bytes)
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationStatusZGEN}
  */
-proto.generationmodule.GenerationStatusZGEN.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationStatusZGEN.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new proto.generationmodule.GenerationEventAndStatusZGEN;
-        reader.readMessage(value, proto.generationmodule.GenerationEventAndStatusZGEN.deserializeBinaryFromReader);
-        msg.setGenerationeventandstatuszgen(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new proto.generationmodule.GenerationEventAndStatusZGEN;
+      reader.readMessage(value,proto.generationmodule.GenerationEventAndStatusZGEN.deserializeBinaryFromReader);
+      msg.setGenerationeventandstatuszgen(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -8849,7 +8900,7 @@ proto.generationmodule.GenerationStatusZGEN.deserializeBinaryFromReader = functi
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationStatusZGEN.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationStatusZGEN.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationStatusZGEN.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -8863,7 +8914,7 @@ proto.generationmodule.GenerationStatusZGEN.prototype.serializeBinary = function
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationStatusZGEN.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationStatusZGEN.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getGenerationeventandstatuszgen();
   if (f != null) {
@@ -8880,7 +8931,7 @@ proto.generationmodule.GenerationStatusZGEN.serializeBinaryToWriter = function (
  * optional GenerationEventAndStatusZGEN generationEventAndStatusZGEN = 1;
  * @return {?proto.generationmodule.GenerationEventAndStatusZGEN}
  */
-proto.generationmodule.GenerationStatusZGEN.prototype.getGenerationeventandstatuszgen = function () {
+proto.generationmodule.GenerationStatusZGEN.prototype.getGenerationeventandstatuszgen = function() {
   return /** @type{?proto.generationmodule.GenerationEventAndStatusZGEN} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationEventAndStatusZGEN, 1));
 };
@@ -8890,7 +8941,7 @@ proto.generationmodule.GenerationStatusZGEN.prototype.getGenerationeventandstatu
  * @param {?proto.generationmodule.GenerationEventAndStatusZGEN|undefined} value
  * @return {!proto.generationmodule.GenerationStatusZGEN} returns this
 */
-proto.generationmodule.GenerationStatusZGEN.prototype.setGenerationeventandstatuszgen = function (value) {
+proto.generationmodule.GenerationStatusZGEN.prototype.setGenerationeventandstatuszgen = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -8899,7 +8950,7 @@ proto.generationmodule.GenerationStatusZGEN.prototype.setGenerationeventandstatu
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationStatusZGEN} returns this
  */
-proto.generationmodule.GenerationStatusZGEN.prototype.clearGenerationeventandstatuszgen = function () {
+proto.generationmodule.GenerationStatusZGEN.prototype.clearGenerationeventandstatuszgen = function() {
   return this.setGenerationeventandstatuszgen(undefined);
 };
 
@@ -8908,7 +8959,7 @@ proto.generationmodule.GenerationStatusZGEN.prototype.clearGenerationeventandsta
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationStatusZGEN.prototype.hasGenerationeventandstatuszgen = function () {
+proto.generationmodule.GenerationStatusZGEN.prototype.hasGenerationeventandstatuszgen = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -8917,43 +8968,43 @@ proto.generationmodule.GenerationStatusZGEN.prototype.hasGenerationeventandstatu
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationStatus.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationStatus.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationStatus.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationStatus.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationStatus} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationStatus.toObject = function(includeInstance, msg) {
+  var f, obj = {
+statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
+generationstatuszgen: (f = msg.getGenerationstatuszgen()) && proto.generationmodule.GenerationStatusZGEN.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationStatus} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationStatus.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      statusvalue: (f = msg.getStatusvalue()) && commonmodule_commonmodule_pb.StatusValue.toObject(includeInstance, f),
-      generationstatuszgen: (f = msg.getGenerationstatuszgen()) && proto.generationmodule.GenerationStatusZGEN.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -8962,7 +9013,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationStatus}
  */
-proto.generationmodule.GenerationStatus.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationStatus.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationStatus;
   return proto.generationmodule.GenerationStatus.deserializeBinaryFromReader(msg, reader);
@@ -8976,26 +9027,26 @@ proto.generationmodule.GenerationStatus.deserializeBinary = function (bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationStatus}
  */
-proto.generationmodule.GenerationStatus.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationStatus.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.StatusValue;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
-        msg.setStatusvalue(value);
-        break;
-      case 2:
-        var value = new proto.generationmodule.GenerationStatusZGEN;
-        reader.readMessage(value, proto.generationmodule.GenerationStatusZGEN.deserializeBinaryFromReader);
-        msg.setGenerationstatuszgen(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.StatusValue;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusValue.deserializeBinaryFromReader);
+      msg.setStatusvalue(value);
+      break;
+    case 2:
+      var value = new proto.generationmodule.GenerationStatusZGEN;
+      reader.readMessage(value,proto.generationmodule.GenerationStatusZGEN.deserializeBinaryFromReader);
+      msg.setGenerationstatuszgen(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -9006,7 +9057,7 @@ proto.generationmodule.GenerationStatus.deserializeBinaryFromReader = function (
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationStatus.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationStatus.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationStatus.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -9020,7 +9071,7 @@ proto.generationmodule.GenerationStatus.prototype.serializeBinary = function () 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationStatus.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationStatus.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getStatusvalue();
   if (f != null) {
@@ -9045,7 +9096,7 @@ proto.generationmodule.GenerationStatus.serializeBinaryToWriter = function (mess
  * optional commonmodule.StatusValue statusValue = 1;
  * @return {?proto.commonmodule.StatusValue}
  */
-proto.generationmodule.GenerationStatus.prototype.getStatusvalue = function () {
+proto.generationmodule.GenerationStatus.prototype.getStatusvalue = function() {
   return /** @type{?proto.commonmodule.StatusValue} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusValue, 1));
 };
@@ -9055,7 +9106,7 @@ proto.generationmodule.GenerationStatus.prototype.getStatusvalue = function () {
  * @param {?proto.commonmodule.StatusValue|undefined} value
  * @return {!proto.generationmodule.GenerationStatus} returns this
 */
-proto.generationmodule.GenerationStatus.prototype.setStatusvalue = function (value) {
+proto.generationmodule.GenerationStatus.prototype.setStatusvalue = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -9064,7 +9115,7 @@ proto.generationmodule.GenerationStatus.prototype.setStatusvalue = function (val
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationStatus} returns this
  */
-proto.generationmodule.GenerationStatus.prototype.clearStatusvalue = function () {
+proto.generationmodule.GenerationStatus.prototype.clearStatusvalue = function() {
   return this.setStatusvalue(undefined);
 };
 
@@ -9073,7 +9124,7 @@ proto.generationmodule.GenerationStatus.prototype.clearStatusvalue = function ()
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationStatus.prototype.hasStatusvalue = function () {
+proto.generationmodule.GenerationStatus.prototype.hasStatusvalue = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -9082,7 +9133,7 @@ proto.generationmodule.GenerationStatus.prototype.hasStatusvalue = function () {
  * optional GenerationStatusZGEN generationStatusZGEN = 2;
  * @return {?proto.generationmodule.GenerationStatusZGEN}
  */
-proto.generationmodule.GenerationStatus.prototype.getGenerationstatuszgen = function () {
+proto.generationmodule.GenerationStatus.prototype.getGenerationstatuszgen = function() {
   return /** @type{?proto.generationmodule.GenerationStatusZGEN} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationStatusZGEN, 2));
 };
@@ -9092,7 +9143,7 @@ proto.generationmodule.GenerationStatus.prototype.getGenerationstatuszgen = func
  * @param {?proto.generationmodule.GenerationStatusZGEN|undefined} value
  * @return {!proto.generationmodule.GenerationStatus} returns this
 */
-proto.generationmodule.GenerationStatus.prototype.setGenerationstatuszgen = function (value) {
+proto.generationmodule.GenerationStatus.prototype.setGenerationstatuszgen = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -9101,7 +9152,7 @@ proto.generationmodule.GenerationStatus.prototype.setGenerationstatuszgen = func
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationStatus} returns this
  */
-proto.generationmodule.GenerationStatus.prototype.clearGenerationstatuszgen = function () {
+proto.generationmodule.GenerationStatus.prototype.clearGenerationstatuszgen = function() {
   return this.setGenerationstatuszgen(undefined);
 };
 
@@ -9110,7 +9161,7 @@ proto.generationmodule.GenerationStatus.prototype.clearGenerationstatuszgen = fu
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationStatus.prototype.hasGenerationstatuszgen = function () {
+proto.generationmodule.GenerationStatus.prototype.hasGenerationstatuszgen = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -9119,44 +9170,44 @@ proto.generationmodule.GenerationStatus.prototype.hasGenerationstatuszgen = func
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-  /**
-   * Creates an object representation of this proto.
-   * Field names that are reserved in JavaScript and will be renamed to pb_name.
-   * Optional fields that are not set will be set to undefined.
-   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
-   * For the list of reserved names please see:
-   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
-   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
-   *     JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @return {!Object}
-   */
-  proto.generationmodule.GenerationStatusProfile.prototype.toObject = function (opt_includeInstance) {
-    return proto.generationmodule.GenerationStatusProfile.toObject(opt_includeInstance, this);
+/**
+ * Creates an object representation of this proto.
+ * Field names that are reserved in JavaScript and will be renamed to pb_name.
+ * Optional fields that are not set will be set to undefined.
+ * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+ * For the list of reserved names please see:
+ *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+ * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+ *     JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @return {!Object}
+ */
+proto.generationmodule.GenerationStatusProfile.prototype.toObject = function(opt_includeInstance) {
+  return proto.generationmodule.GenerationStatusProfile.toObject(opt_includeInstance, this);
+};
+
+
+/**
+ * Static version of the {@see toObject} method.
+ * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+ *     the JSPB instance for transitional soy proto support:
+ *     http://goto/soy-param-migration
+ * @param {!proto.generationmodule.GenerationStatusProfile} msg The msg instance to transform.
+ * @return {!Object}
+ * @suppress {unusedLocalVariables} f is only used for nested messages
+ */
+proto.generationmodule.GenerationStatusProfile.toObject = function(includeInstance, msg) {
+  var f, obj = {
+statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
+generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f),
+generationstatus: (f = msg.getGenerationstatus()) && proto.generationmodule.GenerationStatus.toObject(includeInstance, f)
   };
 
-
-  /**
-   * Static version of the {@see toObject} method.
-   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
-   *     the JSPB instance for transitional soy proto support:
-   *     http://goto/soy-param-migration
-   * @param {!proto.generationmodule.GenerationStatusProfile} msg The msg instance to transform.
-   * @return {!Object}
-   * @suppress {unusedLocalVariables} f is only used for nested messages
-   */
-  proto.generationmodule.GenerationStatusProfile.toObject = function (includeInstance, msg) {
-    var f, obj = {
-      statusmessageinfo: (f = msg.getStatusmessageinfo()) && commonmodule_commonmodule_pb.StatusMessageInfo.toObject(includeInstance, f),
-      generatingunit: (f = msg.getGeneratingunit()) && proto.generationmodule.GeneratingUnit.toObject(includeInstance, f),
-      generationstatus: (f = msg.getGenerationstatus()) && proto.generationmodule.GenerationStatus.toObject(includeInstance, f)
-    };
-
-    if (includeInstance) {
-      obj.$jspbMessageInstance = msg;
-    }
-    return obj;
-  };
+  if (includeInstance) {
+    obj.$jspbMessageInstance = msg;
+  }
+  return obj;
+};
 }
 
 
@@ -9165,7 +9216,7 @@ if (jspb.Message.GENERATE_TO_OBJECT) {
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.generationmodule.GenerationStatusProfile}
  */
-proto.generationmodule.GenerationStatusProfile.deserializeBinary = function (bytes) {
+proto.generationmodule.GenerationStatusProfile.deserializeBinary = function(bytes) {
   var reader = new jspb.BinaryReader(bytes);
   var msg = new proto.generationmodule.GenerationStatusProfile;
   return proto.generationmodule.GenerationStatusProfile.deserializeBinaryFromReader(msg, reader);
@@ -9179,31 +9230,31 @@ proto.generationmodule.GenerationStatusProfile.deserializeBinary = function (byt
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.generationmodule.GenerationStatusProfile}
  */
-proto.generationmodule.GenerationStatusProfile.deserializeBinaryFromReader = function (msg, reader) {
+proto.generationmodule.GenerationStatusProfile.deserializeBinaryFromReader = function(msg, reader) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-      case 1:
-        var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
-        reader.readMessage(value, commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
-        msg.setStatusmessageinfo(value);
-        break;
-      case 2:
-        var value = new proto.generationmodule.GeneratingUnit;
-        reader.readMessage(value, proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
-        msg.setGeneratingunit(value);
-        break;
-      case 3:
-        var value = new proto.generationmodule.GenerationStatus;
-        reader.readMessage(value, proto.generationmodule.GenerationStatus.deserializeBinaryFromReader);
-        msg.setGenerationstatus(value);
-        break;
-      default:
-        reader.skipField();
-        break;
+    case 1:
+      var value = new commonmodule_commonmodule_pb.StatusMessageInfo;
+      reader.readMessage(value,commonmodule_commonmodule_pb.StatusMessageInfo.deserializeBinaryFromReader);
+      msg.setStatusmessageinfo(value);
+      break;
+    case 2:
+      var value = new proto.generationmodule.GeneratingUnit;
+      reader.readMessage(value,proto.generationmodule.GeneratingUnit.deserializeBinaryFromReader);
+      msg.setGeneratingunit(value);
+      break;
+    case 3:
+      var value = new proto.generationmodule.GenerationStatus;
+      reader.readMessage(value,proto.generationmodule.GenerationStatus.deserializeBinaryFromReader);
+      msg.setGenerationstatus(value);
+      break;
+    default:
+      reader.skipField();
+      break;
     }
   }
   return msg;
@@ -9214,7 +9265,7 @@ proto.generationmodule.GenerationStatusProfile.deserializeBinaryFromReader = fun
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.generationmodule.GenerationStatusProfile.prototype.serializeBinary = function () {
+proto.generationmodule.GenerationStatusProfile.prototype.serializeBinary = function() {
   var writer = new jspb.BinaryWriter();
   proto.generationmodule.GenerationStatusProfile.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
@@ -9228,7 +9279,7 @@ proto.generationmodule.GenerationStatusProfile.prototype.serializeBinary = funct
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.generationmodule.GenerationStatusProfile.serializeBinaryToWriter = function (message, writer) {
+proto.generationmodule.GenerationStatusProfile.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
   f = message.getStatusmessageinfo();
   if (f != null) {
@@ -9261,7 +9312,7 @@ proto.generationmodule.GenerationStatusProfile.serializeBinaryToWriter = functio
  * optional commonmodule.StatusMessageInfo statusMessageInfo = 1;
  * @return {?proto.commonmodule.StatusMessageInfo}
  */
-proto.generationmodule.GenerationStatusProfile.prototype.getStatusmessageinfo = function () {
+proto.generationmodule.GenerationStatusProfile.prototype.getStatusmessageinfo = function() {
   return /** @type{?proto.commonmodule.StatusMessageInfo} */ (
     jspb.Message.getWrapperField(this, commonmodule_commonmodule_pb.StatusMessageInfo, 1));
 };
@@ -9271,7 +9322,7 @@ proto.generationmodule.GenerationStatusProfile.prototype.getStatusmessageinfo = 
  * @param {?proto.commonmodule.StatusMessageInfo|undefined} value
  * @return {!proto.generationmodule.GenerationStatusProfile} returns this
 */
-proto.generationmodule.GenerationStatusProfile.prototype.setStatusmessageinfo = function (value) {
+proto.generationmodule.GenerationStatusProfile.prototype.setStatusmessageinfo = function(value) {
   return jspb.Message.setWrapperField(this, 1, value);
 };
 
@@ -9280,7 +9331,7 @@ proto.generationmodule.GenerationStatusProfile.prototype.setStatusmessageinfo = 
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationStatusProfile} returns this
  */
-proto.generationmodule.GenerationStatusProfile.prototype.clearStatusmessageinfo = function () {
+proto.generationmodule.GenerationStatusProfile.prototype.clearStatusmessageinfo = function() {
   return this.setStatusmessageinfo(undefined);
 };
 
@@ -9289,7 +9340,7 @@ proto.generationmodule.GenerationStatusProfile.prototype.clearStatusmessageinfo 
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationStatusProfile.prototype.hasStatusmessageinfo = function () {
+proto.generationmodule.GenerationStatusProfile.prototype.hasStatusmessageinfo = function() {
   return jspb.Message.getField(this, 1) != null;
 };
 
@@ -9298,7 +9349,7 @@ proto.generationmodule.GenerationStatusProfile.prototype.hasStatusmessageinfo = 
  * optional GeneratingUnit generatingUnit = 2;
  * @return {?proto.generationmodule.GeneratingUnit}
  */
-proto.generationmodule.GenerationStatusProfile.prototype.getGeneratingunit = function () {
+proto.generationmodule.GenerationStatusProfile.prototype.getGeneratingunit = function() {
   return /** @type{?proto.generationmodule.GeneratingUnit} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GeneratingUnit, 2));
 };
@@ -9308,7 +9359,7 @@ proto.generationmodule.GenerationStatusProfile.prototype.getGeneratingunit = fun
  * @param {?proto.generationmodule.GeneratingUnit|undefined} value
  * @return {!proto.generationmodule.GenerationStatusProfile} returns this
 */
-proto.generationmodule.GenerationStatusProfile.prototype.setGeneratingunit = function (value) {
+proto.generationmodule.GenerationStatusProfile.prototype.setGeneratingunit = function(value) {
   return jspb.Message.setWrapperField(this, 2, value);
 };
 
@@ -9317,7 +9368,7 @@ proto.generationmodule.GenerationStatusProfile.prototype.setGeneratingunit = fun
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationStatusProfile} returns this
  */
-proto.generationmodule.GenerationStatusProfile.prototype.clearGeneratingunit = function () {
+proto.generationmodule.GenerationStatusProfile.prototype.clearGeneratingunit = function() {
   return this.setGeneratingunit(undefined);
 };
 
@@ -9326,7 +9377,7 @@ proto.generationmodule.GenerationStatusProfile.prototype.clearGeneratingunit = f
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationStatusProfile.prototype.hasGeneratingunit = function () {
+proto.generationmodule.GenerationStatusProfile.prototype.hasGeneratingunit = function() {
   return jspb.Message.getField(this, 2) != null;
 };
 
@@ -9335,7 +9386,7 @@ proto.generationmodule.GenerationStatusProfile.prototype.hasGeneratingunit = fun
  * optional GenerationStatus generationStatus = 3;
  * @return {?proto.generationmodule.GenerationStatus}
  */
-proto.generationmodule.GenerationStatusProfile.prototype.getGenerationstatus = function () {
+proto.generationmodule.GenerationStatusProfile.prototype.getGenerationstatus = function() {
   return /** @type{?proto.generationmodule.GenerationStatus} */ (
     jspb.Message.getWrapperField(this, proto.generationmodule.GenerationStatus, 3));
 };
@@ -9345,7 +9396,7 @@ proto.generationmodule.GenerationStatusProfile.prototype.getGenerationstatus = f
  * @param {?proto.generationmodule.GenerationStatus|undefined} value
  * @return {!proto.generationmodule.GenerationStatusProfile} returns this
 */
-proto.generationmodule.GenerationStatusProfile.prototype.setGenerationstatus = function (value) {
+proto.generationmodule.GenerationStatusProfile.prototype.setGenerationstatus = function(value) {
   return jspb.Message.setWrapperField(this, 3, value);
 };
 
@@ -9354,7 +9405,7 @@ proto.generationmodule.GenerationStatusProfile.prototype.setGenerationstatus = f
  * Clears the message field making it undefined.
  * @return {!proto.generationmodule.GenerationStatusProfile} returns this
  */
-proto.generationmodule.GenerationStatusProfile.prototype.clearGenerationstatus = function () {
+proto.generationmodule.GenerationStatusProfile.prototype.clearGenerationstatus = function() {
   return this.setGenerationstatus(undefined);
 };
 
@@ -9363,7 +9414,7 @@ proto.generationmodule.GenerationStatusProfile.prototype.clearGenerationstatus =
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.generationmodule.GenerationStatusProfile.prototype.hasGenerationstatus = function () {
+proto.generationmodule.GenerationStatusProfile.prototype.hasGenerationstatus = function() {
   return jspb.Message.getField(this, 3) != null;
 };
 

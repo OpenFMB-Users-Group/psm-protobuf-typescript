@@ -1,7 +1,7 @@
 import * as jspb from 'google-protobuf'
 
-import * as uml_pb from '../uml_pb';
-import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb';
+import * as uml_pb from '../uml_pb'; // proto import: "uml.proto"
+import * as commonmodule_commonmodule_pb from '../commonmodule/commonmodule_pb'; // proto import: "commonmodule/commonmodule.proto"
 
 
 export class CapBankSystem extends jspb.Message {
@@ -538,6 +538,11 @@ export class CapBankReading extends jspb.Message {
   hasSecondaryreadingmmxu(): boolean;
   clearSecondaryreadingmmxu(): CapBankReading;
 
+  getReadingmmdc(): commonmodule_commonmodule_pb.ReadingMMDC | undefined;
+  setReadingmmdc(value?: commonmodule_commonmodule_pb.ReadingMMDC): CapBankReading;
+  hasReadingmmdc(): boolean;
+  clearReadingmmdc(): CapBankReading;
+
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): CapBankReading.AsObject;
   static toObject(includeInstance: boolean, msg: CapBankReading): CapBankReading.AsObject;
@@ -553,6 +558,7 @@ export namespace CapBankReading {
     readingmmtr?: commonmodule_commonmodule_pb.ReadingMMTR.AsObject,
     readingmmxu?: commonmodule_commonmodule_pb.ReadingMMXU.AsObject,
     secondaryreadingmmxu?: commonmodule_commonmodule_pb.ReadingMMXU.AsObject,
+    readingmmdc?: commonmodule_commonmodule_pb.ReadingMMDC.AsObject,
   }
 }
 
